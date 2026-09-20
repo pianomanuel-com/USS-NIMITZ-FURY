@@ -1,0 +1,8 @@
+# Databases, encrypted backups, and data exports never belong in git.
+# (Owner rule: contacts and databases never go to GitHub.)
+*.sqlite3
+*.sqlite
+*.db
+*.enc
+*.json
+work/
