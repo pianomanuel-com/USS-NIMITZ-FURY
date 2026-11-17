@@ -1,0 +1,115 @@
+# Three-way link index
+
+Git stubs added for KAN-108. Do not treat this branch as merged into main until the pull request is approved.
+
+- Lifecycle story: [KAN-108](https://uss-nimitz-fury.atlassian.net/browse/KAN-108)
+- Confluence: [KAN-108 page](https://uss-nimitz-fury.atlassian.net/wiki/spaces/USSDOCS/pages/7340035/KAN-108+Three-way+link+all+stories+nav+menu+gap+fixes)
+- Parent: [Backlog 2026-11-16 Dev Lifecycle](https://uss-nimitz-fury.atlassian.net/wiki/spaces/USSDOCS/pages/6914049/Backlog+2026-11-16+Dev+Lifecycle)
+
+## Files
+
+- [KAN-1](./KAN-1.md) — Contacts cleanup: Outlook + Google (backup + fixes) 2026-10-30
+- [KAN-2](./KAN-2.md) — Check CI across all repos and activate CI in uss-nimitz-fury-fleet
+- [KAN-3](./KAN-3.md) — Sites and login links update 2026-10-30
+- [KAN-4](./KAN-4.md) — Make all internal links live on the TTS Bridge
+- [KAN-5](./KAN-5.md) — CR: Complete Amble private full-stack app (gates public static version)
+- [KAN-6](./KAN-6.md) — OS fine-tune follow-ups — Mac
+- [KAN-7](./KAN-7.md) — Try Jira Forms for a fill-in change request form on PMC
+- [KAN-8](./KAN-8.md) — Sentinel user + random in-domain security checks + deviation logging
+- [KAN-9](./KAN-9.md) — Bot-detection test plan (bots inside or outside the domain)
+- [KAN-10](./KAN-10.md) — Age gate before entry (design only)
+- [KAN-11](./KAN-11.md) — Free hosting for the public PG-13 alpha (GitHub Pages first; fallback Cloudflare Pages / Netlify)
+- [KAN-12](./KAN-12.md) — Ship org chart + standards and practices; new Scottish chief engineer character
+- [KAN-13](./KAN-13.md) — Name / trademark / copyright conflict check (USS Surrender, Star Trek IP)
+- [KAN-14](./KAN-14.md) — Missed-meeting calendar auto-adjust (rules needed)
+- [KAN-15](./KAN-15.md) — Transcription book from TTS sessions + password-protected Excel of links that open a search
+- [KAN-16](./KAN-16.md) — Sensitive-docs sentinel (revised for safety): inventory paths + lock, no copying
+- [KAN-17](./KAN-17.md) — Trunk merge: pianomanuel/SQL -> decks/sql/ (history kept)
+- [KAN-18](./KAN-18.md) — Trunk merge: pianomanuel/pianomanuel.github.io -> decks/github-io/ (history kept)
+- [KAN-19](./KAN-19.md) — Move manuscript and restricted deck to private/ (excluded from publish)
+- [KAN-20](./KAN-20.md) — Rename Phoenix Flare -> USS Surrender in code and file names
+- [KAN-21](./KAN-21.md) — Single-point-of-entry website — working build staged (2026-10-01)
+- [KAN-22](./KAN-22.md) — Product line: Memory & legacy — pianomanuel.com / Pianoamble
+- [KAN-23](./KAN-23.md) — Product line: Care & family tools
+- [KAN-24](./KAN-24.md) — Product line: Dev infrastructure
+- [KAN-25](./KAN-25.md) — Product line: Creative works (Monopoly — never for sale)
+- [KAN-26](./KAN-26.md) — Operating model: trunk-based development with SQA gates
+- [KAN-27](./KAN-27.md) — Daily release documentation
+- [KAN-28](./KAN-28.md) — Decide public launch sequencing (owner decision)
+- [KAN-29](./KAN-29.md) — Legal: entity type and formation (owner decision)
+- [KAN-30](./KAN-30.md) — USS-NIMITZ-FURY: Login, Start Page & Captain's Chair
+- [KAN-31](./KAN-31.md) — [SEC] Sign in with Apple and Google (OIDC first factor)
+- [KAN-32](./KAN-32.md) — [SEC] SMS one-time code and email magic link (first factor)
+- [KAN-33](./KAN-33.md) — [SEC] Mandatory second factor: passkey (WebAuthn) or TOTP
+- [KAN-34](./KAN-34.md) — [SEC] Session, crypto and abuse hardening
+- [KAN-35](./KAN-35.md) — [SEC] Document auth architecture and map to NIST AAL2, HIPAA, FFIEC
+- [KAN-36](./KAN-36.md) — [WEB] Start Page and Captain's Chair control panel
+- [KAN-37](./KAN-37.md) — [WEB] Captain's Chair navigation: keyboard, mobile and accessibility
+- [KAN-38](./KAN-38.md) — [DATA] Today panel from daily_tasks database (API stub)
+- [KAN-39](./KAN-39.md) — [SQA] Zephyr Scale test suite for login, MFA and Captain's Chair
+- [KAN-40](./KAN-40.md) — UX/UI: Figma mockups of Bridge OS + fly-in for Robert's review
+- [KAN-41](./KAN-41.md) — Single sign-in lands on the Bridge (Level 1 home base)
+- [KAN-42](./KAN-42.md) — Elevator navigation between decks
+- [KAN-43](./KAN-43.md) — Ship blueprints research for deck layout
+- [KAN-44](./KAN-44.md) — Private deck behind locked pink door
+- [KAN-45](./KAN-45.md) — Ship clock: real time +1000 years
+- [KAN-46](./KAN-46.md) — Remove GitHub Pages dependency from Deploy to Dev
+- [KAN-47](./KAN-47.md) — Project import and populate — login → bridge → TTS
+- [KAN-48](./KAN-48.md) — [BRIDGE] Tailscale + hub health check (prod and dev return 200/302)
+- [KAN-49](./KAN-49.md) — [DATA] Sync private work archive (issues, docs, MP3s) to Bridges
+- [KAN-50](./KAN-50.md) — [DATA] Work.sqlite viewer on The Bridge (issues + pages tables)
+- [KAN-51](./KAN-51.md) — [COMMS] MP3 briefing library player on The Bridge
+- [KAN-52](./KAN-52.md) — [SEC] Private site login gate (passphrase hash, Tailscale-only)
+- [KAN-53](./KAN-53.md) — [UX] Skippable ~30s starship fly-in before The Bridge
+- [KAN-54](./KAN-54.md) — [WEB] The Bridge dashboard — issues, pages, audio, database list
+- [KAN-55](./KAN-55.md) — [DATA] Refresh issues export from KAN into work.sqlite
+- [KAN-56](./KAN-56.md) — [DOCS] Refresh USSDOCS Markdown export into docs/ and pages table
+- [KAN-57](./KAN-57.md) — [SEC] Hard rule: uss-nimitz-fury-work never enables GitHub Pages
+- [KAN-58](./KAN-58.md) — [COMMS] MP3 briefing library player on The Bridge
+- [KAN-59](./KAN-59.md) — [SEC] Private site login gate (passphrase hash, Tailscale-only)
+- [KAN-60](./KAN-60.md) — [UX] Skippable ~30s starship fly-in before The Bridge
+- [KAN-61](./KAN-61.md) — Bring Bridge website live (hub down: missing nimitz_gate module)
+- [KAN-64](./KAN-64.md) — Record Grok Bot usage and keep work light until the Thursday reset
+- [KAN-65](./KAN-65.md) — P1: Record Grok Bot usage and keep work light until the Thursday reset
+- [KAN-66](./KAN-66.md) — Import all MP3 files (backup/compatibility copies) into the fury inventory
+- [KAN-67](./KAN-67.md) — Group: Men's Parallel Bible site — Tony Evans Revelation, three versions, linked in Jira, Confluence, and Git
+- [KAN-68](./KAN-68.md) — Library lane — build the library
+- [KAN-69](./KAN-69.md) — Questions for the library
+- [KAN-70](./KAN-70.md) — Briefing — how to make the page
+- [KAN-71](./KAN-71.md) — Briefing — board capture
+- [KAN-72](./KAN-72.md) — Briefing — handoff is clear
+- [KAN-73](./KAN-73.md) — Briefing — meet the crew
+- [KAN-74](./KAN-74.md) — Pages mirror
+- [KAN-75](./KAN-75.md) — Cross links for the library
+- [KAN-76](./KAN-76.md) — Cross links for the library
+- [KAN-77](./KAN-77.md) — Eve — Animates-style presence test
+- [KAN-78](./KAN-78.md) — Research logic file and link all search SQL
+- [KAN-79](./KAN-79.md) — Chosen S6E1 "Dawning" Bible study site (NIV | MSG parallel) — related to KAN-67
+- [KAN-80](./KAN-80.md) — Life Resume left/right-brain Excel and PDF package
+- [KAN-81](./KAN-81.md) — Memoir notes and Circles of a Life book drafts
+- [KAN-82](./KAN-82.md) — Photo library inventory, de-dupe, and property timeline
+- [KAN-83](./KAN-83.md) — Super Memory App user stories and thesis outline
+- [KAN-84](./KAN-84.md) — Social profile bio drafts (do not post)
+- [KAN-85](./KAN-85.md) — Rodgon history catalog
+- [KAN-86](./KAN-86.md) — Caregiver and caretaker schedules
+- [KAN-87](./KAN-87.md) — Crew album and portraits
+- [KAN-88](./KAN-88.md) — Bridge call-and-response protocol (Eve leads, Ani answers)
+- [KAN-89](./KAN-89.md) — Move all databases to MSSQL on the Mac
+- [KAN-90](./KAN-90.md) — Bookmarks cleanup
+- [KAN-91](./KAN-91.md) — Email and file de-dupe (read-only first)
+- [KAN-92](./KAN-92.md) — OneDrive organize, inventory, and backup
+- [KAN-93](./KAN-93.md) — Personal data exports (Reminders and related)
+- [KAN-94](./KAN-94.md) — Import remaining work from other Atlassian sites onto fury
+- [KAN-95](./KAN-95.md) — Standard three-way link: Jira, Confluence, and Git
+- [KAN-96](./KAN-96.md) — iOS build plan for the ship apps
+- [KAN-97](./KAN-97.md) — Vocalis voice and piano product
+- [KAN-98](./KAN-98.md) — Intro email draft to Admiral Ben Hawks (draft only, do not send)
+- [KAN-99](./KAN-99.md) — Letter draft to Anna Lapwood (draft only, do not send)
+- [KAN-100](./KAN-100.md) — Carrier Pigeon hourly routine — resumed Nov 16 (8 AM–9 PM ET, in-chat only)
+- [KAN-101](./KAN-101.md) — Captain command and macro index
+- [KAN-102](./KAN-102.md) — Import all data into MSSQL with tags and links tables
+- [KAN-103](./KAN-103.md) — Import geotags/locations from photos and media, match each location to a search-engine place (lookup URL), and create follow-up tickets
+- [KAN-104](./KAN-104.md) — Unattended dev CI for ship docs repo
+- [KAN-106](./KAN-106.md) — Import other repos into top repo USS-NIMITZ-FURY
+- [KAN-108](./KAN-108.md) — Three-way link all stories + nav menu gap fixes
+- [KAN-105](./KAN-105.md) — existing file, left unchanged
