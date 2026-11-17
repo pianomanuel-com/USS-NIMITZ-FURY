@@ -1,0 +1,33 @@
+name: Bridge verification
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "bridge/**"
+      - "docs/KAN-109-bridge-new-build.md"
+      - ".github/workflows/bridge-verify.yml"
+  push:
+    branches:
+      - "feature/KAN-109-bridge-new-build"
+    paths:
+      - "bridge/**"
+      - ".github/workflows/bridge-verify.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  bridge-smoke-script:
+    name: Bridge smoke-script checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Validate shell syntax
+        run: |
+          bash -n bridge/verify_bridge.sh
+          bash -n bridge/verify_bridge_test.sh
+      - name: Run offline behavior tests
+        run: bash bridge/verify_bridge_test.sh
