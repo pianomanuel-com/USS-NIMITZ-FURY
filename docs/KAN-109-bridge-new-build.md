@@ -16,5 +16,13 @@
 - No secrets in this repo. The sign-in credential stays in the Mac's local store.
 - Private-deck content and filenames never go in this repo, Pages, or Confluence.
 
-## Status (Nov 16, 2026, 10:50 PM ET)
-Waiting on the MacBook Pro to come online for build, start and verify.
+## Verification update — Nov 17, 2026
+- Shell syntax check (`bash -n`): PASS.
+- Mocked route-status checks (root 302, Bridge 401, private path 404): PASS.
+- Simulated curl/TLS failure: the script returns non-zero and fails closed: PASS.
+- TLS certificate verification remains enabled; the insecure `curl -k` option was removed.
+- These are local syntax/mock tests only. A real Bridge build/start, Tailscale-only reachability, complete route inventory, and live host verification remain pending.
+- No private-deck content, credentials, or protected filenames were added.
+
+## Status
+Waiting for the local build environment to be available for the real build, start, and host verification. Do not merge until those checks and the required independent review pass.
