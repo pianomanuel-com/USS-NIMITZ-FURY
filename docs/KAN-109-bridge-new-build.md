@@ -17,12 +17,14 @@
 - Private-deck content and filenames never go in this repo, Pages, or Confluence.
 
 ## Verification update — Nov 17, 2026
-- Shell syntax check (`bash -n`): PASS.
-- Mocked route-status checks (root 302, Bridge 401, private path 404): PASS.
-- Simulated curl/TLS failure: the script returns non-zero and fails closed: PASS.
+- Shell syntax checks for both Bridge scripts (`bash -n`): PASS.
+- Offline mocked route checks (root 302, Bridge 401, private path 404): PASS.
+- Simulated curl/TLS failure: the verifier returns non-zero and fails closed: PASS.
 - TLS certificate verification remains enabled; the insecure `curl -k` option was removed.
-- These are local syntax/mock tests only. A real Bridge build/start, Tailscale-only reachability, complete route inventory, and live host verification remain pending.
+- Added `bridge/verify_bridge_test.sh` and a read-only GitHub Actions workflow. The workflow has no deploy step and requests only contents-read permission.
+- Local tests passed. The first hosted CI run is pending verification.
+- These are syntax/mock tests only. A real Bridge build/start, Tailscale-only reachability, complete route inventory, and live host verification remain pending.
 - No private-deck content, credentials, or protected filenames were added.
 
 ## Status
-Waiting for the local build environment to be available for the real build, start, and host verification. Do not merge until those checks and the required independent review pass.
+Waiting for the local build environment to be available for the real build, start, and host verification. Do not merge until hosted CI, those checks, and the required independent review pass.
