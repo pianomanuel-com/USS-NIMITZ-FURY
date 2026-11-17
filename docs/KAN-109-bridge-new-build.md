@@ -22,7 +22,7 @@
 - Simulated curl/TLS failure: the verifier returns non-zero and fails closed: PASS.
 - TLS certificate verification remains enabled; the insecure `curl -k` option was removed.
 - Added `bridge/verify_bridge_test.sh` and a read-only GitHub Actions workflow. The workflow has no deploy step and requests only contents-read permission.
-- Local tests passed. The first hosted CI run is pending verification.
+- The first PR-triggered workflow run and commit status are not visible yet; hosted CI is therefore NOT VERIFIED.
 - These are syntax/mock tests only. A real Bridge build/start, Tailscale-only reachability, complete route inventory, and live host verification remain pending.
 - No private-deck content, credentials, or protected filenames were added.
 
