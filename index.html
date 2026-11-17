@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An expanded Bible study on The Chosen, Season 6, Episode 1, Dawning, with NIV and The Message side by side.">
+  <meta name="robots" content="index,follow">
+  <title>The Chosen, Season 6, Episode 1: Dawning — Bible Study</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --paper: #fffaf3;
+      --ink: #2b2a26;
+      --muted: #5b574e;
+      --line: #d8d0c3;
+      --accent: #3c4f45;
+      --accent-soft: #e7eee9;
+      --niv: #1f3d4d;
+      --niv-bg: #f3f7f8;
+      --msg: #5a3d28;
+      --msg-bg: #f8f3ec;
+      --focus: #2f5d4a;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-size: 1.2rem;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--focus);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.15em;
+    }
+
+    a:hover, a:focus {
+      color: #1a3a2e;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 0.75rem;
+      top: -3rem;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.5rem 0.85rem;
+      z-index: 10;
+    }
+
+    .skip:focus { top: 0.75rem; }
+
+    header.hero {
+      background: linear-gradient(180deg, #2f4038 0%, #3c4f45 100%);
+      color: #f7f3ea;
+      padding: 2.25rem 1.25rem 2rem;
+    }
+
+    .wrap {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 0 1.25rem 3rem;
+    }
+
+    header.hero .wrap {
+      padding-bottom: 0;
+    }
+
+    .eyebrow {
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      margin: 0 0 0.6rem;
+      color: #d7e3db;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      margin: 0 0 0.75rem;
+      font-weight: 700;
+    }
+
+    .lede {
+      margin: 0;
+      font-size: 1.15rem;
+      max-width: 40rem;
+      color: #efe9dd;
+    }
+
+    nav.toc {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+      margin: -1.4rem auto 2rem;
+      max-width: 52rem;
+      width: calc(100% - 2.5rem);
+      box-shadow: 0 8px 24px rgba(60, 50, 30, 0.08);
+    }
+
+    nav.toc h2 {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 0.6rem;
+      color: var(--muted);
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.3rem;
+    }
+
+    nav.toc li { margin: 0.2rem 0; }
+
+    h2 {
+      font-size: clamp(1.45rem, 3vw, 1.85rem);
+      line-height: 1.25;
+      color: var(--accent);
+      margin: 0 0 0.7rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin: 0 0 0.5rem;
+    }
+
+    .summary, .scene, .themes, .apply, .prayer, .links {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.35rem 1.3rem 1.45rem;
+      margin: 0 0 1.25rem;
+    }
+
+    .scene-label {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.25rem;
+    }
+
+    .ref {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 1rem 0 0.7rem;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .parallel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin: 0 0 0.7rem;
+    }
+
+    .col {
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--line);
+    }
+
+    .col.niv { background: var(--niv-bg); }
+    .col.msg { background: var(--msg-bg); }
+
+    .col h3 {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 0.45rem;
+    }
+
+    .col.niv h3 { color: var(--niv); }
+    .col.msg h3 { color: var(--msg); }
+
+    blockquote {
+      margin: 0;
+      font-size: 1.22rem;
+      line-height: 1.65;
+    }
+
+    blockquote p { margin: 0; }
+
+    .read-link {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 0.98rem;
+      margin: 0 0 1rem;
+    }
+
+    .questions, .theme-list, .apply ol {
+      margin: 0.3rem 0 0;
+      padding-left: 1.3rem;
+    }
+
+    .questions li, .apply li, .theme-list li {
+      margin: 0.45rem 0;
+    }
+
+    .themes h3 {
+      color: var(--accent);
+      margin-top: 1rem;
+    }
+
+    .themes h3:first-of-type { margin-top: 0.4rem; }
+
+    footer {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 0.5rem 1.25rem 3rem;
+      color: var(--muted);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    footer p { margin: 0 0 0.75rem; }
+
+    .full-link {
+      display: block;
+      background: var(--accent);
+      color: #fffaf3 !important;
+      text-align: center;
+      text-decoration: none;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 0.95rem 1rem;
+      border-radius: 12px;
+      margin: 0 0 1rem;
+    }
+
+    .full-link:hover, .full-link:focus {
+      background: #2f3f37;
+      color: #fff !important;
+    }
+
+    @media (max-width: 700px) {
+      body { font-size: 1.15rem; }
+      .parallel { grid-template-columns: 1fr; }
+      nav.toc, .summary, .scene, .themes, .apply, .prayer, .links {
+        padding: 1.15rem 1rem 1.25rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    @media print {
+      body { background: #fff; font-size: 12pt; }
+      header.hero { background: #fff; color: #000; }
+      .lede { color: #222; }
+      nav.toc { box-shadow: none; margin-top: 1rem; }
+      .full-link { color: #000 !important; border: 1px solid #000; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#study">Skip to the study</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Men’s Bible study</p>
+      <h1>The Chosen, Season 6, Episode 1: “Dawning”</h1>
+      <p class="lede">An expanded study of Jesus’ arrest, with the NIV and The Message side by side. Released November 15, 2026.</p>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Study contents">
+    <h2>Jump to a section</h2>
+    <ol>
+      <li><a href="#summary">Episode summary</a></li>
+      <li><a href="#scene-1">The night council</a></li>
+      <li><a href="#scene-2">In the garden</a></li>
+      <li><a href="#scene-3">The kiss</a></li>
+      <li><a href="#scene-4">“I am He”</a></li>
+      <li><a href="#scene-5">The sword and the ear</a></li>
+      <li><a href="#scene-6">Twelve legions</a></li>
+      <li><a href="#scene-7">Let these men go</a></li>
+      <li><a href="#scene-8">The young man runs</a></li>
+      <li><a href="#scene-9">The house of Lazarus</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#apply">Application</a></li>
+      <li><a href="#prayer">Closing prayer</a></li>
+      <li><a href="#passages">Full passages</a></li>
+    </ol>
+  </nav>
+
+  <main id="study" class="wrap">
+    <section class="summary" id="summary">
+      <h2>Episode summary</h2>
+      <p>This episode follows the night of Jesus’ arrest. Nicodemus storms into Caiaphas’s night meeting of the council and argues that gathering at night, on Passover and the eve of Shabbat, to condemn a man without a hearing breaks the Torah. Ozem adjourns the session until morning.</p>
+      <p>In Gethsemane, angels stand ready, and Jesus nods them down. Judas kisses Jesus. Jesus says, “Friend, do what you came to do.” Malchus, the high priest’s servant leading the temple guard, knows John. A young Mark runs off. Peter cuts off Malchus’s ear. Jesus says, “Trust me,” and heals it. He tells Peter that those who live by the sword die by the sword, and that more than twelve legions of angels are at His call. When He says, “I am He,” the guards fall. Nathanael asks Him to do it again. Jesus does not. He surrenders, and asks that His followers be allowed to go free. Peter and John follow the guards.</p>
+      <p>The other apostles argue about revenge versus hiding, then bring the news to the women at Lazarus’s house. Mother Mary and the women leave for Jerusalem, and Joanna hopes to reach Pilate’s wife, Claudia. The apostles pray together for Jesus, the women, Peter and John, their enemies, and even Judas.</p>
+      <p class="note">This study walks through the episode scene by scene. Each scene quotes only one or two key verses. Use the links to read the full passage in both translations.</p>
+    </section>
+
+    <article class="scene" id="scene-1">
+      <p class="scene-label">Scene 1</p>
+      <h2>The night council</h2>
+      <p>In the episode, Nicodemus stands alone. He tells the council that a night meeting, on a holy day, to condemn a man with no hearing is not faithful to the Torah. Ozem hears him and adjourns until morning.</p>
+      <p>The four Gospel passages listed for this study do not narrate that council scene. They do say the arrest itself happened under cover of night. Jesus names that hour for what it is.</p>
+      <p class="ref">Luke 22:53</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>Every day I was with you in the temple courts, and you did not lay a hand on me. But this is your hour—when darkness reigns.</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>Day after day I’ve been with you in the Temple and you’ve not so much as lifted a hand against me. But do it your way—it’s a dark night, a dark hour.</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A53&amp;version=NIV;MSG" target="_blank" rel="noopener">Read Luke 22:53 in parallel</a></p>
+      <ol class="questions">
+        <li>Nicodemus stood alone and told the truth when the room was already decided. When have you had to speak up in a place like that?</li>
+        <li>Why does it matter that this happened at night, “when darkness reigns”?</li>
+        <li>What does it take to slow down a rush to judgment?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-2">
+      <p class="scene-label">Scene 2</p>
+      <h2>In the garden: “Not my will”</h2>
+      <p>Before the crowd arrives, Jesus has already chosen the Father’s will. In the episode, angels stand ready in the garden, and Jesus nods them down. The fight is not taken from Him. He lays it down.</p>
+      <p class="ref">Luke 22:42</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>“Father, if you are willing, take this cup from me; yet not my will, but yours be done.”</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>“Father, remove this cup from me. But please, not what I want. What do you want?”</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A42&amp;version=NIV;MSG" target="_blank" rel="noopener">Read Luke 22:42 in parallel</a></p>
+      <ol class="questions">
+        <li>Jesus asked for the cup to be taken, and then yielded. What is the difference between honest prayer and refusal?</li>
+        <li>The episode shows angels ready, and Jesus still saying no to rescue. What does that tell you about His love?</li>
+        <li>Where do you need to pray, “not my will, but Yours”?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-3">
+      <p class="scene-label">Scene 3</p>
+      <h2>The kiss</h2>
+      <p>Judas finds Jesus in the garden and kisses Him. Jesus does not answer with a curse. He calls him “Friend,” and tells him to do what he came to do.</p>
+      <p class="ref">Matthew 26:50</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>Jesus replied, “Do what you came for, friend.”</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>Jesus said, “Friend, why this charade?”</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A50&amp;version=NIV;MSG" target="_blank" rel="noopener">Read Matthew 26:50 in parallel</a></p>
+      <ol class="questions">
+        <li>What does it say about Jesus that He uses the word “friend” at that moment?</li>
+        <li>How can a kiss, a sign of love, become a tool of betrayal?</li>
+        <li>Is there a place in your life where familiarity with Jesus has grown cold?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-4">
+      <p class="scene-label">Scene 4</p>
+      <h2>“I am He”</h2>
+      <p>Jesus does not hide in the trees. He goes out to meet them and asks who they want. When He says, “I am He,” the guards draw back and fall to the ground. In the episode, Nathanael asks Him to do it again. Jesus does not. The power is real, and He will not use it as a weapon.</p>
+      <p class="ref">John 18:5–6</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>“Jesus of Nazareth,” they replied. “I am he,” Jesus said. (And Judas the traitor was standing there with them.) When Jesus said, “I am he,” they drew back and fell to the ground.</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>He said, “That’s me.” The soldiers recoiled, totally taken aback. Judas, his betrayer, stood out like a sore thumb.</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=John+18%3A5-6&amp;version=NIV;MSG" target="_blank" rel="noopener">Read John 18:5–6 in parallel</a></p>
+      <ol class="questions">
+        <li>The same voice that knocks soldiers down also surrenders. How can strength choose to yield?</li>
+        <li>Why do you think Jesus revealed His power and then refused to keep using it this way?</li>
+        <li>What would it mean for you to know who Jesus is, and still follow Him into a hard place?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-5">
+      <p class="scene-label">Scene 5</p>
+      <h2>The sword and the ear</h2>
+      <p>Malchus, the high priest’s servant, leads the temple guard. In the episode, he knows John. Peter strikes and cuts off Malchus’s ear. Jesus says, “Trust me,” and heals the man who came to arrest Him. John’s Gospel names the servant: Malchus. This is Jesus’ last miracle before the cross, and He spends it on an enemy.</p>
+      <p class="ref">Luke 22:50–51</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>And one of them struck the servant of the high priest, cutting off his right ear. But Jesus answered, “No more of this!” And he touched the man’s ear and healed him.</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>One of them took a swing at the Chief Priest’s servant and cut off his right ear. Jesus said, “Let them be. Even in this.” Then, touching the servant’s ear, he healed him.</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A50-51&amp;version=NIV;MSG" target="_blank" rel="noopener">Read Luke 22:50–51 in parallel</a></p>
+      <ol class="questions">
+        <li>Peter’s sword was loyal but wrong. When have you fought hard for the right person in the wrong way?</li>
+        <li>Jesus’ last miracle before the cross was healing an enemy’s ear. Who is your “Malchus,” the person you would least expect to receive grace from you?</li>
+        <li>Why heal a man who is about to lead you away?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-6">
+      <p class="scene-label">Scene 6</p>
+      <h2>Twelve legions of angels</h2>
+      <p>Jesus tells Peter to put the sword away. Those who take the sword die by the sword. He could call more than twelve legions of angels, and He does not. The garden is not a place where Jesus is overpowered. It is a place where He refuses to overpower.</p>
+      <p class="ref">Matthew 26:52–53</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>“Put your sword back in its place,” Jesus said to him, “for all who draw the sword will die by the sword. Do you think I cannot call on my Father, and he will at once put at my disposal more than twelve legions of angels?”</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>Jesus said, “Put your sword back where it belongs. All who use swords are destroyed by swords. Don’t you realize that I am able right now to call to my Father, and twelve companies—more, if I want them—of fighting angels would be here, battle-ready?”</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A52-53&amp;version=NIV;MSG" target="_blank" rel="noopener">Read Matthew 26:52–53 in parallel</a></p>
+      <ol class="questions">
+        <li>What is the difference between courage with a sword and courage that trusts God?</li>
+        <li>Jesus had all the power in the world and still refused violence. What does that say to us about how we defend Him?</li>
+        <li>If you knew rescue was one prayer away, could you still walk into suffering?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-7">
+      <p class="scene-label">Scene 7</p>
+      <h2>Let these men go</h2>
+      <p>Jesus surrenders, but He does not abandon His friends. If the guards want Him, they are to let the others go. He will drink the cup the Father has given Him. In the episode, Peter and John follow the guards as Jesus is led away.</p>
+      <p class="ref">John 18:8, 11</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote>
+            <p>Jesus answered, “I told you that I am he. If you are looking for me, then let these men go.”</p>
+            <p style="margin-top:0.8rem;">Jesus commanded Peter, “Put your sword away! Shall I not drink the cup the Father has given me?”</p>
+          </blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote>
+            <p>“I told you,” said Jesus, “that’s me. I’m the one. So if it’s me you’re after, let these others go.”</p>
+            <p style="margin-top:0.8rem;">Jesus ordered Peter, “Put back your sword. Do you think for a minute I’m not going to drink this cup the Father gave me?”</p>
+          </blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=John+18%3A8%2C11&amp;version=NIV;MSG" target="_blank" rel="noopener">Read John 18:8, 11 in parallel</a></p>
+      <ol class="questions">
+        <li>Jesus protects His followers in the very moment He stops protecting Himself. What kind of love is that?</li>
+        <li>“Shall I not drink the cup?” How do you respond when the hard thing is clearly from the Father?</li>
+        <li>Peter and John follow, even in fear. What does faithful following look like when you are afraid?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-8">
+      <p class="scene-label">Scene 8</p>
+      <h2>The young man runs</h2>
+      <p>Mark’s Gospel records a young man in a linen garment who is seized and flees, leaving the garment behind. In the episode, this is Mark. Around him, the rest of the group scatters. The Gospel does not hide the fear. It tells the truth about it.</p>
+      <p class="ref">Mark 14:51–52</p>
+      <div class="parallel">
+        <div class="col niv">
+          <h3>NIV</h3>
+          <blockquote><p>A young man, wearing nothing but a linen garment, was following Jesus. When they seized him, he fled naked, leaving his garment behind.</p></blockquote>
+        </div>
+        <div class="col msg">
+          <h3>The Message</h3>
+          <blockquote><p>A young man was following along. All he had on was a bedsheet. Some of the men grabbed him but he got away, running off naked, leaving them holding the sheet.</p></blockquote>
+        </div>
+      </div>
+      <p class="read-link"><a href="https://www.biblegateway.com/passage/?search=Mark+14%3A51-52&amp;version=NIV;MSG" target="_blank" rel="noopener">Read Mark 14:51–52 in parallel</a></p>
+      <ol class="questions">
+        <li>Fear made a follower run. When has fear made you leave something behind?</li>
+        <li>The Gospel does not hide this moment of shame. Why is it good news that Scripture tells the truth about failure?</li>
+        <li>What would it take to come back after you have run?</li>
+      </ol>
+    </article>
+
+    <article class="scene" id="scene-9">
+      <p class="scene-label">Scene 9</p>
+      <h2>The house of Lazarus</h2>
+      <p>After the arrest, the episode stays with those who are left. The other apostles argue about revenge versus hiding, then bring the news to the women at Lazarus’s house. Mother Mary and the women leave for Jerusalem. Joanna hopes to reach Pilate’s wife, Claudia.</p>
+      <p>Then the apostles pray together: for Jesus, for the women, for Peter and John, for their enemies, and even for Judas. The Gospels do not record this gathering in the passages for this study, but the turn from revenge to prayer is the fruit of what they have just seen in Jesus.</p>
+      <ol class="questions">
+        <li>The group moves from talk of revenge to prayer. What helps you make that turn?</li>
+        <li>They pray for their enemies, and even for Judas. What would it take for you to pray for someone who betrayed you?</li>
+        <li>The women set out toward the danger. The men stay and pray. Both are forms of courage. Which is harder for you right now?</li>
+      </ol>
+    </article>
+
+    <section class="themes" id="themes">
+      <h2>Themes</h2>
+
+      <h3>Betrayal and friendship</h3>
+      <p>Judas uses a kiss. Jesus answers with the word “friend.” Betrayal does not change who Jesus is. It reveals Him. He is still offering relationship at the very moment it is being sold.</p>
+
+      <h3>The sword versus surrender</h3>
+      <p>Peter is brave, and he is wrong. Jesus is not asking His friends to be weak. He is asking them to trust. He could end the night with angels, and He chooses the cup instead.</p>
+
+      <h3>Healing an enemy</h3>
+      <p>The last miracle before the cross is not a sign for the crowd. It is a touch on Malchus’s ear. Grace reaches the man holding the warrant. If Jesus can heal the one who came to take Him, no enemy is past His reach.</p>
+
+      <h3>“I AM”</h3>
+      <p>When Jesus says, “I am He,” the guards fall. This is not the voice of a trapped teacher. This is the One who meets them in the dark and still walks with them by His own choice.</p>
+
+      <h3>Standing alone, like Nicodemus</h3>
+      <p>Nicodemus walks into a room that has already chosen its verdict. He speaks for the law, for a fair hearing, and for the night not to be used as a cover. One voice does not always win the argument. Sometimes it only tells the truth and buys a little time.</p>
+
+      <h3>Praying for enemies</h3>
+      <p>The episode ends with the apostles at prayer, including prayer for the people who came with clubs, and even for Judas. That is not natural. It is learned by watching Jesus in the garden.</p>
+    </section>
+
+    <section class="apply" id="apply">
+      <h2>Application questions</h2>
+      <ol>
+        <li>Where are you tempted to take out a sword for Jesus, instead of trusting Him?</li>
+        <li>Who has wounded you, and what would it look like to pray for that person by name this week?</li>
+        <li>If you were in the garden, would you have been Peter with the sword, Mark in flight, or John following at a distance? What would faithful courage be for you tonight?</li>
+        <li>Jesus called Judas “friend.” Is there a relationship in which you need that kind of mercy?</li>
+        <li>Pray Luke 22:42 in your own words: what cup are you asking the Father to take, and what would it mean to say, “not my will”?</li>
+      </ol>
+    </section>
+
+    <section class="prayer" id="prayer">
+      <h2>Closing prayer</h2>
+      <p>Father, in the garden Your Son asked if the cup could pass, and then He chose Your will. Give us that same honesty, and that same trust.</p>
+      <p>Where we want to fight in our own strength, teach us to put the sword away. Where we have run, welcome us back. Where someone has wounded us, help us to pray for them, even when that feels impossible.</p>
+      <p>Thank You that Jesus is still a friend, still able to heal an enemy, and still strong enough to surrender for our sake. Not our will, but Yours. Amen.</p>
+    </section>
+
+    <section class="links" id="passages">
+      <h2>Read the full passages</h2>
+      <a class="full-link" href="https://www.biblegateway.com/passage/?search=John+18%3A1-12%3BMatthew+26%3A47-56%3BLuke+22%3A47-53%3BMark+14%3A43-52&amp;version=NIV;MSG" target="_blank" rel="noopener">Read all four passages in NIV and The Message</a>
+      <p>John 18:1–12; Matthew 26:47–56; Luke 22:47–53; and Mark 14:43–52, side by side.</p>
+      <p>Per-scene links:</p>
+      <ul class="theme-list">
+        <li><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A53&amp;version=NIV;MSG" target="_blank" rel="noopener">Luke 22:53</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A42&amp;version=NIV;MSG" target="_blank" rel="noopener">Luke 22:42</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A50&amp;version=NIV;MSG" target="_blank" rel="noopener">Matthew 26:50</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=John+18%3A5-6&amp;version=NIV;MSG" target="_blank" rel="noopener">John 18:5–6</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A50-51&amp;version=NIV;MSG" target="_blank" rel="noopener">Luke 22:50–51</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A52-53&amp;version=NIV;MSG" target="_blank" rel="noopener">Matthew 26:52–53</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=John+18%3A8%2C11&amp;version=NIV;MSG" target="_blank" rel="noopener">John 18:8, 11</a></li>
+        <li><a href="https://www.biblegateway.com/passage/?search=Mark+14%3A51-52&amp;version=NIV;MSG" target="_blank" rel="noopener">Mark 14:51–52</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Scripture quotations marked NIV are taken from the Holy Bible, NEW INTERNATIONAL VERSION®, NIV® Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.® Used by permission. All rights reserved worldwide. NEW INTERNATIONAL VERSION® and NIV® are registered trademarks of Biblica, Inc.®</p>
+    <p>Scripture quotations marked MSG are taken from The Message, copyright © 1993, 2002, 2018 by Eugene H. Peterson. Used by permission of NavPress. All rights reserved. Represented by Tyndale House Publishers.</p>
+    <p>The Chosen is a television drama. This page is an unofficial study aid for personal and group use. Short key verses are quoted for discussion; read the full passages on Bible Gateway.</p>
+  </footer>
+</body>
+</html>
