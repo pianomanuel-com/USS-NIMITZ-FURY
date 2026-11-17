@@ -25,9 +25,9 @@ esac
 MOCK_CURL
 chmod +x "$TMP_DIR/curl"
 
-PATH="$TMP_DIR:$PATH" "$SCRIPT_DIR/verify_bridge.sh" https://bridge-test.invalid
+PATH="$TMP_DIR:$PATH" bash "$SCRIPT_DIR/verify_bridge.sh" https://bridge-test.invalid
 
-if PATH="$TMP_DIR:$PATH" "$SCRIPT_DIR/verify_bridge.sh" https://tls-fail.invalid >"$TMP_DIR/tls-fail.log" 2>&1; then
+if PATH="$TMP_DIR:$PATH" bash "$SCRIPT_DIR/verify_bridge.sh" https://tls-fail.invalid >"$TMP_DIR/tls-fail.log" 2>&1; then
   echo "ERROR: TLS/curl failure must return non-zero" >&2
   exit 1
 fi
