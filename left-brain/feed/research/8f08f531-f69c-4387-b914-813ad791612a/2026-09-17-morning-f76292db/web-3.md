@@ -1,0 +1,18 @@
+Beat: web
+Angle: Sweep classical piano news for Thu Sep 17 and the weekend ahead — concerts, competitions, releases — excluding the Aristo Sham Tampere debut Sep 18 and Dmitry Yudin's Rubinstein win already covered. Stake: Robert calls himself 'just a piano player' and is building the Piano Manuel brand; keep it quick to skim, no clickbait.
+
+## Finding 1
+András Schiff's Brahms Klavierstücke (ECM New Series 2730/31) releases September 18, 2026, tomorrow. The album was recorded in March 2021 at the Kammermusiksaal Hermann J. Abs des Beethoven-Haus, Bonn, with Schiff playing a preserved 1859 Blüthner piano, produced by Manfred Eicher with engineer Stephan Schellmann. The program runs from Brahms's early Albumblatt, written when the composer was 20 for the friendship album of Göttingen music director Arnold Wehner, through the Eight Piano Pieces Op. 76, Fantasies Op. 116, Intermezzi Op. 117, Six Piano Pieces Op. 118, and Four Piano Pieces Op. 119. The review page states no publication date of its own; the release date it gives is September 18, 2026.
+- https://ecmreviews.com/2026/09/13/johannes-brahms-klavierstucke-ecm-new-series-2730-31/ (undated)
+
+## Finding 2
+Pianist Dynasty Battles performs a solo tribute concert to his late mentor Leon Bates on Saturday, September 19, 2026, at the First Presbyterian Church in Germantown, Philadelphia. Bates, a Germantown native who studied at Settlement Music School and Temple's Boyer College of Music and Dance and performed some 100 concerts a year, died last year after a long struggle with Parkinson's disease; Battles studied with him for 10 years. The program features Beethoven's Tempest Sonata, Scriabin's Piano Sonata No. 4, and selections from Chick Corea's Children's Songs, with Battles speaking from the stage about Bates between pieces. WRTI published the interview on September 14, 2026.
+- https://www.wrti.org/arts-desk/2026-09-14/dynasty-battles-honors-his-mentor-leon-bates-in-a-solo-piano-recital (published 2026-09-14)
+
+## Finding 3
+Peter Donohoe's recording of Grażyna Bacewicz's Piano Concerto with the BBC Symphony Orchestra under Sakari Oramo, part of the Chandos release Bacewicz Orchestral Works Vol 2, has reached the final shortlist for the 2026 Gramophone Awards in the orchestral category; the awards will be announced on October 7. The same management news page says Donohoe is giving two piano recitals this week: an all-Schubert program (Moments Musicaux, Piano Sonata in A D664, Piano Sonata in C minor D958) at Birmingham Conservatoire, and the opening concert of the Music@Malling Festival in Kent on Friday, titled French Impressions, with Ravel's Sonatine and Miroirs and Debussy's Masques, D'un cahier d'esquisses, La plus que lente, and L'isle joyeuse. The page states no publication date of its own; its URL carries a September 2026 date.
+- https://ikonarts.com/news/2026/09/peter-donohoe-shortlisted-for-gramophone-award/ (undated)
+
+## Finding 4
+Mozart and Moonlight by Candlelight plays tonight, Thursday September 17, 2026, at 8:00 pm at St Mary le Strand Church, London. Pianist Warren Mailley-Smith performs Beethoven's Piano Sonata No. 14 'Moonlight' Op. 27 No. 2, joined by soprano Susan Parkes and the Piccadilly Sinfonietta for an all-Mozart remainder: the Marriage of Figaro Overture, Divertimento in D major K.136/125a, Eine kleine Nachtmusik K.525, and 'Or sai chi l'onore' from Don Giovanni K.527. Ticket prices are listed as £35, £45, and £50. The listing page states no publication date.
+- https://www.classicalevents.co.uk/concerts/st-mary-le-strand-church-london/17-september-2026/20-00/mozart-and-moonlight-by-candlelight (undated)

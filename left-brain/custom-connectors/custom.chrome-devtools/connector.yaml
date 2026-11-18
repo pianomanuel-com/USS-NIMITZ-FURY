@@ -1,0 +1,6 @@
+id: "custom.chrome-devtools"
+title: "Chrome DevTools MCP"
+description: "Automate Chromium over the DevTools Protocol: navigate pages, click and type, take screenshots, inspect console and network, run performance traces."
+include_in_prompt: false
+require_auth: false
+aliases: ["Chrome DevTools", "chrome-devtools-mcp"]

@@ -1,0 +1,5 @@
+Beat: tracking
+Angle: Sweep Gmail and Outlook Mail for what arrived or is coming due: SQA status emails, Jira/GitHub notifications, deliveries, bills, and time-sensitive follow-ups. Surface only items needing Robert's action or decision this week.
+
+## Finding 1
+Disney+ sent a "We noticed a new login" security alert overnight, timestamped Monday, September 21, 2026 at 12:35 AM ET, from disneyplus@trx.mail2.disneyplus.com, and it sits unread in the connected Gmail inbox. The email's readable text says nothing beyond the new-login notice — no device or location detail could be extracted from its text layer — so the alert alone cannot confirm whether the sign-in was his own. It is the one piece of mail this week that needs his eye: a quick confirmation that he was the one who logged in. Everything else in both mailboxes was routine: no GitHub or Atlassian notifications, no deliveries, and no bills arrived over the past seven days; the rest of the week's Gmail was his own automation (daily digests, release documentation, cycle reports), and the connected Outlook mailbox held nothing newer than July.

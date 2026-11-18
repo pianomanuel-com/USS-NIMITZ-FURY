@@ -1,0 +1,6 @@
+Beat: web
+Angle: Web fits the reader's feed about my interests and has consistently printed relevant stories while social has not shown a stronger story this hour.
+
+## Synack's five tests for production-ready AI pentesting
+A five-test scorecard for the build-vs-buy call on AI pentesting lands Thursday at the [Gartner Security & Risk Management Summit in London](https://www.globenewswire.com/news-release/2026/09/17/3363894/0/en/synack-cto-to-present-five-tests-for-production-ready-ai-pentesting-at-gartner-security-risk-management-summit.html), which opened today and runs through September 24. Synack CTO Mark Kuhr's tests are whether the system recovers when an attack path fails, proves a finding is truly exploitable rather than merely plausible, stays in scope without breaking production, holds up as models change, and keeps people reviewing and governing at scale. His line on lab demos: "A proof of concept that solves a benchmark isn't the same thing as a system you can trust in production."
+- https://www.globenewswire.com/news-release/2026/09/17/3363894/0/en/synack-cto-to-present-five-tests-for-production-ready-ai-pentesting-at-gartner-security-risk-management-summit.html (published 2026-09-17)
