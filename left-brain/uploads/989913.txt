@@ -1,0 +1,15 @@
+---
+pid: 41087
+cwd: "/Users/pianomanuel"
+command: "setopt NULL_GLOB\n# Kill leftover rsync\npkill -f 'rsync -a /Users/pianomanuel/Documents/.*\\.pdf' 2>/dev/null || true\nsleep 1\nmkdir -p \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\"\nn=0\nfor f in /Users/pianomanuel/Documents/*.pdf /Users/pianomanuel/Documents/*.PDF; do\n  [ -e \"$f\" ] || continue\n  mv \"$f\" \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs/\" && n=$((n+1))\ndone\necho \"MOVED_PDFS=$n\"\nfor item in \"Save tts copy 2.zip\" \"_users_d4371f42-1663-48ba-8559-ba31022cbb06_generated_49aed5fc-3e8f-4bc1-b9ca-4b8330ca28eb_generated_video.MP4\" \"iiphone\" \"iphone\" \"ttl\" \"ttl 3\" \"Pictures(1)\" \"Extensions.json\" \"History.json\"; do\n  if [ -e \"/Users/pianomanuel/Desktop/$item\" ]; then\n    echo \"OFF $item\"\n    mv \"/Users/pianomanuel/Desktop/$item\" \"/Volumes/1TB EXT USB/Mac-Offload/Desktop/\"\n  fi\ndone\necho '=== done ==='\ndu -sh /Users/pianomanuel/Desktop /Users/pianomanuel/Documents /Users/pianomanuel/Music 2>/dev/null\ndu -sh \"/Volumes/1TB EXT USB/Mac-Offload\"/* 2>/dev/null | sort -hr\nls \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\" | wc -l\ndf -h /System/Volumes/Data | tail -1\necho Desktop:; ls /Users/pianomanuel/Desktop\necho Documents:; ls /Users/pianomanuel/Documents\ngrep -E 'progress|RESUME|DONE' /tmp/photos-icloud-import.log | tail -5\npgrep -lf 'osascript.*Photos' | head -3 || echo 'no active Photos osascript'\n# Ensure import still running — restart if needed from last progress\nlast=$(grep 'progress i=' /tmp/photos-icloud-import.log | tail -1)\necho \"LAST=$last\"\nif ! pgrep -f 'photos-icloud-import' >/dev/null 2>&1; then\n  # check for bash importing\n  if ! pgrep -f 'TOTAL=18201' >/dev/null 2>&1; then\n    echo NEED_RESTART_IMPORT\n  fi\nfi\n"
+title: "Bulk mv PDFs; Desktop clutter; check import"
+status: failed   
+started_at: 2026-09-04T03:59:29.244Z
+running_for_ms: 73723    
+---
+
+---
+exit_code: unknown
+elapsed_ms: 73722
+ended_at: 2026-09-04T04:00:42.966Z
+---

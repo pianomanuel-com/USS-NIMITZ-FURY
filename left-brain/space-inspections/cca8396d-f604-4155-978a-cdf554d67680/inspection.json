@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "inspection_id": "cca8396d-f604-4155-978a-cdf554d67680",
+  "slug": "public-web-app",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512055727,
+  "inspector_agent_id": "1ed32bb8-c53a-4e69-82ba-e652f1788f40",
+  "inspector_message_id": "5ff1e171-eac8-4cce-8d05-9c6f21f66944",
+  "snapshot": {
+    "slug": "public-web-app",
+    "current_build_id": "ae8a1a1d-21a1-4801-b566-79c0bb51ff0d",
+    "source_tree_fingerprint": "a352ef5ae9e020004ec218bf6ba9148176e355609669a111da9cebddbd9fecc3",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "e68b192d66f04d5f2d06dff7b240499ffea06e272c0534c904812cbba2b791fb",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "52875b18d20a39bf227e9fbaebdd75514470a68f2e0b1f3ccae26e727abad23e",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/cca8396d-f604-4155-978a-cdf554d67680/evidence.json",
+  "diagnosis": {
+    "summary": "The page builds and renders cleanly — every internal anchor, tab, search, and walk control works. The entire \"dead hyperlinks\" complaint reduces to a single outbound URL: both SoundCloud buttons on the page point to the same on.soundcloud.com short link (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ), and nothing else on the page leaves the site. If that short link has expired or broken, every outbound click on the artifact is dead. Liveness of that link could not be verified from this inspector (no browser/fetch available).",
+    "direct_observations": [
+      "The built artifact is a single self-contained index.html (48,359 bytes, built 2026-09-18T23:10:39Z; the Sep-26 CVM share build carries the identical content SHA-256).",
+      "The page contains exactly one external hyperlink URL, used twice: 'Hear Piano Manuel' (hero) and 'Listen on SoundCloud' (listen section) both target https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ with target=\"_blank\" rel=\"noreferrer\".",
+      "All other navigation is in-page anchors (skip-link #main; nav #dimensions, #streams, #work; hero #streams) and every referenced ID (#main, #streams, #dimensions, #work, #listen) exists in the document.",
+      "Last audit (2026-09-18T23:10:44Z): ok=true, HTTP 200, 21 interactive nodes, 0 console errors, 0 broken assets, 0 unreachable controls, 0 clipped elements, findings=[].",
+      "Probe-UI session for this artifact: 18 observes, 8 acts, 8 acts ok — all interactive controls exercised in the harness passed.",
+      "The only external network request the page makes is Google Fonts (stylesheet + preconnects); the sandbox audit shows it blocked by egress-lockdown policy (policy_denied) — an audit-environment artifact, not a user-facing dead link.",
+      "The page contains no <img> tags at all (audit images.total=0), so no broken-image path exists.",
+      "This artifact has no data layer: web_artifacts.inspect_data found no isolated database (static page by design)."
+    ],
+    "source_derived_hypotheses": [
+      "The on.soundcloud.com short link is share-generated and fragile; if Robert regenerated, revoked, or let it lapse, both outbound buttons silently go nowhere — exactly matching 'hyperlinks are dead' — while the page itself still loads (consistent with the complaint being about links, not the page).",
+      "Popup-blocker behavior on Robert's device/browser could also swallow target=\"_blank\" clicks with no visible error, making the buttons look dead even if the link resolves.",
+      "If Robert was clicking links on a stale session-scoped audit/preview URL rather than a live share URL, the entire page would be unreachable — but his report is about hyperlinks, not the page, so the live-share scenario is the primary suspect.",
+      "The on-file canonical profile is soundcloud.com/pianomanuel (verified live Sep 29, 2026 per records); pointing the buttons there would remove dependence on a fragile share short link."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "The artifact's only outbound hyperlinks are two copies of a single SoundCloud share short link (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ); everything else is in-page anchor navigation that audits clean. The 'dead hyperlinks' are therefore almost certainly that short link failing to resolve — but its live status could not be tested from this inspector.",
+      "evidence": [
+        "Full-text review of the built .space-build/index.html: exactly one external href, https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ, duplicated on two buttons; all other hrefs are #anchors whose targets exist in the DOM.",
+        "Last audit report.json: nav 200, 0 console errors, 0 broken assets, 0 unreachable controls, empty findings list — page structure and internal links are healthy.",
+        "Probe-UI summary: 8/8 acts ok — every interactive control (tabs, filters, walk buttons, search) functioned in the harness.",
+        "CVM share manifest (2026-09-26) confirms identical content SHA-256 as the standard build — no stale/drifted bundle involved."
+      ]
+    },
+    "unavailable_evidence": [
+      "Live HTTP resolution of https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ — this inspector has no browser and no web-fetch tool, so the dead-link hypothesis could not be confirmed directly.",
+      "The URL Robert actually clicked (live share link vs. stale audit-preview URL) — audit URLs are session-scoped and expire; a stale one would look like total failure.",
+      "User-side network/console state from Robert's device (e.g., popup-blocker swallowing target=\"_blank\" clicks).",
+      "Isolated data layer — none exists; artifact is static by design (inspect_data found no database)."
+    ],
+    "preservation_requirements": [
+      "Keep the single-file static architecture — no server, no data layer; do not hand-edit .space-build/ or .space-build-cvm/ (AGENTS.md house rule: rebuild only through the builder flow).",
+      "Keep all in-page anchor navigation (#main, #streams, #dimensions, #work) as-is — it audits clean and works.",
+      "Keep the working interactive behavior (dimension tabs, priority filters, stream search, first-person walk) — probe-verified 8/8 acts ok.",
+      "Preserve the exact copyright footer and 'Monopoly Cosmology: never for sale' notice.",
+      "Preserve the dark single-theme design and accessibility features (skip link, ARIA roles, reduced-motion handling)."
+    ],
+    "recommended_modification": "From an eligible parent/browser seat, open https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ in a real browser. If it 404s or bounces to a dead page, rebuild public-web-app through the builder flow replacing both occurrences of that short link with the durable canonical profile URL on file (soundcloud.com/pianomanuel), then re-audit and issue a fresh live share link to Robert. Also confirm with Robert which URL he was clicking (live share page vs. an old audit/preview link) before rebuilding, since a stale session URL would produce a similar 'nothing works' impression."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "Full-text review of the built .space-build/index.html: exactly one external href, https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ, duplicated on two buttons; all other hrefs are #anchors whose targets exist in the DOM.",
+          "Last audit report.json: nav 200, 0 console errors, 0 broken assets, 0 unreachable controls, empty findings list — page structure and internal links are healthy.",
+          "Probe-UI summary: 8/8 acts ok — every interactive control (tabs, filters, walk buttons, search) functioned in the harness.",
+          "CVM share manifest (2026-09-26) confirms identical content SHA-256 as the standard build — no stale/drifted bundle involved."
+        ],
+        "summary": "The artifact's only outbound hyperlinks are two copies of a single SoundCloud share short link (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ); everything else is in-page anchor navigation that audits clean. The 'dead hyperlinks' are therefore almost certainly that short link failing to resolve — but its live status could not be tested from this inspector."
+      },
+      "direct_observations": [
+        "The built artifact is a single self-contained index.html (48,359 bytes, built 2026-09-18T23:10:39Z; the Sep-26 CVM share build carries the identical content SHA-256).",
+        "The page contains exactly one external hyperlink URL, used twice: 'Hear Piano Manuel' (hero) and 'Listen on SoundCloud' (listen section) both target https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ with target=\"_blank\" rel=\"noreferrer\".",
+        "All other navigation is in-page anchors (skip-link #main; nav #dimensions, #streams, #work; hero #streams) and every referenced ID (#main, #streams, #dimensions, #work, #listen) exists in the document.",
+        "Last audit (2026-09-18T23:10:44Z): ok=true, HTTP 200, 21 interactive nodes, 0 console errors, 0 broken assets, 0 unreachable controls, 0 clipped elements, findings=[].",
+        "Probe-UI session for this artifact: 18 observes, 8 acts, 8 acts ok — all interactive controls exercised in the harness passed.",
+        "The only external network request the page makes is Google Fonts (stylesheet + preconnects); the sandbox audit shows it blocked by egress-lockdown policy (policy_denied) — an audit-environment artifact, not a user-facing dead link.",
+        "The page contains no <img> tags at all (audit images.total=0), so no broken-image path exists.",
+        "This artifact has no data layer: web_artifacts.inspect_data found no isolated database (static page by design)."
+      ],
+      "preservation_requirements": [
+        "Keep the single-file static architecture — no server, no data layer; do not hand-edit .space-build/ or .space-build-cvm/ (AGENTS.md house rule: rebuild only through the builder flow).",
+        "Keep all in-page anchor navigation (#main, #streams, #dimensions, #work) as-is — it audits clean and works.",
+        "Keep the working interactive behavior (dimension tabs, priority filters, stream search, first-person walk) — probe-verified 8/8 acts ok.",
+        "Preserve the exact copyright footer and 'Monopoly Cosmology: never for sale' notice.",
+        "Preserve the dark single-theme design and accessibility features (skip link, ARIA roles, reduced-motion handling)."
+      ],
+      "recommended_modification": "From an eligible parent/browser seat, open https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ in a real browser. If it 404s or bounces to a dead page, rebuild public-web-app through the builder flow replacing both occurrences of that short link with the durable canonical profile URL on file (soundcloud.com/pianomanuel), then re-audit and issue a fresh live share link to Robert. Also confirm with Robert which URL he was clicking (live share page vs. an old audit/preview link) before rebuilding, since a stale session URL would produce a similar 'nothing works' impression.",
+      "source_derived_hypotheses": [
+        "The on.soundcloud.com short link is share-generated and fragile; if Robert regenerated, revoked, or let it lapse, both outbound buttons silently go nowhere — exactly matching 'hyperlinks are dead' — while the page itself still loads (consistent with the complaint being about links, not the page).",
+        "Popup-blocker behavior on Robert's device/browser could also swallow target=\"_blank\" clicks with no visible error, making the buttons look dead even if the link resolves.",
+        "If Robert was clicking links on a stale session-scoped audit/preview URL rather than a live share URL, the entire page would be unreachable — but his report is about hyperlinks, not the page, so the live-share scenario is the primary suspect.",
+        "The on-file canonical profile is soundcloud.com/pianomanuel (verified live Sep 29, 2026 per records); pointing the buttons there would remove dependence on a fragile share short link."
+      ],
+      "summary": "The page builds and renders cleanly — every internal anchor, tab, search, and walk control works. The entire \"dead hyperlinks\" complaint reduces to a single outbound URL: both SoundCloud buttons on the page point to the same on.soundcloud.com short link (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ), and nothing else on the page leaves the site. If that short link has expired or broken, every outbound click on the artifact is dead. Liveness of that link could not be verified from this inspector (no browser/fetch available).",
+      "unavailable_evidence": [
+        "Live HTTP resolution of https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ — this inspector has no browser and no web-fetch tool, so the dead-link hypothesis could not be confirmed directly.",
+        "The URL Robert actually clicked (live share link vs. stale audit-preview URL) — audit URLs are session-scoped and expire; a stale one would look like total failure.",
+        "User-side network/console state from Robert's device (e.g., popup-blocker swallowing target=\"_blank\" clicks).",
+        "Isolated data layer — none exists; artifact is static by design (inspect_data found no database)."
+      ]
+    },
+    "inspection_id": "cca8396d-f604-4155-978a-cdf554d67680",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "ae8a1a1d-21a1-4801-b566-79c0bb51ff0d",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "e68b192d66f04d5f2d06dff7b240499ffea06e272c0534c904812cbba2b791fb"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "52875b18d20a39bf227e9fbaebdd75514470a68f2e0b1f3ccae26e727abad23e"
+        }
+      ],
+      "slug": "public-web-app",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "a352ef5ae9e020004ec218bf6ba9148176e355609669a111da9cebddbd9fecc3"
+    },
+    "space_slug": "public-web-app",
+    "status": "success",
+    "summary": "The page builds and renders cleanly — every internal anchor, tab, search, and walk control works. The entire \"dead hyperlinks\" complaint reduces to a single outbound URL: both SoundCloud buttons on the page point to the same on.soundcloud.com short link (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ), and nothing else on the page leaves the site. If that short link has expired or broken, every outbound click on the artifact is dead. Liveness of that link could not be verified from this inspector (no browser/fetch available)."
+  }
+}

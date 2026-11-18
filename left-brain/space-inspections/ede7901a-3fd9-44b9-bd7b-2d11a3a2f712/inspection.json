@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "inspection_id": "ede7901a-3fd9-44b9-bd7b-2d11a3a2f712",
+  "slug": "manuelops-release-event",
+  "verbatim_request": "Forget azure",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1789861617988,
+  "inspector_agent_id": "93e0d09e-b76a-4b43-8976-efa8c18b3d4c",
+  "inspector_message_id": "00ea7001-00c6-412e-928a-872d6e2397ab",
+  "snapshot": {
+    "slug": "manuelops-release-event",
+    "current_build_id": "74f1add9-b642-4fb7-b5da-2bf30d8b4ef2",
+    "source_tree_fingerprint": "6db516d3e15627f48ad9fe3812a1f07c620069563ab4239b5685f5f911bfb32f",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "9918d9643ac12bf7116813aeec4499b859b26b689cffe6092cfce6c301a74a60",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "3a3d09369a5960a242968654bc2c5e5a6b1582c9693c0d4e7a676007260c4df7",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/ede7901a-3fd9-44b9-bd7b-2d11a3a2f712/evidence.json",
+  "diagnosis": {
+    "summary": "The artifact renders and audits cleanly (static page, no errors, no broken assets), but it contradicts the user's 'Forget azure' directive: its Major blockers sheet still lists 'Azure subscription | Hold | Confirm active subscription' and its Security sheet still plans work 'on [a] provisioned VM'. The Azure plan was fully cancelled after the artifact's Sep 18 10:39 PM EDT snapshot, so the content is stale — not broken. The fix is a builder edit updating the two hard-coded Azure rows and bumping the snapshot label, leaving everything else untouched.",
+    "direct_observations": [
+      "Artifact 'ManuelOps Release Event' (slug manuelops-release-event) is a static-runtime, self-contained single index.html (37,475 bytes); catalog status: construction succeeded, shared_publicly=false, has_server_actions=false.",
+      "Workbook data is hard-coded in an inline <script> (sheets.blockers / sheets.releases / sheets.security), rendered into an HTML table by JS; nothing is fetched from a live data source.",
+      "Blockers sheet contains the row: Item='Azure subscription', Area='Infrastructure', State='Hold', Next action='Confirm active subscription' — shown verbatim in the render-capture aria snapshot.",
+      "Security sheet contains the row: Control='Virus scanning', Result='Engine unavailable', State='Hold', Follow-up='Run with signatures on provisioned VM'.",
+      "The artifact honestly labels itself a time-dated snapshot: 'Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT'; build manifest built_at 2026-09-19T03:26:42Z.",
+      "Latest audit reports ok:true, nav_status 200, no console errors/warnings, no broken or duplicate assets, mobile overflow 0px (verdict pass), 9 interactive nodes, all controls reachable.",
+      "Azure cancellation per the user request 'Forget azure': entire Azure VM plan dropped — no subscription confirmation, no provisioning, no further portal checks. This directive postdates the artifact snapshot.",
+      "The artifact has no data layer (data: null in evidence) and no published actions, so no server-side Azure integrations exist to remove — the only Azure footprint is the two hard-coded content rows above."
+    ],
+    "source_derived_hypotheses": [
+      "The workbook is a hard-coded snapshot rather than a live view of the work queues, so it went stale the moment the owner made a same-day decision — this pattern will repeat for any future mid-day owner reversal (e.g., the AI Exchange epic was also created-then-deleted within the hour), so the refresh cadence (daily release book) is the only thing keeping it honest.",
+      "The 'Virus scanning ... on provisioned VM' follow-up suggests the release-event page's security sheet was derived from the same infra planning that assumed the Azure VM; no other sheet rows assume Azure (the 'Microsoft connection' row is about OneDrive/Teams identity, and OneDrive remains a storage target), so the Azure cleanup inside this artifact is confined to the two identified rows.",
+      "Parent-conversation follow-ups ('Remove all', 'Clean all and delete all garbage and advise', 'De dupe and delete photos. Fix sync') concern other workstreams (Azure cleanup, drive/photo hygiene) outside this artifact's scope; they cannot be verified against or actioned within this static page."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "The artifact is a healthy, technically clean static page, but its content is stale relative to the user's explicit 'Forget azure' directive. Its 'Major blockers' workbook still lists 'Azure subscription | Infrastructure | Hold | Confirm active subscription', and its Security sheet still plans virus scanning 'on [a] provisioned VM'. Both presume an Azure plan the user has fully cancelled. The artifact snapshot (Sep 18, 10:39 PM EDT) predates the cancellation (Sep 19 ~7:39 PM EDT), so this is snapshot staleness, not a build defect.",
+      "evidence": [
+        "Artifact source index.html, inline <script> sheets.blockers rows: ['Azure subscription', 'Infrastructure', 'Hold', 'Confirm active subscription'] — rendered in the 'Major blockers' workbook sheet (confirmed in the render-capture aria snapshot: row 'Azure subscription Infrastructure Hold Confirm active subscription').",
+        "Same script sheets.security rows: ['Virus scanning', 'Engine unavailable', 'Hold', 'Run with signatures on provisioned VM'] — a follow-up that presumes a VM will be provisioned.",
+        "Artifact self-labels as a point-in-time snapshot: 'Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT' (aria snapshot banner + footer text).",
+        "User directive from the parent conversation (verbatim_request: 'Forget azure'): the entire Azure VM plan was cancelled — no subscription checks, no provisioning, no device-login follow-ups. Memory records the cancellation as Sep 19, 2026 ~7:39 PM EDT, which is AFTER the artifact's Sep 18 10:39 PM EDT snapshot, so the staleness is purely a matter of timing, not a build error.",
+        "Harness evidence: last_build.json and last_audit.json exist; render capture audit (session 5fb3a022...) reports ok:true, nav 200, zero console errors, zero broken assets, mobile layout pass — the artifact is technically healthy; the failure is content-level, not functional."
+      ]
+    },
+    "unavailable_evidence": [
+      "No live re-render of the artifact post-diagnosis was performed (inspection is read-only; a builder re-audit after the content edit is still needed).",
+      "The exact wording of Robert's 'Forget azure' directive beyond the verbatim text ('Forget azure') and the parent's paraphrase ('Drop azure', 'The Azure VM plan is dropped entirely') was not re-verified in this session; I relied on the verbatim_request and inherited memory. If Robert meant a narrower scope than full cancellation, the recommended row replacement should be adjusted.",
+      "The parent conversation's later follow-ups ('Remove all', 'Clean all and delete all garbage and advise', 'De dupe and delete photos. Fix sync') were out of scope for this artifact inspection and not investigated."
+    ],
+    "preservation_requirements": [
+      "Do not alter the other 8 blockers rows (PMC-66 Burn Down, Local repo checkout, Microsoft connection, Apple Account, Private auth flows, iOS token validation, Contacts sync anomaly, FDA-style package) — they are untouched by the Azure cancellation. Note: OneDrive remains a storage target, so the 'Microsoft connection' row must not be conflated with Azure.",
+      "Preserve the executive-snapshot figures (121 Jira issues, 49/50 change requests, 13 audit events, 0 critical/0 high/1 medium findings), the V&V lane section, the release-story tabs, the Jira change-request template + copy function, the CSV-download and owner-brief download functions, and the Definition of release-ready list.",
+      "Keep the artifact's point-in-time snapshot semantics: if the snapshot date/label is bumped, keep the old date visible in the artifact's provenance so the audit trail stays honest. Do not rewrite history.",
+      "The artifact is private (shared_publicly=false); it contains no secrets, PHI, or credentials — preserve that posture.",
+      "The artifact directory is builder-owned per its AGENTS.md: edits must go through the builder flow (plan → build → audit → submit), not hand-edits of .space-build/."
+    ],
+    "recommended_modification": "[\"Issue a builder edit for manuelops-release-event with this exact content change, then rebuild and re-audit: (1) In sheets.blockers, replace the 'Azure subscription' row with ['Azure plan', 'Infrastructure', 'Dropped', 'Owner cancelled Azure entirely 2026-09-19 — no subscription, no provisioning'] (or remove the row and note the drop in a footnote; either is fine as long as the 'Confirm active subscription' action disappears). (2) In sheets.security, change the 'Virus scanning' follow-up from 'Run with signatures on provisioned VM' to 'No VM planned — deferred; run signatures elsewhere' so no future reader waits on a provisioned VM that will never exist. (3) Bump the snapshot label/footer from 'Friday, September 18, 2026 · 10:39 PM EDT' to the new edition date and note the Azure decision in the provenance line. Leave all other rows, sections, and download functions unchanged. Verified figures (121/49/13, security counts) may stay as-is since the Azure change is a decision update, not a recount — unless the builder regenerates them from fresh sources, in which case the figures must be re-verified, not invented.\"]"
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Artifact source index.html, inline <script> sheets.blockers rows: ['Azure subscription', 'Infrastructure', 'Hold', 'Confirm active subscription'] — rendered in the 'Major blockers' workbook sheet (confirmed in the render-capture aria snapshot: row 'Azure subscription Infrastructure Hold Confirm active subscription').",
+          "Same script sheets.security rows: ['Virus scanning', 'Engine unavailable', 'Hold', 'Run with signatures on provisioned VM'] — a follow-up that presumes a VM will be provisioned.",
+          "Artifact self-labels as a point-in-time snapshot: 'Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT' (aria snapshot banner + footer text).",
+          "User directive from the parent conversation (verbatim_request: 'Forget azure'): the entire Azure VM plan was cancelled — no subscription checks, no provisioning, no device-login follow-ups. Memory records the cancellation as Sep 19, 2026 ~7:39 PM EDT, which is AFTER the artifact's Sep 18 10:39 PM EDT snapshot, so the staleness is purely a matter of timing, not a build error.",
+          "Harness evidence: last_build.json and last_audit.json exist; render capture audit (session 5fb3a022...) reports ok:true, nav 200, zero console errors, zero broken assets, mobile layout pass — the artifact is technically healthy; the failure is content-level, not functional."
+        ],
+        "summary": "The artifact is a healthy, technically clean static page, but its content is stale relative to the user's explicit 'Forget azure' directive. Its 'Major blockers' workbook still lists 'Azure subscription | Infrastructure | Hold | Confirm active subscription', and its Security sheet still plans virus scanning 'on [a] provisioned VM'. Both presume an Azure plan the user has fully cancelled. The artifact snapshot (Sep 18, 10:39 PM EDT) predates the cancellation (Sep 19 ~7:39 PM EDT), so this is snapshot staleness, not a build defect."
+      },
+      "direct_observations": [
+        "Artifact 'ManuelOps Release Event' (slug manuelops-release-event) is a static-runtime, self-contained single index.html (37,475 bytes); catalog status: construction succeeded, shared_publicly=false, has_server_actions=false.",
+        "Workbook data is hard-coded in an inline <script> (sheets.blockers / sheets.releases / sheets.security), rendered into an HTML table by JS; nothing is fetched from a live data source.",
+        "Blockers sheet contains the row: Item='Azure subscription', Area='Infrastructure', State='Hold', Next action='Confirm active subscription' — shown verbatim in the render-capture aria snapshot.",
+        "Security sheet contains the row: Control='Virus scanning', Result='Engine unavailable', State='Hold', Follow-up='Run with signatures on provisioned VM'.",
+        "The artifact honestly labels itself a time-dated snapshot: 'Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT'; build manifest built_at 2026-09-19T03:26:42Z.",
+        "Latest audit reports ok:true, nav_status 200, no console errors/warnings, no broken or duplicate assets, mobile overflow 0px (verdict pass), 9 interactive nodes, all controls reachable.",
+        "Azure cancellation per the user request 'Forget azure': entire Azure VM plan dropped — no subscription confirmation, no provisioning, no further portal checks. This directive postdates the artifact snapshot.",
+        "The artifact has no data layer (data: null in evidence) and no published actions, so no server-side Azure integrations exist to remove — the only Azure footprint is the two hard-coded content rows above."
+      ],
+      "preservation_requirements": [
+        "Do not alter the other 8 blockers rows (PMC-66 Burn Down, Local repo checkout, Microsoft connection, Apple Account, Private auth flows, iOS token validation, Contacts sync anomaly, FDA-style package) — they are untouched by the Azure cancellation. Note: OneDrive remains a storage target, so the 'Microsoft connection' row must not be conflated with Azure.",
+        "Preserve the executive-snapshot figures (121 Jira issues, 49/50 change requests, 13 audit events, 0 critical/0 high/1 medium findings), the V&V lane section, the release-story tabs, the Jira change-request template + copy function, the CSV-download and owner-brief download functions, and the Definition of release-ready list.",
+        "Keep the artifact's point-in-time snapshot semantics: if the snapshot date/label is bumped, keep the old date visible in the artifact's provenance so the audit trail stays honest. Do not rewrite history.",
+        "The artifact is private (shared_publicly=false); it contains no secrets, PHI, or credentials — preserve that posture.",
+        "The artifact directory is builder-owned per its AGENTS.md: edits must go through the builder flow (plan → build → audit → submit), not hand-edits of .space-build/."
+      ],
+      "recommended_modification": "[\"Issue a builder edit for manuelops-release-event with this exact content change, then rebuild and re-audit: (1) In sheets.blockers, replace the 'Azure subscription' row with ['Azure plan', 'Infrastructure', 'Dropped', 'Owner cancelled Azure entirely 2026-09-19 — no subscription, no provisioning'] (or remove the row and note the drop in a footnote; either is fine as long as the 'Confirm active subscription' action disappears). (2) In sheets.security, change the 'Virus scanning' follow-up from 'Run with signatures on provisioned VM' to 'No VM planned — deferred; run signatures elsewhere' so no future reader waits on a provisioned VM that will never exist. (3) Bump the snapshot label/footer from 'Friday, September 18, 2026 · 10:39 PM EDT' to the new edition date and note the Azure decision in the provenance line. Leave all other rows, sections, and download functions unchanged. Verified figures (121/49/13, security counts) may stay as-is since the Azure change is a decision update, not a recount — unless the builder regenerates them from fresh sources, in which case the figures must be re-verified, not invented.\"]",
+      "source_derived_hypotheses": [
+        "The workbook is a hard-coded snapshot rather than a live view of the work queues, so it went stale the moment the owner made a same-day decision — this pattern will repeat for any future mid-day owner reversal (e.g., the AI Exchange epic was also created-then-deleted within the hour), so the refresh cadence (daily release book) is the only thing keeping it honest.",
+        "The 'Virus scanning ... on provisioned VM' follow-up suggests the release-event page's security sheet was derived from the same infra planning that assumed the Azure VM; no other sheet rows assume Azure (the 'Microsoft connection' row is about OneDrive/Teams identity, and OneDrive remains a storage target), so the Azure cleanup inside this artifact is confined to the two identified rows.",
+        "Parent-conversation follow-ups ('Remove all', 'Clean all and delete all garbage and advise', 'De dupe and delete photos. Fix sync') concern other workstreams (Azure cleanup, drive/photo hygiene) outside this artifact's scope; they cannot be verified against or actioned within this static page."
+      ],
+      "summary": "The artifact renders and audits cleanly (static page, no errors, no broken assets), but it contradicts the user's 'Forget azure' directive: its Major blockers sheet still lists 'Azure subscription | Hold | Confirm active subscription' and its Security sheet still plans work 'on [a] provisioned VM'. The Azure plan was fully cancelled after the artifact's Sep 18 10:39 PM EDT snapshot, so the content is stale — not broken. The fix is a builder edit updating the two hard-coded Azure rows and bumping the snapshot label, leaving everything else untouched.",
+      "unavailable_evidence": [
+        "No live re-render of the artifact post-diagnosis was performed (inspection is read-only; a builder re-audit after the content edit is still needed).",
+        "The exact wording of Robert's 'Forget azure' directive beyond the verbatim text ('Forget azure') and the parent's paraphrase ('Drop azure', 'The Azure VM plan is dropped entirely') was not re-verified in this session; I relied on the verbatim_request and inherited memory. If Robert meant a narrower scope than full cancellation, the recommended row replacement should be adjusted.",
+        "The parent conversation's later follow-ups ('Remove all', 'Clean all and delete all garbage and advise', 'De dupe and delete photos. Fix sync') were out of scope for this artifact inspection and not investigated."
+      ]
+    },
+    "inspection_id": "ede7901a-3fd9-44b9-bd7b-2d11a3a2f712",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "74f1add9-b642-4fb7-b5da-2bf30d8b4ef2",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "9918d9643ac12bf7116813aeec4499b859b26b689cffe6092cfce6c301a74a60"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "3a3d09369a5960a242968654bc2c5e5a6b1582c9693c0d4e7a676007260c4df7"
+        }
+      ],
+      "slug": "manuelops-release-event",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "6db516d3e15627f48ad9fe3812a1f07c620069563ab4239b5685f5f911bfb32f"
+    },
+    "space_slug": "manuelops-release-event",
+    "status": "success",
+    "summary": "The artifact renders and audits cleanly (static page, no errors, no broken assets), but it contradicts the user's 'Forget azure' directive: its Major blockers sheet still lists 'Azure subscription | Hold | Confirm active subscription' and its Security sheet still plans work 'on [a] provisioned VM'. The Azure plan was fully cancelled after the artifact's Sep 18 10:39 PM EDT snapshot, so the content is stale — not broken. The fix is a builder edit updating the two hard-coded Azure rows and bumping the snapshot label, leaving everything else untouched."
+  }
+}

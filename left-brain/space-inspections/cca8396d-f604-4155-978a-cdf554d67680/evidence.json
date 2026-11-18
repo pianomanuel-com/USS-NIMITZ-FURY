@@ -1,0 +1,696 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/last_audit.json",
+      "size_bytes": 154
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/probe-ui/session.json",
+      "size_bytes": 378
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/probe-ui/summary.json",
+      "size_bytes": 269
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.space-build-cvm/index.html",
+      "size_bytes": 97234
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.space-build/index.html",
+      "size_bytes": 48359
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-38-11Z-872224782/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-38-11Z-872224782/report.json",
+      "size_bytes": 9280
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-38-11Z-872224782/screenshot-full.png",
+      "size_bytes": 226498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-38-11Z-872224782/screenshot-mobile.png",
+      "size_bytes": 471929
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-38-11Z-872224782/screenshot.png",
+      "size_bytes": 201306
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-39-21Z-882834127/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-39-21Z-882834127/report.json",
+      "size_bytes": 7490
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-39-21Z-882834127/screenshot-full.png",
+      "size_bytes": 457698
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-39-21Z-882834127/screenshot-mobile.png",
+      "size_bytes": 312247
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-39-21Z-882834127/screenshot.png",
+      "size_bytes": 201178
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-40-34Z-169593136/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-40-34Z-169593136/report.json",
+      "size_bytes": 7163
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-40-34Z-169593136/screenshot-full.png",
+      "size_bytes": 457730
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-40-34Z-169593136/screenshot-mobile.png",
+      "size_bytes": 301385
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-40-34Z-169593136/screenshot.png",
+      "size_bytes": 201176
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/act-001.png",
+      "size_bytes": 96497
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/act-002.png",
+      "size_bytes": 123349
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/act-003.png",
+      "size_bytes": 112722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/act-004.png",
+      "size_bytes": 97386
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/act-005.png",
+      "size_bytes": 94914
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-001.png",
+      "size_bytes": 201853
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-002.png",
+      "size_bytes": 72552
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-003.png",
+      "size_bytes": 18304
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-004.png",
+      "size_bytes": 123501
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-005.png",
+      "size_bytes": 99366
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-006.png",
+      "size_bytes": 95184
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-007.png",
+      "size_bytes": 95491
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-008.png",
+      "size_bytes": 98144
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-009.png",
+      "size_bytes": 97386
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/observe-010.png",
+      "size_bytes": 94914
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/probe-network.json",
+      "size_bytes": 836
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/report.json",
+      "size_bytes": 6947
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/screenshot-full.png",
+      "size_bytes": 457900
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/screenshot-mobile.png",
+      "size_bytes": 177593
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/screenshot.png",
+      "size_bytes": 201228
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T22-41-09Z-051944756/space-preview-card-og_1200x630.jpg",
+      "size_bytes": 55127
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-07-04Z-302486106/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-07-04Z-302486106/report.json",
+      "size_bytes": 15880
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-07-04Z-302486106/screenshot-full.png",
+      "size_bytes": 795686
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-07-04Z-302486106/screenshot-mobile.png",
+      "size_bytes": 172516
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-07-04Z-302486106/screenshot.png",
+      "size_bytes": 114048
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/act-001.png",
+      "size_bytes": 111674
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/act-002.png",
+      "size_bytes": 119755
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/act-003.png",
+      "size_bytes": 106411
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/act-004.png",
+      "size_bytes": 86632
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-001.png",
+      "size_bytes": 114048
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-002.png",
+      "size_bytes": 111674
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-003.png",
+      "size_bytes": 111659
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-004.png",
+      "size_bytes": 111659
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-005.png",
+      "size_bytes": 88310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-006.png",
+      "size_bytes": 80908
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/observe-007.png",
+      "size_bytes": 107217
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/probe-network.json",
+      "size_bytes": 836
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/report.json",
+      "size_bytes": 14372
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/screenshot-full.png",
+      "size_bytes": 804330
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/screenshot-mobile.png",
+      "size_bytes": 172516
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-08-05Z-400425541/screenshot.png",
+      "size_bytes": 114048
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-001.png",
+      "size_bytes": 111674
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-002.png",
+      "size_bytes": 82852
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-003.png",
+      "size_bytes": 83378
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-004.png",
+      "size_bytes": 91847
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-005.png",
+      "size_bytes": 96395
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-006.png",
+      "size_bytes": 90713
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-007.png",
+      "size_bytes": 118037
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/act-008.png",
+      "size_bytes": 82249
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-001.png",
+      "size_bytes": 114048
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-002.png",
+      "size_bytes": 111674
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-003.png",
+      "size_bytes": 55163
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-004.png",
+      "size_bytes": 103578
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-005.png",
+      "size_bytes": 103578
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-006.png",
+      "size_bytes": 82852
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-007.png",
+      "size_bytes": 118421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-008.png",
+      "size_bytes": 111918
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-009.png",
+      "size_bytes": 118549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-010.png",
+      "size_bytes": 91847
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-011.png",
+      "size_bytes": 96395
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-012.png",
+      "size_bytes": 53295
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-013.png",
+      "size_bytes": 35978
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-014.png",
+      "size_bytes": 126719
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-015.png",
+      "size_bytes": 5853
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-016.png",
+      "size_bytes": 118469
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-017.png",
+      "size_bytes": 66409
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/observe-018.png",
+      "size_bytes": 78985
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/probe-network.json",
+      "size_bytes": 836
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/report.json",
+      "size_bytes": 14373
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/screenshot-full.png",
+      "size_bytes": 804330
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/screenshot-mobile.png",
+      "size_bytes": 172516
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits/2026-09-18T23-10-44Z-932970366/screenshot.png",
+      "size_bytes": 114048
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/index.html",
+      "size_bytes": 48359
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/space.json",
+      "size_bytes": 157
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/public-web-app/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "ae8a1a1d-21a1-4801-b566-79c0bb51ff0d",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": true
+  },
+  "data": null,
+  "inspection_id": "cca8396d-f604-4155-978a-cdf554d67680",
+  "render_capture": {
+    "aria_snapshot": "- link \"Skip to content\":\n  - /url: \"#main\"\n- banner:\n  - text: Joseph Robert Manuel, IV\n  - navigation \"Primary navigation\":\n    - link \"Dimensions\":\n      - /url: \"#dimensions\"\n    - link \"Work streams\":\n      - /url: \"#streams\"\n    - link \"Selected work\":\n      - /url: \"#work\"\n- main:\n  - region \"Begin on Earth. See what aligns.\":\n    - text: Tree Dimension World · Public Alpha\n    - heading \"Begin on Earth. See what aligns.\" [level=1]\n    - paragraph: Level 1 is the classic origin plinth. From the traveler’s eye line, each step reveals a work stream; later levels mirror the same path as synchronicities become more specific.\n    - link \"Enter the work\":\n      - /url: \"#streams\"\n    - link \"Hear Piano Manuel\":\n      - /url: https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ\n    - article:\n      - text: LEVEL 1 · EARTH · WS-01\n      - heading \"SQA Sweep\" [level=3]\n      - paragraph: The Lead SQA Overseer audits every property you own.\n    - paragraph: Traveler eye level · square 1 of 16\n    - button \"Look left\": ↶\n    - button \"Walk to previous square\": ↓\n    - button \"Walk to next square\": ↑\n    - button \"Look right\": ↷\n  - region \"Work Streams\":\n    - paragraph: Level 1 · Earth\n    - heading \"Work Streams\" [level=2]\n    - paragraph: The 16 cards begin on the authorized classic Monopoly origin plinth. Priority rises from the traveler’s near field to the horizon; green houses mark active building, and the red hotel remains the culminating endgame tangent.\n    - strong: Classic origin preserved.\n    - text: The Work Streams layer occupies the journey; it does not redraw or replace the Level 1 board.\n    - group \"Filter work streams by priority\":\n      - button \"ALL 16 streams Complete view\":\n        - text: ALL\n        - strong: 16 streams\n        - text: Complete view\n      - button \"LOW Priority 3 Near field\":\n        - text: LOW\n        - strong: Priority 3\n        - text: Near field\n      - button \"MIDDLE Priority 2 Working rise\":\n        - text: MIDDLE\n        - strong: Priority 2\n        - text: Working rise\n      - button \"HIGH Priority 1 Horizon line\":\n        - text: HIGH\n        - strong: Priority 1\n        - text: Horizon line\n    - text: Search the Work Streams database\n    - searchbox \"Search the Work Streams database\"\n    - button \"Jump to first match\"\n    - paragraph: Results filter as you type. Open a result to place it directly in the first-person line of sight.\n    - paragraph: 16 matching cards\n    - article:\n      - text: PRIORITY 1 WS-01\n      - heading \"SQA Sweep\" [level=3]\n      - paragraph: The Lead SQA Overseer audits every property you own.\n      - paragraph:\n        - strong: Effect ·\n        - text: Pay $25 for each house and $100 for each hotel you own.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 1 WS-02\n      - heading \"Deploy Day\" [level=3]\n      - paragraph: Clean release. Advance to Deploy (GO).\n      - paragraph:\n        - strong: Effect ·\n        - text: Advance token to GO; collect $400.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 1 WS-03\n      - heading \"Merge Conflict\" [level=3]\n      - paragraph: The build breaks on merge.\n      - paragraph:\n        - strong: Effect ·\n        - text: Go directly to Merge Conflict (Jail). Do not pass GO. Do not collect $200.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 1 WS-04\n      - heading \"Encore\" [level=3]\n      - paragraph: Your piano recital sells out.\n      - paragraph:\n        - strong: Effect ·\n        - text: Bank pays you $150.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 2 WS-05\n      - heading \"Nightly Backup\" [level=3]\n      - paragraph: All backups verified clean and encrypted.\n      - paragraph:\n        - strong: Effect ·\n        - text: Bank pays you $100.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 2 WS-06\n      - heading \"Viral Post\" [level=3]\n      - paragraph: Your track trends overnight.\n      - paragraph:\n        - strong: Effect ·\n        - text: Collect $50 from every player.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 2 WS-07\n      - heading \"Sprint Complete\" [level=3]\n      - paragraph: The sprint ships on time.\n      - paragraph:\n        - strong: Effect ·\n        - text: Bank pays you $200.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 2 WS-08\n      - heading \"Memory Lane\" [level=3]\n      - paragraph: Walk the archive; every room is a kept memory.\n      - paragraph:\n        - strong: Effect ·\n        - text: \"Advance to the nearest property you own; collect double rent if an opponent lands there this turn. (Simplify: collect $100 from bank.)\"\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-09\n      - heading \"Standing Ovation\" [level=3]\n      - paragraph: The crowd rises as one.\n      - paragraph:\n        - strong: Effect ·\n        - text: Bank pays you $75.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-10\n      - heading \"The Detour\" [level=3]\n      - paragraph: Roads close; the journey reroutes.\n      - paragraph:\n        - strong: Effect ·\n        - text: Go back 3 spaces.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-11\n      - heading \"Seed Money\" [level=3]\n      - paragraph: Plant a little; harvest a lot.\n      - paragraph:\n        - strong: Effect ·\n        - text: Pay the bank $50.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-12\n      - heading \"Hotel Grand Opening\" [level=3]\n      - paragraph: The grand hotel opens its doors — the ending every traveler builds toward.\n      - paragraph:\n        - strong: Effect ·\n        - text: If you own 4 houses on any property, you may immediately upgrade to a hotel free. Otherwise bank pays you $50.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-13\n      - heading \"Jubilee Year\" [level=3]\n      - paragraph: Every seventh year, all debts are forgiven.\n      - paragraph:\n        - strong: Effect ·\n        - text: \"All players return half their cash debts to the bank; you collect $100. (Simplify: bank pays you $100, and you are forgiven one outstanding payment.)\"\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-14\n      - heading \"Sync Spike\" [level=3]\n      - paragraph: A thousand contacts flood in at once.\n      - paragraph:\n        - strong: Effect ·\n        - text: Pay $25 sorting fee to the bank.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-15\n      - heading \"Curtain Call\" [level=3]\n      - paragraph: Take your bow — the same self, all the way through.\n      - paragraph:\n        - strong: Effect ·\n        - text: Advance to GO. Collect $200.\n      - button \"View in first person\"\n    - article:\n      - text: PRIORITY 3 WS-16\n      - heading \"Beautiful Mind\" [level=3]\n      - paragraph: Begin as a beautiful mind, end splendid.\n      - paragraph:\n        - strong: Effect ·\n        - text: Get Out of Merge Conflict Free. Keep until used.\n      - button \"View in first person\"\n    - complementary:\n      - paragraph: Culminating tangent\n      - heading \"Hotels still close the building arc.\" [level=3]\n      - paragraph: \"WS-12, Hotel Grand Opening, preserves the classic progression: four green houses can become one red hotel. The three-tier journey keeps moving through action, pattern, and meaning; the hotel remains an arrival, never a replacement for the path.\"\n    - text: Level 1\n    - strong: Earth\n    - text: Broad origin · physical action Level 2\n    - strong: Synchronicities\n    - text: Connected patterns mirror the origin Level 3+\n    - strong: Specific meaning\n    - text: Each level drills into linked, intentionally redundant detail Level 4\n    - strong: The Spirit\n    - text: The same traveler, beyond the body Level 5\n    - strong: Time\n    - text: All levels linked into one journey\n  - region \"Five dimensions. One traveler.\":\n    - heading \"Five dimensions. One traveler.\" [level=2]\n    - paragraph: The boards are chapters; time is the story. Each level changes the setting, not the self moving through it.\n    - tablist \"Five dimensions\":\n      - tab \"01 Earth\" [selected]\n      - tab \"02 Synchronicities\"\n      - tab \"03 Post Mortality\"\n      - tab \"04 The Spirit\"\n      - tab \"05 Time\"\n    - tabpanel:\n      - text: DIMENSION 01\n      - heading \"Earth\" [level=3]\n      - paragraph: \"The embodied beginning: music, work, relationships, and the beautiful things that make a life tangible.\"\n  - region \"Selected work\":\n    - heading \"Selected work\" [level=2]\n    - paragraph: Four connected bodies of work, each built around continuity, verification, and human meaning.\n    - article:\n      - text: 01 / OPS\n      - heading \"ManuelOps\" [level=3]\n      - text: ACTIVE DEVELOPMENT\n      - paragraph: A personal operations and development project spanning software quality assurance, release documentation, integration work, and a single point of entry.\n    - article:\n      - text: 02 / GAME\n      - heading \"Monopoly Cosmology\" [level=3]\n      - text: BETA 1.01 CLOSED · NEVER FOR SALE\n      - paragraph: A five-level game concept linking Earth, Synchronicities, Post Mortality, The Spirit, and time. Authored and created by Joseph Robert Manuel, IV.\n    - article:\n      - text: 03 / MEMORY\n      - heading \"Personal Memories\" [level=3]\n      - text: BUILDING ONE MEMORY AT A TIME\n      - paragraph: An incremental archive designed to accumulate a life through memories, relationships, places, and the links between them.\n    - article:\n      - text: 04 / MUSIC\n      - heading \"Piano Manuel\" [level=3]\n      - text: CLASSICAL & FILM MUSIC\n      - paragraph: \"The musical root of the larger system: piano performance, composition, listening, and the discipline of building something beautiful note by note.\"\n  - region \"The Mansion Principle\":\n    - paragraph: The Mansion Principle\n    - blockquote: A mansion is greater than a thousand hotels. One true, beautiful thing outweighs any number of accumulated things.\n  - region \"The piano is where it begins.\":\n    - paragraph: Piano Manuel\n    - heading \"The piano is where it begins.\" [level=2]\n    - link \"Listen on SoundCloud\":\n      - /url: https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ\n- contentinfo: \"© 2026 Joseph Robert Manuel, IV. All rights reserved. Monopoly Cosmology: never for sale.\"",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "9f36054b-1ddd-4bce-aaf7-8748cd60a678",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 1320.5823550000002,
+    "color_scheme": {
+      "dark_frame": true,
+      "declared": "dark",
+      "media_dependent": true
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 21390.063124,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 1,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 24507.037685,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9AfjOCX1hbuyalUrK4397yjA.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 21,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 17308.091236,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/cca8396d-f604-4155-978a-cdf554d67680/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 5103,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 1804,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2487,
+        "bytes_up": 3972,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9214,
+        "bytes_up": 9536,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 376038,
+        "bytes_up": 18900,
+        "connects": 8,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-5a27e0b4-a294-43de-938f-a9044dc8c6fe/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/cca8396d-f604-4155-978a-cdf554d67680/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/cca8396d-f604-4155-978a-cdf554d67680/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/cca8396d-f604-4155-978a-cdf554d67680/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "public-web-app",
+  "snapshot": {
+    "current_build_id": "ae8a1a1d-21a1-4801-b566-79c0bb51ff0d",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "e68b192d66f04d5f2d06dff7b240499ffea06e272c0534c904812cbba2b791fb"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "52875b18d20a39bf227e9fbaebdd75514470a68f2e0b1f3ccae26e727abad23e"
+      }
+    ],
+    "slug": "public-web-app",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "a352ef5ae9e020004ec218bf6ba9148176e355609669a111da9cebddbd9fecc3"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USS-NIMITZ-FURY — Ship Communications</title>
+<meta name="description" content="Official communications page for the USS-NIMITZ-FURY. Updates, ship status, and public links.">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --dark: #141414;
+    --gold: #d4af37;
+    --gold-dim: #9a7f2a;
+    --gold-light: #f0d97a;
+    --white: #f5f5f5;
+    --gray: #999;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    background: var(--dark);
+    border-bottom: 2px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .brand {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+  .nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background 0.2s;
+  }
+  .nav-links a:hover { background: #222; color: var(--gold); }
+  .hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 20px 50px;
+    text-align: center;
+  }
+  .hero h1 {
+    color: var(--gold);
+    font-size: clamp(28px, 6vw, 52px);
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+  }
+  .hero .tagline {
+    color: var(--gray);
+    font-size: clamp(14px, 2.5vw, 18px);
+    max-width: 700px;
+    margin: 0 auto 30px;
+  }
+  .cta-row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.2s;
+  }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--black);
+    border: 2px solid var(--gold);
+  }
+  .btn-gold:hover { background: var(--gold-light); border-color: var(--gold-light); }
+  .btn-outline {
+    background: transparent;
+    color: var(--gold);
+    border: 2px solid var(--gold);
+  }
+  .btn-outline:hover { background: rgba(212,175,55,0.12); }
+  section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+  }
+  section h2 {
+    color: var(--gold);
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--gold-dim);
+    padding-bottom: 10px;
+  }
+  .card {
+    background: var(--dark);
+    border: 1px solid #2a2a2a;
+    border-left: 3px solid var(--gold);
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .card h3 { color: var(--gold-light); margin-bottom: 6px; font-size: 18px; }
+  .card .date { color: var(--gray); font-size: 13px; margin-bottom: 8px; }
+  .card p { color: #ddd; font-size: 15px; }
+  .link-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .link-card {
+    background: var(--dark);
+    border: 1px solid #2a2a2a;
+    border-radius: 6px;
+    padding: 22px;
+    text-decoration: none;
+    transition: border-color 0.2s, transform 0.2s;
+    display: block;
+  }
+  .link-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .link-card h3 { color: var(--gold); margin-bottom: 8px; font-size: 17px; }
+  .link-card p { color: var(--gray); font-size: 14px; }
+  .status-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #222;
+    flex-wrap: wrap;
+  }
+  .status-label { color: var(--gray); min-width: 160px; font-size: 14px; }
+  .status-value { color: var(--white); font-size: 15px; }
+  .dot {
+    display: inline-block;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+  }
+  .dot.green { background: #2ecc71; }
+  .dot.amber { background: #f1c40f; }
+  .notice {
+    background: #1a1a1a;
+    border: 1px solid var(--gold-dim);
+    border-radius: 6px;
+    padding: 16px 20px;
+    color: var(--gold-light);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  footer {
+    border-top: 2px solid var(--gold);
+    background: var(--dark);
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--gray);
+    font-size: 13px;
+  }
+  footer a { color: var(--gold); text-decoration: none; }
+  @media (max-width: 600px) {
+    nav { flex-direction: column; gap: 10px; }
+    .hero { padding: 40px 20px 30px; }
+    section { padding: 36px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="brand" href="#home">USS-NIMITZ-FURY</a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#updates">Updates</a>
+      <a href="#status">Ship Status</a>
+      <a href="#tts">TTS Catalog</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>USS-NIMITZ-FURY</h1>
+  <p class="tagline">Helping people navigate life — one memory, one relationship, one day at a time.<br>
+  Captain: Joseph Robert Manuel, IV</p>
+  <div class="cta-row">
+    <a class="btn btn-gold" href="https://pianomanuel.atlassian.net/jira/software/projects/USS/boards/37" target="_blank" rel="noopener">Jira USS Board</a>
+    <a class="btn btn-outline" href="https://pianomanuel.atlassian.net/wiki/spaces/USSNIMITZF/pages/11305000" target="_blank" rel="noopener">Ship Database</a>
+    <a class="btn btn-outline" href="https://pianomanuel.github.io/uss-nimitz-fury-site/" target="_blank" rel="noopener">Public Bridge Site</a>
+  </div>
+</div>
+
+<section id="updates">
+  <h2>Updates</h2>
+  <div class="card">
+    <h3>Ship database live on Confluence</h3>
+    <div class="date">November 4, 2026</div>
+    <p>The live ship database is now hosted on Confluence — ship data, naming conventions, and the full TTS audiobook catalog in one place.</p>
+  </div>
+  <div class="card">
+    <h3>TTS audiobook catalog complete — 15 books</h3>
+    <div class="date">November 4, 2026</div>
+    <p>All fifteen USS-NIMITZ-FURY audiobooks are cataloged and hosted, with standardized naming across local, Confluence, and player surfaces.</p>
+  </div>
+  <div class="card">
+    <h3>Two-trunk architecture settled</h3>
+    <div class="date">November 3, 2026</div>
+    <p>One keeper repository, two trunks: left-brain (logic, databases, APIs, docs, security, SQA) and right-brain (the creative ship hull).</p>
+  </div>
+  <div class="card">
+    <h3>Public bridge site verified</h3>
+    <div class="date">October 30, 2026</div>
+    <p>Public pages verified serving. The bridge site remains the public-safe front door; private work stays behind the lock.</p>
+  </div>
+</section>
+
+<section id="status">
+  <h2>Ship Status</h2>
+  <div class="card">
+    <div class="status-row">
+      <span class="status-label">Vessel</span>
+      <span class="status-value">USS-NIMITZ-FURY</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">Commanding Officer</span>
+      <span class="status-value">Captain Joseph Robert Manuel, IV</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">Public bridge site</span>
+      <span class="status-value"><span class="dot green"></span>Serving</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">Ship database (Confluence)</span>
+      <span class="status-value"><span class="dot green"></span>Live</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">Jira USS board</span>
+      <span class="status-value"><span class="dot green"></span>Active</span>
+    </div>
+    <div class="status-row">
+      <span class="status-label">Build status</span>
+      <span class="status-value"><span class="dot amber"></span>Three green builds required before any merge — Captain approval gates every deploy</span>
+    </div>
+  </div>
+  <h2 style="margin-top:40px;">One-Click Links</h2>
+  <div class="link-grid">
+    <a class="link-card" href="https://pianomanuel.atlassian.net/jira/software/projects/USS/boards/37" target="_blank" rel="noopener">
+      <h3>Jira — USS Board</h3>
+      <p>Project tracking, stories, and backlog for the USS-NIMITZ-FURY.</p>
+    </a>
+    <a class="link-card" href="https://pianomanuel.atlassian.net/wiki/spaces/USSNIMITZF/pages/11305000" target="_blank" rel="noopener">
+      <h3>Confluence — Ship Database</h3>
+      <p>Live ship data, naming conventions, and catalog pages.</p>
+    </a>
+    <a class="link-card" href="https://github.com/pianomanuel/uss-nimitz-fury" target="_blank" rel="noopener">
+      <h3>GitHub — Keeper Repo</h3>
+      <p>The one keeper repository for all ship work.</p>
+    </a>
+    <a class="link-card" href="https://pianomanuel.github.io/uss-nimitz-fury-site/" target="_blank" rel="noopener">
+      <h3>Public Bridge Site</h3>
+      <p>The public-safe front door of the ship.</p>
+    </a>
+  </div>
+</section>
+
+<section id="tts">
+  <h2>TTS Catalog</h2>
+  <div class="notice">
+    The TTS audiobook library is hosted on Confluence behind the ship's login.
+    The catalog page lists all fifteen books of the USS-NIMITZ-FURY series.
+  </div>
+  <div class="cta-row" style="justify-content:flex-start;">
+    <a class="btn btn-gold" href="https://pianomanuel.atlassian.net/wiki/spaces/USSNIMITZF/pages/11272234" target="_blank" rel="noopener">Open TTS Catalog on Confluence</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="link-grid">
+    <a class="link-card" href="https://github.com/pianomanuel" target="_blank" rel="noopener">
+      <h3>GitHub</h3>
+      <p>@pianomanuel — keeper repo and ship builds.</p>
+    </a>
+    <a class="link-card" href="https://www.instagram.com/pianomanuel" target="_blank" rel="noopener">
+      <h3>Instagram</h3>
+      <p>@pianomanuel — Piano Manuel, classical and film music.</p>
+    </a>
+    <a class="link-card" href="https://soundcloud.com/pianomanuel" target="_blank" rel="noopener">
+      <h3>SoundCloud</h3>
+      <p>soundcloud.com/pianomanuel — recordings and sets.</p>
+    </a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Joseph Robert Manuel, IV. All rights reserved.<br>
+  USS-NIMITZ-FURY ship communications — public page.
+</footer>
+
+</body>
+</html>

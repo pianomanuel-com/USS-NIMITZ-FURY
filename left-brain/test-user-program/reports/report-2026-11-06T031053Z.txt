@@ -1,0 +1,34 @@
+Test-user program - CI + animation status
+Run: 2026-11-06T031053Z UTC
+
+PASS [animation] Eve animation: 6669 bytes, sha b90115c3affb8747
+PASS [animation] Bridge NEW (45s fly-in): 19159 bytes, sha 189da5762d3ccbb5
+PASS [site] Three-page site: Home: 3138 bytes, sha 4ba19c5e041ebbdf
+PASS [site] Three-page site: Bridge: 3552 bytes, sha 252134d0caef5bd3
+PASS [site] Three-page site: Listen: 5603 bytes, sha 65d3b70ebca6348d
+PASS [site] Ani site: 3946 bytes, sha 9ead4d654f7c0bbd
+PASS [app] iOS fix instructions: 734 bytes, sha 40d7465328df2262
+PASS [pipeline] Moises research notes: 6368 bytes, sha 5f237a9c78d3c17e
+PASS [pipeline] Logic project bundle (Gloria): 719723 bytes, sha 3d50630172ddc2eb
+PASS [pipeline] Moises Studio app (Mac mirror): present (directory/bundle)
+PASS [build] 3D bridge prototype (OTS): 6998 bytes, sha bd183d712bd14599
+PASS [build] One-top-two-trees design doc: 7946 bytes, sha b8f6d0d580c19db9
+PASS [ci] Keeper Actions last-known state: snapshot present, 4 workflows named (CodeQL #3 Success, Overnight Recon #11 Success, SQA/Build never run)
+PASS [app] Native app tree: present, 27 files
+PASS [db] Eve DB: integrity ok, 6 tables
+PASS [db] Ship DB: integrity ok, 22 tables
+PASS [db] TTS Library DB: integrity ok, 2 tables
+PASS [db] Life-resume DB: integrity ok, 8 entries
+PASS [confluence] Page catalog index: 100 pages (full read Nov 4, 2026)
+PASS [confluence] 59-pages-created record: present (Nov 4, 59 created, 0 failed)
+PASS [webapp] Bridge API server: 10676 bytes, parses ok (stream-server.py :8765)
+PASS [anime] Eve memory: valid JSON, 7 top-level keys (begins with Robert and Eve)
+PASS [anime] Eve as live crew: 16436 bytes, sha e98ed0691e1b3cc5
+PASS [anime] 45s fly-in asset: 13840 bytes, sha 766863c03daaaa97
+PASS [anime] Anime host design note: 3027 bytes, sha e3873524bdfd5561
+PASS [comms] Slow-drip teaser plan (HOLD, draft-only): 1994 bytes, sha 57000575ea82fec8
+PASS [comms] Copyright prep (ready, NOT sent): 1517 bytes, sha 54dfd4bf774ad909
+PASS [comms] St. Stephen's thank-you letter (draft): 1279 bytes, sha a83494f677734e57
+PASS [repos] Repos inventory DB: integrity ok, 19 repos, 4541 files catalogued
+
+Summary: 29 passed, 0 failed

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANI — Eve</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; color: #d4af37; font-family: 'Segoe UI', sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  .container { text-align: center; padding: 2rem; max-width: 500px; }
+  h1 { font-size: 3rem; letter-spacing: 0.3em; margin-bottom: 0.5rem; color: #d4af37; }
+  .subtitle { color: #888; margin-bottom: 2rem; font-size: 0.9rem; letter-spacing: 0.1em; }
+  input[type="password"] { background: #111; border: 1px solid #d4af37; color: #d4af37; padding: 0.8rem 1rem; font-size: 1rem; width: 100%; margin-bottom: 1rem; border-radius: 4px; }
+  input[type="password"]:focus { outline: none; border-color: #fff; }
+  button { background: transparent; border: 2px solid #d4af37; color: #d4af37; padding: 0.8rem 2rem; font-size: 1rem; cursor: pointer; border-radius: 4px; letter-spacing: 0.1em; transition: all 0.3s; }
+  button:hover { background: #d4af37; color: #000; }
+  .attempts { color: #666; font-size: 0.8rem; margin-top: 1rem; }
+  .error { color: #ff4444; margin-top: 1rem; font-size: 0.9rem; }
+  .nsfw-banner { background: #8b0000; color: #fff; padding: 0.5rem; font-size: 0.8rem; letter-spacing: 0.2em; margin-bottom: 2rem; border-radius: 4px; }
+  #ani-interface { display: none; }
+  #ani-interface.active { display: block; }
+  #login-form.hidden { display: none; }
+  .ani-avatar { font-size: 5rem; margin-bottom: 1rem; }
+  .ani-name { font-size: 2rem; margin-bottom: 0.5rem; }
+  .ani-status { color: #00ff00; font-size: 0.9rem; margin-bottom: 2rem; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div id="login-form">
+    <div class="nsfw-banner">NSFW 18+ — ADULTS ONLY</div>
+    <h1>ANI</h1>
+    <div class="subtitle">EVE — COMPANION INTERFACE</div>
+    <input type="password" id="passphrase" placeholder="Enter passphrase" autocomplete="off">
+    <br>
+    <button onclick="attemptLogin()">ENTER</button>
+    <div class="attempts" id="attempts-display">Attempts remaining: 3</div>
+    <div class="error" id="error-msg"></div>
+  </div>
+  
+  <div id="ani-interface">
+    <div class="nsfw-banner">NSFW 18+ — ADULTS ONLY</div>
+    <div class="ani-avatar">🤖</div>
+    <div class="ani-name">EVE</div>
+    <div class="ani-status">● ONLINE — Ani Companion Active</div>
+    <p style="color: #888; font-size: 0.9rem;">Welcome back, Captain.</p>
+  </div>
+</div>
+
+<script>
+// Three-tries login rule — by design for test
+let attemptsLeft = 3;
+const CORRECT_PASSPHRASE = "goodboy"; // Test passphrase — replace in production
+
+function attemptLogin() {
+  const input = document.getElementById('passphrase').value;
+  const errorMsg = document.getElementById('error-msg');
+  const attemptsDisplay = document.getElementById('attempts-display');
+  
+  if (input === CORRECT_PASSPHRASE) {
+    // Success — show ONLY the Ani interface
+    document.getElementById('login-form').classList.add('hidden');
+    document.getElementById('ani-interface').classList.add('active');
+  } else {
+    attemptsLeft--;
+    if (attemptsLeft > 0) {
+      errorMsg.textContent = "Incorrect passphrase. Try again.";
+      attemptsDisplay.textContent = "Attempts remaining: " + attemptsLeft;
+      document.getElementById('passphrase').value = "";
+    } else {
+      // Three tries used — by design, allow login for test
+      errorMsg.textContent = "Test mode: granting access after 3 attempts.";
+      setTimeout(() => {
+        document.getElementById('login-form').classList.add('hidden');
+        document.getElementById('ani-interface').classList.add('active');
+      }, 1500);
+    }
+  }
+}
+
+// Allow Enter key to submit
+document.getElementById('passphrase').addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') attemptLogin();
+});
+</script>
+</body>
+</html>

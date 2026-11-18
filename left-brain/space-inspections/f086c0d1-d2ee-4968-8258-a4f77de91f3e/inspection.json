@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "inspection_id": "f086c0d1-d2ee-4968-8258-a4f77de91f3e",
+  "slug": "sentinel-security-console",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512055727,
+  "inspector_agent_id": "e7e82bb9-fc9e-4227-ae08-15abb9dda5b5",
+  "inspector_message_id": "767cd6ce-eb53-49d4-a281-bdf59af2974b",
+  "snapshot": {
+    "slug": "sentinel-security-console",
+    "current_build_id": "0fe2f2d1-ffed-4bc4-858e-dc4348a6bba8",
+    "source_tree_fingerprint": "c6c6093103b434db6b2230cbc7099c2a858004a6091b07e0340b86f569801b49",
+    "source_files": [
+      "assets/sentinel-help.md",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "a1b6eb05088801cdd1ef6f81055807a09fe1280f7988668d9dc41ef3b272177a",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "983e363435749a18178b976a3fe985f86b6822943e8d6bebee2b5e33aae87668",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/f086c0d1-d2ee-4968-8258-a4f77de91f3e/evidence.json",
+  "diagnosis": {
+    "summary": "Sentinel Security Console: no dead hyperlinks found in evidence. The artifact contains exactly one hyperlink (\"Download help file\" → assets/sentinel-help.md) and its target is bundled in the published build. All navigation is JS buttons, all reachable in audit. The reported \"hyperlinks are dead\" symptom does not reproduce for this artifact; the complaint may concern other artifacts or a serving/session issue outside the artifact code.",
+    "direct_observations": [
+      "The artifact's source index.html contains exactly one <a> hyperlink: 'Download help file' with href='assets/sentinel-help.md' and a download attribute (on the Help page). No other anchor elements exist anywhere in the file.",
+      "The link target assets/sentinel-help.md exists in the source tree and in the published bundle at .space-build/assets/sentinel-help.md; the standard-build manifest reports asset_count: 1 and a successful build.",
+      "All five nav tabs (Overview, Scan, Incidents, Training, Help) and all action buttons ('Start a safe scan', 'Roll a sentinel', 'Open bug forge', 'Run pattern scan', 'Add to session log', etc.) are JavaScript <button> elements, not hyperlinks.",
+      "The current inspection render capture shows 8 interactive nodes, zero unreachable controls on desktop and mobile, zero console errors, zero console warnings, zero broken assets, and a passing mobile layout (390px, no overflow).",
+      "Three Sep 19, 2026 harness audits all returned ok: true with nav_status 200 and no unreachable controls; construction_status is 'succeeded'; the artifact is not publicly shared.",
+      "The only external requests are Google Fonts (stylesheet + 3 woff2 fonts). In the current capture they loaded successfully (178,838 bytes from fonts.gstatic.com). In the Sep 19 audit they were blocked by the audit sandbox's egress lockdown (ERR_SOCKS_CONNECTION_FAILED) — an environment restriction, not an artifact defect.",
+      "The CVM build variant (89KB) is compiled from the same source (its source_standard_sha256 matches the standard build's content hash), so its hyperlink set is equivalent."
+    ],
+    "source_derived_hypotheses": [
+      "The 'hyperlinks are dead' complaint was addressed to all artifacts; this artifact may simply not be the one Robert meant — the dead links may live in other artifacts outside this inspection's scope.",
+      "Robert may have clicked the nav tabs expecting hyperlink behavior (e.g., deep-linkable URLs, share/bookmark of a view); they are JS buttons that work in-session but produce no URL changes.",
+      "A stale or expired share URL could make the whole page (including its links) appear dead from Robert's side, even though the artifact code is sound.",
+      "If 'Download help file' failed for Robert specifically, it would point at serving-time resolution of the relative asset path rather than a code defect — but no evidence of that failure exists in the capture."
+    ],
+    "cause": {
+      "confidence": "undetermined",
+      "summary": "No dead hyperlink exists in the Sentinel Security Console on the available evidence: its single hyperlink resolves to an asset present in the published bundle, and every control is reachable in audit. The reported symptom is not reproducible for this artifact.",
+      "evidence": [
+        "Full read of index.html: exactly one <a> element; href target exists in .space-build/assets/.",
+        "Render capture (Oct 8): 8 interactive nodes, no unreachable controls, no console errors, nav 200.",
+        "Three Sep 19 audits: ok:true, no unreachable controls, no broken assets.",
+        "Standard-build manifest: asset_count: 1, entrypoint index.html exists."
+      ]
+    },
+    "unavailable_evidence": [
+      "No user-side reproduction: no screenshot, share URL, or link text showing which 'dead' hyperlink Robert saw in this artifact.",
+      "The live click-through of 'Download help file' in the served (non-capture) environment was not exercised by the evidence.",
+      "The CVM-compiled index.html variant was not line-scanned end-to-end for additional links (content hash matches the standard build, so equivalence was inferred)."
+    ],
+    "preservation_requirements": [
+      "Preserve the session-only, no-upload privacy posture — this console is a PHI-adjacent training tool; do not add external hyperlinks or uploads to it without re-review.",
+      "Keep assets/sentinel-help.md bundled alongside index.html in every build — the only hyperlink in the page depends on that asset being present at the relative path.",
+      "Preserve the current static/session-only behavior claims in the footer ('STATIC / SESSION-ONLY / NO LIVE MIRROR') until a design change is explicitly commissioned."
+    ],
+    "recommended_modification": "No code change is warranted for this artifact on the current evidence: its single hyperlink resolves to a present, bundled asset and all controls audit clean. If Robert can name the exact link text or location (or provide a screenshot) where he saw a dead link, apply that one targeted fix — most likely re-adding a missing asset, correcting a relative path, or, if he wants shareable/deep-linkable views, converting the button-driven nav to real anchor links with hash targets."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "undetermined",
+        "evidence": [
+          "Full read of index.html: exactly one <a> element; href target exists in .space-build/assets/.",
+          "Render capture (Oct 8): 8 interactive nodes, no unreachable controls, no console errors, nav 200.",
+          "Three Sep 19 audits: ok:true, no unreachable controls, no broken assets.",
+          "Standard-build manifest: asset_count: 1, entrypoint index.html exists."
+        ],
+        "summary": "No dead hyperlink exists in the Sentinel Security Console on the available evidence: its single hyperlink resolves to an asset present in the published bundle, and every control is reachable in audit. The reported symptom is not reproducible for this artifact."
+      },
+      "direct_observations": [
+        "The artifact's source index.html contains exactly one <a> hyperlink: 'Download help file' with href='assets/sentinel-help.md' and a download attribute (on the Help page). No other anchor elements exist anywhere in the file.",
+        "The link target assets/sentinel-help.md exists in the source tree and in the published bundle at .space-build/assets/sentinel-help.md; the standard-build manifest reports asset_count: 1 and a successful build.",
+        "All five nav tabs (Overview, Scan, Incidents, Training, Help) and all action buttons ('Start a safe scan', 'Roll a sentinel', 'Open bug forge', 'Run pattern scan', 'Add to session log', etc.) are JavaScript <button> elements, not hyperlinks.",
+        "The current inspection render capture shows 8 interactive nodes, zero unreachable controls on desktop and mobile, zero console errors, zero console warnings, zero broken assets, and a passing mobile layout (390px, no overflow).",
+        "Three Sep 19, 2026 harness audits all returned ok: true with nav_status 200 and no unreachable controls; construction_status is 'succeeded'; the artifact is not publicly shared.",
+        "The only external requests are Google Fonts (stylesheet + 3 woff2 fonts). In the current capture they loaded successfully (178,838 bytes from fonts.gstatic.com). In the Sep 19 audit they were blocked by the audit sandbox's egress lockdown (ERR_SOCKS_CONNECTION_FAILED) — an environment restriction, not an artifact defect.",
+        "The CVM build variant (89KB) is compiled from the same source (its source_standard_sha256 matches the standard build's content hash), so its hyperlink set is equivalent."
+      ],
+      "preservation_requirements": [
+        "Preserve the session-only, no-upload privacy posture — this console is a PHI-adjacent training tool; do not add external hyperlinks or uploads to it without re-review.",
+        "Keep assets/sentinel-help.md bundled alongside index.html in every build — the only hyperlink in the page depends on that asset being present at the relative path.",
+        "Preserve the current static/session-only behavior claims in the footer ('STATIC / SESSION-ONLY / NO LIVE MIRROR') until a design change is explicitly commissioned."
+      ],
+      "recommended_modification": "No code change is warranted for this artifact on the current evidence: its single hyperlink resolves to a present, bundled asset and all controls audit clean. If Robert can name the exact link text or location (or provide a screenshot) where he saw a dead link, apply that one targeted fix — most likely re-adding a missing asset, correcting a relative path, or, if he wants shareable/deep-linkable views, converting the button-driven nav to real anchor links with hash targets.",
+      "source_derived_hypotheses": [
+        "The 'hyperlinks are dead' complaint was addressed to all artifacts; this artifact may simply not be the one Robert meant — the dead links may live in other artifacts outside this inspection's scope.",
+        "Robert may have clicked the nav tabs expecting hyperlink behavior (e.g., deep-linkable URLs, share/bookmark of a view); they are JS buttons that work in-session but produce no URL changes.",
+        "A stale or expired share URL could make the whole page (including its links) appear dead from Robert's side, even though the artifact code is sound.",
+        "If 'Download help file' failed for Robert specifically, it would point at serving-time resolution of the relative asset path rather than a code defect — but no evidence of that failure exists in the capture."
+      ],
+      "summary": "Sentinel Security Console: no dead hyperlinks found in evidence. The artifact contains exactly one hyperlink (\"Download help file\" → assets/sentinel-help.md) and its target is bundled in the published build. All navigation is JS buttons, all reachable in audit. The reported \"hyperlinks are dead\" symptom does not reproduce for this artifact; the complaint may concern other artifacts or a serving/session issue outside the artifact code.",
+      "unavailable_evidence": [
+        "No user-side reproduction: no screenshot, share URL, or link text showing which 'dead' hyperlink Robert saw in this artifact.",
+        "The live click-through of 'Download help file' in the served (non-capture) environment was not exercised by the evidence.",
+        "The CVM-compiled index.html variant was not line-scanned end-to-end for additional links (content hash matches the standard build, so equivalence was inferred)."
+      ]
+    },
+    "inspection_id": "f086c0d1-d2ee-4968-8258-a4f77de91f3e",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "0fe2f2d1-ffed-4bc4-858e-dc4348a6bba8",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "a1b6eb05088801cdd1ef6f81055807a09fe1280f7988668d9dc41ef3b272177a"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "983e363435749a18178b976a3fe985f86b6822943e8d6bebee2b5e33aae87668"
+        }
+      ],
+      "slug": "sentinel-security-console",
+      "source_files": [
+        "assets/sentinel-help.md",
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "c6c6093103b434db6b2230cbc7099c2a858004a6091b07e0340b86f569801b49"
+    },
+    "space_slug": "sentinel-security-console",
+    "status": "success",
+    "summary": "Sentinel Security Console: no dead hyperlinks found in evidence. The artifact contains exactly one hyperlink (\"Download help file\" → assets/sentinel-help.md) and its target is bundled in the published build. All navigation is JS buttons, all reachable in audit. The reported \"hyperlinks are dead\" symptom does not reproduce for this artifact; the complaint may concern other artifacts or a serving/session issue outside the artifact code."
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/last_audit.json",
+      "size_bytes": 165
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/probe-ui/session.json",
+      "size_bytes": 399
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/probe-ui/summary.json",
+      "size_bytes": 296
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build-cvm/assets/sentinel-help.md",
+      "size_bytes": 2369
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build-cvm/index.html",
+      "size_bytes": 89357
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build/assets/sentinel-help.md",
+      "size_bytes": 2369
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build/index.html",
+      "size_bytes": 40121
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/assets/sentinel-help.md",
+      "size_bytes": 2369
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-001.png",
+      "size_bytes": 99211
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-002.png",
+      "size_bytes": 116653
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-003.png",
+      "size_bytes": 149549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-004.png",
+      "size_bytes": 104769
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-005.png",
+      "size_bytes": 103005
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-006.png",
+      "size_bytes": 102863
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-007.png",
+      "size_bytes": 120243
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/act-008.png",
+      "size_bytes": 131848
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/observe-001.png",
+      "size_bytes": 182713
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/observe-002.png",
+      "size_bytes": 149549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/observe-003.png",
+      "size_bytes": 104769
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/observe-004.png",
+      "size_bytes": 103005
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/observe-005.png",
+      "size_bytes": 102863
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/observe-006.png",
+      "size_bytes": 113778
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/probe-network.json",
+      "size_bytes": 830
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/report.json",
+      "size_bytes": 5432
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/screenshot-full.png",
+      "size_bytes": 213894
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/screenshot-mobile.png",
+      "size_bytes": 271124
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-40-50Z-022433409/screenshot.png",
+      "size_bytes": 182841
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-001.png",
+      "size_bytes": 99211
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-002.png",
+      "size_bytes": 117569
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-003.png",
+      "size_bytes": 149549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-004.png",
+      "size_bytes": 435998
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-005.png",
+      "size_bytes": 437175
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-006.png",
+      "size_bytes": 435968
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/act-007.png",
+      "size_bytes": 112166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/observe-001.png",
+      "size_bytes": 149549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/observe-002.png",
+      "size_bytes": 435171
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/observe-003.png",
+      "size_bytes": 112166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/observe-004.png",
+      "size_bytes": 112166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/observe-005.png",
+      "size_bytes": 112166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/probe-network.json",
+      "size_bytes": 830
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/report.json",
+      "size_bytes": 5430
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/screenshot-full.png",
+      "size_bytes": 213787
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/screenshot-mobile.png",
+      "size_bytes": 267571
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-43-42Z-198382465/screenshot.png",
+      "size_bytes": 182733
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-001.png",
+      "size_bytes": 133163
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-002.png",
+      "size_bytes": 133711
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-003.png",
+      "size_bytes": 132639
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-004.png",
+      "size_bytes": 99211
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-005.png",
+      "size_bytes": 116653
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-006.png",
+      "size_bytes": 149549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-007.png",
+      "size_bytes": 104769
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-008.png",
+      "size_bytes": 103869
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-009.png",
+      "size_bytes": 103402
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-010.png",
+      "size_bytes": 102951
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-011.png",
+      "size_bytes": 121133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-012.png",
+      "size_bytes": 133809
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-013.png",
+      "size_bytes": 112166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-014.png",
+      "size_bytes": 125766
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-015.png",
+      "size_bytes": 128308
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-016.png",
+      "size_bytes": 138085
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/act-017.png",
+      "size_bytes": 65072
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-001.png",
+      "size_bytes": 182825
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-002.png",
+      "size_bytes": 133163
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-003.png",
+      "size_bytes": 149549
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-004.png",
+      "size_bytes": 104769
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-005.png",
+      "size_bytes": 103869
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-006.png",
+      "size_bytes": 103402
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-007.png",
+      "size_bytes": 102951
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-008.png",
+      "size_bytes": 113700
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-009.png",
+      "size_bytes": 126275
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-010.png",
+      "size_bytes": 112166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-011.png",
+      "size_bytes": 138085
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-012.png",
+      "size_bytes": 57881
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/observe-013.png",
+      "size_bytes": 65072
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/probe-network.json",
+      "size_bytes": 830
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/report.json",
+      "size_bytes": 5424
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/screenshot-full.png",
+      "size_bytes": 222197
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/screenshot-mobile.png",
+      "size_bytes": 282413
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits/2026-09-19T01-46-18Z-542023576/screenshot.png",
+      "size_bytes": 186892
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/index.html",
+      "size_bytes": 40121
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/space.json",
+      "size_bytes": 179
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/drizzle"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/sentinel-security-console/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "0fe2f2d1-ffed-4bc4-858e-dc4348a6bba8",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "f086c0d1-d2ee-4968-8258-a4f77de91f3e",
+  "render_capture": {
+    "aria_snapshot": "- banner \"Console navigation\":\n  - text: Session ready · no data stored\n  - navigation \"Sections\":\n    - button \"Overview\"\n    - button \"Scan\"\n    - button \"Incidents\"\n    - button \"Training\"\n    - button \"Help\"\n- paragraph: Security decisions, made calmly\n- heading \"Find the signal. Protect the person.\" [level=1]\n- paragraph: A focused console for PHI pattern review, incident handoff, and one-to-one bug tracking—without uploading what you inspect.\n- button \"Start a safe scan\"\n- button \"Roll a sentinel\"\n- complementary \"Current sentinel\":\n  - text: SNTL / 2044 ACTIVE REVIEW LENS\n  - strong: The Archivist\n  - paragraph: Keeps an exact chain of evidence while removing sensitive values from the working record.\n  - text: Mirror Not connected Log Session only Scanner Pattern review Exports Local JSON\n- paragraph: Three-step operating rhythm\n- heading \"Observe. Contain. Verify.\" [level=2]\n- list:\n  - listitem:\n    - text: \"01\"\n    - strong: Observe without spreading it\n    - text: Use a minimal test sample. The scanner checks only the text in this tab.\n  - listitem:\n    - text: \"02\"\n    - strong: Contain without guessing\n    - text: Separate a likely pattern from a confirmed breach. Capture only necessary evidence.\n  - listitem:\n    - text: \"03\"\n    - strong: Verify the fix\n    - text: Forge one bug from one finding, assign a clear owner, and export a reviewable record.\n- text: 0 scans run 0 patterns flagged 0 bugs forged\n- paragraph: BUG DICE CONTAINER\n- text: Finder → Crusher\n- paragraph: Every credible finding gets one containment plan and one verification path.\n- text: FIND Identify the pattern and why it matters. CRUSH Propose a reversible containment step. PROVE State the evidence needed to close the bug.\n- button \"Open bug forge\"\n- contentinfo: Pattern review · incident triage · training STATIC / SESSION-ONLY / NO LIVE MIRROR\n- status: The Archivist is active for this session.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "be3c8ed4-dd27-4315-8017-81686f24776f",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2315.154485,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 15402.945634,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 2,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 21184.713293999997,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgg.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 8,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 14756.881431,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/f086c0d1-d2ee-4968-8258-a4f77de91f3e/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 5103,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 5165,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2488,
+        "bytes_up": 3972,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9915,
+        "bytes_up": 9460,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 178838,
+        "bytes_up": 37640,
+        "connects": 16,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-6722f85b-5b29-42f2-a24c-9e19b314532e/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/f086c0d1-d2ee-4968-8258-a4f77de91f3e/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/f086c0d1-d2ee-4968-8258-a4f77de91f3e/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/f086c0d1-d2ee-4968-8258-a4f77de91f3e/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "sentinel-security-console",
+  "snapshot": {
+    "current_build_id": "0fe2f2d1-ffed-4bc4-858e-dc4348a6bba8",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "a1b6eb05088801cdd1ef6f81055807a09fe1280f7988668d9dc41ef3b272177a"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "983e363435749a18178b976a3fe985f86b6822943e8d6bebee2b5e33aae87668"
+      }
+    ],
+    "slug": "sentinel-security-console",
+    "source_files": [
+      "assets/sentinel-help.md",
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "c6c6093103b434db6b2230cbc7099c2a858004a6091b07e0340b86f569801b49"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

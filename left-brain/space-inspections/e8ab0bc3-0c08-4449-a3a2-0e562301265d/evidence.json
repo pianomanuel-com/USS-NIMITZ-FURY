@@ -1,0 +1,720 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/last_audit.json",
+      "size_bytes": 157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/probe-ui/session.json",
+      "size_bytes": 384
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/probe-ui/summary.json",
+      "size_bytes": 273
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.space-build-cvm/index.html",
+      "size_bytes": 80385
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.space-build/index.html",
+      "size_bytes": 31172
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/act-001.png",
+      "size_bytes": 126768
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/act-002.png",
+      "size_bytes": 152965
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/act-003.png",
+      "size_bytes": 128443
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/act-004.png",
+      "size_bytes": 129231
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/observe-001.png",
+      "size_bytes": 130613
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/observe-002.png",
+      "size_bytes": 132104
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/observe-003.png",
+      "size_bytes": 172529
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/observe-004.png",
+      "size_bytes": 130613
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/observe-005.png",
+      "size_bytes": 124667
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/probe-network.json",
+      "size_bytes": 820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/report.json",
+      "size_bytes": 5783
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/screenshot-full.png",
+      "size_bytes": 218096
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/screenshot-mobile.png",
+      "size_bytes": 218895
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-25-49Z-667448278/screenshot.png",
+      "size_bytes": 130613
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-001.png",
+      "size_bytes": 131121
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-002.png",
+      "size_bytes": 135161
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-003.png",
+      "size_bytes": 132190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-004.png",
+      "size_bytes": 132889
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-005.png",
+      "size_bytes": 139721
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-006.png",
+      "size_bytes": 146518
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-007.png",
+      "size_bytes": 126895
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-008.png",
+      "size_bytes": 127196
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/act-009.png",
+      "size_bytes": 115715
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-001.png",
+      "size_bytes": 131121
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-002.png",
+      "size_bytes": 135161
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-003.png",
+      "size_bytes": 132190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-004.png",
+      "size_bytes": 136494
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-005.png",
+      "size_bytes": 142990
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-006.png",
+      "size_bytes": 96636
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-007.png",
+      "size_bytes": 130952
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-008.png",
+      "size_bytes": 133220
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-009.png",
+      "size_bytes": 133344
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-010.png",
+      "size_bytes": 172508
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-011.png",
+      "size_bytes": 130952
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-012.png",
+      "size_bytes": 126468
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-013.png",
+      "size_bytes": 127017
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/observe-014.png",
+      "size_bytes": 86893
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/probe-network.json",
+      "size_bytes": 820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/report.json",
+      "size_bytes": 4685
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/screenshot-full.png",
+      "size_bytes": 140644
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/screenshot-mobile.png",
+      "size_bytes": 201756
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/screenshot.png",
+      "size_bytes": 130952
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-28-39Z-697134449/space-preview-card-og_1200x630.jpg",
+      "size_bytes": 78560
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-37-28Z-702183733/observe-001.png",
+      "size_bytes": 132393
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-37-28Z-702183733/probe-network.json",
+      "size_bytes": 820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-37-28Z-702183733/report.json",
+      "size_bytes": 4699
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-37-28Z-702183733/screenshot-full.png",
+      "size_bytes": 142062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-37-28Z-702183733/screenshot-mobile.png",
+      "size_bytes": 201782
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-37-28Z-702183733/screenshot.png",
+      "size_bytes": 132393
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-38-48Z-920691853/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-38-48Z-920691853/report.json",
+      "size_bytes": 4775
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-38-48Z-920691853/screenshot-full.png",
+      "size_bytes": 152555
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-38-48Z-920691853/screenshot-mobile.png",
+      "size_bytes": 221833
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-38-48Z-920691853/screenshot.png",
+      "size_bytes": 143411
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/act-001.png",
+      "size_bytes": 132406
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/act-002.png",
+      "size_bytes": 148510
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/act-003.png",
+      "size_bytes": 119125
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/act-004.png",
+      "size_bytes": 143551
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/act-005.png",
+      "size_bytes": 154846
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/observe-001.png",
+      "size_bytes": 131924
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/observe-002.png",
+      "size_bytes": 157964
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/observe-003.png",
+      "size_bytes": 159630
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/observe-004.png",
+      "size_bytes": 143551
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/probe-network.json",
+      "size_bytes": 820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/report.json",
+      "size_bytes": 4792
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/screenshot-full.png",
+      "size_bytes": 155044
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/screenshot-mobile.png",
+      "size_bytes": 221833
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-39-50Z-591910635/screenshot.png",
+      "size_bytes": 145190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-001.png",
+      "size_bytes": 133648
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-002.png",
+      "size_bytes": 145584
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-003.png",
+      "size_bytes": 134730
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-004.png",
+      "size_bytes": 136352
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-005.png",
+      "size_bytes": 166232
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-006.png",
+      "size_bytes": 147664
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-007.png",
+      "size_bytes": 145972
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-008.png",
+      "size_bytes": 145583
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-009.png",
+      "size_bytes": 142616
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-010.png",
+      "size_bytes": 143989
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/act-011.png",
+      "size_bytes": 142309
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-001.png",
+      "size_bytes": 100724
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-002.png",
+      "size_bytes": 134476
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-003.png",
+      "size_bytes": 137515
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-004.png",
+      "size_bytes": 128078
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-005.png",
+      "size_bytes": 145911
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-006.png",
+      "size_bytes": 145558
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-007.png",
+      "size_bytes": 142616
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-008.png",
+      "size_bytes": 143989
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/observe-009.png",
+      "size_bytes": 142309
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/probe-network.json",
+      "size_bytes": 820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/report.json",
+      "size_bytes": 5298
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/screenshot-full.png",
+      "size_bytes": 187868
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/screenshot-mobile.png",
+      "size_bytes": 205123
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/screenshot.png",
+      "size_bytes": 142309
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits/2026-09-20T22-41-46Z-872671473/space-preview-card-og_1200x630.jpg",
+      "size_bytes": 80726
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/index.html",
+      "size_bytes": 31172
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/space.json",
+      "size_bytes": 163
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/ship-s-world-demo/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "5f22ff88-ccfe-4178-a852-155bc946db91",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": true
+  },
+  "data": null,
+  "inspection_id": "e8ab0bc3-0c08-4449-a3a2-0e562301265d",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - text: 10:00 STANDUP · COMMAND BRIEF\n  - button \"Toggle presenter mode\": Presenter mode\n  - region \"Step aboard Meridian Bay.\":\n    - heading \"Step aboard Meridian Bay.\" [level=1]\n    - paragraph: A virtual introduction to the primary crew, their stations, and the two seats still waiting to be filled.\n    - button \"Start the brief\"\n    - button \"Copy 60-second version\"\n  - text: Ship · provisional Meridian Bay Primary crew 4 aboard Open stations Head of SQA + Conn\n  - navigation \"Demo sections\":\n    - button \"World demo\"\n    - button \"Briefing\"\n    - button \"Task map\"\n    - button \"Phone fix\"\n  - region \"Meet the primary crew.\":\n    - text: Virtual boarding experience\n    - heading \"Meet the primary crew.\" [level=2]\n    - paragraph: Step aboard at the crew manifest, then explore the bridge, logs, and doctrine with the people behind each station.\n    - complementary \"Meridian Bay areas\":\n      - strong: Come aboard\n      - button \"Meet the crew\"\n      - button \"Bridge\"\n      - button \"Meridian Bay Logs\"\n      - button \"Doctrine\"\n    - text: Welcome aboard\n    - heading \"Meet the Crew\" [level=3]\n    - paragraph: \"Your first stop on Meridian Bay: the people who command, care for, protect, and own the ship.\"\n    - text: Command Captain Eve\n    - paragraph: Captain of Meridian Bay and keeper of the heading.\n    - text: Medical Dr. Grok “Bones”\n    - paragraph: Ship’s surgeon and guardian of crew health.\n    - text: Security Worf\n    - paragraph: Head of security and defender of the ship.\n    - text: Owner Joseph Robert Manuel IV\n    - paragraph: Owner of Meridian Bay and the world it carries.\n    - text: Vacant station Head of SQA\n    - paragraph: Awaiting the crew member who will own quality.\n    - text: Vacant station Conn\n    - paragraph: Awaiting the crew member who will steer the course.\n- status",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "a056524c-fab5-4fed-89fd-d972364d1bf7",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2855.904492,
+    "color_scheme": {
+      "dark_frame": true,
+      "declared": "dark",
+      "media_dependent": true
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 17243.887225,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 23908.634798,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgg.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSg.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 11,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 15279.173228,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/e8ab0bc3-0c08-4449-a3a2-0e562301265d/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 3730,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 3119,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2487,
+        "bytes_up": 4004,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9318,
+        "bytes_up": 9600,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 96332,
+        "bytes_up": 19227,
+        "connects": 8,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-d966e68f-8d1f-4454-8762-7c9a3e4b9bd7/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/e8ab0bc3-0c08-4449-a3a2-0e562301265d/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/e8ab0bc3-0c08-4449-a3a2-0e562301265d/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/e8ab0bc3-0c08-4449-a3a2-0e562301265d/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "ship-s-world-demo",
+  "snapshot": {
+    "current_build_id": "5f22ff88-ccfe-4178-a852-155bc946db91",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "e40265bbaf88d7931e800570d59bb24eea1cae71ed9e5b30d029029e471dbd03"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "dac27c1e421a23ecf0a0d680081ffa74e6bca2191141aca61f6cf99c2382e88e"
+      }
+    ],
+    "slug": "ship-s-world-demo",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "2fbd7e5acba6958b1a9b4541893677c9e83cfaa24db05163c495168d0bdad238"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

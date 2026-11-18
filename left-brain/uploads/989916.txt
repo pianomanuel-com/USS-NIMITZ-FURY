@@ -1,0 +1,17 @@
+---
+pid: 41202
+cwd: "/Users/pianomanuel"
+command: "kill 41140 2>/dev/null; pkill -f 'rsync -a /Users/pianomanuel/Desktop' 2>/dev/null; sleep 1\ndu -sh \"/Users/pianomanuel/Desktop/Save tts copy 2.zip\" 2>/dev/null || echo zip_gone\ndu -sh \"/Volumes/1TB EXT USB/Mac-Offload/Desktop/Save tts copy 2.zip\" 2>/dev/null || echo zip_not_on_usb\n# Fast PDF batch via tar stream\nmkdir -p \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\"\ncd /Users/pianomanuel/Documents\nfind . -maxdepth 1 -iname '*.pdf' -print0 | tar -cf - --null -T - | (cd \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\" && tar -xf -)\necho TAR_EXIT=$?\n# Verify then delete originals that landed\nn=0\nfind . -maxdepth 1 -iname '*.pdf' -print0 | while IFS= read -r -d '' f; do\n  base=$(basename \"$f\")\n  if [ -f \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs/$base\" ] || [ -f \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs/$f\" ]; then\n    rm -f \"$f\" && n=$((n+1))\n  fi\ndone\n# recount\nusb=$(find \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\" -type f | wc -l | tr -d ' ')\nleft=$(find /Users/pianomanuel/Documents -maxdepth 1 -iname '*.pdf' | wc -l | tr -d ' ')\necho \"USB_PDFS=$usb LEFT=$left\"\n"
+title: "Kill stuck rsync; tar-stream PDFs to USB"
+status: failed   
+started_at: 2026-09-04T04:03:23.086Z
+running_for_ms: 208058   
+---
+  0B	/Users/pianomanuel/Desktop/Save tts copy 2.zip
+zip_not_on_usb
+
+---
+exit_code: unknown
+elapsed_ms: 208058
+ended_at: 2026-09-04T04:06:51.144Z
+---

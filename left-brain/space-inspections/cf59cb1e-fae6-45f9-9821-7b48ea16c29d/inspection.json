@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "inspection_id": "cf59cb1e-fae6-45f9-9821-7b48ea16c29d",
+  "slug": "dashboard",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512000999,
+  "inspector_agent_id": "ef42bf27-708b-4b08-a6e4-cc4a5d679cdd",
+  "inspector_message_id": "a2fd1bd0-cf32-4855-8618-f0b966661439",
+  "snapshot": {
+    "slug": "dashboard",
+    "current_build_id": "8a428e87-766a-4dff-9495-4217894839b5",
+    "source_tree_fingerprint": "871423af0a3b22dccd0a4d68ef4b8558b010521a8d7be5551119887095d59896",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/KnowledgeDetail.tsx",
+      "client/src/Navigation.tsx",
+      "client/src/ProjectDetail.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_replace_entries_with_dashboard_snapshot.sql",
+      "drizzle/0003_add_option_decision_log.sql",
+      "drizzle/0004_add_database_inventory.sql",
+      "drizzle/0005_add_search_index_maintenance.sql",
+      "drizzle/0006_add_refreshed_tts_catalog.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "c3acc196b9be2677bb4ec8a13d44b910aae06c424d19da879f11a3b7fb77f203",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "d281d5309ac0049a93481d46fa811f1a5c2b847178b63196898eba3f0c99657c",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/cf59cb1e-fae6-45f9-9821-7b48ea16c29d/evidence.json",
+  "diagnosis": {
+    "summary": "Dashboard (slug: dashboard): no dead hyperlinks found. All links are internal hash routes and each resolves to a section or detail view; there are no external hyperlinks in the artifact at all. The 'dead hyperlinks' report most likely reflects external URLs rendered as unclickable plain text, a purged-id deep link landing on the NOT FOUND state, or a complaint aimed at a different artifact — recommend confirming the target and adding safe URL linkification if desired.",
+    "direct_observations": [
+      "Render capture of current build: nav 200, desktop+mobile settled, 0 console errors, 0 console warnings, 0 broken assets, 0 external fetch failures, 0 unreachable controls, 0 images.",
+      "aria snapshot shows all nav cards, the Flight-deck 'Project detail →' link (#/project/PMC), search-result links (#/knowledge/<source>/<id>), CommandDock links, and KnowledgeDetail/ProjectDetail back-links with valid hrefs.",
+      "Client source audit: all anchors use hash routes; matching section ids (knowledge-search, reminders, flight-deck, mission-queue, decision-log, star-ship) exist in App.tsx; route parsers parseProjectRoute/parseKnowledgeRoute cover #/project/<key> and #/knowledge/<source>/<id>; unknown project keys and missing knowledge records render explicit NOT FOUND/UNKNOWN states rather than failing silently.",
+      "No external (http/https) hyperlinks exist in any client component; KnowledgeDetail renders attribute values — including 'Workspace path' — and summaries as plain text with no linkification.",
+      "Snapshot payload data is stale (Oct 2; some readings date to Sep 21) and rendered as text-only — no embedded links.",
+      "AGENTS.md house rules were followed: read-only inspection, no edits, no sqlite access against app.db, no rebuild."
+    ],
+    "source_derived_hypotheses": [
+      "H1 (most likely): The user sees external references — e.g., Jira/Confluence/GitHub hostnames or doc URLs inside knowledge summaries, decisions, or flight-deck details — rendered as plain, unclickable text and perceives them as 'dead hyperlinks'.",
+      "H2: A bookmarked or previously shared deep link of the form #/knowledge/<source>/<id> whose id was purged by a catalog replacement now lands on the NOT FOUND empty state ('This record is no longer in the index'), which reads as a dead link.",
+      "H3: The complaint may target a different artifact entirely (the request said 'update all artifacts'), so dashboard may be innocent and the dead links live elsewhere; the inspection evidence covers dashboard only."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "There are no dead hyperlinks in the dashboard artifact because there are no external hyperlinks at all; every link is an internal hash route and each one resolves. The user's complaint cannot be reproduced against this artifact — the most likely cause is that external references (Jira/Confluence/GitHub URLs, doc links) and workspace paths are rendered as unclickable plain text, so they appear 'dead'.",
+      "evidence": [
+        "Render capture for the current build (build id 8a428e87) shows nav status 200, zero console errors, zero console warnings, zero broken assets, zero failed image requests, zero external fetch failures, and zero unreachable controls.",
+        "Every anchor in client source uses an in-app hash route (#, #knowledge-search, #reminders, #flight-deck, #mission-queue, #decision-log, #star-ship, #/knowledge/<source>/<id>, #/project/<key>); App.tsx section/div ids and the parseProjectRoute/parseKnowledgeRoute parsers cover every one of them, and back-links (href=\"#\", href=\"#knowledge-search\") resolve to the Dashboard view.",
+        "No <a href=\"https://...\"> or any other external hyperlink exists anywhere in App.tsx, KnowledgeDetail.tsx, ProjectDetail.tsx, or Navigation.tsx; KnowledgeDetail renders summaries, attribute values, and the Workspace path as plain text with no linkification."
+      ]
+    },
+    "unavailable_evidence": [
+      "The exact click path or URL the user tapped when reporting 'hyperlinks are dead' — the verbatim request said 'update all artifacts' (plural), so the complaint may target artifacts other than dashboard.",
+      "A live interactive click-through session against the currently deployed build; the render capture is a single automated load, and audit screenshots are from Sep 21 builds."
+    ],
+    "preservation_requirements": [
+      "Do not change the hash-routing scheme: internal anchors and detail routes are verified working and must keep resolving.",
+      "Keep private workspace paths as non-clickable plain text — never turn them into hyperlinks that could leak sandbox paths to external surfaces.",
+      "Preserve user data read-only: this inspection mutated nothing; the dashboard snapshot and search index must continue to be updated only through the artifact's own actions (saveDashboardSnapshot, saveDatabaseCatalog, saveTtsCatalog).",
+      "Keep the CommandDock and back-link behavior unchanged on KnowledgeDetail/ProjectDetail pages (hash navigation returning to Dashboard sections)."
+    ],
+    "recommended_modification": "[\"First confirm the complaint's target with Robert: no dead hyperlinks exist in dashboard — he may mean another artifact ('update all artifacts'), in which case each artifact needs the same link audit.\",\"If the perceived 'dead links' are unclickable URLs in dashboard text, have the builder add safe linkification: render http/https URLs found in knowledge summaries/attributes, search-result detail text, and Flight-deck/mission details as real anchors (target=_blank, rel=noreferrer).\",\"Keep NOT FOUND/UNKNOWN empty states for purged ids after catalog replacement, and keep stable catalog ids so Robert's bookmarked deep links (#/knowledge/...) survive refreshes.\",\"Do not hand-edit .space-build/ or run bun build; deliver any change through the web-artifact builder flow (plan → build → audit → submit).\"]"
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Render capture for the current build (build id 8a428e87) shows nav status 200, zero console errors, zero console warnings, zero broken assets, zero failed image requests, zero external fetch failures, and zero unreachable controls.",
+          "Every anchor in client source uses an in-app hash route (#, #knowledge-search, #reminders, #flight-deck, #mission-queue, #decision-log, #star-ship, #/knowledge/<source>/<id>, #/project/<key>); App.tsx section/div ids and the parseProjectRoute/parseKnowledgeRoute parsers cover every one of them, and back-links (href=\"#\", href=\"#knowledge-search\") resolve to the Dashboard view.",
+          "No <a href=\"https://...\"> or any other external hyperlink exists anywhere in App.tsx, KnowledgeDetail.tsx, ProjectDetail.tsx, or Navigation.tsx; KnowledgeDetail renders summaries, attribute values, and the Workspace path as plain text with no linkification."
+        ],
+        "summary": "There are no dead hyperlinks in the dashboard artifact because there are no external hyperlinks at all; every link is an internal hash route and each one resolves. The user's complaint cannot be reproduced against this artifact — the most likely cause is that external references (Jira/Confluence/GitHub URLs, doc links) and workspace paths are rendered as unclickable plain text, so they appear 'dead'."
+      },
+      "direct_observations": [
+        "Render capture of current build: nav 200, desktop+mobile settled, 0 console errors, 0 console warnings, 0 broken assets, 0 external fetch failures, 0 unreachable controls, 0 images.",
+        "aria snapshot shows all nav cards, the Flight-deck 'Project detail →' link (#/project/PMC), search-result links (#/knowledge/<source>/<id>), CommandDock links, and KnowledgeDetail/ProjectDetail back-links with valid hrefs.",
+        "Client source audit: all anchors use hash routes; matching section ids (knowledge-search, reminders, flight-deck, mission-queue, decision-log, star-ship) exist in App.tsx; route parsers parseProjectRoute/parseKnowledgeRoute cover #/project/<key> and #/knowledge/<source>/<id>; unknown project keys and missing knowledge records render explicit NOT FOUND/UNKNOWN states rather than failing silently.",
+        "No external (http/https) hyperlinks exist in any client component; KnowledgeDetail renders attribute values — including 'Workspace path' — and summaries as plain text with no linkification.",
+        "Snapshot payload data is stale (Oct 2; some readings date to Sep 21) and rendered as text-only — no embedded links.",
+        "AGENTS.md house rules were followed: read-only inspection, no edits, no sqlite access against app.db, no rebuild."
+      ],
+      "preservation_requirements": [
+        "Do not change the hash-routing scheme: internal anchors and detail routes are verified working and must keep resolving.",
+        "Keep private workspace paths as non-clickable plain text — never turn them into hyperlinks that could leak sandbox paths to external surfaces.",
+        "Preserve user data read-only: this inspection mutated nothing; the dashboard snapshot and search index must continue to be updated only through the artifact's own actions (saveDashboardSnapshot, saveDatabaseCatalog, saveTtsCatalog).",
+        "Keep the CommandDock and back-link behavior unchanged on KnowledgeDetail/ProjectDetail pages (hash navigation returning to Dashboard sections)."
+      ],
+      "recommended_modification": "[\"First confirm the complaint's target with Robert: no dead hyperlinks exist in dashboard — he may mean another artifact ('update all artifacts'), in which case each artifact needs the same link audit.\",\"If the perceived 'dead links' are unclickable URLs in dashboard text, have the builder add safe linkification: render http/https URLs found in knowledge summaries/attributes, search-result detail text, and Flight-deck/mission details as real anchors (target=_blank, rel=noreferrer).\",\"Keep NOT FOUND/UNKNOWN empty states for purged ids after catalog replacement, and keep stable catalog ids so Robert's bookmarked deep links (#/knowledge/...) survive refreshes.\",\"Do not hand-edit .space-build/ or run bun build; deliver any change through the web-artifact builder flow (plan → build → audit → submit).\"]",
+      "source_derived_hypotheses": [
+        "H1 (most likely): The user sees external references — e.g., Jira/Confluence/GitHub hostnames or doc URLs inside knowledge summaries, decisions, or flight-deck details — rendered as plain, unclickable text and perceives them as 'dead hyperlinks'.",
+        "H2: A bookmarked or previously shared deep link of the form #/knowledge/<source>/<id> whose id was purged by a catalog replacement now lands on the NOT FOUND empty state ('This record is no longer in the index'), which reads as a dead link.",
+        "H3: The complaint may target a different artifact entirely (the request said 'update all artifacts'), so dashboard may be innocent and the dead links live elsewhere; the inspection evidence covers dashboard only."
+      ],
+      "summary": "Dashboard (slug: dashboard): no dead hyperlinks found. All links are internal hash routes and each resolves to a section or detail view; there are no external hyperlinks in the artifact at all. The 'dead hyperlinks' report most likely reflects external URLs rendered as unclickable plain text, a purged-id deep link landing on the NOT FOUND state, or a complaint aimed at a different artifact — recommend confirming the target and adding safe URL linkification if desired.",
+      "unavailable_evidence": [
+        "The exact click path or URL the user tapped when reporting 'hyperlinks are dead' — the verbatim request said 'update all artifacts' (plural), so the complaint may target artifacts other than dashboard.",
+        "A live interactive click-through session against the currently deployed build; the render capture is a single automated load, and audit screenshots are from Sep 21 builds."
+      ]
+    },
+    "inspection_id": "cf59cb1e-fae6-45f9-9821-7b48ea16c29d",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "8a428e87-766a-4dff-9495-4217894839b5",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "c3acc196b9be2677bb4ec8a13d44b910aae06c424d19da879f11a3b7fb77f203"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "d281d5309ac0049a93481d46fa811f1a5c2b847178b63196898eba3f0c99657c"
+        }
+      ],
+      "slug": "dashboard",
+      "source_files": [
+        "bun.lock",
+        "bunfig.toml",
+        "client/build.mjs",
+        "client/index.html",
+        "client/src/App.tsx",
+        "client/src/KnowledgeDetail.tsx",
+        "client/src/Navigation.tsx",
+        "client/src/ProjectDetail.tsx",
+        "client/src/api.ts",
+        "client/src/globals.d.ts",
+        "client/src/main.tsx",
+        "client/src/theme.css",
+        "client/tsconfig.json",
+        "drizzle/0001_initial.sql",
+        "drizzle/0002_replace_entries_with_dashboard_snapshot.sql",
+        "drizzle/0003_add_option_decision_log.sql",
+        "drizzle/0004_add_database_inventory.sql",
+        "drizzle/0005_add_search_index_maintenance.sql",
+        "drizzle/0006_add_refreshed_tts_catalog.sql",
+        "drizzle/meta/_journal.json",
+        "package.json",
+        "server/src/actions.ts",
+        "server/src/schema.ts",
+        "server/tsconfig.json",
+        "space.json",
+        "tsconfig.base.json"
+      ],
+      "source_tree_fingerprint": "871423af0a3b22dccd0a4d68ef4b8558b010521a8d7be5551119887095d59896"
+    },
+    "space_slug": "dashboard",
+    "status": "success",
+    "summary": "Dashboard (slug: dashboard): no dead hyperlinks found. All links are internal hash routes and each resolves to a section or detail view; there are no external hyperlinks in the artifact at all. The 'dead hyperlinks' report most likely reflects external URLs rendered as unclickable plain text, a purged-id deep link landing on the NOT FOUND state, or a complaint aimed at a different artifact — recommend confirming the target and adding safe URL linkification if desired."
+  }
+}

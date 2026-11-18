@@ -1,0 +1,301 @@
+---
+pid: 55674
+cwd: "/Users/pianomanuel/Documents/Manuel-Organized/Letters"
+command: "export TMPDIR=/Volumes/TRANSFER/_SWAP/tmp; ls -la ~/Documents/Manuel-Organized/; echo '===='; find ~/Documents/Manuel-Organized -maxdepth 3 -type d 2>/dev/null | head -120; echo '===='; ls -la ~/Documents/Manuel-Organized/pianomanel.com/modules/; echo '===='; cat ~/Documents/Manuel-Organized/pianomanel.com/modules/main-thing.html; echo '====UCC===='; cat ~/Documents/Manuel-Organized/pianomanel.com/modules/ucc.html; echo '====OPS===='; cat ~/Documents/Manuel-Organized/pianomanel.com/modules/ops.html; ls \"/Volumes/\" 2>/dev/null; ls -la \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Documents/Disk Images/\" 2>/dev/null | head -20; which start_pianomanuel_hub.sh 2>/dev/null; find ~ -name 'start_pianomanuel_hub.sh' 2>/dev/null | head -5; lsof -i :8080 2>/dev/null | head -10"
+title: "Explore Manuel-Organized tree and hub scripts"
+status: succeeded
+started_at: 2026-09-12T17:38:19.031Z
+running_for_ms: 141889   
+---
+total 56
+drwxr-xr-x@ 24 pianomanuel  staff    768 Sep 12 13:27 .
+drwx------@  8 pianomanuel  staff    256 Sep 12 13:27 ..
+-rw-r--r--@  1 pianomanuel  staff  14340 Sep 12 13:27 .DS_Store
+drwxr-xr-x@  5 pianomanuel  staff    160 Sep 12 13:04 Bookmarks
+drwxr-xr-x@  5 pianomanuel  staff    160 Sep 12 12:53 Contacts
+drwxr-xr-x@  6 pianomanuel  staff    192 Sep 12 13:04 Downloads-Inbox
+drwxr-xr-x@  4 pianomanuel  staff    128 Sep 12 12:53 Gloria
+drwxr-xr-x@  6 pianomanuel  staff    192 Sep 12 12:53 Health
+drwxr-xr-x@ 18 pianomanuel  staff    576 Sep 12 13:04 Inbox-Review
+drwxr-xr-x@ 13 pianomanuel  staff    416 Sep 12 13:04 Letters
+-rw-r--r--@  1 pianomanuel  staff   2891 Sep 12 12:17 NEXT-2026-09-12.md
+drwxr-xr-x@ 31 pianomanuel  staff    992 Sep 12 13:04 Ops-Docs
+drwxr-xr-x@ 13 pianomanuel  staff    416 Sep 12 12:51 Photos-Intelligent
+drwxr-xr-x@ 51 pianomanuel  staff   1632 Sep 12 13:04 Reports-Excel
+drwxr-xr-x@  3 pianomanuel  staff     96 Sep 11 23:10 Resume
+drwx------@  8 pianomanuel  staff    256 Sep 12 12:45 Secure
+drwxr-xr-x@ 16 pianomanuel  staff    512 Sep 12 12:53 Sheet-Music
+drwxr-xr-x@  4 pianomanuel  staff    128 Sep 11 23:03 Smart-Folder-SavedSearches
+drwxr-xr-x@  6 pianomanuel  staff    192 Sep 12 13:04 TTS
+drwxr-xr-x@  5 pianomanuel  staff    160 Sep 11 23:03 TTS-Stories
+-rw-r--r--@  1 pianomanuel  staff    301 Sep 12 11:56 pianomanel Control Center.webloc
+drwxr-xr-x@ 20 pianomanuel  staff    640 Sep 12 13:27 pianomanel.com
+-rw-r--r--@  1 pianomanuel  staff    251 Sep 12 12:52 pianomanuel Control Center.webloc
+lrwxr-xr-x@  1 pianomanuel  staff     60 Sep 12 12:52 pianomanuel.com -> /Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com
+====
+/Users/pianomanuel/Documents/Manuel-Organized
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops/sprints
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops/process-notes
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops/reports
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops/conversation-archive
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops/sql
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/ucc-pack
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/ucc-pack/ucc-dashboard
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/ucc-pack/scripts
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/Archive-Stubs
+/Users/pianomanuel/Documents/Manuel-Organized/Letters
+/Users/pianomanuel/Documents/Manuel-Organized/Letters/Letters-Pack-2026-09-12
+/Users/pianomanuel/Documents/Manuel-Organized/Gloria
+/Users/pianomanuel/Documents/Manuel-Organized/Gloria/Active-Projects
+/Users/pianomanuel/Documents/Manuel-Organized/TTS-Stories
+/Users/pianomanuel/Documents/Manuel-Organized/Health
+/Users/pianomanuel/Documents/Manuel-Organized/Contacts
+/Users/pianomanuel/Documents/Manuel-Organized/Contacts/Contacts-Xref-2026-09-11
+/Users/pianomanuel/Documents/Manuel-Organized/Resume
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/Bach-Organ
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/Gloria
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/Gloria/Gloria 9-11-2026
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/To-Newzik
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/PDF
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/MusicXML
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/Choir-SATB
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/To-Adobe
+/Users/pianomanuel/Documents/Manuel-Organized/Smart-Folder-SavedSearches
+/Users/pianomanuel/Documents/Manuel-Organized/Bookmarks
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2013
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2022
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2025
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2023
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2006
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2010
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2026
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2021
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Date/2016
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Album-Export
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/_Inbox
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Apple-iPhone-13-Pro
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Apple-iPhone-X
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Meta-View-Ray-Ban-Meta-Smart-Glasses
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/CASIO-COMPUTER-CO._LTD.-EX-S2
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Apple-iPhone-15-Pro
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Apple-iPhone-16-Pro-Max
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/FUJIFILM-FinePix-XP10
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Apple-iPhone-12-Pro-Max
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Apple-iPad-Pro-(12.9-inch)-(5th-generation)
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Unknown-Unknown
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/SAMSUNG-SM-V700
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Camera/Meta-AI-Ray-Ban-Meta-Smart-Glasses
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/Video
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/HEIC
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/PNG
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/JPEG
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/RAW
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2013
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2022
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2025
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2023
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2006
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2010
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2026
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2021
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Year/2016
+/Users/pianomanuel/Documents/Manuel-Organized/Secure
+/Users/pianomanuel/Documents/Manuel-Organized/Secure/_Unlocked
+/Users/pianomanuel/Documents/Manuel-Organized/Secure/Encrypted-Jesus
+/Users/pianomanuel/Documents/Manuel-Organized/Secure/NSFW-Vault
+/Users/pianomanuel/Documents/Manuel-Organized/TTS
+/Users/pianomanuel/Documents/Manuel-Organized/TTS/ttl
+/Users/pianomanuel/Documents/Manuel-Organized/TTS/ttl/30d
+/Users/pianomanuel/Documents/Manuel-Organized/TTS/TTS
+/Users/pianomanuel/Documents/Manuel-Organized/Reports-Excel
+/Users/pianomanuel/Documents/Manuel-Organized/Reports-Excel/_email_stage_2026-09-12
+/Users/pianomanuel/Documents/Manuel-Organized/Reports-Excel/_email_stage_2026-09-12/attachments
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/pianomanel-com-sync
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/pianomanel-com-sync/schema
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/pianomanel-com-sync/site
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/css
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/ucc-react
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/ucc-react/assets
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/modules
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/data
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/ARCHIVE
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/OTHER
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/OTHER/ucc-dashboard
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/OTHER/pianomanel.com
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/DOC
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/From-Nested-Documents-Images
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/INBOX.mbox
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/iPad-Manage-2026-09-11
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/INBOX.partial.mbox
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/Audio-Unfiled
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/History-Match-YT-FB-2026-09-11
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/PDFs
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/pianomanel.com
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/pianomanel.com/css
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/pianomanel.com/modules
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/pianomanel.com/data
+====
+total 88
+drwxr-xr-x@ 11 pianomanuel  staff   352 Sep 12 13:27 .
+drwxr-xr-x@ 20 pianomanuel  staff   640 Sep 12 13:27 ..
+-rw-r--r--@  1 pianomanuel  staff  1639 Sep 11 23:15 bookmarks.html
+-rw-r--r--@  1 pianomanuel  staff  1633 Sep 11 23:15 circles.html
+-rw-r--r--@  1 pianomanuel  staff  1714 Sep 11 23:15 crossref.html
+-rw-r--r--@  1 pianomanuel  staff  2128 Sep 12 12:07 main-thing.html
+-rw-r--r--@  1 pianomanuel  staff  5129 Sep 12 13:27 nsfw.html
+-rw-r--r--@  1 pianomanuel  staff  1692 Sep 11 23:15 ops.html
+-rw-r--r--@  1 pianomanuel  staff  1627 Sep 11 23:15 photos.html
+-rw-r--r--@  1 pianomanuel  staff  4897 Sep 11 23:15 sheet-music.html
+-rw-r--r--@  1 pianomanuel  staff  1936 Sep 12 11:37 ucc.html
+====
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Main Thing — pianomanel.com</title>
+  <link rel="stylesheet" href="../css/hub.css" />
+  <style>.wrap{max-width:800px;margin:0 auto;padding:16px} a.btn{display:inline-block;margin:8px 8px 0 0;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:rgba(10,11,14,.65);color:#e8d7a0;font-size:12px} code{font-size:12px;color:#e8d7a0}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="glass" style="border-radius:16px;padding:14px 18px;margin-bottom:16px">
+      <p style="margin:0"><a href="../index.html">← Hub</a></p>
+      <div class="prop-card" style="margin-top:12px;max-width:300px">
+        <div class="prop-band band-util">Main Thing</div>
+        <div class="prop-body">
+          <h1 class="prop-title">Electric Company</h1>
+          <p class="prop-desc">HTTPS single entry · tags · photos · contacts · results</p>
+          <div class="prop-rent"><span>Status</span><span class="price">:8443</span></div>
+        </div>
+      </div>
+    </header>
+    <section class="glass" style="border-radius:14px;padding:16px">
+      <p style="margin:0;color:#9a9386;font-size:14px;line-height:1.5">
+        <strong style="color:#f3ead7">The Main Thing</strong> is the single point of contact for ManuelOps data:
+        cross-references, tags/hashtags, photo refs, contacts, and append-only results —
+        served over local HTTPS with a Bearer token.
+      </p>
+      <p style="margin:14px 0 0">
+        <a class="btn" href="https://127.0.0.1:8443/">Open HTTPS status</a>
+        <a class="btn" href="../modules/ops.html">Ops</a>
+        <a class="btn" href="../modules/crossref.html">Crossref</a>
+      </p>
+      <p style="margin:16px 0 0;color:#9a9386;font-size:13px">
+        Token: <code>~/Documents/MainDB/.main_thing_token</code><br/>
+        Start: <code>~/Documents/MainDB/scripts/start_main_thing.sh</code><br/>
+        Doc: <code>MAIN-THING.md</code>
+      </p>
+    </section>
+  </div>
+</body>
+</html>
+====UCC====
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UCC / Records — pianomanel.com</title>
+  <link rel="stylesheet" href="../css/hub.css" />
+  <style>.wrap{max-width:800px;margin:0 auto;padding:16px} a.btn{display:inline-block;margin:8px 8px 0 0;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:rgba(10,11,14,.65);color:#e8d7a0;font-size:12px}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="glass" style="border-radius:16px;padding:14px 18px;margin-bottom:16px">
+      <p style="margin:0"><a href="../index.html">← Hub</a></p>
+      <div class="prop-card" style="margin-top:12px;max-width:280px">
+        <div class="prop-band band-brown">UCC / Records</div>
+        <div class="prop-body">
+          <h1 class="prop-title">UCC / Records</h1>
+          <p class="prop-desc">Public civic landings only</p>
+          <div class="prop-rent"><span>Status</span><span class="price">Shell ready</span></div>
+        </div>
+      </div>
+    </header>
+    <section class="glass" style="border-radius:14px;padding:16px">
+      <p style="margin:0;color:#9a9386;font-size:14px;line-height:1.5">
+        Module shell for <strong style="color:#f3ead7">UCC / Records</strong>.
+        Data lives in MainDB; a local FastAPI will feed this view later.
+        Static hub is Vite-ready. Protect Spitfire · Gloria · Vocalis.
+      </p>
+      <p style="margin:14px 0 0">
+        <a class="btn" href="../ucc-react/index.html">Mac UCC React dashboard</a>
+        <a class="btn" href="file:///Volumes/TRANSFER/_REPORTS/unified_control_center.html">unified_control_center.html</a>
+        <a class="btn" href="../issues.html">Significant Issues</a>
+        <a class="btn" href="../issues.html#records">Public Records (via Issues pack)</a>
+      </p>
+    </section>
+  </div>
+</body>
+</html>
+====OPS====
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ops — pianomanel.com</title>
+  <link rel="stylesheet" href="../css/hub.css" />
+  <style>.wrap{max-width:800px;margin:0 auto;padding:16px} a.btn{display:inline-block;margin:8px 8px 0 0;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:rgba(10,11,14,.65);color:#e8d7a0;font-size:12px}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="glass" style="border-radius:16px;padding:14px 18px;margin-bottom:16px">
+      <p style="margin:0"><a href="../index.html">← Hub</a></p>
+      <div class="prop-card" style="margin-top:12px;max-width:280px">
+        <div class="prop-band band-dkblue">Ops</div>
+        <div class="prop-body">
+          <h1 class="prop-title">Ops</h1>
+          <p class="prop-desc">Devices · sync · MainDB spine</p>
+          <div class="prop-rent"><span>Status</span><span class="price">Shell ready</span></div>
+        </div>
+      </div>
+    </header>
+    <section class="glass" style="border-radius:14px;padding:16px">
+      <p style="margin:0;color:#9a9386;font-size:14px;line-height:1.5">
+        Module shell for <strong style="color:#f3ead7">Ops</strong>.
+        Data lives in MainDB; a local FastAPI will feed this view later.
+        Static hub is Vite-ready. Protect Spitfire · Gloria · Vocalis.
+      </p>
+      <p style="margin:14px 0 0">
+        <a class="btn" href="../issues.html">Significant Issues</a>
+        <a class="btn" href="../Unified-Control-Single-Site.html">Unified Control</a>
+      </p>
+    </section>
+  </div>
+</body>
+</html>
+1TB Fast
+LACie 2TB
+Macintosh HD
+SANDBOX
+TRANSFER
+WD 2TB TM
+com.apple.TimeMachine.localsnapshots
+total 16
+drwxr-xr-x@  4 pianomanuel  staff   128 Sep 12 12:39 .
+drwx------  25 pianomanuel  staff   800 Sep 12 12:50 ..
+-rw-r--r--@  1 pianomanuel  staff  6148 Sep 12 12:38 .DS_Store
+drwxr-xr-x@  6 pianomanuel  staff   192 Sep 12 13:37 Fun-Conversations-Locked.sparsebundle
+start_pianomanuel_hub.sh not found
+/Users/pianomanuel/Documents/MainDB/scripts/start_pianomanuel_hub.sh
+COMMAND   PID        USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+Python  54328 pianomanuel    4u  IPv4 0xd66fb212d3e2f925      0t0  TCP localhost:http-alt (LISTEN)
+
+---
+exit_code: 0
+elapsed_ms: 141889
+ended_at: 2026-09-12T17:40:40.920Z
+---

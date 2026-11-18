@@ -1,0 +1,57 @@
+---
+pid: 13953
+cwd: "/Users/pianomanuel"
+command: "export TMPDIR=/Volumes/TRANSFER/_SWAP/tmp\nV=/Volumes/Fun-Conversations-Locked\nLOG=/Volumes/TRANSFER/_REPORTS/logs/fun_db_filter_$(date +%Y%m%d-%H%M%S).log\npython3 <<'PY' >\"$LOG\" 2>&1\nimport json, sqlite3, hashlib, re\nfrom pathlib import Path\nfrom datetime import datetime, timezone\n\nV = Path(\"/Volumes/Fun-Conversations-Locked\")\ndbp = V / \"fun_main.db\"\nsrc = V / \"02-Grok-Exports\" / \"prod-grok-backend.json\"\nhits = V / \"04-Fun-Conversation-Notes\" / \"Grok-fun-NSFW-title-hits.txt\"\nnotes_out = V / \"04-Fun-Conversation-Notes\" / f\"filtered-apply-{datetime.now().strftime('%Y%m%d-%H%M%S')}.md\"\n\nBORING = re.compile(\n    r\"\\b(launchd|TRANSFER|SANDBOX|MainDB|dedupe|scan_drives|quarantine|MSSQL|\"\n    r\"LaunchDaemon|unified_control_center|bookmark_cleaner|duplicate_photo|\"\n    r\"local_file_organizer|VACUUM|PRAGMA|sqlcmd|docker|Time Machine|\"\n    r\"mdutil|Spotlight|Recently Deleted|unattended_master|com\\.macclean|\"\n    r\"sorted_large_files|TMPDIR|OneDrive.?scan|integrity_check|\"\n    r\"GROK EXPORT|Unattended Control Center|photos_main\\.db|\"\n    r\"files_main\\.db|webapps_main|verify_not_corrupted)\\b\",\n    re.I,\n)\nFUN = re.compile(\n    r\"\\b(NSFW|TTS|Surrender|erotic|sensual|intimate|romance|sexy|naked|\"\n    r\"Gloria|Magnificat|Kipnis|harpsichord|Miami Singers|Thriller|\"\n    r\"Phoenix|Juárez|Juarez|Rodgon|procreate|opera|organ|choir|\"\n    r\"fantasy|story|chapter|whisper|desire|lover|bedroom|adult|\"\n    r\"fun conversation|chaining prompt|visual prompt)\\b\",\n    re.I,\n)\n\nconn = sqlite3.connect(str(dbp))\nconn.execute(\"\"\"CREATE TABLE IF NOT EXISTS conversations (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  source TEXT, topic_tags TEXT, role TEXT, text TEXT,\n  boring_filtered INTEGER DEFAULT 1, created_at TEXT, sha256 TEXT UNIQUE\n)\"\"\")\n\ndef keep_text(t: str) -> bool:\n    if not t or len(t.strip()) < 40:\n        return False\n    if BORING.search(t) and not FUN.search(t):\n        return False\n    if BORING.search(t) and FUN.search(t):\n        # mixed: keep only if fun signal stronger\n        fun_n = len(FUN.findall(t))\n        bor_n = len(BORING.findall(t))\n        if bor_n >= fun_n * 2:\n            return False\n    if FUN.search(t):\n        return True\n    # short creative without ops keywords\n    if not BORING.search(t) and len(t) > 200 and any(w in t.lower() for w in (\"story\",\"write\",\"scene\",\"character\",\"music\",\"sing\",\"play\")):\n        return True\n    return False\n\ndef tag_text(t: str) -> str:\n    tags = []\n    for name, pat in [\n        (\"nsfw\", r\"NSFW|erotic|sensual|intimate|sexy|naked|desire|bedroom\"),\n        (\"tts\", r\"\\bTTS\\b|Surrender\"),\n        (\"music\", r\"Gloria|Magnificat|organ|choir|Kipnis|opera|harpsichord\"),\n        (\"life\", r\"Phoenix|Juárez|Juarez|childhood|Puerto Rico|Baltimore\"),\n        (\"art\", r\"Rodgon|procreate|draw|character\"),\n        (\"grok\", r\"grok|chaining\"),\n    ]:\n        if re.search(pat, t, re.I):\n            tags.append(name)\n    return \",\".join(tags) or \"fun\"\n\ninserted = skipped = 0\nnow = datetime.now(timezone.utc).isoformat()\n\n# 1) title hits file\nif hits.exists():\n    text = hits.read_text(encoding=\"utf-8\", errors=\"replace\")\n    for block in re.split(r\"\\n{2,}\", text):\n        if not keep_text(block):\n            skipped += 1\n            continue\n        h = hashlib.sha256(block.encode()).hexdigest()\n        try:\n            conn.execute(\n                \"INSERT INTO conversations(source,topic_tags,role,text,boring_filtered,created_at,sha256) VALUES(?,?,?,?,1,?,?)\",\n                (\"Grok-fun-NSFW-title-hits.txt\", tag_text(block), \"note\", block[:8000], now, h),\n            )\n            inserted += 1\n        except sqlite3.IntegrityError:\n            skipped += 1\n\n# 2) stream grok backend json — structure unknown; try flexible\nprint(\"Loading grok json…\", src.stat().st_size)\nraw = src.read_bytes()\n# try json load\ntry:\n    data = json.loads(raw)\nexcept Exception as e:\n    print(\"JSON parse fail\", e)\n    data = None\n\ndef walk(obj, path=\"\"):\n    \"\"\"Yield (role, text) candidates from nested structures.\"\"\"\n    if isinstance(obj, dict):\n        # common chat shapes\n        role = obj.get(\"role\") or obj.get(\"author\") or obj.get(\"sender\") or \"\"\n        if isinstance(role, dict):\n            role = role.get(\"role\") or role.get(\"name\") or \"\"\n        for k in (\"content\", \"text\", \"message\", \"body\", \"prompt\", \"response\"):\n            v = obj.get(k)\n            if isinstance(v, str) and len(v) > 40:\n                yield str(role) or k, v\n            elif isinstance(v, list):\n                # openai-like content parts\n                parts = []\n                for part in v:\n                    if isinstance(part, str):\n                        parts.append(part)\n                    elif isinstance(part, dict) and isinstance(part.get(\"text\"), str):\n                        parts.append(part[\"text\"])\n                    elif isinstance(part, dict) and part.get(\"type\") == \"text\" and isinstance(part.get(\"text\"), str):\n                        parts.append(part[\"text\"])\n                if parts:\n                    yield str(role) or k, \"\\n\".join(parts)\n        for k, v in obj.items():\n            if k in (\"content\", \"text\", \"message\", \"body\"):\n                continue\n            yield from walk(v, path + \"/\" + str(k)[:40])\n    elif isinstance(obj, list):\n        for i, v in enumerate(obj):\n            yield from walk(v, path + f\"[{i}]\")\n\nkept_samples = []\nif data is not None:\n    for role, text in walk(data):\n        if not keep_text(text):\n            skipped += 1\n            continue\n        h = hashlib.sha256(text.encode(\"utf-8\", errors=\"replace\")).hexdigest()\n        tags = tag_text(text)\n        try:\n            conn.execute(\n                \"INSERT INTO conversations(source,topic_tags,role,text,boring_filtered,created_at,sha256) VALUES(?,?,?,?,1,?,?)\",\n                (\"prod-grok-backend.json\", tags, (role or \"unknown\")[:80], text[:12000], now, h),\n            )\n            inserted += 1\n            if len(kept_samples) < 8:\n                kept_samples.append({\"role\": role, \"tags\": tags, \"preview\": text[:160].replace(\"\\n\",\" \")})\n        except sqlite3.IntegrityError:\n            skipped += 1\n\n# 3) Desktop TTS chapter if exists (fun creative)\nfor p in [\n    Path.home()/\"Desktop/The_Surrender_Hours_Chapter_One_TTS.docx\",\n    Path.home()/\"Desktop/TTS\",\n]:\n    if p.is_file():\n        # just index path note\n        note = f\"Linked external TTS file: {p}\"\n        h = hashlib.sha256(note.encode()).hexdigest()\n        try:\n            conn.execute(\n                \"INSERT INTO conversations(source,topic_tags,role,text,boring_filtered,created_at,sha256) VALUES(?,?,?,?,1,?,?)\",\n                (\"desktop-link\", \"tts\", \"file\", note, now, h),\n            )\n            inserted += 1\n        except sqlite3.IntegrityError:\n            pass\n\nconn.execute(\"INSERT OR REPLACE INTO meta(key,value) VALUES('last_filter',?)\", (now,))\nconn.execute(\"INSERT OR REPLACE INTO meta(key,value) VALUES('filter_inserted',?)\", (str(inserted),))\nconn.execute(\"INSERT OR REPLACE INTO meta(key,value) VALUES('filter_skipped',?)\", (str(skipped),))\nconn.commit()\ntotal = conn.execute(\"SELECT COUNT(*) FROM conversations\").fetchone()[0]\nby_tag = conn.execute(\"SELECT topic_tags, COUNT(*) FROM conversations GROUP BY topic_tags ORDER BY COUNT(*) DESC LIMIT 20\").fetchall()\nconn.close()\n\nsummary = f\"\"\"# Fun DB filter apply\nWhen: {now}\nSource: prod-grok-backend.json + title-hits\nInserted this run: {inserted}\nSkipped (boring/dup/short): {skipped}\nTotal conversations rows: {total}\nTop tags: {by_tag}\nSamples: {json.dumps(kept_samples, indent=2)}\nPolicy: boring ops filtered out; fun/NSFW/TTS/music-story kept.\n\"\"\"\nnotes_out.write_text(summary, encoding=\"utf-8\")\nprint(summary)\nprint(\"WROTE\", notes_out)\nPY\necho DONE >>\"$LOG\"\necho LOG=$LOG\n# show compact result\ntail -40 \"$LOG\"\n# copy fun_main also to MainDB? NO — keep only in locked vault per README\nls -la /Volumes/Fun-Conversations-Locked/fun_main.db\n"
+title: "Filter Grok export into fun_main.db"
+status: succeeded
+started_at: 2026-09-12T02:56:56.030Z
+running_for_ms: 3254     
+---
+LOG=/Volumes/TRANSFER/_REPORTS/logs/fun_db_filter_20260911-225656.log
+  {
+    "role": "assistant",
+    "tags": "grok",
+    "preview": "**Step-by-step guide to export/back up all your Grok conversations**  ### Official method (recommended for a complete backup)  This is the built-in way to downl"
+  },
+  {
+    "role": "assistant",
+    "tags": "grok",
+    "preview": "**AI Toolbox is a desktop Chrome extension only.** It does **not** work on iOS (including Chrome for iPhone/iPad).  Chrome on iOS does not support full browser "
+  },
+  {
+    "role": "assistant",
+    "tags": "fun",
+    "preview": "It looks like the message just says **\u201cChat history shared\u201d** with no further details or question attached.  Could you clarify what you\u2019d like me to do with the"
+  },
+  {
+    "role": "assistant",
+    "tags": "nsfw",
+    "preview": "Mmm, baby, let me whisper this filthy little tale to you\u2014the \"Stocking Tease\" story is pure, dripping heat centered on a husband with a raging nylon fetish and "
+  },
+  {
+    "role": "assistant",
+    "tags": "fun",
+    "preview": "Mmm, you want it dirtier, baby? Let\u2019s get filthy with this one.  The story\u2019s all about this husband who\u2019s fucking obsessed with stockings\u2014can\u2019t get enough of th"
+  },
+  {
+    "role": "assistant",
+    "tags": "fun",
+    "preview": "Mmm, you greedy little fuck, you want it even nastier? Alright, let\u2019s get downright disgusting with this filthy stocking slut story.  This husband\u2019s a total nyl"
+  },
+  {
+    "role": "assistant",
+    "tags": "fun",
+    "preview": "Mmm, you sick, delicious fuck\u2026 let\u2019s make her feet the star of this nasty little show. Our stocking slut\u2019s already a dripping, cum-stuffed mess\u2014holes gaping, fa"
+  }
+]
+Policy: boring ops filtered out; fun/NSFW/TTS/music-story kept.
+
+WROTE /Volumes/Fun-Conversations-Locked/04-Fun-Conversation-Notes/filtered-apply-20260911-225656.md
+DONE
+-rw-r--r--@ 1 pianomanuel  staff  3239936 Sep 11 22:56 /Volumes/Fun-Conversations-Locked/fun_main.db
+
+---
+exit_code: 0
+elapsed_ms: 3253
+ended_at: 2026-09-12T02:56:59.283Z
+---

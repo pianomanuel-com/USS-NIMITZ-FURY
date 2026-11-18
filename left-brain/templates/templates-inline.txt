@@ -1,0 +1,13 @@
+TEMPLATES REGISTER — 2026-09-29
+========================================
+1. User Story Template [user-story / md] v1.0
+2. User Story Template [user-story / docx] v1.0
+3. Epic Template [epic / md] v1.0
+4. Test Case Template [test-case / md] v1.0
+5. Test Case Template [test-case / docx] v1.0
+6. Acceptance Criteria Template [acceptance-criteria / md] v1.0
+7. Acceptance Criteria Template [acceptance-criteria / docx] v1.0
+8. Requirements Register Template [requirements-register / md] v1.0
+9. Investor Document Template [investor-doc / md] v1.0
+========================================
+9 template files stored. Bodies live as files in ~/workspace/templates/.
