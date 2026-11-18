@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EVE — Live Console | USS-NIMITZ-FURY</title>
+<style>
+  :root { --gold: #d4af37; --gold-dim: #8a6f1f; --black: #0a0a0a; --panel: #141414; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--black); color: var(--gold); font-family: Georgia, 'Times New Roman', serif;
+         min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 24px; }
+  .nsfw { border: 2px solid var(--gold); color: var(--gold); padding: 6px 18px; letter-spacing: 3px;
+          font-size: 13px; margin-bottom: 20px; }
+  h1 { letter-spacing: 6px; font-size: 28px; margin-bottom: 4px; }
+  .sub { color: var(--gold-dim); letter-spacing: 2px; font-size: 13px; margin-bottom: 24px; }
+  #stage { width: min(420px, 90vw); height: 300px; background: var(--panel); border: 1px solid var(--gold-dim);
+           border-radius: 8px; position: relative; overflow: hidden; margin-bottom: 20px; }
+  #eve-core { position: absolute; left: 50%; top: 42%; width: 110px; height: 110px; border-radius: 50%;
+              transform: translate(-50%, -50%);
+              background: radial-gradient(circle at 35% 35%, #ffe9a3, var(--gold) 55%, #5c4410 100%);
+              box-shadow: 0 0 40px rgba(212,175,55,.55); animation: breathe 4s ease-in-out infinite; }
+  @keyframes breathe { 0%,100% { transform: translate(-50%,-50%) scale(1); } 50% { transform: translate(-50%,-50%) scale(1.06); } }
+  .eye { position: absolute; top: 38%; width: 14px; height: 20px; border-radius: 50%; background: #0a0a0a; animation: blink 5s infinite; }
+  .eye.l { left: 32%; } .eye.r { right: 32%; }
+  @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+  .ring { position: absolute; left: 50%; top: 42%; border: 1px solid var(--gold-dim); border-radius: 50%;
+          transform: translate(-50%,-50%); animation: spin 14s linear infinite; }
+  .ring.r1 { width: 170px; height: 170px; } .ring.r2 { width: 220px; height: 220px; animation-duration: 22s; animation-direction: reverse; }
+  @keyframes spin { to { transform: translate(-50%,-50%) rotate(360deg); } }
+  #greeting { min-height: 56px; font-style: italic; font-size: 17px; text-align: center; padding: 0 16px; margin-bottom: 16px; }
+  #status { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 20px; }
+  .chip { border: 1px solid var(--gold-dim); border-radius: 20px; padding: 6px 14px; font-size: 13px; }
+  .chip b { color: #fff; }
+  #log { width: min(560px, 94vw); height: 150px; overflow-y: auto; background: var(--panel);
+         border: 1px solid var(--gold-dim); border-radius: 8px; padding: 12px; font-size: 14px; margin-bottom: 16px; }
+  #log div { margin-bottom: 6px; } #log .me { color: #fff; } #log .eve { color: var(--gold); }
+  #cmdrow { display: flex; width: min(560px, 94vw); gap: 8px; }
+  #cmd { flex: 1; background: var(--panel); border: 1px solid var(--gold-dim); color: var(--gold);
+         border-radius: 8px; padding: 12px; font-size: 15px; font-family: inherit; }
+  #send { background: var(--gold); color: #0a0a0a; border: none; border-radius: 8px;
+          padding: 12px 22px; font-size: 15px; cursor: pointer; letter-spacing: 1px; }
+  #mode { margin-top: 14px; font-size: 12px; color: var(--gold-dim); letter-spacing: 1px; }
+  /* 30-minute session panel */
+  #session-panel { width: min(560px, 94vw); background: var(--panel); border: 1px solid var(--gold-dim);
+                   border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; text-align: center; }
+  #session-panel h2 { font-size: 14px; letter-spacing: 4px; margin-bottom: 10px; color: var(--gold-dim); }
+  #timer { font-size: 44px; letter-spacing: 6px; color: var(--gold); margin: 6px 0 10px; font-variant-numeric: tabular-nums; }
+  #timer.warn { color: #ff9d45; } #timer.done { color: #fff; }
+  #sess-btn { background: transparent; color: var(--gold); border: 1px solid var(--gold);
+              border-radius: 8px; padding: 10px 24px; font-size: 14px; letter-spacing: 2px;
+              cursor: pointer; font-family: inherit; }
+  #sess-btn:disabled { opacity: .4; cursor: default; }
+  #sess-btn.stop { border-color: #ff6b6b; color: #ff6b6b; }
+  #sess-history { margin-top: 12px; font-size: 12.5px; color: var(--gold-dim); text-align: left;
+                  max-height: 110px; overflow-y: auto; }
+  #sess-history div { margin-bottom: 4px; }
+  #voice-btn { background: transparent; color: var(--gold); border: 1px solid var(--gold-dim);
+               border-radius: 8px; padding: 10px 18px; font-size: 12px; letter-spacing: 2px;
+               cursor: pointer; font-family: inherit; margin-left: 8px; }
+  #voice-btn.off { opacity: .45; }
+  /* TTS Bay */
+  #tts-bay { width: min(560px, 94vw); background: var(--panel); border: 1px solid var(--gold-dim);
+             border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; text-align: center; }
+  #tts-bay h2 { font-size: 14px; letter-spacing: 4px; margin-bottom: 10px; color: var(--gold-dim); }
+  #tts-now { font-size: 14px; margin-bottom: 10px; color: #fff; }
+  #tts-audio { width: 100%; margin-bottom: 8px; }
+  .tts-hint { font-size: 12px; color: var(--gold-dim); letter-spacing: 1px; }
+</style>
+</head>
+<body>
+  <div class="nsfw">NSFW 18+</div>
+  <h1>EVE</h1>
+  <div class="sub">LIVE CONSOLE · USS-NIMITZ-FURY</div>
+
+  <div id="stage" aria-label="Eve animation">
+    <div class="ring r1"></div><div class="ring r2"></div>
+    <div id="eve-core"><div class="eye l"></div><div class="eye r"></div></div>
+  </div>
+
+  <div id="greeting">…</div>
+
+  <div id="status">
+    <span class="chip">Bridge: <b id="st-bridge">—</b></span>
+    <span class="chip">TTS tracks: <b id="st-tracks">—</b></span>
+    <span class="chip">API: <b id="st-api">—</b></span>
+  </div>
+
+  <div id="session-panel">
+    <h2>WORK SESSION</h2>
+    <div id="timer">30:00</div>
+    <button id="sess-btn">START 30-MIN SESSION</button><button id="voice-btn">VOICE: ON</button>
+    <div id="sess-history"></div>
+  </div>
+
+  <div id="tts-bay" style="display:none">
+    <h2>TTS BAY</h2>
+    <div id="tts-now">—</div>
+    <audio id="tts-audio" controls preload="none" style="display:none"></audio>
+    <div class="tts-hint">Manual controls only · NSFW 18+ · say "play tts N" or "stop tts"</div>
+  </div>
+
+  <div id="log" aria-live="polite"></div>
+
+  <div id="cmdrow">
+    <input id="cmd" type="text" placeholder="Speak to Eve…" autocomplete="off">
+    <button id="send">SEND</button>
+  </div>
+  <div id="mode">mode: <span id="mode-val">detecting…</span></div>
+
+<script>
+(function(){
+  var API = 'http://localhost:8765';
+  var live = false;
+  var log = document.getElementById('log');
+  var greetingEl = document.getElementById('greeting');
+
+  function say(who, text){
+    var d = document.createElement('div');
+    d.className = who;
+    d.textContent = (who === 'me' ? 'You: ' : 'Eve: ') + text;
+    log.appendChild(d); log.scrollTop = log.scrollHeight;
+    if (who === 'eve') speak(text);
+  }
+  function typeGreeting(text){
+    greetingEl.textContent = '';
+    var i = 0;
+    (function tick(){
+      if (i <= text.length){ greetingEl.textContent = text.slice(0, i++); setTimeout(tick, 28); }
+      else { speak(text); }
+    })();
+  }
+
+  // Detect live API, fall back to mock
+  fetch(API + '/api/status', {mode:'cors'}).then(function(r){ return r.json(); }).then(function(s){
+    live = true;
+    document.getElementById('mode-val').textContent = 'LIVE (bridge API)';
+    document.getElementById('st-api').textContent = 'connected';
+    document.getElementById('st-bridge').textContent = s.bridge || 'online';
+    return fetch(API + '/api/tracks', {mode:'cors'}).then(function(r){ return r.json(); });
+  }).then(function(t){
+    var n = (t.tracks || t).length || 15;
+    document.getElementById('st-tracks').textContent = n;
+    return fetch(API + '/api/greeting', {method:'POST', mode:'cors',
+      headers:{'Content-Type':'application/json'}, body:'{}'}).then(function(r){ return r.json(); });
+  }).then(function(g){
+    typeGreeting(g.greeting || g.text || 'Welcome aboard, Captain.');
+  }).catch(function(){
+    document.getElementById('mode-val').textContent = 'MOCK (no bridge API)';
+    document.getElementById('st-api').textContent = 'mock';
+    document.getElementById('st-bridge').textContent = 'standby';
+    document.getElementById('st-tracks').textContent = '15';
+    typeGreeting('Welcome aboard, Captain. I am Eve.');
+  });
+
+  function handleCommand(text){
+    say('me', text);
+    var low = text.toLowerCase();
+    // TTS Bay commands work in both live and mock mode
+    var ttsPlay = low.match(/(?:^|\s)(?:play\s+)?tts(?:\s*(?:book|track|audiobook))?\s*#?(\d{1,2})\b/);
+    if (ttsPlay){ playTTS(parseInt(ttsPlay[1], 10)); return; }
+    if (/\bstop\b[^\n]*\btts\b|\btts\b[^\n]*\bstop\b|stop (the )?audio|stop playback/.test(low)){ stopTTS(); return; }
+    if (live){
+      fetch(API + '/api/command', {method:'POST', mode:'cors',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({command: text, from: 'live-eve'})})
+      .then(function(r){ return r.json(); })
+      .then(function(res){ say('eve', res.reply || res.ack || 'Acknowledged, Captain.'); })
+      .catch(function(){ say('eve', 'The bridge link flickered, but I heard you.'); });
+      return;
+    }
+    // Mock replies
+    if (/status|report/.test(low)) say('eve', 'All systems nominal. 15 TTS tracks ready. Bridge standing by.');
+    else if (/tts|play|audio|book/.test(low)) say('eve', 'TTS Bay holds 15 audiobooks. Say which number and I will queue it — manual control only.');
+    else if (/hello|hi|hey/.test(low)) say('eve', 'Hello, Captain. Good to see you.');
+    else say('eve', 'Noted, Captain. I will see it done.');
+  }
+
+  document.getElementById('send').addEventListener('click', function(){
+    var c = document.getElementById('cmd');
+    if (c.value.trim()){ handleCommand(c.value.trim()); c.value=''; }
+  });
+  document.getElementById('cmd').addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ document.getElementById('send').click(); }
+  });
+  say('eve', 'Live Eve console online.');
+
+  /* ---- Eve voice (Web Speech API, browser-native) ---- */
+  // TTS library catalog — mirrors ~/workspace/game-data/tts-library/tts-library.db (tracks table, 15 rows)
+  var TTS_TRACKS = [];
+  (function(){ for (var i = 1; i <= 15; i++){ var nn = (i < 10 ? '0' : '') + i;
+    TTS_TRACKS.push({ n: i, title: 'USS-NIMITZ-FURY-' + nn, file: 'USS-NIMITZ-FURY-' + nn + '.mp3' }); } })();
+
+  var voiceOn = true, eveVoice = null;
+  function pickVoice(){
+    try {
+      var vs = window.speechSynthesis.getVoices() || [];
+      var pref = vs.filter(function(v){ return /^en([-_]US)?$/i.test(v.lang) && /female|samantha|zira|google us english/i.test(v.name); });
+      if (!pref.length) pref = vs.filter(function(v){ return /^en/i.test(v.lang) && /female/i.test(v.name); });
+      if (!pref.length) pref = vs.filter(function(v){ return /^en/i.test(v.lang); });
+      eveVoice = pref[0] || vs[0] || null;
+    } catch (e) { eveVoice = null; }
+  }
+  function speak(text){
+    if (!voiceOn) return;
+    try {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      if (eveVoice) u.voice = eveVoice;
+      u.rate = 1.0; u.pitch = 1.15; u.volume = 1.0;
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  if ('speechSynthesis' in window){ pickVoice(); window.speechSynthesis.onvoiceschanged = pickVoice; }
+  var voiceBtn = document.getElementById('voice-btn');
+  voiceBtn.addEventListener('click', function(){
+    voiceOn = !voiceOn;
+    voiceBtn.textContent = voiceOn ? 'VOICE: ON' : 'VOICE: OFF';
+    voiceBtn.classList.toggle('off', !voiceOn);
+    if (!voiceOn){ try { window.speechSynthesis.cancel(); } catch (e) {} }
+    else { speak('Voice online, Captain.'); }
+  });
+
+  /* ---- TTS Bay: stream the 15 audiobooks ---- */
+  var ttsBay = document.getElementById('tts-bay');
+  var ttsAudio = document.getElementById('tts-audio');
+  var ttsNow = document.getElementById('tts-now');
+  function playTTS(n){
+    if (!(n >= 1 && n <= 15)){ say('eve', 'There are 15 audiobooks, Captain. Name a number from 1 to 15.'); return; }
+    var t = TTS_TRACKS[n - 1];
+    ttsAudio.src = API + '/audio/' + encodeURIComponent(t.file);
+    ttsAudio.style.display = 'block';
+    ttsBay.style.display = 'block';
+    ttsNow.textContent = 'TTS ' + (n < 10 ? '0' : '') + n + ' — ' + t.title;
+    if (!live) say('eve', 'Audiobook ' + n + ' queued. Start the bridge stream server for audio, Captain.');
+    else say('eve', 'Audiobook ' + n + ' ready, Captain.');
+    try {
+      var p = ttsAudio.play();
+      if (p && p.catch) p.catch(function(){ /* browser wants a tap — native controls are shown */ });
+    } catch (e) {}
+  }
+  function stopTTS(){
+    try { ttsAudio.pause(); } catch (e) {}
+    ttsAudio.removeAttribute('src'); ttsAudio.load();
+    ttsNow.textContent = '—';
+    say('eve', 'TTS stopped.');
+  }
+
+  /* ---- 30-minute session ---- */
+  var SESS_KEY = 'eve_sessions_v1';
+  var SESSION_LEN = 30 * 60; // seconds
+  var sess = { active: false, remaining: SESSION_LEN, tickId: null, startTime: null, cmdCount: 0, warned: false };
+  var timerEl = document.getElementById('timer');
+  var sessBtn = document.getElementById('sess-btn');
+  var histEl = document.getElementById('sess-history');
+
+  function fmt(s){ var m = Math.floor(s/60), r = s%60; return (m<10?'0':'')+m + ':' + (r<10?'0':'')+r; }
+  function renderTimer(){
+    timerEl.textContent = fmt(sess.remaining);
+    timerEl.className = '';
+    if (sess.remaining <= 300 && sess.active) timerEl.classList.add('warn');
+    if (!sess.active && sess.remaining === 0) timerEl.classList.add('done');
+  }
+  function loadSessions(){
+    try { return JSON.parse(localStorage.getItem(SESS_KEY) || '[]'); } catch(e){ return []; }
+  }
+  function saveSession(rec){
+    var all = loadSessions(); all.unshift(rec);
+    try { localStorage.setItem(SESS_KEY, JSON.stringify(all.slice(0, 20))); } catch(e){}
+  }
+  function renderHistory(){
+    var all = loadSessions();
+    histEl.innerHTML = '';
+    if (!all.length){ histEl.innerHTML = '<div>No sessions yet.</div>'; return; }
+    all.forEach(function(s){
+      var d = document.createElement('div');
+      d.textContent = s.start + ' — ' + s.duration + ' · ' + s.commands + ' commands';
+      histEl.appendChild(d);
+    });
+  }
+  function startSession(){
+    sess.active = true; sess.remaining = SESSION_LEN;
+    sess.startTime = new Date(); sess.cmdCount = 0; sess.warned = false;
+    sessBtn.textContent = 'END SESSION'; sessBtn.classList.add('stop'); sessBtn.disabled = false;
+    renderTimer();
+    say('eve', 'Session started, Captain. 30 minutes on the clock.');
+    sess.tickId = setInterval(function(){
+      sess.remaining--;
+      if (sess.remaining === 300 && !sess.warned){
+        sess.warned = true;
+        say('eve', '5 minutes remaining, Captain.');
+      }
+      if (sess.remaining <= 0){ endSession(true); return; }
+      renderTimer();
+    }, 1000);
+  }
+  function endSession(natural){
+    if (!sess.active) return;
+    clearInterval(sess.tickId);
+    var end = new Date();
+    var durMin = natural ? 30 : Math.round((end - sess.startTime)/60000);
+    sess.active = false; sess.remaining = natural ? 0 : sess.remaining;
+    sessBtn.textContent = 'START 30-MIN SESSION'; sessBtn.classList.remove('stop');
+    renderTimer();
+    var rec = {
+      start: sess.startTime.toLocaleString(),
+      duration: (natural ? '30:00' : durMin + ' min'),
+      commands: sess.cmdCount
+    };
+    saveSession(rec); renderHistory();
+    if (natural){
+      say('eve', 'Session complete, Captain. ' + sess.cmdCount + ' commands logged.');
+      setTimeout(function(){ sess.remaining = SESSION_LEN; renderTimer(); }, 4000);
+    } else {
+      say('eve', 'Session ended early at ' + fmt(sess.remaining) + ' remaining. ' + sess.cmdCount + ' commands logged.');
+    }
+  }
+  sessBtn.addEventListener('click', function(){
+    if (sess.active) endSession(false); else startSession();
+  });
+  // Count commands toward the active session
+  var _origHandle = handleCommand;
+  handleCommand = function(text){
+    if (sess.active) sess.cmdCount++;
+    _origHandle(text);
+  };
+  renderTimer(); renderHistory();
+})();
+</script>
+</body>
+</html>

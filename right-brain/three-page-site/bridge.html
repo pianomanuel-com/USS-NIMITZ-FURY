@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USS-NIMITZ-FURY — Bridge</title>
+<style>
+  :root { --gold: #d4af37; --gold-dim: #8a7224; --bg: #000; --panel: #0d0d0d; --red: #8b0000; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--gold); font-family: 'Segoe UI', system-ui, sans-serif; }
+  .nav { display: flex; gap: 1.5rem; padding: 1rem; background: #0a0a0a; border-bottom: 1px solid var(--gold-dim); justify-content: center; flex-wrap: wrap; }
+  .nav a { color: var(--gold); text-decoration: none; letter-spacing: .15em; font-size: .9rem; }
+  .nav a:hover { color: #fff; }
+  .nav a.current { color: #fff; border-bottom: 1px solid var(--gold); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 2rem 1.2rem; }
+  .banner { background: var(--red); color: #fff; padding: .55rem .8rem; font-size: .78rem; letter-spacing: .22em; border-radius: 6px; font-weight: 600; margin-bottom: 1.5rem; text-align: center; }
+  h1 { font-size: 1.6rem; letter-spacing: .25em; margin-bottom: 1.5rem; text-align: center; }
+  h2 { font-size: 1rem; letter-spacing: .2em; margin: 1.5rem 0 1rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+  .chip { border: 1px solid var(--gold-dim); border-radius: 20px; padding: .35rem .8rem; font-size: .75rem; color: #c9b25f; }
+  .chip .dot { color: #00e676; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .crew { background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 8px; padding: .8rem; }
+  .crew .r { color: var(--gold); font-size: .85rem; font-weight: 600; }
+  .crew .n { color: #ccc; font-size: .8rem; }
+  .crew .s { color: #777; font-size: .72rem; }
+  .back { display: block; text-align: center; margin-top: 2rem; color: var(--gold); }
+  .foot { color: #666; font-size: .75rem; margin-top: 3rem; letter-spacing: .1em; text-align: center; }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html">HOME</a>
+  <a href="bridge.html" class="current">BRIDGE</a>
+  <a href="listen.html">LISTEN</a>
+</nav>
+<div class="wrap">
+  <div class="banner">NSFW 18+ — ADULTS ONLY</div>
+  <h1>BRIDGE</h1>
+  <h2>SHIP STATUS</h2>
+  <div class="chips">
+    <span class="chip"><span class="dot">●</span> Warp Drive · Online</span>
+    <span class="chip"><span class="dot">●</span> Shields · 100%</span>
+    <span class="chip"><span class="dot">●</span> Life Support · Nominal</span>
+    <span class="chip"><span class="dot">●</span> Scans · Clear</span>
+  </div>
+  <h2>BRIDGE CREW</h2>
+  <div class="grid">
+    <div class="crew"><div class="r">Captain</div><div class="n">J. Robert Manuel</div><div class="s">Commanding Officer</div></div>
+    <div class="crew"><div class="r">First Officer</div><div class="n">Eve</div><div class="s">AI — Operations · Live</div></div>
+    <div class="crew"><div class="r">Comms</div><div class="n">Uhura</div><div class="s">Communications</div></div>
+    <div class="crew"><div class="r">Science</div><div class="n">Data</div><div class="s">Metadata</div></div>
+    <div class="crew"><div class="r">Engineering</div><div class="n">Scotty</div><div class="s">Engine Room</div></div>
+    <div class="crew"><div class="r">Helm</div><div class="n">Navigator</div><div class="s">Navigation</div></div>
+  </div>
+  <a class="back" href="listen.html">→ Go to Listen</a>
+  <div class="foot">© 2026 Joseph Robert Manuel, IV. All rights reserved.</div>
+</div>
+</body>
+</html>

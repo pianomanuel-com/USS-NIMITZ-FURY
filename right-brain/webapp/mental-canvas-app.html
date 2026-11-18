@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mental Canvas — Web App</title>
+<style>
+/* ============ App shell ============ */
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#182230; --muted:#5d6d80;
+  --line:#e3e9f1; --brand:#20507e; --brand-dark:#173c5f;
+  --amber:#a86f0e; --amber-bg:#fdf3e0; --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+[hidden]{display:none!important}
+
+/* ---- Login screen ---- */
+.login-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+  background:radial-gradient(circle at 70% 15%,#274a6e 0,transparent 45%),radial-gradient(circle at 12% 88%,#1a2f47 0,transparent 40%),#0e1b2a}
+.login-card{width:min(400px,100%);background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.login-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);font-weight:700}
+.login-card h1{margin:8px 0 14px;font-size:26px;letter-spacing:-.02em}
+.role-badge{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--brand);
+  border-radius:999px;padding:6px 14px;margin-bottom:18px}
+.login-card label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:0 0 14px}
+.login-card input{display:block;width:100%;margin-top:6px;padding:11px 12px;font-size:15px;
+  border:1px solid var(--line);border-radius:10px;font-family:inherit;color:var(--ink)}
+.login-card input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.login-card button{width:100%;padding:12px;border:0;border-radius:10px;background:var(--brand);color:#fff;
+  font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.login-card button:hover{background:var(--brand-dark)}
+.demo-note{margin:16px 0 0;font-size:12px;color:var(--muted);line-height:1.5}
+
+/* ---- App shell ---- */
+.appbar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(16px,4vw,40px)}
+.appbar .brand{font-weight:800;font-size:18px;letter-spacing:-.02em}
+.appbar .who{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.appbar .who .role-badge{margin:0}
+.signout{background:none;border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:13px;
+  cursor:pointer;color:var(--muted);font-family:inherit}
+.signout:hover{color:var(--ink);border-color:var(--muted)}
+.tabs{position:sticky;top:57px;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);
+  display:flex;gap:4px;overflow-x:auto;padding:10px clamp(16px,4vw,40px)}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+.tabs button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:clamp(16px,3vw,32px) clamp(16px,4vw,40px) 60px}
+.tab h2.sec{font-size:22px;letter-spacing:-.02em;margin:4px 0 6px}
+.sec-sub{color:var(--muted);font-size:14px;margin:0 0 20px;max-width:70ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:0 0 14px}
+.card h3{margin:0 0 4px;font-size:17px;letter-spacing:-.01em}
+.meta{font-size:13px;color:var(--muted);margin:0 0 8px}
+.card ul{margin:8px 0 0;padding-left:20px;font-size:14px}
+.card li{margin:4px 0}
+.pill{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;vertical-align:middle}
+.pill.pending{background:var(--amber-bg);color:var(--amber);border:1px solid #ecd9a8}
+.pill.mock{background:#eef2f7;color:var(--muted);border:1px solid var(--line)}
+.toconfirm{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted);background:#eef2f7;border:1px solid var(--line);
+  border-radius:10px;padding:12px 14px;margin:0 0 16px}
+footer.appfoot{border-top:1px solid var(--line);padding:18px;text-align:center;font-size:12px;color:var(--muted)}
+
+/* ---- Database / admin ---- */
+.dbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.dblink{display:block;color:inherit;text-decoration:none}
+.dblink:hover{border-color:var(--brand)}
+.dblink .url{font-size:12px;color:var(--brand);word-break:break-all}
+table.matrix{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;font-size:14px;margin:0 0 16px}
+table.matrix th,table.matrix td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+table.matrix th{background:#eef2f7;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+table.matrix tr:last-child td{border-bottom:0}
+.yes{color:#1d7a3a;font-weight:700}
+.no{color:#b0b8c2}
+
+/* ---- 3-D canvas embed (adapted from the approved 3-D Mental Canvas) ---- */
+.cv-host{position:relative;height:78vh;min-height:480px;overflow:hidden;border-radius:var(--radius);
+  background:#050912;color:#f7f3ea;border:1px solid var(--line)}
+.cv-host:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 70% 15%,#173047 0,transparent 33%),radial-gradient(circle at 12% 88%,#2a173c 0,transparent 36%)}
+#cv-scene{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.cv-top{position:absolute;z-index:2;top:0;left:0;right:0;padding:20px clamp(16px,3vw,40px);
+  display:flex;align-items:flex-start;justify-content:space-between;gap:14px;
+  background:linear-gradient(#050912 0,rgba(5,9,18,.85) 55%,transparent)}
+.cv-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#74d3ff;font-weight:700}
+.cv-top h1{margin:6px 0 0;font-size:clamp(22px,3.5vw,38px);font-weight:680;line-height:1;letter-spacing:-.035em}
+.cv-badge{font-size:11px;border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:8px 12px;
+  color:#a9b2bd;backdrop-filter:blur(12px);white-space:nowrap}
+.cv-panel{position:absolute;z-index:3;left:clamp(12px,2.5vw,32px);bottom:clamp(12px,2.5vw,28px);
+  width:min(370px,calc(100% - 24px));background:rgba(9,17,30,.74);border:1px solid rgba(255,255,255,.12);
+  border-radius:22px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.6);backdrop-filter:blur(22px)}
+.cv-modes{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:14px;background:#070d17;border-radius:13px;padding:4px}
+.cv-modes button,.cv-floors button{appearance:none;border:0;color:#a9b2bd;background:transparent;cursor:pointer;font:inherit}
+.cv-modes button{padding:9px;border-radius:10px;font-size:12px;font-weight:650}
+.cv-modes button.active{background:#182536;color:#fff;box-shadow:inset 0 0 0 1px #ffffff10}
+.cv-meta{display:flex;justify-content:space-between;gap:10px;align-items:flex-end}
+.cv-kicker{font-size:11px;color:#74d3ff;letter-spacing:.12em;text-transform:uppercase}
+.cv-panel h2{font-size:22px;margin:3px 0 6px;letter-spacing:-.025em;color:#f7f3ea}
+.cv-panel p{font-size:13px;line-height:1.55;color:#a9b2bd;margin:0}
+.cv-number{font:700 40px/1 ui-monospace,SFMono-Regular,monospace;color:#ffffff12}
+.cv-floors{display:flex;gap:7px;margin-top:14px}
+.cv-floors button{flex:1;padding:9px 8px;border:1px solid rgba(255,255,255,.12);border-radius:11px;font-size:11px}
+.cv-floors button.active{color:#07111d;background:#f4c97d;border-color:transparent;font-weight:700}
+.cv-legend{position:absolute;z-index:2;right:clamp(12px,2.5vw,32px);bottom:clamp(12px,2.5vw,28px);
+  padding:12px 14px;border:1px solid rgba(255,255,255,.12);border-radius:15px;background:rgba(9,17,30,.74);
+  font-size:11px;color:#a9b2bd;backdrop-filter:blur(18px)}
+.cv-legend div+div{margin-top:7px}
+.cv-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px}
+.cv-hint{position:absolute;z-index:2;left:50%;bottom:16px;transform:translateX(-50%);font-size:10px;
+  color:#ffffff55;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.cv-recommend{position:absolute;z-index:3;right:clamp(12px,2.5vw,32px);top:96px;width:min(280px,calc(100% - 24px));
+  background:rgba(9,17,30,.74);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px;backdrop-filter:blur(18px)}
+.cv-recommend strong{display:block;color:#f4c97d;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.cv-recommend p{font-size:12px;line-height:1.5;color:#a9b2bd;margin:0}
+.cv-credit{position:absolute;z-index:2;right:14px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%);
+  font-size:9px;letter-spacing:.11em;color:#ffffff40;text-transform:uppercase}
+@media(max-width:700px){
+  .cv-badge,.cv-legend,.cv-credit{display:none}
+  .cv-recommend{top:74px;right:12px;width:180px;padding:10px}
+  .cv-recommend p{font-size:10px}
+  .cv-panel{padding:12px}
+  .cv-panel h2{font-size:18px}
+  .cv-hint{display:none}
+  .cv-host{min-height:420px}
+}
+@media(prefers-reduced-motion:reduce){.cv-host *{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ LOGIN SCREEN (shown first) ============ -->
+<div id="login-screen" class="login-wrap">
+  <form id="login-form" class="login-card" autocomplete="off">
+    <div class="login-eyebrow">Mental Canvas</div>
+    <h1>Sign in</h1>
+    <div><span class="role-badge">Administrator</span></div>
+    <label>Username
+      <input id="login-user" type="text" autocomplete="username" placeholder="Enter any username">
+    </label>
+    <label>Password
+      <input id="login-pass" type="password" autocomplete="current-password" placeholder="Enter any password">
+    </label>
+    <button type="submit">Sign in</button>
+    <p class="demo-note">Demo sign-in for the shareable preview — not real authentication. Any username signs in; nothing is stored and no credentials leave this page.</p>
+  </form>
+</div>
+
+<!-- ============ APP SHELL ============ -->
+<div id="app" hidden>
+  <header class="appbar">
+    <div class="brand">Mental Canvas</div>
+    <div class="who">
+      <span id="who-name"></span>
+      <span class="role-badge">Administrator</span>
+      <button class="signout" id="signout-btn" type="button">Sign out</button>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" data-tab="tab-canvas" class="active">3-D Mental Canvas</button>
+    <button type="button" data-tab="tab-history">Work History</button>
+    <button type="button" data-tab="tab-db">Database</button>
+    <button type="button" data-tab="tab-admin">Admin</button>
+  </nav>
+  <main>
+
+    <!-- ============ 3-D MENTAL CANVAS ============ -->
+    <section id="tab-canvas" class="tab">
+      <h2 class="sec">3-D Mental Canvas</h2>
+      <p class="sec-sub">The approved spatial prototype: two views (Mental Canvas / Sims cutaway), three floors (Lobby / Memory / Linkage). Drag to orbit, scroll or pinch to zoom, select a floor.</p>
+      <div class="cv-host" id="cv-host">
+        <canvas id="cv-scene" aria-label="Interactive three-dimensional concept of the Monopoly hotel spanning Earth, the Cloud, and Legacy"></canvas>
+        <header class="cv-top">
+          <div><div class="cv-eyebrow">Monopoly cosmology &middot; spatial prototype</div><h1>The Hotel</h1></div>
+          <div class="cv-badge">Beta closed &middot; concept study</div>
+        </header>
+        <section class="cv-recommend"><strong>Recommended path</strong><p><b>Mental Canvas first</b> for the reveal, ascent, and emotional geography. Use a Sims-style cutaway later to test rooms, circulation, and play.</p></section>
+        <aside class="cv-panel">
+          <div class="cv-modes"><button type="button" data-mode="canvas" class="active">Mental Canvas</button><button type="button" data-mode="sims">Sims cutaway</button></div>
+          <div class="cv-meta"><div><div class="cv-kicker" id="cv-kicker">Level 1 &middot; Earth</div><h2 id="cv-title">The Lobby</h2></div><div class="cv-number" id="cv-number">01</div></div>
+          <p id="cv-copy">The embodied beginning: an origin plinth and a door into the journey. Nothing is invented beyond the authorized Level 1 frame.</p>
+          <div class="cv-floors"><button type="button" data-floor="0" class="active">01 Lobby</button><button type="button" data-floor="1">02 Memory</button><button type="button" data-floor="2">03 Linkage</button></div>
+        </aside>
+        <div class="cv-legend">
+          <div><span class="cv-dot" style="background:#f4c97d"></span>Traveler / active floor</div>
+          <div><span class="cv-dot" style="background:#74d3ff"></span>Memory rooms</div>
+          <div><span class="cv-dot" style="background:#b89cff"></span>Relationship links</div>
+        </div>
+        <div class="cv-hint">Drag to orbit &middot; wheel or pinch to zoom &middot; select a floor</div>
+        <div class="cv-credit">&copy; 2026 Joseph Robert Manuel, IV &middot; Never for sale</div>
+      </div>
+    </section>
+
+    <!-- ============ WORK HISTORY ============ -->
+    <section id="tab-history" class="tab" hidden>
+      <h2 class="sec">Work History</h2>
+      <p class="sec-sub">Compiled 2026-09-18 from Robert&rsquo;s own resume sources. Gaps are marked <span class="toconfirm">to confirm</span> rather than filled in; nothing here is invented.</p>
+
+      <div class="card"><h3>Technology / Software Quality Assurance</h3></div>
+
+      <div class="card">
+        <h3>Management Science Associates (MSA) — Software Quality Assurance Analyst</h3>
+        <p class="meta">Pittsburgh, PA &middot; 8/2018 – 2/2019 &middot; via Pinnakle Technologies (contractor)</p>
+        <ul>
+          <li>Life Sciences Division: web application SQA; UI manual testing for editlife.msa.com.</li>
+          <li>Testing on a large-scale organ transplant enterprise-level hospital network application.</li>
+          <li>Worked closely with Business Administrators to edit and verify requirements and use cases.</li>
+          <li>Defect logging/creation in VFTS (Microsoft Visual Studio Team Foundation Server).</li>
+          <li>HIPAA-compliant regulated healthcare software environment.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Software Design Solutions — Sr. Software Quality Assurance Analyst</h3>
+        <p class="meta">Murrysville, PA &middot; Full Time &middot; 5/2017 – 4/2018</p>
+        <ul>
+          <li>Embedded software and hardware — IoT SQA; Agile environment.</li>
+          <li>SQA testing: functional, negative, stress, functional integration, regression.</li>
+          <li>Created test plans and test cases with a reporting structure in TestRail even when requirements were unavailable or incomplete.</li>
+          <li>Manual test writing and execution for transit authorities (bus and rail).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Celtic Healthcare — Software Quality Assurance Engineer</h3>
+        <p class="meta">Mars, PA &middot; 10/2016 – 4/2017 &middot; contracted through Oxford Solutions (Pittsburgh, PA); converted to Full Time</p>
+        <ul>
+          <li>Web-based application testing for healthcare and documentation.</li>
+          <li>UI and functional integration work; JIRA; SQA test creation and execution; Agile environment.</li>
+          <li>Web-based healthcare medical coding software.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Ciber — Sr. Software Quality Assurance Engineer</h3>
+        <p class="meta">Pittsburgh, PA &middot; Full Time &middot; 3/2016 – 9/2016</p>
+        <ul>
+          <li>Complete web-based application testing for the IRB (institutional review board).</li>
+          <li>UI and functional integration; Test Track ALM software.</li>
+          <li>Development of FDA regulatory clinical trial software.</li>
+          <li>Managed and guided the design team in developing solid use cases, task analysis, and workflows.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Bayer Pharma Radiology and Informatics (formerly Medrad) — Lead Verification &amp; Validation Test Engineer</h3>
+        <p class="meta">Indianola, PA &middot; 9/2014 – 2/2016 &middot; contracted through Premiere Technology Services (Walton Hills, OH)</p>
+        <ul>
+          <li>Verification and Validation FDA testing on CT and MRI injectors and control software.</li>
+          <li>QA engineer in an FDA Medical Device Class I and II regulated V&amp;V testing lab environment.</li>
+          <li>Supported multiple new product development (NPD) and life-cycle engineering (LCE) injector projects.</li>
+          <li>Drove issues to resolution through the discrepancy review management process.</li>
+          <li>Signature work: Bayer Stellant / Certegra MRI injector (FDA Class II) — worldwide hospital use; pediatric/premature contrast delivery; dual injectors timed between heartbeats.</li>
+          <li>Colleague: Judy Joos (worked alongside at Bayer; later also at MSA).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Philips Respironics — SQA Verification and Validation Test Engineer</h3>
+        <p class="meta">Monroeville, PA &middot; 9/2013 – 7/2014 &middot; via Canon Recruiting Group LLC (Santa Clarita, CA)</p>
+        <ul>
+          <li>Conducted design V&amp;V activities as an active member of project teams testing medical device software.</li>
+          <li>Verified and validated FDA-approved medical devices.</li>
+          <li>Wrote and executed detailed test plans evaluating medical devices and systems against documented mechanical, electrical, and software requirements.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>K&amp;L Gates, LLC — Software Quality Assurance Test Engineer and Application Support</h3>
+        <p class="meta">Pittsburgh, PA &middot; 9/2011 – 3/2013 &middot; converted to Full Time from contract with Regency Group, LTD</p>
+        <ul>
+          <li>Windows 7 and 10 image creation and support; remote SCCM; desktop installs.</li>
+          <li>VMWare used in core image testing.</li>
+          <li>Managed a QA team to implement system image upgrades.</li>
+          <li>Ticket tracking for QA within Microsoft Team Foundation Server (TFS); Level 3 support for WSUS.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Mayo Clinic — Red Heart organ donor API — Life-Critical QA</h3>
+        <p class="meta">Dates, title, and employment relationship <span class="toconfirm">not confirmed</span> — stated only in a resume timeline with no dates or engagement terms.</p>
+        <ul>
+          <li>Blood typing immediate push and Red Heart organ donor API; life-critical QA.</li>
+          <li>Co-developed API handling organ donor matching with real-time blood type verification.</li>
+        </ul>
+      </div>
+
+      <div class="card"><h3>Music — Posts &amp; Leadership</h3></div>
+
+      <div class="card">
+        <h3>Impact Christian Church — Worship Team / Worship Leader Mentoring</h3>
+        <p class="meta">Moon Township, PA &middot; present era (per 2026 sources)</p>
+        <ul>
+          <li>Play/sing on worship team; mentoring emerging worship leaders (e.g., Josh Roach).</li>
+          <li>Weekend worship: Praise Team keys (Sunday run-through, 9:30 and 11 AM services).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Christ Church at Grove Farm — Music Ministry, Worship Leader / Director</h3>
+        <p class="meta">Sewickley, PA &middot; present era (per 2026 sources)</p>
+      </div>
+
+      <div class="card">
+        <h3>Grace Church — Director of Music</h3>
+        <p class="meta">Edgeworth, PA &middot; dates <span class="toconfirm">not confirmed</span></p>
+      </div>
+
+      <div class="card">
+        <h3>Geneva College — Adjunct Faculty</h3>
+        <p class="meta">Beaver Falls, PA &middot; ~2010–2011 (~1 year)</p>
+        <ul>
+          <li>Freshman and solo ear training and music theory; year-core prep for students preparing to teach.</li>
+          <li>Organ studio: student Daniel Favand — pipe organ in a ~300-seat stage-classroom.</li>
+          <li>Keyboard class: 9 full-size keyboards in the basement of the old Victorian music house.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>St. Stephen&rsquo;s Episcopal Church — Director of Music (full-time)</h3>
+        <p class="meta">Sewickley, PA &middot; ~18 years &middot; dates <span class="toconfirm">in conflict — 1991–2010 vs 1994–2010, to confirm</span></p>
+        <ul>
+          <li>Full-time music director: liturgy, choir, organ, weekly public performance at scale.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Outdoor tour work with John Guest</h3>
+        <p class="meta">Three-city parking-lot / aggregate programs &middot; dates <span class="toconfirm">not confirmed</span></p>
+      </div>
+
+      <div class="card">
+        <h3>YWAM Ju&aacute;rez</h3>
+        <p class="meta">Self-taught guitar; led worship bands under pressure &middot; dates <span class="toconfirm">not confirmed</span> (early)</p>
+      </div>
+
+      <div class="card"><h3>Music — Performance &amp; Composition</h3>
+        <ul>
+          <li><strong>Cocktail-hour / dining pianist (2026 positioning):</strong> standards, soft jazz, Great American Songbook, light classical, Broadway, popular favorites on request; cocktail hour (typically 45–90 minutes) plus extended dinner underscore. Target venues: fine dining, craft-cocktail restaurants, country club dining rooms/lounges/ballrooms, private events — Moon Township, Sewickley, greater Pittsburgh west suburbs.</li>
+          <li><strong>424 Walnut pitch (2026):</strong> resident/featured pianist for cocktail hour, dinner service, and special live-piano seating at the new high-end Sewickley restaurant concept at the former 424 Walnut location (opening targeted November 2026), for Anthony Roppa / Sewickley Hospitality Group.</li>
+          <li><strong>University of Miami Singers:</strong> world tours (Australia; Romania–Yugoslavia–Austria) with a self-written half-choral / half show-choir package; live band + 16 singers.</li>
+          <li><strong>Composer — Gloria (SATB + organ):</strong> first engraved score; BCP 1979 Rite II text; Edition Peters–style engraving; dedication in memory of Sir Stephen Cleobury; Newzik Pro workflow.</li>
+          <li><strong>Composer — Magnificat:</strong> written and performed at University of Miami; active revision via Moises Pro. Stated aim: work worthy of an honorary doctorate.</li>
+          <li><strong>Technique &amp; repertoire:</strong> organ endurance repertoire (e.g., Bach in A minor, Finlandia); pop/crossover fluency (Billy Joel, Elton John, James Taylor). Tools: MainStage / Logic (48 kHz), Dorico, MusicXML, Newzik, Moises Pro.</li>
+          <li><strong>Accordion:</strong> daily practice; Akkordeonale practice log; VoiceLive 2 MIDI + 87A chain.</li>
+        </ul>
+      </div>
+
+      <div class="card"><h3>Other Employment</h3>
+        <ul>
+          <li><strong>Computer Housecall</strong>, Pittsburgh, PA — PC Field Technician &middot; dates <span class="toconfirm">not confirmed</span></li>
+          <li><strong>Penn Financial Services</strong>, Pittsburgh, PA — Agent: Long Term Care, Mutual Funds, Retirement Planning &middot; dates <span class="toconfirm">not confirmed</span></li>
+        </ul>
+      </div>
+
+      <div class="card"><h3>Education</h3>
+        <ul>
+          <li><strong>Northwestern University</strong>, Evanston, IL — B.M. Music Performance (pipe organ &amp; piano), <strong>1988</strong>; K–12 / special education certification path alongside performance.</li>
+          <li><strong>University of Miami</strong>, Coral Gables, FL — Master&rsquo;s, Music Education, with Information Technology; full teaching assistantship. Completion status <span class="toconfirm">to confirm — &ldquo;Master&rsquo;s Degree&rdquo; vs &ldquo;master&rsquo;s studies ~1996&rdquo;</span>.</li>
+          <li><strong>Community College of Allegheny County (CCAC)</strong>, Pittsburgh, PA — Certificate in Information Technology (IT Networking).</li>
+          <li><strong>Early training:</strong> Southport, CT Episcopal men-and-boys choir (countertenor, under Ben Hawks); organ teachers incl. Mrs. Larson, Dan Hursey, Thomas Crawford; study links to David Craighead; chamber Bach with Igor Kipnis (Greenwich programs).</li>
+        </ul>
+      </div>
+
+      <div class="card"><h3>Skills &amp; Tools</h3>
+        <ul>
+          <li><strong>SQA / systems:</strong> JIRA, Confluence, TestRail, Test Track, Enovia, HP Quality Center / QTP / ALM, Microsoft TFS / Test Manager, IBM DOORS, Enovia/MatrixOne PLM, MKS Integrity Client, Chrome REST Client, HL7, SCCM, Active Directory, WSUS; SQL Server Management Studio, SQLite, Oracle PL/SQL; VMWare ESXi; manual test writing/execution; requirements analysis and gap detection; regression testing; defect tracking; test harnesses; embedded device testing; FDA QSR 21 CFR 820, ISO 14971, ISO 9001, ISO 13485; agile teams; all SDLC phases.</li>
+          <li><strong>Music / creative:</strong> Dorico, MusicXML, Newzik (Pro), Moises Pro, MainStage, Logic, SATB+organ composition, Form PA copyright workflow.</li>
+          <li><strong>Current builds (2026):</strong> ManuelOps (sprint/ops brain, MSSQL, Monopoly-style status UI concepts); Vocalis (in design — Moises-class stems + Newzik-class score desk + AU/VST for any DAW; voice + piano first).</li>
+        </ul>
+      </div>
+
+      <div class="card"><h3>Geography spine (from Life Resume)</h3>
+        <p style="margin:0;font-size:14px">Baltimore (birth) &rarr; Richmond &rarr; Bayam&oacute;n, PR &rarr; Southport / Fairfield, CT &rarr; Northwestern / Winnetka &rarr; Miami &rarr; Pittsburgh / Sewickley / Moon Township. <span class="meta">Dates per era not stated except CT = school years and 1988 = Northwestern graduation.</span></p>
+      </div>
+
+      <div class="card"><h3>Gaps &amp; conflicts register <span class="pill mock">to confirm</span></h3>
+        <ul>
+          <li>St. Stephen&rsquo;s dates: 1991–2010 vs 1994–2010; &ldquo;~18 years&rdquo; matches neither exactly.</li>
+          <li>Bayer/MSA chronology: dated resumes agree on Bayer 9/2014–2/2016 and MSA 8/2018–2/2019; a loose timeline narrative differs — dated sources preferred.</li>
+          <li>MSA title: &ldquo;Software Quality Assurance Analyst&rdquo; (dated resumes) vs &ldquo;Lead SQA&rdquo; (timeline narrative).</li>
+          <li>Mayo Clinic Red Heart: no dates, title, or engagement terms in any source.</li>
+          <li>Master&rsquo;s completion: &ldquo;Master&rsquo;s Degree&rdquo; vs &ldquo;master&rsquo;s studies ~1996&rdquo;.</li>
+          <li>Tech-career gap: nothing dated after MSA end (2/2019).</li>
+          <li>Pre-2011 tech history: no technology employment listed before K&amp;L Gates (9/2011); the music career covers the earlier decades.</li>
+          <li>Undated: Grace Church, John Guest tour, YWAM Ju&aacute;rez, Computer Housecall, Penn Financial Services.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ DATABASE ============ -->
+    <section id="tab-db" class="tab" hidden>
+      <h2 class="sec">Database</h2>
+      <p class="sec-sub">Links and status for the new database, its mirror, and backups.</p>
+      <div class="note">The database, mirror, and backup are <strong>not live</strong> in this shareable preview. Links below are placeholders — real URLs are still to be configured.</div>
+      <div class="dbgrid">
+        <div class="card">
+          <h3>New database <span class="pill pending">pending server setup</span></h3>
+          <p class="meta">Primary data store for app records.</p>
+          <p class="url">Placeholder link — TODO(Robert): add the real database URL.</p>
+        </div>
+        <div class="card">
+          <h3>Mirror <span class="pill pending">pending server setup</span></h3>
+          <p class="meta">Read replica / mirror of the primary database.</p>
+          <p class="url">Placeholder link — TODO(Robert): add the real mirror URL.</p>
+        </div>
+        <div class="card">
+          <h3>Backup <span class="pill pending">pending server setup</span></h3>
+          <p class="meta">Encrypted backup archive of all app data.</p>
+          <p class="url">Placeholder link — TODO(Robert): add the real backup location.</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Backup policy (planned)</h3>
+        <ul>
+          <li>End-to-end encrypted before transit; Robert holds the keys.</li>
+          <li>Mirror and backup destinations, retention, and restore testing to be defined before going live.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ADMIN ============ -->
+    <section id="tab-admin" class="tab" hidden>
+      <h2 class="sec">Admin — Roles &amp; Permissions <span class="pill mock">UI mock only</span></h2>
+      <p class="sec-sub">Illustrative permission matrix. Roles and permissions are <strong>not enforced</strong> in this shareable preview.</p>
+      <div class="card">
+        <h3>Signed-in user</h3>
+        <p style="margin:0;font-size:14px"><strong>Joseph Robert Manuel IV</strong> — <span class="role-badge" style="margin:0">Administrator</span></p>
+      </div>
+      <table class="matrix">
+        <thead><tr><th>Permission</th><th>Admin</th><th>Editor</th><th>Viewer</th></tr></thead>
+        <tbody>
+          <tr><td>Sign in to app</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>View 3-D Mental Canvas</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>View work history</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>View database status</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>Edit content</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">—</td></tr>
+          <tr><td>Manage users &amp; roles</td><td class="yes">Yes</td><td class="no">—</td><td class="no">—</td></tr>
+          <tr><td>Configure database / mirror / backup</td><td class="yes">Yes</td><td class="no">—</td><td class="no">—</td></tr>
+        </tbody>
+      </table>
+      <div class="note">UI mock only — this matrix is illustrative. A real permission system requires a server, real authentication, and enforced authorization, none of which exist in this static preview.</div>
+    </section>
+
+  </main>
+  <footer class="appfoot">&copy; 2026 Joseph Robert Manuel, IV. All rights reserved. Never for sale.</footer>
+</div>
+
+<script>
+/* ============ Login + tab shell (no storage, no real auth) ============ */
+(function(){
+  var loginScreen=document.getElementById('login-screen'),
+      app=document.getElementById('app'),
+      form=document.getElementById('login-form'),
+      userField=document.getElementById('login-user'),
+      passField=document.getElementById('login-pass'),
+      whoName=document.getElementById('who-name'),
+      tabs=document.querySelectorAll('.tabs button'),
+      sections=document.querySelectorAll('.tab');
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=(userField.value||'').trim();
+    whoName.textContent=name?('Signed in as '+name):'';
+    userField.value=''; passField.value=''; /* discard credentials immediately */
+    loginScreen.hidden=true; app.hidden=false;
+    activateTab('tab-canvas');
+  });
+  document.getElementById('signout-btn').addEventListener('click',function(){
+    stopCv();
+    app.hidden=true; loginScreen.hidden=false; whoName.textContent='';
+  });
+  tabs.forEach(function(b){
+    b.addEventListener('click',function(){ activateTab(b.dataset.tab); });
+  });
+  function activateTab(id){
+    tabs.forEach(function(b){ b.classList.toggle('active',b.dataset.tab===id); });
+    sections.forEach(function(s){ s.hidden=(s.id!==id); });
+    if(id==='tab-canvas'){ startCv(); } else { stopCv(); }
+  }
+  window.__activateTab=activateTab;
+})();
+
+/* ============ 3-D Mental Canvas (adapted; runs only while its tab is visible) ============ */
+(function(){
+  var host=document.getElementById('cv-host'),
+      c=document.getElementById('cv-scene'),
+      x=c.getContext('2d');
+  var W=0,H=0,dpr=1,angle=-.65,tilt=.63,zoom=1,mode='canvas',active=0,drag=false,lastX=0,lastY=0,auto=true;
+  var cvRunning=false,cvTicking=false;
+  var floors=[
+    {k:'Level 1 · Earth',t:'The Lobby',n:'01',c:'The embodied beginning: an origin plinth and a door into the journey. Nothing is invented beyond the authorized Level 1 frame.',col:'#f4c97d'},
+    {k:'Level 2 · The Cloud',t:'The Memory Floor',n:'02',c:'Every tagged memory becomes a room. Categories organize the wings; photos and documents remain connected to their source.',col:'#74d3ff'},
+    {k:'Level 3 · Legacy',t:'The Linkage Floor',n:'03',c:'People, places, eras, and events become visible as relationships. The hallways are the connections between memories.',col:'#b89cff'}
+  ];
+  var kicker=document.getElementById('cv-kicker'),title=document.getElementById('cv-title'),
+      number=document.getElementById('cv-number'),copy=document.getElementById('cv-copy');
+  function resize(){
+    dpr=Math.min(window.devicePixelRatio||1,2);
+    W=host.clientWidth; H=host.clientHeight;
+    if(!W||!H) return;
+    c.width=W*dpr; c.height=H*dpr; x.setTransform(dpr,0,0,dpr,0,0);
+  }
+  window.addEventListener('resize',resize);
+  function project(X,Y,Z){
+    var ca=Math.cos(angle),sa=Math.sin(angle),rx=X*ca-Z*sa,rz=X*sa+Z*ca,
+        ct=Math.cos(tilt),st=Math.sin(tilt),ry=Y*ct-rz*st,depth=Y*st+rz*ct;
+    var s=zoom*(mode==='sims'?1.08:1)*(760/(760+depth));
+    return [W*.58+rx*s,H*.48+ry*s,s,depth];
+  }
+  function poly(points,fill,stroke,lw){
+    stroke=stroke||'#ffffff22'; lw=lw||1;
+    x.beginPath();points.forEach(function(p,i){ i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]); });
+    x.closePath();x.fillStyle=fill;x.fill();x.strokeStyle=stroke;x.lineWidth=lw;x.stroke();
+  }
+  function line(a,b,col,w){ w=w||1; x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.strokeStyle=col;x.lineWidth=w;x.stroke(); }
+  function label(txt,p,col,size){
+    col=col||'#fff'; size=size||11;
+    x.font='600 '+size+'px system-ui';x.textAlign='center';x.fillStyle=col;x.fillText(txt,p[0],p[1]);
+  }
+  function floorPlate(i){
+    var y=(1-i)*115-(mode==='sims'?i*28:0),r=150,h=24,
+        top=[project(-r,y,-r),project(r,y,-r),project(r,y,r),project(-r,y,r)],
+        bot=[project(-r,y+h,-r),project(r,y+h,-r),project(r,y+h,r),project(-r,y+h,r)];
+    var a=i===active?.34:.12;
+    poly([top[3],top[2],bot[2],bot[3]],'rgba(40,59,79,'+(a+.08)+')');
+    poly([top[1],top[2],bot[2],bot[1]],'rgba(22,37,56,'+(a+.08)+')');
+    poly(top,i===active?floors[i].col+'40':'rgba(15,25,39,.78)',i===active?floors[i].col:'#ffffff20',i===active?2:1);
+    if(mode==='sims'){
+      for(var g=-75;g<=75;g+=75){ line(project(g,y-1,-r),project(g,y-1,r),'#ffffff18'); line(project(-r,y-1,g),project(r,y-1,g),'#ffffff18'); }
+    }
+    var lp=project(0,y-6,0);
+    label(floors[i].n+'  '+floors[i].t.toUpperCase(),[lp[0],lp[1]+4],i===active?'#fff':'#ffffff66',10);
+    return {y:y,top:top};
+  }
+  function node(X,Y,Z,col,rad){
+    rad=rad||5;
+    var p=project(X,Y,Z);
+    x.beginPath();x.arc(p[0],p[1],rad*p[2],0,Math.PI*2);
+    x.fillStyle=col;x.shadowColor=col;x.shadowBlur=16;x.fill();x.shadowBlur=0;
+    return p;
+  }
+  function draw(){
+    if(!cvRunning){ cvTicking=false; return; }
+    x.clearRect(0,0,W,H);
+    var grd=x.createRadialGradient(W*.58,H*.44,10,W*.58,H*.44,Math.max(W,H)*.6);
+    grd.addColorStop(0,'rgba(52,87,118,.12)');grd.addColorStop(1,'rgba(2,5,11,0)');
+    x.fillStyle=grd;x.fillRect(0,0,W,H);
+    if(auto&&!drag&&mode==='canvas')angle+=.0007;
+    var plates=[floorPlate(0),floorPlate(1),floorPlate(2)];
+    var pair,i;
+    var cols=[[-110,-110],[110,110]];
+    for(i=0;i<cols.length;i++){
+      pair=cols[i];
+      var a=project(pair[0],plates[0].y,-pair[1]),b=project(pair[0],plates[2].y,-pair[1]);
+      line(a,b,'#f4c97d55',3);line(a,b,'#ffffff20',8);
+    }
+    var mem=[[-85,-55],[0,-70],[80,-40],[-72,50],[8,62],[88,48]];
+    mem.forEach(function(v,j){ node(v[0],plates[1].y-8,v[1],j===active?'#74d3ff':'#4f91b0',5); });
+    var links=[[-100,-55],[-20,-82],[72,-62],[105,16],[48,78],[-50,74],[-105,12]],
+        lps=links.map(function(v){ return node(v[0],plates[2].y-8,v[1],'#b89cff',4); });
+    for(i=0;i<lps.length;i++){ line(lps[i],lps[(i+1)%lps.length],'#b89cff55',1.4); if(i%2===0)line(lps[i],lps[(i+3)%lps.length],'#74d3ff30'); }
+    var tx=mode==='sims'?-105:0, tz=mode==='sims'?105:0;
+    var tp=project(tx,plates[active].y-22,tz);
+    node(tx,plates[active].y-22,tz,'#f4c97d',7);
+    x.beginPath();x.arc(tp[0],tp[1],18,0,Math.PI*2);x.strokeStyle='#f4c97d30';x.stroke();
+    requestAnimationFrame(draw);
+  }
+  function startCv(){
+    if(cvTicking){ resize(); return; }
+    cvRunning=true; cvTicking=true; resize(); draw();
+  }
+  function stopCv(){ cvRunning=false; }
+  window.startCv=startCv; window.stopCv=stopCv;
+  function setFloor(i){
+    active=+i;
+    document.querySelectorAll('.cv-floors button').forEach(function(b,j){ b.classList.toggle('active',j===active); });
+    var f=floors[active];
+    kicker.textContent=f.k; title.textContent=f.t; number.textContent=f.n; copy.textContent=f.c;
+  }
+  document.querySelectorAll('.cv-floors button').forEach(function(b){ b.onclick=function(){ setFloor(b.dataset.floor); }; });
+  document.querySelectorAll('.cv-modes button').forEach(function(b){
+    b.onclick=function(){
+      mode=b.dataset.mode;
+      document.querySelectorAll('.cv-modes button').forEach(function(q){ q.classList.toggle('active',q===b); });
+      if(mode==='sims'){ angle=-.78; tilt=1.02; auto=false; } else { tilt=.63; auto=true; }
+    };
+  });
+  c.onpointerdown=function(e){ drag=true; auto=false; lastX=e.clientX; lastY=e.clientY; try{ c.setPointerCapture(e.pointerId); }catch(_){} };
+  c.onpointermove=function(e){ if(!drag)return; angle+=(e.clientX-lastX)*.008; tilt=Math.max(.25,Math.min(1.25,tilt+(e.clientY-lastY)*.005)); lastX=e.clientX; lastY=e.clientY; };
+  c.onpointerup=function(){ drag=false; };
+  c.onwheel=function(e){ e.preventDefault(); zoom=Math.max(.55,Math.min(1.7,zoom-e.deltaY*.0007)); };
+})();
+</script>
+</body>
+</html>

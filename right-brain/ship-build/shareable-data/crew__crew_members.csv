@@ -1,0 +1,20 @@
+name,rank,function,brain_side,status
+Robert,Captain / Owner,"Owner, Lead SQA Overseer, creative right brain. Final authority on spending, legal, hiring, publication, signatures, releases, external commitments.",Right,active
+Eve,"Second in Command, Chief of Staff, CEO, First Officer Commander","Structural left brain. Runs day-to-day operations, holds the structure, orchestrates the dev team; master in the Captain's absence.",Left,active
+Marcus Hale,Engineering Manager (EM),"Sequences work, runs planning, protects focus time.",,persona
+Carol Benson,Project Manager (PM),Maps every ticket to Robert's stated priorities; owns the 'what Robert actually asked for' list.,,persona
+Dana Whitfield,"Tech Lead, Squad A","Triage, architecture, careful builds, migrations, refactors.",,persona
+Rachel Donnelly,Squad A,"Triage, architecture, careful builds, migrations, refactors.",,persona
+Tom Beckett,Squad A,"Triage, architecture, careful builds, migrations, refactors.",,persona
+Joey Callahan,Squad A,"Triage, architecture, careful builds, migrations, refactors.",,persona
+Megan Sloane,Squad A,"Triage, architecture, careful builds, migrations, refactors.",,persona
+Cody Fletcher,Squad A,"Triage, architecture, careful builds, migrations, refactors.",,persona
+Victor Salazar,"Tech Lead, Squad B","Feature builds, prototypes, UI-facing work, automation.",,persona
+Alicia Grant,Squad B,"Feature builds, prototypes, UI-facing work, automation.",,persona
+Sam Whitaker,Squad B,"Feature builds, prototypes, UI-facing work, automation.",,persona
+Derek Vance,Squad B,"Feature builds, prototypes, UI-facing work, automation.",,persona
+Holly Mercer,Squad B,"Feature builds, prototypes, UI-facing work, automation.",,persona
+Abby Thornton,Squad B,"Feature builds, prototypes, UI-facing work, automation.",,persona
+Ruth Calloway,Senior QA,"Acceptance criteria, test plans, verification. Nothing ships without her sign-off.",,persona
+Eddie Marsh,QA,"Acceptance criteria, test plans, verification.",,persona
+Hank Delaney,DevOps,"Environments, CI, release mechanics.",,persona

@@ -1,0 +1,18 @@
+Copilot instructions for the GitHub app — keeper USS-NIMITZ-FURY/uss-nimitz-fury, dev branch. Paste as-is.
+
+---
+
+Solve the new-CI gap and the iOS audio fix on the dev branch. Do NOT merge, deploy, delete, or archive anything — the Captain taps those.
+
+1) Move the CI workflows to the repo root. GitHub Actions only discovers workflows in the repo-root .github/workflows/ directory, and right now there is no .github folder at the root. Move these two files from uss-nimitz-fury/.github/workflows/ to .github/workflows/ at the repo root:
+- sqa-full-stack.yml (workflow "SQA Full-Stack Build & Publish")
+- overnight-repository-reconciliation.yml
+Adjust every deck path in sqa-full-stack.yml so it resolves from the repo root (the workflow validates the bridge, engineering, science, comms, and docs decks, lints Python with flake8, packages decks into dist/, and runs smoke/structure tests). Do not change what the workflow does, only where it lives and the paths it reads. Commit message: "USS-1730: move CI workflows to repo-root .github/workflows".
+
+2) Fix the iOS audio names (keeper Issue #1). In Models/ShipContent.swift, the bundleStem values still say USS-Surrender-NN (15 occurrences). Change every one to USS-NIMITZ-FURY-NN so the app loads the renamed 15 tracks. Nothing else in the file changes. Commit message: "Fix bundleStem USS-Surrender-NN to USS-NIMITZ-FURY-NN (Issue #1)".
+
+3) Report back per item: what moved, what changed, and the commit SHAs. The workflow will only register and run after the Captain merges dev to main — say so plainly.
+
+---
+
+Saved: ~/workspace/bridge-new/github-copilot-single-paste.txt

@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-09-18",
+  "candidate": "Joseph Robert Manuel, IV",
+  "sqa_outcomes": {
+    "passing_tests": 26,
+    "failures": 0,
+    "documented_capability_gaps": 5
+  },
+  "database_integrity": {
+    "monopoly_card_databases": 40,
+    "social_platform_databases": 5,
+    "failed_integrity_checks": 0
+  },
+  "other_verified_counts": {
+    "iphone_master_contacts": 2638,
+    "jira_items_in_inventory": 14,
+    "vm_roles_in_dry_run": 4,
+    "social_platforms_modeled": 5,
+    "published_soundcloud_tracks": 24
+  },
+  "documented_roles": [
+    {
+      "role": "Lead SQA Overseer",
+      "context": "ManuelOps / pianomanuel.com",
+      "period": "2026–present"
+    },
+    {
+      "role": "Project Lead & Systems Builder",
+      "context": "Personal digital infrastructure",
+      "period": "2026–present"
+    },
+    {
+      "role": "Pianist & Music Creator",
+      "context": "Piano Manuel",
+      "period": "Ongoing; start date not supplied"
+    }
+  ],
+  "integrity_note": "No birth date, childhood chronology, earlier employer roster, degree record, certification record, or complete pre-2026 employment history was supplied. Age three is retained as the requested starting point, not represented as a verified employment date."
+}

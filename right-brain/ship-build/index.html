@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>USS Phoenix Ascendant — Ship Build</title>
+<style>
+body{background:#0a0e1a;color:#ebe1c8;font-family:Georgia,serif;margin:0;padding:0}
+header{background:#181e30;border-bottom:3px solid #d4af37;padding:28px 40px}
+h1{color:#d4af37;margin:0;font-size:40px}
+.sub{color:#8c8773;font-size:18px;margin-top:8px}
+nav{background:#141a2c;padding:14px 40px;border-bottom:1px solid #d4af37}
+nav a{color:#d4af37;margin-right:26px;text-decoration:none;font-size:18px}
+nav a:hover{text-decoration:underline}
+section{padding:30px 40px;border-bottom:1px solid #2a2f45;max-width:1200px}
+h2{color:#d4af37;font-size:30px}
+h3{color:#d4af37}
+.card{border:2px solid #d4af37;border-radius:14px;padding:20px;margin:16px 0;background:#101527}
+pre{background:#0d1220;border:1px solid #2a2f45;border-radius:10px;padding:18px;overflow-x:auto;white-space:pre-wrap;color:#e8e0c8;font-size:15px}
+video{width:100%;max-width:960px;border:2px solid #d4af37;border-radius:12px}
+iframe.today{width:100%;height:640px;border:2px solid #d4af37;border-radius:12px;background:#0a0e1a}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{border:1px solid #2a2f45;padding:10px 14px;text-align:left;font-size:16px}
+th{color:#d4af37;background:#141a2c}
+.badge{display:inline-block;border:2px solid #c83c3c;color:#c83c3c;border-radius:8px;padding:6px 14px;font-weight:bold;margin:10px 0}
+.btn{display:inline-block;background:#d4af37;color:#0a0e1a;border:none;border-radius:10px;padding:12px 26px;font-size:18px;margin:8px 12px 8px 0;text-decoration:none;font-weight:bold}
+.btn.ghost{background:transparent;color:#d4af37;border:2px solid #d4af37}
+footer{padding:30px 40px;color:#8c8773;font-size:15px}
+code{background:#0d1220;padding:2px 8px;border-radius:6px;color:#e8e0c8}
+</style></head>
+<body>
+<header><h1>USS PHOENIX ASCENDANT</h1>
+<div class="sub">Integrated ship build — every idea, one bridge. Built 2026-09-30. Works offline.</div>
+<div class="badge">STAGED DEMO &ndash; NOT PUBLISHED</div></header>
+<nav>
+<a href="#crew">Crew</a><a href="#assignments">Assignments</a>
+<a href="#patient">Patient</a><a href="#requirements">Requirements</a>
+<a href="#demos">Demos</a><a href="#investor">Investor</a>
+<a href="#templates">Templates</a><a href="#battle">Battle Stations</a>
+<a href="#data">Data</a>
+</nav>
+
+<section id="crew"><h2>Crew Roster</h2>
+<div class="card"><table><tr><th>Name</th><th>Rank</th><th>Function</th><th>Brain</th><th>Status</th></tr><tr><td>Robert</td><td>Captain / Owner</td><td>Owner, Lead SQA Overseer, creative right brain. Final authority on spending, legal, hiring, publication, signatures, releases, external commitments.</td><td>Right</td><td>active</td></tr><tr><td>Eve</td><td>Second in Command, Chief of Staff, CEO, First Officer Commander</td><td>Structural left brain. Runs day-to-day operations, holds the structure, orchestrates the dev team; master in the Captain&#x27;s absence.</td><td>Left</td><td>active</td></tr><tr><td>Marcus Hale</td><td>Engineering Manager (EM)</td><td>Sequences work, runs planning, protects focus time.</td><td></td><td>persona</td></tr><tr><td>Carol Benson</td><td>Project Manager (PM)</td><td>Maps every ticket to Robert&#x27;s stated priorities; owns the &#x27;what Robert actually asked for&#x27; list.</td><td></td><td>persona</td></tr><tr><td>Dana Whitfield</td><td>Tech Lead, Squad A</td><td>Triage, architecture, careful builds, migrations, refactors.</td><td></td><td>persona</td></tr><tr><td>Rachel Donnelly</td><td>Squad A</td><td>Triage, architecture, careful builds, migrations, refactors.</td><td></td><td>persona</td></tr><tr><td>Tom Beckett</td><td>Squad A</td><td>Triage, architecture, careful builds, migrations, refactors.</td><td></td><td>persona</td></tr><tr><td>Joey Callahan</td><td>Squad A</td><td>Triage, architecture, careful builds, migrations, refactors.</td><td></td><td>persona</td></tr><tr><td>Megan Sloane</td><td>Squad A</td><td>Triage, architecture, careful builds, migrations, refactors.</td><td></td><td>persona</td></tr><tr><td>Cody Fletcher</td><td>Squad A</td><td>Triage, architecture, careful builds, migrations, refactors.</td><td></td><td>persona</td></tr><tr><td>Victor Salazar</td><td>Tech Lead, Squad B</td><td>Feature builds, prototypes, UI-facing work, automation.</td><td></td><td>persona</td></tr><tr><td>Alicia Grant</td><td>Squad B</td><td>Feature builds, prototypes, UI-facing work, automation.</td><td></td><td>persona</td></tr><tr><td>Sam Whitaker</td><td>Squad B</td><td>Feature builds, prototypes, UI-facing work, automation.</td><td></td><td>persona</td></tr><tr><td>Derek Vance</td><td>Squad B</td><td>Feature builds, prototypes, UI-facing work, automation.</td><td></td><td>persona</td></tr><tr><td>Holly Mercer</td><td>Squad B</td><td>Feature builds, prototypes, UI-facing work, automation.</td><td></td><td>persona</td></tr><tr><td>Abby Thornton</td><td>Squad B</td><td>Feature builds, prototypes, UI-facing work, automation.</td><td></td><td>persona</td></tr><tr><td>Ruth Calloway</td><td>Senior QA</td><td>Acceptance criteria, test plans, verification. Nothing ships without her sign-off.</td><td></td><td>persona</td></tr><tr><td>Eddie Marsh</td><td>QA</td><td>Acceptance criteria, test plans, verification.</td><td></td><td>persona</td></tr><tr><td>Hank Delaney</td><td>DevOps</td><td>Environments, CI, release mechanics.</td><td></td><td>persona</td></tr></table>
+<p style="color:#8c8773">Personas are planning roles, not real people. Robert is Captain/Owner (Right Brain); Eve is Second in Command, CEO, Chief of Staff (Left Brain).</p></div></section>
+
+<section id="assignments"><h2>Mission Ops — Work Assignments</h2>
+<div class="card"><table><tr><th>Priority</th><th>Crew member</th><th>Task</th><th>Status</th></tr><tr><td>P1</td><td>Robert</td><td>Final tap on YouTube upload and social sharing of the intro demo; approve demo requests one-by-one; decide beta name and dark-and-gold vs softer styling.</td><td>awaiting_captain</td></tr><tr><td>P1</td><td>Eve</td><td>Orchestrate the ship-build integration; hold the structure across all six deliverables; deliver daily patient guidance per DELIVERY.md.</td><td>in_progress</td></tr><tr><td>P1</td><td>Victor Salazar</td><td>Compose the intro demo: background screen-capture video + title cards + TTS narration at 1080p.</td><td>assigned</td></tr><tr><td>P1</td><td>Alicia Grant</td><td>Design the Bridge dark-and-gold title cards and screen-window frames for the intro demo.</td><td>assigned</td></tr><tr><td>P1</td><td>Sam Whitaker</td><td>Synthesize the intro-demo narration with TTS; verify audio levels (not silent, not clipped).</td><td>assigned</td></tr><tr><td>P1</td><td>Derek Vance</td><td>ffmpeg assembly of intro-demo.mp4: concat, 1080p, burn in &#x27;STAGED DEMO - NOT PUBLISHED&#x27;, verify streams.</td><td>assigned</td></tr><tr><td>P1</td><td>Holly Mercer</td><td>Render the scripted UI walkthrough frames (screen-window background) with PIL in Bridge styling.</td><td>assigned</td></tr><tr><td>P1</td><td>Ruth Calloway</td><td>Acceptance criteria and final verification of all six deliverables. Nothing ships without her sign-off.</td><td>assigned</td></tr><tr><td>P2</td><td>Marcus Hale</td><td>Sequence remaining work after battle-stations sweep; run planning for the next build cycle; protect focus time.</td><td>assigned</td></tr><tr><td>P2</td><td>Carol Benson</td><td>Map every open ticket to Robert&#x27;s stated priorities; maintain the &#x27;what Robert actually asked for&#x27; list; reconcile gap-analysis items.</td><td>assigned</td></tr><tr><td>P2</td><td>Dana Whitfield</td><td>Architecture review of the ship-build integration; triage the normalize_package.py output for schema gaps.</td><td>assigned</td></tr><tr><td>P2</td><td>Rachel Donnelly</td><td>Verify normalize_package.py output: JSON schema conformance and CSV row counts against source DBs.</td><td>assigned</td></tr><tr><td>P2</td><td>Tom Beckett</td><td>Test db-viewer.html in a plain browser (file://): all tabs render, no external requests.</td><td>assigned</td></tr><tr><td>P2</td><td>Joey Callahan</td><td>Exercise the demo-approvals console end to end: pending -&gt; approved/denied via approve_demo.py, verify DB writes.</td><td>assigned</td></tr><tr><td>P2</td><td>Megan Sloane</td><td>Integrate the six ship-build sections into index.html; confirm offline (no external requests) and Bridge styling.</td><td>assigned</td></tr><tr><td>P2</td><td>Abby Thornton</td><td>README for the shareable zip; document the normalization schema and the exclusion list.</td><td>assigned</td></tr><tr><td>P2</td><td>Eddie Marsh</td><td>Test the demo approval workflow edge cases: unrecognized source auto-gating, double-approval attempts.</td><td>assigned</td></tr><tr><td>P2</td><td>Hank Delaney</td><td>Package normalized-datapoints.zip; verify zip contents listing; keep all builds reproducible and local.</td><td>assigned</td></tr><tr><td>P3</td><td>Cody Fletcher</td><td>Write and proof DEMO-APPROVAL-WORKFLOW.md and HOW-TO-VIEW-DATABASES.md; plain language, short.</td><td>assigned</td></tr></table></div></section>
+
+<section id="patient"><h2>Patient Guidance — Today</h2>
+<div class="card"><p>One step per day, at the patient's pace. Companionship and structure only — never medical advice.</p>
+<iframe class="today" src="../patient-guidance/today.html" title="Patient guidance today view"></iframe></div></section>
+
+<section id="requirements"><h2>Priority-1 Requirements</h2>
+<div class="card"><pre>1. Execute Priority-1 package now
+2. Encrypt all new deliverable files
+3. Dynamic resume - regenerate on demand (Word + PDF, password-protected)
+4. Crew database - names, rank, function, Left/Right brain labels
+5. Help-at-a-click console
+6. Sync checks: iCloud, Meta, Spotify, GitHub, Google
+7. Jira/GitHub/Confluence in tandem for regular AI login
+8. Dynamic calendar organization (read-only plan)
+9. Task-erase follow-up
+10. Fix duplicates + organize workspace
+</pre></div></section>
+
+<section id="demos"><h2>Demos</h2>
+<div class="card"><h3>Intro demo (screen-window background + narration)</h3>
+<video controls src="intro-demo/intro-demo.mp4"></video>
+<h3>Patient walkthrough demo</h3>
+<video controls src="../demo-video/patient-walkthrough/patient-walkthrough-demo.mp4"></video>
+<p style="color:#8c8773">Both videos are staged and private. YouTube upload and social sharing wait on the Captain's tap, one demo at a time — see <a href="demo-approvals.html" style="color:#d4af37">demo approvals</a>.</p></div></section>
+
+<section id="investor"><h2>Investor One-Pager (DRAFT)</h2>
+<div class="card"><p>Draft — private, not for distribution</p><p>USS Phoenix Ascendant</p><p>Executive summary — September 2026</p><p>Piano Manuel™ · ManuelOps</p><p>“My mission is to help others.”</p><p>— Joseph Robert Manuel IV, Captain and owner</p><p>The problem</p><p>“Helping people that are suffering at 55 like me.” Living with disability and cognitive change is disorienting, and the tools that exist are dashboards of chores — forms, portals, and walls of options built for administrators, not for a person on a bad day.</p><p>The product</p><p>A UI that walks with you as a patient.</p><p>One thing per screen. One question, one button, one memory — never a form.</p><p>Companion voice. The UI speaks gently, like a companion on the walk.</p><p>Safety within one reach. Care and emergency help never more than a tap away.</p><p>Private by construction. Test-only beta, synthetic data, real data encrypted under the Captain’s keys.</p>
+<p style="color:#8c8773">Full draft: investor-package/uss-phoenix-ascendant-executive-summary-draft.docx — private, nothing sent.</p></div></section>
+
+<section id="templates"><h2>Templates Index</h2>
+<div class="card"><table><tr><th>Template</th><th>Files</th></tr>
+<tr><td>user-story</td><td>.md + .docx in workspace/templates/</td></tr><tr><td>epic</td><td>.md + .docx in workspace/templates/</td></tr><tr><td>test-case</td><td>.md + .docx in workspace/templates/</td></tr><tr><td>acceptance-criteria</td><td>.md + .docx in workspace/templates/</td></tr><tr><td>requirements-register</td><td>.md + .docx in workspace/templates/</td></tr><tr><td>investor-doc</td><td>.md + .docx in workspace/templates/</td></tr>
+</table></div></section>
+
+<section id="battle"><h2>Battle Stations — Status Board</h2>
+<div class="card">
+<table><tr><th>Station</th><th>Status</th></tr>
+<tr><td>Gap closing (8 buildable)</td><td>Sweep running — report pending</td></tr>
+<tr><td>Dead-link sweep</td><td>Sweep running — report pending</td></tr>
+<tr><td>Bridge-control menus</td><td>Sweep running — report pending</td></tr>
+<tr><td>Force field (VPN)</td><td>Check running — report pending</td></tr>
+<tr><td>Lower levels (data stores)</td><td>Audit running — report pending</td></tr>
+</table>
+<p style="color:#8c8773">Doctrine: light phasers set on stun — quarantine, never delete. Updated when the sweep reports back.</p></div></section>
+
+<section id="data"><h2>Data</h2>
+<div class="card">
+<a class="btn" href="db-viewer.html">Open database viewer</a>
+<a class="btn ghost" href="shareable-data/normalized-datapoints.zip">Download normalized datapoints (.zip)</a>
+<a class="btn ghost" href="demo-approvals.html">Demo approvals console</a>
+<p style="color:#8c8773">199 datapoints normalized from the six share-safe databases. Private stores (contacts, health, private books, recovery material, TTS) are excluded — never packaged.</p></div></section>
+
+<footer>USS Phoenix Ascendant — ship build 2026-09-30. Staged, private, reversible. Nothing here is published or shared. "My mission is to help others." — the Captain</footer>
+</body></html>

@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#090a0c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:," />
+  <title>Eve Voice Companion</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap');
+    :root {
+      color-scheme: dark;
+      --bg: #090a0c;
+      --panel: #111318;
+      --panel-2: #171a20;
+      --line: #2a2e36;
+      --line-strong: #3a404b;
+      --text: #f6f2e9;
+      --muted: #a8adb7;
+      --dim: #757b86;
+      --accent: #eb6f4c;
+      --accent-strong: #ff825d;
+      --accent-soft: #2c1b17;
+      --green: #7fd2a0;
+      --danger: #ff8a7b;
+      --shadow: 0 24px 70px rgba(0,0,0,.42);
+      --safe-bottom: max(14px, env(safe-area-inset-bottom));
+      --safe-top: max(12px, env(safe-area-inset-top));
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; background: var(--bg); }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overscroll-behavior: none;
+    }
+    button, input, textarea, select { font: inherit; }
+    button { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--accent-strong);
+      outline-offset: 2px;
+    }
+    .app {
+      min-height: 100dvh;
+      display: grid;
+      grid-template-rows: auto minmax(0,1fr) auto;
+      max-width: 920px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .utility {
+      min-height: 58px;
+      padding: var(--safe-top) 16px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      background: rgba(9,10,12,.96);
+      z-index: 4;
+    }
+    .session-state {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: .01em;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--dim); box-shadow: 0 0 0 4px rgba(117,123,134,.1); flex: 0 0 auto; }
+    .dot.ready { background: var(--green); box-shadow: 0 0 0 4px rgba(127,210,160,.1); }
+    .top-actions { display: flex; gap: 7px; }
+    .icon-btn {
+      width: 40px; height: 40px; border: 0; border-radius: 12px;
+      display: grid; place-items: center; color: var(--muted); background: transparent; cursor: pointer;
+    }
+    .icon-btn:hover { background: var(--panel-2); color: var(--text); }
+    .icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .conversation {
+      overflow-y: auto;
+      padding: 22px 18px 28px;
+      scroll-behavior: smooth;
+      scrollbar-width: thin;
+      scrollbar-color: var(--line-strong) transparent;
+    }
+    .empty {
+      min-height: 100%;
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      text-align: center;
+      padding: 34px 0 54px;
+    }
+    .orb {
+      width: 66px; height: 66px; border-radius: 22px;
+      display: grid; place-items: center;
+      color: var(--accent-strong);
+      background:
+        radial-gradient(circle at 36% 30%, rgba(255,130,93,.26), transparent 44%),
+        var(--accent-soft);
+      border: 1px solid rgba(255,130,93,.24);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 16px 50px rgba(235,111,76,.1);
+      margin-bottom: 22px;
+    }
+    .orb svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+    .empty h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(34px, 8vw, 50px);
+      line-height: 1;
+      letter-spacing: -.035em;
+      margin: 0;
+    }
+    .empty p { margin: 14px auto 0; max-width: 450px; color: var(--muted); line-height: 1.55; font-size: 15px; }
+    .connect-btn {
+      margin-top: 24px;
+      border: 0; border-radius: 13px; padding: 12px 17px;
+      color: #160b07; background: var(--accent-strong); font-weight: 700; cursor: pointer;
+    }
+    .connect-btn:hover { background: #ff9473; }
+    .prompts {
+      width: min(100%, 560px);
+      margin-top: 30px;
+      display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px;
+    }
+    .prompt-chip {
+      min-height: 54px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line);
+      background: var(--panel); color: var(--muted); cursor: pointer; text-align: left; font-size: 13px; line-height: 1.3;
+    }
+    .prompt-chip:hover { border-color: var(--line-strong); color: var(--text); }
+    .messages { width: min(100%, 720px); margin: 0 auto; display: grid; gap: 20px; }
+    .message { display: grid; gap: 7px; max-width: 82%; animation: arrive .22s ease-out both; }
+    .message.user { justify-self: end; }
+    .message.assistant { justify-self: start; }
+    .role { color: var(--dim); font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; padding: 0 4px; }
+    .message.user .role { text-align: right; }
+    .bubble { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.58; font-size: 15px; }
+    .user .bubble { background: var(--accent-soft); border: 1px solid rgba(255,130,93,.18); padding: 12px 15px; border-radius: 17px 17px 5px 17px; color: #ffe9e1; }
+    .assistant .bubble { color: var(--text); padding: 2px 4px; }
+    .message-tools { display: flex; gap: 4px; }
+    .speak-btn { border: 0; background: transparent; color: var(--dim); min-width: 34px; min-height: 34px; border-radius: 9px; display: inline-grid; place-items: center; cursor: pointer; }
+    .speak-btn:hover { color: var(--text); background: var(--panel-2); }
+    .speak-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.9; }
+    .thinking { display: inline-flex; align-items: center; gap: 5px; padding: 6px 4px; }
+    .thinking i { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); animation: pulse 1s infinite ease-in-out; }
+    .thinking i:nth-child(2) { animation-delay: .14s; } .thinking i:nth-child(3) { animation-delay: .28s; }
+    .composer-wrap {
+      padding: 10px 16px var(--safe-bottom);
+      background: linear-gradient(180deg, rgba(9,10,12,0), var(--bg) 18%);
+      position: relative; z-index: 5;
+    }
+    .notice { width: min(100%, 720px); margin: 0 auto 8px; min-height: 17px; color: var(--dim); font-size: 11px; text-align: center; }
+    .notice.error { color: var(--danger); }
+    .composer {
+      width: min(100%, 720px); margin: 0 auto;
+      border: 1px solid var(--line-strong); background: var(--panel);
+      border-radius: 18px; padding: 8px;
+      display: grid; grid-template-columns: 44px minmax(0,1fr) 44px; align-items: end; gap: 4px;
+      box-shadow: 0 12px 34px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.03);
+    }
+    .composer:focus-within { border-color: #6a4b42; }
+    textarea {
+      resize: none; width: 100%; min-height: 42px; max-height: 136px; padding: 10px 6px 8px;
+      color: var(--text); background: transparent; border: 0; outline: 0; line-height: 1.4;
+    }
+    textarea::placeholder { color: #777d88; }
+    .compose-btn { width: 44px; height: 44px; border-radius: 13px; border: 0; display: grid; place-items: center; cursor: pointer; }
+    .compose-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .mic { background: transparent; color: var(--muted); }
+    .mic:hover { background: var(--panel-2); color: var(--text); }
+    .mic.listening { background: #361b18; color: var(--accent-strong); animation: micPulse 1.4s infinite; }
+    .send { background: var(--accent-strong); color: #1a0b06; }
+    .send:disabled { background: #31343a; color: #6e737d; cursor: default; }
+    .send.stop { background: var(--panel-2); color: var(--danger); border: 1px solid #5c302b; }
+    .sheet-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.86); z-index: 20; opacity: 0; pointer-events: none; transition: opacity .18s ease; }
+    .sheet-backdrop.open { opacity: 1; pointer-events: auto; }
+    .sheet {
+      position: absolute; right: 14px; top: max(14px, env(safe-area-inset-top));
+      width: min(430px, calc(100% - 28px)); max-height: calc(100dvh - 28px); overflow: auto;
+      border: 1px solid var(--line-strong); border-radius: 22px; background: #101217; box-shadow: var(--shadow);
+      transform: translateY(-10px) scale(.98); opacity: 0; transition: .2s ease; padding: 20px;
+    }
+    .open .sheet { transform: none; opacity: 1; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
+    .sheet h2 { font-family: "Newsreader", Georgia, serif; margin: 0; font-size: 29px; font-weight: 500; }
+    .close { border: 0; border-radius: 10px; width: 36px; height: 36px; color: var(--muted); background: var(--panel-2); cursor: pointer; font-size: 22px; line-height: 1; }
+    .field { display: grid; gap: 7px; margin-top: 15px; }
+    .field label, .group-label { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .03em; }
+    .field input, .field select {
+      width: 100%; min-height: 46px; border-radius: 11px; border: 1px solid var(--line);
+      background: #0b0c0f; color: var(--text); padding: 10px 12px; outline: 0;
+    }
+    .field small { color: var(--dim); line-height: 1.4; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .toggle-row { margin-top: 19px; display: flex; justify-content: space-between; gap: 16px; align-items: center; color: var(--text); font-size: 14px; }
+    .toggle { width: 48px; height: 28px; position: relative; display: inline-block; flex: 0 0 auto; }
+    .toggle input { opacity: 0; width: 0; height: 0; }
+    .track { position: absolute; inset: 0; background: #30343b; border-radius: 20px; transition: .16s ease; cursor: pointer; }
+    .track::after { content: ""; position: absolute; width: 22px; height: 22px; left: 3px; top: 3px; border-radius: 50%; background: #d7d8dc; transition: .16s ease; }
+    .toggle input:checked + .track { background: var(--accent); }
+    .toggle input:checked + .track::after { transform: translateX(20px); background: white; }
+    .save {
+      width: 100%; min-height: 48px; margin-top: 22px; border: 0; border-radius: 12px;
+      color: #190c07; background: var(--accent-strong); font-weight: 700; cursor: pointer;
+    }
+    .privacy { margin: 15px 0 0; color: var(--dim); font-size: 11px; line-height: 1.5; }
+    .toast { position: fixed; left: 50%; bottom: calc(var(--safe-bottom) + 94px); transform: translate(-50%, 12px); background: #272b32; border: 1px solid var(--line-strong); color: var(--text); padding: 10px 14px; border-radius: 11px; box-shadow: var(--shadow); font-size: 13px; opacity: 0; pointer-events: none; transition: .2s ease; z-index: 30; }
+    .toast.show { opacity: 1; transform: translate(-50%,0); }
+    @keyframes pulse { 0%,80%,100% { opacity:.25; transform:scale(.8)} 40% {opacity:1; transform:scale(1)} }
+    @keyframes micPulse { 50% { box-shadow: inset 0 0 0 2px rgba(255,130,93,.26), 0 0 0 4px rgba(255,130,93,.08); } }
+    @keyframes arrive { from { opacity: 0; transform: translateY(5px); } }
+    @media (max-width: 620px) {
+      .conversation { padding: 14px 14px 20px; }
+      .message { max-width: 91%; }
+      .prompts { grid-template-columns: 1fr; }
+      .prompt-chip { min-height: 46px; text-align: center; }
+      .empty { align-content: center; padding-bottom: 24px; }
+      .composer-wrap { padding-left: 10px; padding-right: 10px; }
+      .split { grid-template-columns: 1fr; gap: 0; }
+      .sheet { position: absolute; top: auto; right: 8px; left: 8px; bottom: max(8px, env(safe-area-inset-bottom)); width: auto; max-height: calc(100dvh - 24px); border-radius: 22px; transform: translateY(18px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="utility">
+      <div class="session-state" aria-live="polite"><span class="dot" id="statusDot"></span><span id="sessionLabel">Connect a model to begin</span></div>
+      <div class="top-actions">
+        <button class="icon-btn" id="newChat" type="button" aria-label="New conversation" title="New conversation">
+          <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <button class="icon-btn" id="openSettings" type="button" aria-label="Open connection settings" title="Settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.83 2.83-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V21h-4v-.08A1.7 1.7 0 0 0 8.96 19.4a1.7 1.7 0 0 0-1.88.34l-.06.06-2.83-2.83.06-.06A1.7 1.7 0 0 0 4.6 15 1.7 1.7 0 0 0 3 14H3v-4h.08A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.88l-.06-.06 2.83-2.83.06.06A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3h4a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.88-.34l.06-.06 2.83 2.83-.06.06A1.7 1.7 0 0 0 19.4 9c.13.62.68 1.07 1.32 1.08H21v4h-.08A1.7 1.7 0 0 0 19.4 15Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="conversation" id="conversation" aria-label="Conversation">
+      <div class="empty" id="emptyState">
+        <div class="orb" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg></div>
+        <h1>What’s on your mind?</h1>
+        <p>Talk naturally or type. Replies can be read aloud using your iPhone’s voices.</p>
+        <button class="connect-btn" id="connectButton" type="button">Connect your model</button>
+        <div class="prompts" aria-label="Conversation starters">
+          <button class="prompt-chip" type="button" data-prompt="Help me think through an idea.">Think through an idea</button>
+          <button class="prompt-chip" type="button" data-prompt="Draft a clear message for me.">Draft a message</button>
+          <button class="prompt-chip" type="button" data-prompt="Give me a concise plan for today.">Plan the day</button>
+        </div>
+      </div>
+      <div class="messages" id="messages" hidden></div>
+    </section>
+
+    <footer class="composer-wrap">
+      <div class="notice" id="notice">Connection details last for this open session only.</div>
+      <form class="composer" id="composer">
+        <button class="compose-btn mic" id="micButton" type="button" aria-label="Start voice input" title="Voice input">
+          <svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="12" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg>
+        </button>
+        <textarea id="messageInput" rows="1" placeholder="Message Eve…" aria-label="Message"></textarea>
+        <button class="compose-btn send" id="sendButton" type="submit" aria-label="Send message" disabled>
+          <svg id="sendIcon" viewBox="0 0 24 24"><path d="m5 12 14-7-4.5 14-2.8-5.7L5 12Z"/><path d="m11.7 13.3 3-3"/></svg>
+        </button>
+      </form>
+    </footer>
+  </main>
+
+  <div class="sheet-backdrop" id="settingsBackdrop" aria-hidden="true">
+    <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="sheet-head">
+        <h2 id="settingsTitle">Connection</h2>
+        <button class="close" id="closeSettings" type="button" aria-label="Close settings">×</button>
+      </div>
+      <div class="field">
+        <label for="apiKey">API key</label>
+        <input id="apiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste your key" />
+      </div>
+      <div class="field">
+        <label for="endpoint">Chat completions endpoint</label>
+        <input id="endpoint" type="url" inputmode="url" autocapitalize="off" spellcheck="false" value="https://api.openai.com/v1/chat/completions" />
+        <small>Your key is sent only to the endpoint shown here.</small>
+      </div>
+      <div class="field">
+        <label for="model">Model</label>
+        <input id="model" type="text" autocapitalize="off" spellcheck="false" value="gpt-4o-mini" />
+      </div>
+      <div class="split">
+        <div class="field">
+          <label for="voiceSelect">Speaking voice</label>
+          <select id="voiceSelect"><option value="">System default</option></select>
+        </div>
+        <div class="field">
+          <label for="speedSelect">Speaking speed</label>
+          <select id="speedSelect">
+            <option value="0.85">Relaxed</option>
+            <option value="1" selected>Natural</option>
+            <option value="1.15">Quick</option>
+          </select>
+        </div>
+      </div>
+      <div class="toggle-row">
+        <span>Read replies aloud</span>
+        <label class="toggle"><input id="autoSpeak" type="checkbox" checked /><span class="track"></span></label>
+      </div>
+      <button class="save" id="saveSettings" type="button">Use this connection</button>
+      <p class="privacy">The key and conversation stay in memory for this open tab and are cleared when the page reloads or closes.</p>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    (() => {
+      const $ = id => document.getElementById(id);
+      const state = {
+        key: '', endpoint: 'https://api.openai.com/v1/chat/completions', model: 'gpt-4o-mini',
+        messages: [], busy: false, controller: null, voiceName: '', rate: 1, autoSpeak: true, recognition: null
+      };
+      const els = {
+        backdrop: $('settingsBackdrop'), key: $('apiKey'), endpoint: $('endpoint'), model: $('model'),
+        voice: $('voiceSelect'), speed: $('speedSelect'), autoSpeak: $('autoSpeak'), input: $('messageInput'),
+        send: $('sendButton'), mic: $('micButton'), empty: $('emptyState'), messages: $('messages'),
+        conversation: $('conversation'), notice: $('notice'), label: $('sessionLabel'), dot: $('statusDot'), toast: $('toast')
+      };
+
+      function icon(name) {
+        const icons = {
+          speaker: '<svg viewBox="0 0 24 24"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a8 8 0 0 1 0 11"/></svg>',
+          stop: '<svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>',
+          send: '<svg viewBox="0 0 24 24"><path d="m5 12 14-7-4.5 14-2.8-5.7L5 12Z"/><path d="m11.7 13.3 3-3"/></svg>'
+        };
+        return icons[name];
+      }
+      function setStatus(text, type = '') {
+        els.notice.textContent = text;
+        els.notice.className = 'notice' + (type ? ' ' + type : '');
+      }
+      function showToast(text) {
+        els.toast.textContent = text; els.toast.classList.add('show');
+        clearTimeout(showToast.timer); showToast.timer = setTimeout(() => els.toast.classList.remove('show'), 1700);
+      }
+      function openSettings() {
+        els.key.value = state.key;
+        els.endpoint.value = state.endpoint;
+        els.model.value = state.model;
+        els.voice.value = state.voiceName;
+        els.speed.value = String(state.rate);
+        els.autoSpeak.checked = state.autoSpeak;
+        els.backdrop.classList.add('open'); els.backdrop.setAttribute('aria-hidden','false');
+        setTimeout(() => els.key.focus(), 80);
+      }
+      function closeSettings() {
+        els.backdrop.classList.remove('open'); els.backdrop.setAttribute('aria-hidden','true');
+      }
+      function saveSettings() {
+        const key = els.key.value.trim(), endpoint = els.endpoint.value.trim(), model = els.model.value.trim();
+        if (!key || !endpoint || !model) { showToast('Add a key, endpoint, and model.'); return; }
+        try { const u = new URL(endpoint); if (u.protocol !== 'https:') throw new Error(); }
+        catch { showToast('Use a valid HTTPS endpoint.'); return; }
+        state.key = key; state.endpoint = endpoint; state.model = model;
+        state.voiceName = els.voice.value; state.rate = Number(els.speed.value); state.autoSpeak = els.autoSpeak.checked;
+        els.label.textContent = model + ' connected for this session'; els.dot.classList.add('ready');
+        setStatus('Voice input and spoken replies are ready.');
+        closeSettings(); updateSend(); showToast('Connected');
+      }
+      function updateSend() {
+        if (state.busy) { els.send.disabled = false; els.send.classList.add('stop'); els.send.innerHTML = icon('stop'); els.send.setAttribute('aria-label','Stop response'); return; }
+        els.send.classList.remove('stop'); els.send.innerHTML = icon('send'); els.send.setAttribute('aria-label','Send message');
+        els.send.disabled = !els.input.value.trim();
+      }
+      function resizeInput() { els.input.style.height = 'auto'; els.input.style.height = Math.min(els.input.scrollHeight,136) + 'px'; }
+      function revealMessages() { els.empty.hidden = true; els.messages.hidden = false; }
+      function addMessage(role, text, transient = false) {
+        revealMessages();
+        const article = document.createElement('article');
+        article.className = 'message ' + role;
+        article.innerHTML = '<div class="role">' + (role === 'user' ? 'You' : 'Eve') + '</div>';
+        const bubble = document.createElement('div'); bubble.className = 'bubble';
+        if (transient) bubble.innerHTML = '<span class="thinking" aria-label="Thinking"><i></i><i></i><i></i></span>';
+        else bubble.textContent = text;
+        article.appendChild(bubble);
+        if (role === 'assistant' && !transient) {
+          const tools = document.createElement('div'); tools.className = 'message-tools';
+          const speak = document.createElement('button'); speak.type = 'button'; speak.className = 'speak-btn'; speak.setAttribute('aria-label','Read reply aloud'); speak.innerHTML = icon('speaker');
+          speak.addEventListener('click', () => speakText(text)); tools.appendChild(speak); article.appendChild(tools);
+        }
+        els.messages.appendChild(article); els.conversation.scrollTop = els.conversation.scrollHeight;
+        return article;
+      }
+      function speakText(text) {
+        if (!('speechSynthesis' in window)) { setStatus('Speech playback is not available in this browser.', 'error'); return; }
+        speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text); utterance.rate = state.rate;
+        const selected = speechSynthesis.getVoices().find(v => v.name === state.voiceName); if (selected) utterance.voice = selected;
+        speechSynthesis.speak(utterance);
+      }
+      function populateVoices() {
+        if (!('speechSynthesis' in window)) return;
+        const voices = speechSynthesis.getVoices().filter(v => /^en([_-]|$)/i.test(v.lang));
+        const current = els.voice.value;
+        els.voice.innerHTML = '<option value="">System default</option>';
+        voices.forEach(v => { const o = document.createElement('option'); o.value = v.name; o.textContent = v.name + ' · ' + v.lang; els.voice.appendChild(o); });
+        els.voice.value = current || state.voiceName;
+      }
+      function extractText(data) {
+        const chat = data?.choices?.[0]?.message?.content;
+        if (typeof chat === 'string') return chat;
+        if (Array.isArray(chat)) return chat.map(p => p.text || '').join('');
+        if (typeof data?.output_text === 'string') return data.output_text;
+        const output = Array.isArray(data?.output) ? data.output.flatMap(o => o.content || []).map(c => c.text || '').join('') : '';
+        return output || '';
+      }
+      async function sendMessage(text) {
+        if (state.busy) { state.controller?.abort(); return; }
+        if (!state.key) { openSettings(); showToast('Connect your model first.'); return; }
+        const clean = text.trim(); if (!clean) return;
+        state.messages.push({ role: 'user', content: clean }); addMessage('user', clean);
+        els.input.value = ''; resizeInput(); state.busy = true; updateSend();
+        setStatus('Thinking…'); const pending = addMessage('assistant','',true); state.controller = new AbortController();
+        try {
+          const response = await fetch(state.endpoint, {
+            method: 'POST', signal: state.controller.signal,
+            headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + state.key },
+            body: JSON.stringify({ model: state.model, messages: [{ role:'system', content:'You are Eve, a warm, thoughtful voice companion. Be clear, grounded, and conversational. Prefer concise answers unless the user asks for depth.' }, ...state.messages] })
+          });
+          const raw = await response.text(); let data = {}; try { data = JSON.parse(raw); } catch {}
+          if (!response.ok) throw new Error(data?.error?.message || ('The model returned HTTP ' + response.status + '.'));
+          const reply = extractText(data).trim(); if (!reply) throw new Error('The model returned no readable text.');
+          pending.remove(); state.messages.push({ role:'assistant', content:reply }); addMessage('assistant', reply);
+          setStatus('Reply complete.'); if (state.autoSpeak) speakText(reply);
+        } catch (err) {
+          pending.remove();
+          if (err.name === 'AbortError') setStatus('Response stopped.');
+          else { setStatus(err.message || 'Could not reach the model.', 'error'); addMessage('assistant', 'I couldn’t connect. Check the endpoint, model, and key in Settings, then try again.'); }
+        } finally { state.busy = false; state.controller = null; updateSend(); }
+      }
+      function setupRecognition() {
+        const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!Recognition) { els.mic.disabled = true; els.mic.title = 'Voice input is not available in this browser'; els.mic.style.opacity = '.35'; return; }
+        const r = new Recognition(); r.lang = 'en-US'; r.interimResults = true; r.continuous = false;
+        r.onstart = () => { els.mic.classList.add('listening'); els.mic.setAttribute('aria-label','Stop voice input'); setStatus('Listening…'); };
+        r.onresult = e => { let transcript = ''; for (let i=e.resultIndex;i<e.results.length;i++) transcript += e.results[i][0].transcript; els.input.value = transcript; resizeInput(); updateSend(); };
+        r.onerror = e => { if (e.error !== 'aborted') setStatus('Voice input could not start. Check microphone permission.', 'error'); };
+        r.onend = () => { els.mic.classList.remove('listening'); els.mic.setAttribute('aria-label','Start voice input'); if (els.input.value.trim()) setStatus('Voice captured. Tap send when ready.'); };
+        state.recognition = r;
+      }
+
+      $('openSettings').addEventListener('click', openSettings); $('connectButton').addEventListener('click', openSettings); $('closeSettings').addEventListener('click', closeSettings); $('saveSettings').addEventListener('click', saveSettings);
+      els.backdrop.addEventListener('click', e => { if (e.target === els.backdrop) closeSettings(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && els.backdrop.classList.contains('open')) closeSettings(); });
+      els.input.addEventListener('input', () => { resizeInput(); updateSend(); });
+      els.input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); if (els.input.value.trim()) sendMessage(els.input.value); } });
+      $('composer').addEventListener('submit', e => { e.preventDefault(); state.busy ? state.controller?.abort() : sendMessage(els.input.value); });
+      els.mic.addEventListener('click', () => { if (!state.recognition) return; els.mic.classList.contains('listening') ? state.recognition.stop() : state.recognition.start(); });
+      $('newChat').addEventListener('click', () => { state.controller?.abort(); speechSynthesis?.cancel(); state.messages = []; els.messages.innerHTML = ''; els.messages.hidden = true; els.empty.hidden = false; els.input.value = ''; resizeInput(); updateSend(); setStatus(state.key ? 'New conversation ready.' : 'Connection details last for this open session only.'); showToast('New conversation'); });
+      document.querySelectorAll('[data-prompt]').forEach(b => b.addEventListener('click', () => { els.input.value = b.dataset.prompt; resizeInput(); updateSend(); els.input.focus(); }));
+      if ('speechSynthesis' in window) { populateVoices(); speechSynthesis.onvoiceschanged = populateVoices; }
+      setupRecognition(); updateSend();
+    })();
+  </script>
+</body>
+</html>

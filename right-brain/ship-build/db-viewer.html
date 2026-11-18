@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Database Viewer — zero install</title><style>
+body{background:#0a0e1a;color:#ebe1c8;font-family:Georgia,serif;margin:0;padding:0}
+header{background:#181e30;border-bottom:3px solid #d4af37;padding:28px 40px}
+h1{color:#d4af37;margin:0;font-size:40px}
+.sub{color:#8c8773;font-size:18px;margin-top:8px}
+nav{background:#141a2c;padding:14px 40px;border-bottom:1px solid #d4af37}
+nav a{color:#d4af37;margin-right:26px;text-decoration:none;font-size:18px}
+nav a:hover{text-decoration:underline}
+section{padding:30px 40px;border-bottom:1px solid #2a2f45;max-width:1200px}
+h2{color:#d4af37;font-size:30px}
+h3{color:#d4af37}
+.card{border:2px solid #d4af37;border-radius:14px;padding:20px;margin:16px 0;background:#101527}
+pre{background:#0d1220;border:1px solid #2a2f45;border-radius:10px;padding:18px;overflow-x:auto;white-space:pre-wrap;color:#e8e0c8;font-size:15px}
+video{width:100%;max-width:960px;border:2px solid #d4af37;border-radius:12px}
+iframe.today{width:100%;height:640px;border:2px solid #d4af37;border-radius:12px;background:#0a0e1a}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{border:1px solid #2a2f45;padding:10px 14px;text-align:left;font-size:16px}
+th{color:#d4af37;background:#141a2c}
+.badge{display:inline-block;border:2px solid #c83c3c;color:#c83c3c;border-radius:8px;padding:6px 14px;font-weight:bold;margin:10px 0}
+.btn{display:inline-block;background:#d4af37;color:#0a0e1a;border:none;border-radius:10px;padding:12px 26px;font-size:18px;margin:8px 12px 8px 0;text-decoration:none;font-weight:bold}
+.btn.ghost{background:transparent;color:#d4af37;border:2px solid #d4af37}
+footer{padding:30px 40px;color:#8c8773;font-size:15px}
+code{background:#0d1220;padding:2px 8px;border-radius:6px;color:#e8e0c8}
+</style></head>
+<body>
+<header><h1>DATABASE VIEWER</h1>
+<div class="sub">Read the ship's databases with zero installs — just this page, in any browser. Read-only.</div></header>
+<nav><a href="index.html">Ship build</a><a href="HOW-TO-VIEW-DATABASES.md">How-to doc</a></nav>
+<section><h2>Pick a database</h2><div><button class="btn ghost" onclick="showTab(0)">Crew</button><button class="btn ghost" onclick="showTab(1)">Priority-1 requirements</button><button class="btn ghost" onclick="showTab(2)">Templates</button><button class="btn ghost" onclick="showTab(3)">Mission ops</button><button class="btn ghost" onclick="showTab(4)">Patient guidance</button></div>
+<div id="tab0" class="tabcard card" style="display:block"><h3>Crew</h3><pre>CREW ROSTER — 19 entries (2026-09-29)
+Robert — Captain / Owner — RIGHT BRAIN (creative) — active
+Eve — Second in Command, Chief of Staff, CEO, First Officer Commander — LEFT BRAIN (structural) — active
+Dev team (17 working personas, not real people):
+Marcus Hale (EM) · Carol Benson (PM)
+Squad A: Dana Whitfield (lead), Rachel Donnelly, Tom Beckett, Joey Callahan, Megan Sloane, Cody Fletcher
+Squad B: Victor Salazar (lead), Alicia Grant, Sam Whitaker, Derek Vance, Holly Mercer, Abby Thornton
+QA: Ruth Calloway (Sr), Eddie Marsh · DevOps: Hank Delaney
+</pre></div><div id="tab1" class="tabcard card" style="display:none"><h3>Priority-1 requirements</h3><pre>1. Execute Priority-1 package now
+2. Encrypt all new deliverable files
+3. Dynamic resume - regenerate on demand (Word + PDF, password-protected)
+4. Crew database - names, rank, function, Left/Right brain labels
+5. Help-at-a-click console
+6. Sync checks: iCloud, Meta, Spotify, GitHub, Google
+7. Jira/GitHub/Confluence in tandem for regular AI login
+8. Dynamic calendar organization (read-only plan)
+9. Task-erase follow-up
+10. Fix duplicates + organize workspace
+</pre></div><div id="tab2" class="tabcard card" style="display:none"><h3>Templates</h3><pre>TEMPLATES REGISTER — 2026-09-29
+========================================
+1. User Story Template [user-story / md] v1.0
+2. User Story Template [user-story / docx] v1.0
+3. Epic Template [epic / md] v1.0
+4. Test Case Template [test-case / md] v1.0
+5. Test Case Template [test-case / docx] v1.0
+6. Acceptance Criteria Template [acceptance-criteria / md] v1.0
+7. Acceptance Criteria Template [acceptance-criteria / docx] v1.0
+8. Requirements Register Template [requirements-register / md] v1.0
+9. Investor Document Template [investor-doc / md] v1.0
+========================================
+9 template files stored. Bodies live as files in ~/workspace/templates/.
+</pre></div><div id="tab3" class="tabcard card" style="display:none"><h3>Mission ops</h3><pre>MISSION OPS — inline view
+exported 2026-09-30T02:38:27Z
+
+== ASSIGNMENTS ==
+[P1] Robert — Captain / Owner — creative right brain
+    task: Final tap on YouTube upload and social sharing of the intro demo; approve demo requests one-by-one; decide beta name and dark-and-gold vs softer styling.
+    status: awaiting_captain
+[P1] Eve — Second in Command, Chief of Staff, CEO, First Officer Commander — structural left brain
+    task: Orchestrate the ship-build integration; hold the structure across all six deliverables; deliver daily patient guidance per DELIVERY.md.
+    status: in_progress
+[P1] Victor Salazar — Tech Lead, Squad B
+    task: Compose the intro demo: background screen-capture video + title cards + TTS narration at 1080p.
+    status: assigned
+[P1] Alicia Grant — Squad B
+    task: Design the Bridge dark-and-gold title cards and screen-window frames for the intro demo.
+    status: assigned
+[P1] Sam Whitaker — Squad B
+    task: Synthesize the intro-demo narration with TTS; verify audio levels (not silent, not clipped).
+    status: assigned
+[P1] Derek Vance — Squad B
+    task: ffmpeg assembly of intro-demo.mp4: concat, 1080p, burn in &#x27;STAGED DEMO - NOT PUBLISHED&#x27;, verify streams.
+    status: assigned
+[P1] Holly Mercer — Squad B
+    task: Render the scripted UI walkthrough frames (screen-window background) with PIL in Bridge styling.
+    status: assigned
+[P1] Ruth Calloway — Senior QA
+    task: Acceptance criteria and final verification of all six deliverables. Nothing ships without her sign-off.
+    status: assigned
+[P2] Marcus Hale — Engineering Manager (EM)
+    task: Sequence remaining work after battle-stations sweep; run planning for the next build cycle; protect focus time.
+    status: assigned
+[P2] Carol Benson — Project Manager (PM)
+    task: Map every open ticket to Robert&#x27;s stated priorities; maintain the &#x27;what Robert actually asked for&#x27; list; reconcile gap-analysis items.
+    status: assigned
+[P2] Dana Whitfield — Tech Lead, Squad A
+    task: Architecture review of the ship-build integration; triage the normalize_package.py output for schema gaps.
+    status: assigned
+[P2] Rachel Donnelly — Squad A
+    task: Verify normalize_package.py output: JSON schema conformance and CSV row counts against source DBs.
+    status: assigned
+[P2] Tom Beckett — Squad A
+    task: Test db-viewer.html in a plain browser (file://): all tabs render, no external requests.
+    status: assigned
+[P2] Joey Callahan — Squad A
+    task: Exercise the demo-approvals console end to end: pending -&gt; approved/denied via approve_demo.py, verify DB writes.
+    status: assigned
+[P2] Megan Sloane — Squad A
+    task: Integrate the six ship-build sections into index.html; confirm offline (no external requests) and Bridge styling.
+    status: assigned
+[P2] Abby Thornton — Squad B
+    task: README for the shareable zip; document the normalization schema and the exclusion list.
+    status: assigned
+[P2] Eddie Marsh — QA
+    task: Test the demo approval workflow edge cases: unrecognized source auto-gating, double-approval attempts.
+    status: assigned
+[P2] Hank Delaney — DevOps
+    task: Package normalized-datapoints.zip; verify zip contents listing; keep all builds reproducible and local.
+    status: assigned
+[P3] Cody Fletcher — Squad A
+    task: Write and proof DEMO-APPROVAL-WORKFLOW.md and HOW-TO-VIEW-DATABASES.md; plain language, short.
+    status: assigned
+
+== DEMO REQUESTS ==
+#1 Example Colleague (recognized) -&gt; intro-demo.mp4 (screen-window background + narration) [pending]
+#2 Unknown Web Visitor (unrecognized) -&gt; patient-walkthrough-demo.mp4 [pending]
+#3 Family Friend (recognized) -&gt; investor one-pager walkthrough [pending]
+</pre></div><div id="tab4" class="tabcard card" style="display:none"><h3>Patient guidance</h3><pre>PATIENT GUIDANCE — inline view (generated from patient_guidance.sqlite3)
+Private. Synthetic seed content; Robert&#x27;s own words lead. No medical content.
+
+== DAILY STEPS (7-day starter rhythm) ==
+[2026-09-30] [pending] Welcome aboard.
+    One calm check-in to open the walk. How are you feeling today? Good, okay, or rough — one tap. That&#x27;s the whole step.
+[2026-10-01] [pending] One memory.
+    Take one memory from today and keep it safe — a sound, a face, a small good thing. One memory at a time. That is how we rise.
+[2026-10-02] [pending] Drink some water.
+    A small kindness for the body that carries you. One glass. Slow. Nothing more is asked of you today.
+[2026-10-03] [pending] Open a window.
+    Let some air in, or step outside for one minute. Notice one thing — a bird, a cloud, the light. One thing is enough.
+[2026-10-04] [pending] Reach one person you love.
+    A call, a text, a wave across the room. Companionship is the whole point of this ship. (Your own numbers only — nothing here is ever invented.)
+[2026-10-05] [pending] Play one song.
+    You are a piano player. Sit down for one song, or play one recording you love. Music is where this whole voyage began.
+[2026-10-06] [pending] Rest, and look back.
+    Evening landing. Look at the small wins you logged this week — each one kept, each one yours. Rise again, one memory at a time.
+
+== ROUTINES ==
+[morning_launch] Morning launch
+    One step for today. Just one. Read it here, or tap and Eve will read it aloud for you. You set the pace.
+[midday] Midday check-in
+    How are you feeling? Good, okay, or rough — one tap. No wrong answer. The ship adjusts to you, not the other way around.
+[evening_landing] Evening landing
+    One small win, logged. Tell Eve one good thing from today — however small — and it gets kept safe. One memory at a time. That is how we rise.
+
+== WINS LOG ==
+[2026-09-29] (seed) Seeded example: watched the patient walkthrough all the way through — the first win on the ship.
+
+== GUIDANCE NOTES (his words) ==
+[mission] My mission is to help others.
+[like_me] Helping people that are suffering at 55 like me.
+[walk] A UI that walks with you as a patient.
+[pace] One step at a time, at your pace.
+[plain_words] One thing per screen. Plain words. No walls of buttons.
+[safety] Safety is always within one reach. You are never alone on this ship.
+[rise] Rise again, one memory at a time.
+[at_scale] Companionship. Structure. Dignity. Patients and families, everywhere — rising together.
+</pre></div>
+<div class="card"><h3>Normalized datapoints (share-safe)</h3>
+<p>199 datapoints across 6 databases, one schema: entity / id / type / label / detail / source_db / exported_at.</p>
+<a class="btn ghost" href="shareable-data/normalized-datapoints.zip">Download the zip</a>
+<p style="color:#8c8773">For full SQL power, see the how-to doc: DB Browser for SQLite, or the sqlite3 command line.</p></div>
+</section>
+<script>
+function showTab(i){
+  document.querySelectorAll('.tabcard').forEach((el,j)=>{el.style.display = j===i ? 'block':'none';});
+}
+</script>
+</body></html>

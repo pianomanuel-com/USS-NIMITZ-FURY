@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#171513" />
+  <link rel="icon" href="data:," />
+  <title>AI Exchange — Concentric Circles of Joy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #f5f2eb;
+      --paper-deep: #e8e1d6;
+      --ink: #211d19;
+      --muted: #665e55;
+      --line: #b6aa99;
+      --panel: #fffdf8;
+      --panel-2: #eee8de;
+      --accent: #8d342e;
+      --accent-ink: #fff8f2;
+      --brass: #9a6d22;
+      --focus: #006b66;
+      --shadow: 0 24px 70px rgba(45, 35, 22, .13);
+      --ring-1: #9d3c34;
+      --ring-2: #aa512f;
+      --ring-3: #a96c2a;
+      --ring-4: #9a7c2e;
+      --ring-5: #718244;
+      --ring-6: #3f8068;
+      --ring-7: #357779;
+      --ring-8: #426f8e;
+      --ring-9: #665f89;
+      --ring-10: #805577;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #171513;
+        --paper-deep: #211e1a;
+        --ink: #f5efe5;
+        --muted: #c8bfb3;
+        --line: #6d6257;
+        --panel: #211e1a;
+        --panel-2: #2a2621;
+        --accent: #d47a6d;
+        --accent-ink: #1b1110;
+        --brass: #d0a85c;
+        --focus: #6cc9c0;
+        --shadow: 0 28px 80px rgba(0, 0, 0, .34);
+        --ring-1: #e07d70;
+        --ring-2: #dd9162;
+        --ring-3: #d5a75a;
+        --ring-4: #c9b568;
+        --ring-5: #a4b973;
+        --ring-6: #73b596;
+        --ring-7: #65aeb0;
+        --ring-8: #76a3c4;
+        --ring-9: #9c91bd;
+        --ring-10: #b987a9;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-width: 320px; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      background:
+        linear-gradient(90deg, transparent 0 49.8%, color-mix(in srgb, var(--line) 12%, transparent) 49.8% 50.2%, transparent 50.2%),
+        var(--paper);
+      color: var(--ink);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+
+    button { font: inherit; }
+
+    .page {
+      width: min(1220px, 100%);
+      margin: 0 auto;
+      padding: clamp(16px, 3vw, 34px);
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .utility-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--muted);
+      font-size: .82rem;
+      letter-spacing: .025em;
+    }
+
+    .status::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 14%, transparent);
+    }
+
+    .count {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--brass);
+      font-size: .8rem;
+    }
+
+    .workspace {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(440px, .94fr) minmax(380px, .8fr);
+      align-items: center;
+      gap: clamp(26px, 5vw, 76px);
+    }
+
+    .orbit-stage {
+      position: relative;
+      width: min(100%, 620px);
+      margin-inline: auto;
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      isolation: isolate;
+    }
+
+    .orbit-stage::after {
+      content: "";
+      position: absolute;
+      width: 19%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--panel);
+      box-shadow: 0 12px 34px color-mix(in srgb, var(--ink) 13%, transparent);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .rings {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .ring-track {
+      fill: none;
+      stroke-width: 13;
+      opacity: .54;
+      cursor: pointer;
+      pointer-events: stroke;
+      transition: opacity 160ms ease, stroke-width 160ms ease;
+    }
+
+    .ring-track.active {
+      opacity: 1;
+      stroke-width: 18;
+    }
+
+    .ring {
+      fill: var(--panel);
+      stroke: var(--ring-color);
+      stroke-width: 3;
+      cursor: pointer;
+      outline: none;
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: fill 160ms ease, transform 160ms ease;
+    }
+
+    .ring:hover,
+    .ring:focus-visible,
+    .ring.active {
+      fill: var(--ring-color);
+      transform: scale(1.22);
+    }
+
+    .ring:focus-visible { filter: drop-shadow(0 0 4px var(--focus)); }
+
+    .marker {
+      cursor: pointer;
+      outline: none;
+    }
+
+    .marker circle {
+      fill: var(--panel);
+      stroke: var(--marker-color);
+      stroke-width: 2.5;
+      transition: fill 160ms ease, transform 160ms ease;
+      transform-origin: center;
+      transform-box: fill-box;
+    }
+
+    .marker text {
+      fill: var(--ink);
+      font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace;
+      text-anchor: middle;
+      dominant-baseline: central;
+      pointer-events: none;
+    }
+
+    .marker:hover circle,
+    .marker:focus-visible circle,
+    .marker.active circle {
+      fill: var(--marker-color);
+      transform: scale(1.12);
+    }
+
+    .marker:hover text,
+    .marker:focus-visible text,
+    .marker.active text { fill: var(--paper); }
+
+    .center-copy {
+      position: absolute;
+      z-index: 2;
+      width: 16%;
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      pointer-events: none;
+      padding: 8px;
+    }
+
+    .center-copy strong {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(.64rem, 1.25vw, .96rem);
+      line-height: 1.12;
+    }
+
+    .detail {
+      min-height: 530px;
+      background: var(--panel);
+      border-top: 5px solid var(--current, var(--ring-1));
+      box-shadow: var(--shadow);
+      padding: clamp(24px, 4vw, 46px);
+      display: flex;
+      flex-direction: column;
+      transition: border-color 180ms ease;
+    }
+
+    .detail-topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .moment-index {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: .83rem;
+      color: var(--current, var(--accent));
+      font-weight: 700;
+      letter-spacing: .06em;
+    }
+
+    .era {
+      color: var(--muted);
+      font-size: .88rem;
+      text-align: right;
+    }
+
+    .detail h1 {
+      margin: 0 0 20px;
+      max-width: 17ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4.2vw, 3.8rem);
+      line-height: .98;
+      font-weight: 500;
+      letter-spacing: -.035em;
+    }
+
+    .memory {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .exchange {
+      margin-top: auto;
+      padding-top: 30px;
+    }
+
+    .exchange-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 9px;
+      color: var(--brass);
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .exchange-label::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .exchange p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .97rem;
+      max-width: 54ch;
+    }
+
+    .controls {
+      display: flex;
+      gap: 8px;
+      margin-top: 28px;
+    }
+
+    .control {
+      min-height: 44px;
+      padding: 0 17px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      font-weight: 650;
+    }
+
+    .control:hover { background: var(--panel-2); }
+    .control:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .control.next { margin-left: auto; background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+    .navigator {
+      display: grid;
+      grid-template-columns: repeat(10, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+      padding-bottom: max(2px, env(safe-area-inset-bottom));
+    }
+
+    .nav-dot {
+      min-height: 42px;
+      border: 0;
+      border-top: 3px solid var(--dot-color);
+      background: color-mix(in srgb, var(--panel) 68%, transparent);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: .76rem;
+      font-weight: 750;
+    }
+
+    .nav-dot:hover,
+    .nav-dot.active { background: var(--panel); color: var(--ink); }
+    .nav-dot:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 900px) {
+      .workspace {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .orbit-stage { width: min(92vw, 580px); }
+      .detail { min-height: 0; }
+      .navigator { grid-template-columns: repeat(5, 1fr); }
+    }
+
+    @media (max-width: 520px) {
+      .page { padding: 12px; gap: 10px; }
+      .utility-row { padding-inline: 4px; }
+      .orbit-stage { width: 100%; }
+      .ring-track { stroke-width: 16; }
+      .ring-track.active { stroke-width: 20; }
+      .center-copy { width: 18%; }
+      .detail { padding: 23px 20px 20px; border-top-width: 4px; }
+      .detail-topline { margin-bottom: 19px; }
+      .detail h1 { font-size: clamp(2rem, 12vw, 3.15rem); }
+      .controls { margin-top: 22px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="utility-row">
+      <span class="status">Private beta · review copy</span>
+      <span class="count" id="count">01 / 10</span>
+    </div>
+
+    <section class="workspace" aria-label="Concentric timeline explorer">
+      <div class="orbit-stage">
+        <svg class="rings" viewBox="0 0 520 520" role="group" aria-label="Ten concentric rings, one for each joy moment">
+          <circle class="ring-track" data-index="9" cx="260" cy="260" r="228" stroke="var(--ring-10)" aria-hidden="true" />
+          <circle class="ring-track" data-index="8" cx="260" cy="260" r="209" stroke="var(--ring-9)" aria-hidden="true" />
+          <circle class="ring-track" data-index="7" cx="260" cy="260" r="190" stroke="var(--ring-8)" aria-hidden="true" />
+          <circle class="ring-track" data-index="6" cx="260" cy="260" r="171" stroke="var(--ring-7)" aria-hidden="true" />
+          <circle class="ring-track" data-index="5" cx="260" cy="260" r="152" stroke="var(--ring-6)" aria-hidden="true" />
+          <circle class="ring-track" data-index="4" cx="260" cy="260" r="133" stroke="var(--ring-5)" aria-hidden="true" />
+          <circle class="ring-track" data-index="3" cx="260" cy="260" r="114" stroke="var(--ring-4)" aria-hidden="true" />
+          <circle class="ring-track" data-index="2" cx="260" cy="260" r="95" stroke="var(--ring-3)" aria-hidden="true" />
+          <circle class="ring-track" data-index="1" cx="260" cy="260" r="76" stroke="var(--ring-2)" aria-hidden="true" />
+          <circle class="ring-track active" data-index="0" cx="260" cy="260" r="57" stroke="var(--ring-1)" aria-hidden="true" />
+
+          <circle class="ring" data-index="9" cx="260" cy="32" r="8" tabindex="0" role="button" aria-label="Open moment 10: Now" style="--ring-color: var(--ring-10)" />
+          <circle class="ring" data-index="8" cx="383" cy="91" r="8" tabindex="0" role="button" aria-label="Open moment 9: A great career" style="--ring-color: var(--ring-9)" />
+          <circle class="ring" data-index="7" cx="441" cy="201" r="8" tabindex="0" role="button" aria-label="Open moment 8: Studio era" style="--ring-color: var(--ring-8)" />
+          <circle class="ring" data-index="6" cx="423" cy="313" r="8" tabindex="0" role="button" aria-label="Open moment 7: After Evensong" style="--ring-color: var(--ring-7)" />
+          <circle class="ring" data-index="5" cx="349" cy="383" r="8" tabindex="0" role="button" aria-label="Open moment 6: Diane Bish" style="--ring-color: var(--ring-6)" />
+          <circle class="ring" data-index="4" cx="260" cy="393" r="8" tabindex="0" role="button" aria-label="Open moment 5: Miami to Australia" style="--ring-color: var(--ring-5)" />
+          <circle class="ring" data-index="3" cx="193" cy="352" r="8" tabindex="0" role="button" aria-label="Open moment 4: Snow walk" style="--ring-color: var(--ring-4)" />
+          <circle class="ring" data-index="2" cx="170" cy="289" r="8" tabindex="0" role="button" aria-label="Open moment 3: Water and wind" style="--ring-color: var(--ring-3)" />
+          <circle class="ring" data-index="1" cx="188" cy="237" r="8" tabindex="0" role="button" aria-label="Open moment 2: First music" style="--ring-color: var(--ring-2)" />
+          <circle class="ring active" data-index="0" cx="227" cy="214" r="8" tabindex="0" role="button" aria-label="Open moment 1: Born" style="--ring-color: var(--ring-1)" />
+        </svg>
+        <div class="center-copy" aria-hidden="true"><strong>Concentric Circles<br>Timeline of Joy</strong></div>
+      </div>
+
+      <article class="detail" id="detail" aria-live="polite">
+        <div class="detail-topline">
+          <span class="moment-index" id="momentIndex">MOMENT 01</span>
+          <span class="era" id="era">Baltimore</span>
+        </div>
+        <h1 id="title">Born</h1>
+        <p class="memory" id="memory"></p>
+        <div class="exchange">
+          <div class="exchange-label">AI exchange</div>
+          <p id="exchangeNote"></p>
+        </div>
+        <div class="controls" aria-label="Timeline controls">
+          <button class="control" id="previous" type="button">Previous</button>
+          <button class="control next" id="next" type="button">Next moment</button>
+        </div>
+      </article>
+    </section>
+
+    <nav class="navigator" id="navigator" aria-label="Choose a joy moment"></nav>
+    <p class="sr-only" id="announcement" aria-live="assertive"></p>
+  </main>
+
+  <script>
+    "use strict";
+
+    const moments = Object.freeze([
+      {
+        title: "Born",
+        era: "Baltimore",
+        memory: "Born: Baltimore General Hospital — Mom Linda Eve Manuel; Dad held sales leadership at Westinghouse and Bryant.",
+        exchange: "The memory archive keeps this origin in Robert's own words. The AI exchange carries the people and place forward as grounded context, ready for private review before any future use on pianomanuel.com."
+      },
+      {
+        title: "First music",
+        era: "St. Paul's",
+        memory: "St. Paul's Episcopal Church — Thomas Crawford, choirmaster — first formal piano, theory, and pipe organ; first sang Britten's Rejoice in the Lamb with him.",
+        exchange: "The archive links teacher, place, instruments, and music without adding biography. Shared AI context preserves those relationships so later work can trace the musical beginning accurately."
+      },
+      {
+        title: "Water and wind",
+        era: "Fairfield, CT",
+        memory: "Fairfield, CT — Oyster Road — lifeguard at Jennings and Penfield beaches; director of the sailing program; Sea Scout Ship 84, Southport, CT — Ben Hawks, skipper.",
+        exchange: "The exchange structures this as a place-and-role memory: Oyster Road, two beaches, the sailing program, Ship 84, and Ben Hawks. It stays searchable in the archive without flattening the memory into a résumé line."
+      },
+      {
+        title: "Snow walk",
+        era: "Northwestern · 1988",
+        memory: "Northwestern University, Evanston, IL — B.M. Music Performance, Pipe Organ and Piano, 1988, plus K-12 teaching certification — joy marker: walking in the snow as a freshman, thanking God.",
+        exchange: "The archive holds the credential and the joy marker together. Cross-AI sync keeps the human memory — walking in the snow and thanking God — attached to the formal milestone."
+      },
+      {
+        title: "Miami to Australia",
+        era: "University of Miami era",
+        memory: "University of Miami era — resident choir director, Lutheran church in Miami; University Singers with Lee Kjelson — Australia tour: inside tour and performance at the Sydney Opera House; scuba dive on the Great Barrier Reef off Cairns.",
+        exchange: "The exchange preserves the sequence across Miami, Sydney, and Cairns. The archive can surface each location while retaining one connected memory, ready for a reviewed timeline presentation."
+      },
+      {
+        title: "Diane Bish",
+        era: "North Miami",
+        memory: "Diane Bish split concert — North Miami Tuesday noon televised series — Diane showed her pedalboard tailored to her feet and her ruby-red slippers; shifting 5/8 and 7/8 rhythm of Britten's Rejoice in the Lamb, hardest to sing and play and conduct.",
+        exchange: "The archive protects the craft detail: the pedalboard, ruby-red slippers, and shifting 5/8 and 7/8 rhythm. The exchange keeps those specifics intact instead of reducing the event to a generic concert credit."
+      },
+      {
+        title: "After Evensong",
+        era: "King's College · 1990",
+        memory: "King's College, Cambridge, 1990 — Stephen Cleobury photographed Robert at the organ after showing him the chapel when all the tourists leave, right after a one-hour Evensong.",
+        exchange: "Person, place, year, and sequence are bound as one source-grounded memory. The AI exchange can carry that structure into the archive while preserving Robert's account as the authority."
+      },
+      {
+        title: "Studio era",
+        era: "Chicago",
+        memory: "Chicago studio era — Korg M1 sequencing.",
+        exchange: "A short memory remains short. The archive tags Chicago, studio work, and the Korg M1 so future connections can be made without embellishing what Robert supplied."
+      },
+      {
+        title: "A great career",
+        era: "St. Stephen's",
+        memory: "St. Stephen's Episcopal Church — 18 years full-time music director — a great career.",
+        exchange: "The exchange preserves Robert's own measure of this chapter: 18 years and a great career. It becomes a durable timeline anchor across the private archive and shared AI context."
+      },
+      {
+        title: "Now",
+        era: "Next",
+        memory: "Next — letter to a modern-day Diane Bish superstar (Anna Lapwood, Cameron Carpenter, or Chelsea Chen).",
+        exchange: "The archive stays open at the present. This moment becomes a living handoff between memory and next action, with any public appearance on pianomanuel.com held for Robert's review."
+      }
+    ]);
+
+    const colors = Object.freeze([
+      "var(--ring-1)", "var(--ring-2)", "var(--ring-3)", "var(--ring-4)", "var(--ring-5)",
+      "var(--ring-6)", "var(--ring-7)", "var(--ring-8)", "var(--ring-9)", "var(--ring-10)"
+    ]);
+
+    const title = document.getElementById("title");
+    const era = document.getElementById("era");
+    const memory = document.getElementById("memory");
+    const exchangeNote = document.getElementById("exchangeNote");
+    const momentIndex = document.getElementById("momentIndex");
+    const detail = document.getElementById("detail");
+    const count = document.getElementById("count");
+    const announcement = document.getElementById("announcement");
+    const navigator = document.getElementById("navigator");
+    const ringTracks = Array.from(document.querySelectorAll(".ring-track"));
+    const rings = Array.from(document.querySelectorAll(".ring"));
+    const markers = Array.from(document.querySelectorAll(".marker"));
+    let selected = 0;
+
+    moments.forEach((item, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "nav-dot";
+      button.style.setProperty("--dot-color", colors[index]);
+      button.dataset.index = String(index);
+      button.textContent = String(index + 1).padStart(2, "0");
+      button.setAttribute("aria-label", `Open moment ${index + 1}: ${item.title}`);
+      navigator.appendChild(button);
+    });
+
+    const navButtons = Array.from(document.querySelectorAll(".nav-dot"));
+
+    function normalizeIndex(value) {
+      const parsed = Number(value);
+      if (!Number.isInteger(parsed)) return 0;
+      return Math.max(0, Math.min(moments.length - 1, parsed));
+    }
+
+    function render(value, shouldAnnounce = true) {
+      selected = normalizeIndex(value);
+      const item = moments[selected];
+      title.textContent = item.title;
+      era.textContent = item.era;
+      memory.textContent = item.memory;
+      exchangeNote.textContent = item.exchange;
+      momentIndex.textContent = `MOMENT ${String(selected + 1).padStart(2, "0")}`;
+      count.textContent = `${String(selected + 1).padStart(2, "0")} / ${String(moments.length).padStart(2, "0")}`;
+      detail.style.setProperty("--current", colors[selected]);
+
+      [...ringTracks, ...rings, ...markers, ...navButtons].forEach((element) => {
+        const isActive = normalizeIndex(element.dataset.index) === selected;
+        element.classList.toggle("active", isActive);
+        if (element.classList.contains("nav-dot")) {
+          element.setAttribute("aria-current", isActive ? "true" : "false");
+        }
+      });
+
+      if (shouldAnnounce) announcement.textContent = `Moment ${selected + 1}: ${item.title}`;
+    }
+
+    function selectFromElement(event) {
+      const target = event.currentTarget;
+      render(target.dataset.index);
+    }
+
+    function activateWithKeyboard(event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        selectFromElement(event);
+      }
+    }
+
+    rings.forEach((ring) => {
+      ring.addEventListener("click", selectFromElement);
+      ring.addEventListener("keydown", activateWithKeyboard);
+    });
+
+    document.querySelector(".rings").addEventListener("click", (event) => {
+      const track = event.target.closest(".ring-track");
+      if (track) render(track.dataset.index);
+    });
+
+    markers.forEach((marker) => {
+      marker.addEventListener("click", selectFromElement);
+      marker.addEventListener("keydown", activateWithKeyboard);
+    });
+
+    navButtons.forEach((button) => button.addEventListener("click", selectFromElement));
+
+    document.getElementById("previous").addEventListener("click", () => {
+      render((selected - 1 + moments.length) % moments.length);
+    });
+
+    document.getElementById("next").addEventListener("click", () => {
+      render((selected + 1) % moments.length);
+    });
+
+    render(0, false);
+  </script>
+</body>
+</html>

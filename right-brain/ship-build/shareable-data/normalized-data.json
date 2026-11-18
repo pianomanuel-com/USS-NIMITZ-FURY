@@ -1,0 +1,3122 @@
+{
+ "exported_at": "2026-09-30T02:38:37Z",
+ "count": 199,
+ "datapoints": [
+  {
+   "entity": "crew_members",
+   "id": "Robert",
+   "type": "crew_members",
+   "label": "Robert",
+   "detail": {
+    "name": "Robert",
+    "rank": "Captain / Owner",
+    "function": "Owner, Lead SQA Overseer, creative right brain. Final authority on spending, legal, hiring, publication, signatures, releases, external commitments.",
+    "brain_side": "Right",
+    "status": "active"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Eve",
+   "type": "crew_members",
+   "label": "Eve",
+   "detail": {
+    "name": "Eve",
+    "rank": "Second in Command, Chief of Staff, CEO, First Officer Commander",
+    "function": "Structural left brain. Runs day-to-day operations, holds the structure, orchestrates the dev team; master in the Captain's absence.",
+    "brain_side": "Left",
+    "status": "active"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Marcus Hale",
+   "type": "crew_members",
+   "label": "Marcus Hale",
+   "detail": {
+    "name": "Marcus Hale",
+    "rank": "Engineering Manager (EM)",
+    "function": "Sequences work, runs planning, protects focus time.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Carol Benson",
+   "type": "crew_members",
+   "label": "Carol Benson",
+   "detail": {
+    "name": "Carol Benson",
+    "rank": "Project Manager (PM)",
+    "function": "Maps every ticket to Robert's stated priorities; owns the 'what Robert actually asked for' list.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Dana Whitfield",
+   "type": "crew_members",
+   "label": "Dana Whitfield",
+   "detail": {
+    "name": "Dana Whitfield",
+    "rank": "Tech Lead, Squad A",
+    "function": "Triage, architecture, careful builds, migrations, refactors.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Rachel Donnelly",
+   "type": "crew_members",
+   "label": "Rachel Donnelly",
+   "detail": {
+    "name": "Rachel Donnelly",
+    "rank": "Squad A",
+    "function": "Triage, architecture, careful builds, migrations, refactors.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Tom Beckett",
+   "type": "crew_members",
+   "label": "Tom Beckett",
+   "detail": {
+    "name": "Tom Beckett",
+    "rank": "Squad A",
+    "function": "Triage, architecture, careful builds, migrations, refactors.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Joey Callahan",
+   "type": "crew_members",
+   "label": "Joey Callahan",
+   "detail": {
+    "name": "Joey Callahan",
+    "rank": "Squad A",
+    "function": "Triage, architecture, careful builds, migrations, refactors.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Megan Sloane",
+   "type": "crew_members",
+   "label": "Megan Sloane",
+   "detail": {
+    "name": "Megan Sloane",
+    "rank": "Squad A",
+    "function": "Triage, architecture, careful builds, migrations, refactors.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Cody Fletcher",
+   "type": "crew_members",
+   "label": "Cody Fletcher",
+   "detail": {
+    "name": "Cody Fletcher",
+    "rank": "Squad A",
+    "function": "Triage, architecture, careful builds, migrations, refactors.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Victor Salazar",
+   "type": "crew_members",
+   "label": "Victor Salazar",
+   "detail": {
+    "name": "Victor Salazar",
+    "rank": "Tech Lead, Squad B",
+    "function": "Feature builds, prototypes, UI-facing work, automation.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Alicia Grant",
+   "type": "crew_members",
+   "label": "Alicia Grant",
+   "detail": {
+    "name": "Alicia Grant",
+    "rank": "Squad B",
+    "function": "Feature builds, prototypes, UI-facing work, automation.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Sam Whitaker",
+   "type": "crew_members",
+   "label": "Sam Whitaker",
+   "detail": {
+    "name": "Sam Whitaker",
+    "rank": "Squad B",
+    "function": "Feature builds, prototypes, UI-facing work, automation.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Derek Vance",
+   "type": "crew_members",
+   "label": "Derek Vance",
+   "detail": {
+    "name": "Derek Vance",
+    "rank": "Squad B",
+    "function": "Feature builds, prototypes, UI-facing work, automation.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Holly Mercer",
+   "type": "crew_members",
+   "label": "Holly Mercer",
+   "detail": {
+    "name": "Holly Mercer",
+    "rank": "Squad B",
+    "function": "Feature builds, prototypes, UI-facing work, automation.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Abby Thornton",
+   "type": "crew_members",
+   "label": "Abby Thornton",
+   "detail": {
+    "name": "Abby Thornton",
+    "rank": "Squad B",
+    "function": "Feature builds, prototypes, UI-facing work, automation.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Ruth Calloway",
+   "type": "crew_members",
+   "label": "Ruth Calloway",
+   "detail": {
+    "name": "Ruth Calloway",
+    "rank": "Senior QA",
+    "function": "Acceptance criteria, test plans, verification. Nothing ships without her sign-off.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Eddie Marsh",
+   "type": "crew_members",
+   "label": "Eddie Marsh",
+   "detail": {
+    "name": "Eddie Marsh",
+    "rank": "QA",
+    "function": "Acceptance criteria, test plans, verification.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "crew_members",
+   "id": "Hank Delaney",
+   "type": "crew_members",
+   "label": "Hank Delaney",
+   "detail": {
+    "name": "Hank Delaney",
+    "rank": "DevOps",
+    "function": "Environments, CI, release mechanics.",
+    "brain_side": null,
+    "status": "persona"
+   },
+   "source_db": "crew",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "1",
+   "type": "requirements",
+   "label": "Execute Priority-1 package now",
+   "detail": {
+    "id": 1,
+    "title": "Execute Priority-1 package now",
+    "detail": "Captain's order 2026-09-29 ~10:13 PM EDT: execute as priority 1; create a normal Jira sprint ending in 6 hours.",
+    "priority_level": 1,
+    "status": "open - Jira sprint creation is a browser task for the parent agent",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "2",
+   "type": "requirements",
+   "label": "Encrypt all new deliverable files",
+   "detail": {
+    "id": 2,
+    "title": "Encrypt all new deliverable files",
+    "detail": "Package new databases and resume outputs encrypted; two-way encryption is the minimum for a regular AI login.",
+    "priority_level": 1,
+    "status": "in_progress",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "3",
+   "type": "requirements",
+   "label": "Dynamic resume - regenerate on demand (Word + PDF, password-protected)",
+   "detail": {
+    "id": 3,
+    "title": "Dynamic resume - regenerate on demand (Word + PDF, password-protected)",
+    "detail": "build_resume.py regenerates the two-column easy-read resume into Word and PDF on demand; both password-protected.",
+    "priority_level": 1,
+    "status": "in_progress",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "4",
+   "type": "requirements",
+   "label": "Crew database - names, rank, function, Left/Right brain labels",
+   "detail": {
+    "id": 4,
+    "title": "Crew database - names, rank, function, Left/Right brain labels",
+    "detail": "crew.sqlite3: Robert (Captain, Right Brain), Eve (Second in Command, Left Brain), 17 dev-team personas labeled.",
+    "priority_level": 1,
+    "status": "done",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "5",
+   "type": "requirements",
+   "label": "Help-at-a-click console",
+   "detail": {
+    "id": 5,
+    "title": "Help-at-a-click console",
+    "detail": "Single local HTML: crew table, P1 list, three-level agreement levels. No external calls.",
+    "priority_level": 1,
+    "status": "open",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "6",
+   "type": "requirements",
+   "label": "Sync checks: iCloud, Meta, Spotify, GitHub, Google",
+   "detail": {
+    "id": 6,
+    "title": "Sync checks: iCloud, Meta, Spotify, GitHub, Google",
+    "detail": "Read-only status per service; report only, no modifications.",
+    "priority_level": 1,
+    "status": "in_progress",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "7",
+   "type": "requirements",
+   "label": "Jira/GitHub/Confluence in tandem for regular AI login",
+   "detail": {
+    "id": 7,
+    "title": "Jira/GitHub/Confluence in tandem for regular AI login",
+    "detail": "Keep Git + Jira + Confluence working together; regular AI login scope only.",
+    "priority_level": 1,
+    "status": "open",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "8",
+   "type": "requirements",
+   "label": "Dynamic calendar organization (read-only plan)",
+   "detail": {
+    "id": 8,
+    "title": "Dynamic calendar organization (read-only plan)",
+    "detail": "Scan Google cal next 14 days, flag duplicates/conflicts; PROPOSE organization plan, change nothing.",
+    "priority_level": 1,
+    "status": "in_progress",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "9",
+   "type": "requirements",
+   "label": "Task-erase follow-up",
+   "detail": {
+    "id": 9,
+    "title": "Task-erase follow-up",
+    "detail": "Soft-delete rule: erasing a task sets status='erased' AND inserts a follow_ups row.",
+    "priority_level": 1,
+    "status": "done - rule armed",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "10",
+   "type": "requirements",
+   "label": "Fix duplicates + organize workspace",
+   "detail": {
+    "id": 10,
+    "title": "Fix duplicates + organize workspace",
+    "detail": "Local scan for duplicate files by name+size; report candidates, delete nothing.",
+    "priority_level": 1,
+    "status": "in_progress",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "11",
+   "type": "requirements",
+   "label": "User stories with multiple scenarios per feature (look-back)",
+   "detail": {
+    "id": 11,
+    "title": "User stories with multiple scenarios per feature (look-back)",
+    "detail": "Each feature gets a user story plus multiple scenarios to bolster it.",
+    "priority_level": 2,
+    "status": "open",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "12",
+   "type": "requirements",
+   "label": "Dynamic requirements handling",
+   "detail": {
+    "id": 12,
+    "title": "Dynamic requirements handling",
+    "detail": "Requirements database supports dynamic add/update with priority levels 1-3.",
+    "priority_level": 2,
+    "status": "done - requirements.sqlite3 live",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "13",
+   "type": "requirements",
+   "label": "Epics + test cases, reusable, in regular and build-oriented repos",
+   "detail": {
+    "id": 13,
+    "title": "Epics + test cases, reusable, in regular and build-oriented repos",
+    "detail": "Create reusable epics and test cases; build into regular and build-oriented repos.",
+    "priority_level": 2,
+    "status": "open",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "14",
+   "type": "requirements",
+   "label": "Balanced projected timelines",
+   "detail": {
+    "id": 14,
+    "title": "Balanced projected timelines",
+    "detail": "Balance projected timelines across the package; no overloaded sprints.",
+    "priority_level": 2,
+    "status": "open",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "15",
+   "type": "requirements",
+   "label": "Action assignments in Jira with priority (not a static list)",
+   "detail": {
+    "id": 15,
+    "title": "Action assignments in Jira with priority (not a static list)",
+    "detail": "Take action new or not: give and assign in Jira with priority; a living queue, not a static list.",
+    "priority_level": 2,
+    "status": "open - needs Captain tap for Jira writes",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "requirements",
+   "id": "16",
+   "type": "requirements",
+   "label": "Leverage connectors/MCPs but do not exceed bounds",
+   "detail": {
+    "id": 16,
+    "title": "Leverage connectors/MCPs but do not exceed bounds",
+    "detail": "Use built-in connectors and MCPs; stay within authorized scopes, never overreach.",
+    "priority_level": 2,
+    "status": "standing",
+    "source": "Captain chat 2026-09-29"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "1",
+   "type": "scenarios",
+   "label": "1",
+   "detail": {
+    "req_id": 1,
+    "scenario_no": 1,
+    "given_when_then": "Given the Captain's priority-1 order, when the package starts, then all P1 requirements are worked before P2/P3."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "1",
+   "type": "scenarios",
+   "label": "1",
+   "detail": {
+    "req_id": 1,
+    "scenario_no": 2,
+    "given_when_then": "Given a 6-hour Jira sprint is ordered, when the parent agent runs the browser task, then a normal sprint is created ending ~6 hours later."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "2",
+   "type": "scenarios",
+   "label": "2",
+   "detail": {
+    "req_id": 2,
+    "scenario_no": 1,
+    "given_when_then": "Given new deliverable files, when packaged, then they are encrypted with the Captain's protection word before leaving the workspace."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "2",
+   "type": "scenarios",
+   "label": "2",
+   "detail": {
+    "req_id": 2,
+    "scenario_no": 2,
+    "given_when_then": "Given a regular AI login, when it authenticates, then two-way encryption is the minimum in use."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "3",
+   "type": "scenarios",
+   "label": "3",
+   "detail": {
+    "req_id": 3,
+    "scenario_no": 1,
+    "given_when_then": "Given the Captain asks for a fresh resume, when build_resume.py runs, then both Word and PDF regenerate from the verified source of truth."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "3",
+   "type": "scenarios",
+   "label": "3",
+   "detail": {
+    "req_id": 3,
+    "scenario_no": 2,
+    "given_when_then": "Given the built files, when opened, then they require the protection word; facts only, nothing invented."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "4",
+   "type": "scenarios",
+   "label": "4",
+   "detail": {
+    "req_id": 4,
+    "scenario_no": 1,
+    "given_when_then": "Given the crew table, when displayed, then every member shows name, rank, function, and Left/Right brain label."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "4",
+   "type": "scenarios",
+   "label": "4",
+   "detail": {
+    "req_id": 4,
+    "scenario_no": 2,
+    "given_when_then": "Given a new verified crew member, when added, then no invented people are ever seeded."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "5",
+   "type": "scenarios",
+   "label": "5",
+   "detail": {
+    "req_id": 5,
+    "scenario_no": 1,
+    "given_when_then": "Given the Captain needs help, when he opens the console, then crew, P1 list, and agreement levels show in one click with zero external calls."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "5",
+   "type": "scenarios",
+   "label": "5",
+   "detail": {
+    "req_id": 5,
+    "scenario_no": 2,
+    "given_when_then": "Given no network, when the console loads, then everything still renders (fully local)."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "6",
+   "type": "scenarios",
+   "label": "6",
+   "detail": {
+    "req_id": 6,
+    "scenario_no": 1,
+    "given_when_then": "Given the sync check runs, when each service is probed read-only, then status is reported and nothing is modified."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "6",
+   "type": "scenarios",
+   "label": "6",
+   "detail": {
+    "req_id": 6,
+    "scenario_no": 2,
+    "given_when_then": "Given GitHub shows not_connected, when reported, then no re-auth is attempted; the Captain re-authorizes himself."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "7",
+   "type": "scenarios",
+   "label": "7",
+   "detail": {
+    "req_id": 7,
+    "scenario_no": 1,
+    "given_when_then": "Given Jira, GitHub, and Confluence, when the regular AI login runs, then all three work in tandem."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "7",
+   "type": "scenarios",
+   "label": "7",
+   "detail": {
+    "req_id": 7,
+    "scenario_no": 2,
+    "given_when_then": "Given a scope gap, when detected, then it is reported, never bypassed."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "8",
+   "type": "scenarios",
+   "label": "8",
+   "detail": {
+    "req_id": 8,
+    "scenario_no": 1,
+    "given_when_then": "Given the Google cal scan, when duplicate or conflicting events are found, then they are flagged in a proposed plan."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "8",
+   "type": "scenarios",
+   "label": "8",
+   "detail": {
+    "req_id": 8,
+    "scenario_no": 2,
+    "given_when_then": "Given the plan, when the Captain taps it, only then is anything created, moved, or deleted; the iCloud Family Calendar is never touched."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "9",
+   "type": "scenarios",
+   "label": "9",
+   "detail": {
+    "req_id": 9,
+    "scenario_no": 1,
+    "given_when_then": "Given a task is erased, when the erase runs, then status becomes 'erased' and a follow_ups row is inserted."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "9",
+   "type": "scenarios",
+   "label": "9",
+   "detail": {
+    "req_id": 9,
+    "scenario_no": 2,
+    "given_when_then": "Given an erased task, when reviewed, then the follow-up note explains what happens next."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "10",
+   "type": "scenarios",
+   "label": "10",
+   "detail": {
+    "req_id": 10,
+    "scenario_no": 1,
+    "given_when_then": "Given the workspace scan, when duplicate files are found by name+size, then candidates are reported and nothing is deleted."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "10",
+   "type": "scenarios",
+   "label": "10",
+   "detail": {
+    "req_id": 10,
+    "scenario_no": 2,
+    "given_when_then": "Given the report, when the Captain taps a deletion, only then is anything removed."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "11",
+   "type": "scenarios",
+   "label": "11",
+   "detail": {
+    "req_id": 11,
+    "scenario_no": 1,
+    "given_when_then": "Given a feature, when specified, then a user story exists with multiple scenarios."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "11",
+   "type": "scenarios",
+   "label": "11",
+   "detail": {
+    "req_id": 11,
+    "scenario_no": 2,
+    "given_when_then": "Given a look-back, when run, then new scenarios are added to bolster the feature."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "12",
+   "type": "scenarios",
+   "label": "12",
+   "detail": {
+    "req_id": 12,
+    "scenario_no": 1,
+    "given_when_then": "Given a new directive, when captured, then it becomes a requirement with a priority level."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "12",
+   "type": "scenarios",
+   "label": "12",
+   "detail": {
+    "req_id": 12,
+    "scenario_no": 2,
+    "given_when_then": "Given a priority change, when the Captain re-ranks, then the level updates dynamically."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "13",
+   "type": "scenarios",
+   "label": "13",
+   "detail": {
+    "req_id": 13,
+    "scenario_no": 1,
+    "given_when_then": "Given an epic, when created, then reusable test cases attach to it."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "13",
+   "type": "scenarios",
+   "label": "13",
+   "detail": {
+    "req_id": 13,
+    "scenario_no": 2,
+    "given_when_then": "Given a build repo, when used, then epics and cases build into regular and build-oriented repos."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "14",
+   "type": "scenarios",
+   "label": "14",
+   "detail": {
+    "req_id": 14,
+    "scenario_no": 1,
+    "given_when_then": "Given projected timelines, when balanced, then no sprint is overloaded."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "14",
+   "type": "scenarios",
+   "label": "14",
+   "detail": {
+    "req_id": 14,
+    "scenario_no": 2,
+    "given_when_then": "Given a slip, when detected, then the timeline rebalances and the Captain is told."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "15",
+   "type": "scenarios",
+   "label": "15",
+   "detail": {
+    "req_id": 15,
+    "scenario_no": 1,
+    "given_when_then": "Given backlog items, when triaged, then each gets an assignee and a priority in Jira."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "15",
+   "type": "scenarios",
+   "label": "15",
+   "detail": {
+    "req_id": 15,
+    "scenario_no": 2,
+    "given_when_then": "Given the queue, when viewed, then it reads as a living action list, not a static list."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "16",
+   "type": "scenarios",
+   "label": "16",
+   "detail": {
+    "req_id": 16,
+    "scenario_no": 1,
+    "given_when_then": "Given built-in connectors/MCPs, when used, then they stay within authorized scopes."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "scenarios",
+   "id": "16",
+   "type": "scenarios",
+   "label": "16",
+   "detail": {
+    "req_id": 16,
+    "scenario_no": 2,
+    "given_when_then": "Given a temptation to exceed, when it arises, then the action stops and the Captain is asked."
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "follow_ups",
+   "id": "1",
+   "type": "follow_ups",
+   "label": "Jira 6-hour sprint creation handed to parent agent as a browser task; not doable from the local build.",
+   "detail": {
+    "id": 1,
+    "ref_type": "requirement",
+    "ref_id": 1,
+    "note": "Jira 6-hour sprint creation handed to parent agent as a browser task; not doable from the local build.",
+    "created_at": "2026-09-30T02:15:23"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "follow_ups",
+   "id": "2",
+   "type": "follow_ups",
+   "label": "Soft-delete rule armed: erasing a task sets status='erased' and inserts a follow_ups row.",
+   "detail": {
+    "id": 2,
+    "ref_type": "rule",
+    "ref_id": 0,
+    "note": "Soft-delete rule armed: erasing a task sets status='erased' and inserts a follow_ups row.",
+    "created_at": "2026-09-30T02:15:23"
+   },
+   "source_db": "requirements",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "1",
+   "type": "templates",
+   "label": "User Story Template",
+   "detail": {
+    "id": 1,
+    "name": "User Story Template",
+    "kind": "user-story",
+    "format": "md",
+    "body_path": "user-story-template.md",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Reusable story with As a/I want/So that, acceptance criteria, Given/When/Then scenarios."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "2",
+   "type": "templates",
+   "label": "User Story Template",
+   "detail": {
+    "id": 2,
+    "name": "User Story Template",
+    "kind": "user-story",
+    "format": "docx",
+    "body_path": "user-story-template.docx",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Word version of the user story template."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "3",
+   "type": "templates",
+   "label": "Epic Template",
+   "detail": {
+    "id": 3,
+    "name": "Epic Template",
+    "kind": "epic",
+    "format": "md",
+    "body_path": "epic-template.md",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Reusable epic with vision, scope, child stories, timeline."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "4",
+   "type": "templates",
+   "label": "Test Case Template",
+   "detail": {
+    "id": 4,
+    "name": "Test Case Template",
+    "kind": "test-case",
+    "format": "md",
+    "body_path": "test-case-template.md",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Atomic test case with steps, test data, pass criteria. Synthetic data only."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "5",
+   "type": "templates",
+   "label": "Test Case Template",
+   "detail": {
+    "id": 5,
+    "name": "Test Case Template",
+    "kind": "test-case",
+    "format": "docx",
+    "body_path": "test-case-template.docx",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Word version of the test case template."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "6",
+   "type": "templates",
+   "label": "Acceptance Criteria Template",
+   "detail": {
+    "id": 6,
+    "name": "Acceptance Criteria Template",
+    "kind": "acceptance-criteria",
+    "format": "md",
+    "body_path": "acceptance-criteria-template.md",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Observable, testable criteria plus Definition of Done and sign-off."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "7",
+   "type": "templates",
+   "label": "Acceptance Criteria Template",
+   "detail": {
+    "id": 7,
+    "name": "Acceptance Criteria Template",
+    "kind": "acceptance-criteria",
+    "format": "docx",
+    "body_path": "acceptance-criteria-template.docx",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Word version of the acceptance criteria template."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "8",
+   "type": "templates",
+   "label": "Requirements Register Template",
+   "detail": {
+    "id": 8,
+    "name": "Requirements Register Template",
+    "kind": "requirements-register",
+    "format": "md",
+    "body_path": "requirements-register-template.md",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Living register with 3 priority levels and the soft-delete/follow-up rule."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "templates",
+   "id": "9",
+   "type": "templates",
+   "label": "Investor Document Template",
+   "detail": {
+    "id": 9,
+    "name": "Investor Document Template",
+    "kind": "investor-doc",
+    "format": "md",
+    "body_path": "investor-doc-template.md",
+    "version": "1.0",
+    "created_date": "2026-09-29",
+    "notes": "Private DRAFT investor doc. No invented financials \u2014 'Captain to confirm' slots."
+   },
+   "source_db": "templates",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "1",
+   "type": "assignments",
+   "label": "Robert",
+   "detail": {
+    "id": 1,
+    "crew_member": "Robert",
+    "role": "Captain / Owner \u2014 creative right brain",
+    "task": "Final tap on YouTube upload and social sharing of the intro demo; approve demo requests one-by-one; decide beta name and dark-and-gold vs softer styling.",
+    "priority": "P1",
+    "status": "awaiting_captain",
+    "notes": "Nothing public without his tap.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "2",
+   "type": "assignments",
+   "label": "Eve",
+   "detail": {
+    "id": 2,
+    "crew_member": "Eve",
+    "role": "Second in Command, Chief of Staff, CEO, First Officer Commander \u2014 structural left brain",
+    "task": "Orchestrate the ship-build integration; hold the structure across all six deliverables; deliver daily patient guidance per DELIVERY.md.",
+    "priority": "P1",
+    "status": "in_progress",
+    "notes": "Runs day-to-day operations.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "3",
+   "type": "assignments",
+   "label": "Marcus Hale",
+   "detail": {
+    "id": 3,
+    "crew_member": "Marcus Hale",
+    "role": "Engineering Manager (EM)",
+    "task": "Sequence remaining work after battle-stations sweep; run planning for the next build cycle; protect focus time.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only, not a real person.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "4",
+   "type": "assignments",
+   "label": "Carol Benson",
+   "detail": {
+    "id": 4,
+    "crew_member": "Carol Benson",
+    "role": "Project Manager (PM)",
+    "task": "Map every open ticket to Robert's stated priorities; maintain the 'what Robert actually asked for' list; reconcile gap-analysis items.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "5",
+   "type": "assignments",
+   "label": "Dana Whitfield",
+   "detail": {
+    "id": 5,
+    "crew_member": "Dana Whitfield",
+    "role": "Tech Lead, Squad A",
+    "task": "Architecture review of the ship-build integration; triage the normalize_package.py output for schema gaps.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "6",
+   "type": "assignments",
+   "label": "Rachel Donnelly",
+   "detail": {
+    "id": 6,
+    "crew_member": "Rachel Donnelly",
+    "role": "Squad A",
+    "task": "Verify normalize_package.py output: JSON schema conformance and CSV row counts against source DBs.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "7",
+   "type": "assignments",
+   "label": "Tom Beckett",
+   "detail": {
+    "id": 7,
+    "crew_member": "Tom Beckett",
+    "role": "Squad A",
+    "task": "Test db-viewer.html in a plain browser (file://): all tabs render, no external requests.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "8",
+   "type": "assignments",
+   "label": "Joey Callahan",
+   "detail": {
+    "id": 8,
+    "crew_member": "Joey Callahan",
+    "role": "Squad A",
+    "task": "Exercise the demo-approvals console end to end: pending -> approved/denied via approve_demo.py, verify DB writes.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "9",
+   "type": "assignments",
+   "label": "Megan Sloane",
+   "detail": {
+    "id": 9,
+    "crew_member": "Megan Sloane",
+    "role": "Squad A",
+    "task": "Integrate the six ship-build sections into index.html; confirm offline (no external requests) and Bridge styling.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "10",
+   "type": "assignments",
+   "label": "Cody Fletcher",
+   "detail": {
+    "id": 10,
+    "crew_member": "Cody Fletcher",
+    "role": "Squad A",
+    "task": "Write and proof DEMO-APPROVAL-WORKFLOW.md and HOW-TO-VIEW-DATABASES.md; plain language, short.",
+    "priority": "P3",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "11",
+   "type": "assignments",
+   "label": "Victor Salazar",
+   "detail": {
+    "id": 11,
+    "crew_member": "Victor Salazar",
+    "role": "Tech Lead, Squad B",
+    "task": "Compose the intro demo: background screen-capture video + title cards + TTS narration at 1080p.",
+    "priority": "P1",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "12",
+   "type": "assignments",
+   "label": "Alicia Grant",
+   "detail": {
+    "id": 12,
+    "crew_member": "Alicia Grant",
+    "role": "Squad B",
+    "task": "Design the Bridge dark-and-gold title cards and screen-window frames for the intro demo.",
+    "priority": "P1",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "13",
+   "type": "assignments",
+   "label": "Sam Whitaker",
+   "detail": {
+    "id": 13,
+    "crew_member": "Sam Whitaker",
+    "role": "Squad B",
+    "task": "Synthesize the intro-demo narration with TTS; verify audio levels (not silent, not clipped).",
+    "priority": "P1",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "14",
+   "type": "assignments",
+   "label": "Derek Vance",
+   "detail": {
+    "id": 14,
+    "crew_member": "Derek Vance",
+    "role": "Squad B",
+    "task": "ffmpeg assembly of intro-demo.mp4: concat, 1080p, burn in 'STAGED DEMO - NOT PUBLISHED', verify streams.",
+    "priority": "P1",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "15",
+   "type": "assignments",
+   "label": "Holly Mercer",
+   "detail": {
+    "id": 15,
+    "crew_member": "Holly Mercer",
+    "role": "Squad B",
+    "task": "Render the scripted UI walkthrough frames (screen-window background) with PIL in Bridge styling.",
+    "priority": "P1",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "16",
+   "type": "assignments",
+   "label": "Abby Thornton",
+   "detail": {
+    "id": 16,
+    "crew_member": "Abby Thornton",
+    "role": "Squad B",
+    "task": "README for the shareable zip; document the normalization schema and the exclusion list.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "17",
+   "type": "assignments",
+   "label": "Ruth Calloway",
+   "detail": {
+    "id": 17,
+    "crew_member": "Ruth Calloway",
+    "role": "Senior QA",
+    "task": "Acceptance criteria and final verification of all six deliverables. Nothing ships without her sign-off.",
+    "priority": "P1",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only. Gate: sign-off required before any Captain tap to publish.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "18",
+   "type": "assignments",
+   "label": "Eddie Marsh",
+   "detail": {
+    "id": 18,
+    "crew_member": "Eddie Marsh",
+    "role": "QA",
+    "task": "Test the demo approval workflow edge cases: unrecognized source auto-gating, double-approval attempts.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "assignments",
+   "id": "19",
+   "type": "assignments",
+   "label": "Hank Delaney",
+   "detail": {
+    "id": 19,
+    "crew_member": "Hank Delaney",
+    "role": "DevOps",
+    "task": "Package normalized-datapoints.zip; verify zip contents listing; keep all builds reproducible and local.",
+    "priority": "P2",
+    "status": "assigned",
+    "notes": "Persona \u2014 planning only.",
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "demo_requests",
+   "id": "1",
+   "type": "demo_requests",
+   "label": "Example Colleague",
+   "detail": {
+    "id": 1,
+    "requester_name": "Example Colleague",
+    "requester_source": "recognized",
+    "requested_demo": "intro-demo.mp4 (screen-window background + narration)",
+    "status": "pending",
+    "decided_by": null,
+    "decided_at": null,
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "demo_requests",
+   "id": "2",
+   "type": "demo_requests",
+   "label": "Unknown Web Visitor",
+   "detail": {
+    "id": 2,
+    "requester_name": "Unknown Web Visitor",
+    "requester_source": "unrecognized",
+    "requested_demo": "patient-walkthrough-demo.mp4",
+    "status": "pending",
+    "decided_by": null,
+    "decided_at": null,
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "demo_requests",
+   "id": "3",
+   "type": "demo_requests",
+   "label": "Family Friend",
+   "detail": {
+    "id": 3,
+    "requester_name": "Family Friend",
+    "requester_source": "recognized",
+    "requested_demo": "investor one-pager walkthrough",
+    "status": "pending",
+    "decided_by": null,
+    "decided_at": null,
+    "created_at": "2026-09-30T02:38:27Z"
+   },
+   "source_db": "mission-ops",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "1",
+   "type": "daily_steps",
+   "label": "Welcome aboard.",
+   "detail": {
+    "id": 1,
+    "date": "2026-09-30",
+    "title": "Welcome aboard.",
+    "detail": "One calm check-in to open the walk. How are you feeling today? Good, okay, or rough \u2014 one tap. That's the whole step.",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "2",
+   "type": "daily_steps",
+   "label": "One memory.",
+   "detail": {
+    "id": 2,
+    "date": "2026-10-01",
+    "title": "One memory.",
+    "detail": "Take one memory from today and keep it safe \u2014 a sound, a face, a small good thing. One memory at a time. That is how we rise.",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "3",
+   "type": "daily_steps",
+   "label": "Drink some water.",
+   "detail": {
+    "id": 3,
+    "date": "2026-10-02",
+    "title": "Drink some water.",
+    "detail": "A small kindness for the body that carries you. One glass. Slow. Nothing more is asked of you today.",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "4",
+   "type": "daily_steps",
+   "label": "Open a window.",
+   "detail": {
+    "id": 4,
+    "date": "2026-10-03",
+    "title": "Open a window.",
+    "detail": "Let some air in, or step outside for one minute. Notice one thing \u2014 a bird, a cloud, the light. One thing is enough.",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "5",
+   "type": "daily_steps",
+   "label": "Reach one person you love.",
+   "detail": {
+    "id": 5,
+    "date": "2026-10-04",
+    "title": "Reach one person you love.",
+    "detail": "A call, a text, a wave across the room. Companionship is the whole point of this ship. (Your own numbers only \u2014 nothing here is ever invented.)",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "6",
+   "type": "daily_steps",
+   "label": "Play one song.",
+   "detail": {
+    "id": 6,
+    "date": "2026-10-05",
+    "title": "Play one song.",
+    "detail": "You are a piano player. Sit down for one song, or play one recording you love. Music is where this whole voyage began.",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "daily_steps",
+   "id": "7",
+   "type": "daily_steps",
+   "label": "Rest, and look back.",
+   "detail": {
+    "id": 7,
+    "date": "2026-10-06",
+    "title": "Rest, and look back.",
+    "detail": "Evening landing. Look at the small wins you logged this week \u2014 each one kept, each one yours. Rise again, one memory at a time.",
+    "status": "pending",
+    "created_at": "2026-09-30 02:32:28",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "routines",
+   "id": "1",
+   "type": "routines",
+   "label": "morning_launch",
+   "detail": {
+    "id": 1,
+    "slot": "morning_launch",
+    "title": "Morning launch",
+    "detail": "One step for today. Just one. Read it here, or tap and Eve will read it aloud for you. You set the pace.",
+    "sort_order": 1
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "routines",
+   "id": "2",
+   "type": "routines",
+   "label": "midday",
+   "detail": {
+    "id": 2,
+    "slot": "midday",
+    "title": "Midday check-in",
+    "detail": "How are you feeling? Good, okay, or rough \u2014 one tap. No wrong answer. The ship adjusts to you, not the other way around.",
+    "sort_order": 2
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "routines",
+   "id": "3",
+   "type": "routines",
+   "label": "evening_landing",
+   "detail": {
+    "id": 3,
+    "slot": "evening_landing",
+    "title": "Evening landing",
+    "detail": "One small win, logged. Tell Eve one good thing from today \u2014 however small \u2014 and it gets kept safe. One memory at a time. That is how we rise.",
+    "sort_order": 3
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "wins_log",
+   "id": "1",
+   "type": "wins_log",
+   "label": "Seeded example: watched the patient walkthrough all the way through \u2014 the first win on the ship.",
+   "detail": {
+    "id": 1,
+    "date": "2026-09-29",
+    "win": "Seeded example: watched the patient walkthrough all the way through \u2014 the first win on the ship.",
+    "source": "seed",
+    "created_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "1",
+   "type": "guidance_notes",
+   "label": "My mission is to help others.",
+   "detail": {
+    "id": 1,
+    "note_key": "mission",
+    "note": "My mission is to help others.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "2",
+   "type": "guidance_notes",
+   "label": "Helping people that are suffering at 55 like me.",
+   "detail": {
+    "id": 2,
+    "note_key": "like_me",
+    "note": "Helping people that are suffering at 55 like me.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "3",
+   "type": "guidance_notes",
+   "label": "A UI that walks with you as a patient.",
+   "detail": {
+    "id": 3,
+    "note_key": "walk",
+    "note": "A UI that walks with you as a patient.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "4",
+   "type": "guidance_notes",
+   "label": "One step at a time, at your pace.",
+   "detail": {
+    "id": 4,
+    "note_key": "pace",
+    "note": "One step at a time, at your pace.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "5",
+   "type": "guidance_notes",
+   "label": "One thing per screen. Plain words. No walls of buttons.",
+   "detail": {
+    "id": 5,
+    "note_key": "plain_words",
+    "note": "One thing per screen. Plain words. No walls of buttons.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "6",
+   "type": "guidance_notes",
+   "label": "Safety is always within one reach. You are never alone on this ship.",
+   "detail": {
+    "id": 6,
+    "note_key": "safety",
+    "note": "Safety is always within one reach. You are never alone on this ship.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "7",
+   "type": "guidance_notes",
+   "label": "Rise again, one memory at a time.",
+   "detail": {
+    "id": 7,
+    "note_key": "rise",
+    "note": "Rise again, one memory at a time.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "guidance_notes",
+   "id": "8",
+   "type": "guidance_notes",
+   "label": "Companionship. Structure. Dignity. Patients and families, everywhere \u2014 rising together.",
+   "detail": {
+    "id": 8,
+    "note_key": "at_scale",
+    "note": "Companionship. Structure. Dignity. Patients and families, everywhere \u2014 rising together.",
+    "updated_at": "2026-09-30 02:32:28"
+   },
+   "source_db": "patient-guidance",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "1",
+   "type": "instructions",
+   "label": "2026-09-15",
+   "detail": {
+    "id": 1,
+    "date": "2026-09-15",
+    "instruction_text": "Read and import data into a local database associated with pianomanuel.com. (paraphrased; log notes: \"The source material and target database still need clarification\")",
+    "category": "database",
+    "status": "pending",
+    "source": "memory/2026-09-15.md:21"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "2",
+   "type": "instructions",
+   "label": "2026-09-15",
+   "detail": {
+    "id": 2,
+    "date": "2026-09-15",
+    "instruction_text": "Find the pianomanuel website's Jira and Git links, then perform SQA across the site. (paraphrased)",
+    "category": "SQA",
+    "status": "unclear",
+    "source": "memory/2026-09-15.md:54"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "3",
+   "type": "instructions",
+   "label": "2026-09-15",
+   "detail": {
+    "id": 3,
+    "date": "2026-09-15",
+    "instruction_text": "Eve should act as a single point of contact and administrator across his development lifecycle \u2014 monitor all updates, learn the build, and read past conversations for context. (paraphrased)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-15.md:38"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "4",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 4,
+    "date": "2026-09-16",
+    "instruction_text": "Create a Jira project for pianomanuel.com. (paraphrased; later completed as project pianomanuel.com, key PMC)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-16.md:35"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "5",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 5,
+    "date": "2026-09-16",
+    "instruction_text": "All encryption exports must be end-to-end encrypted (encrypted before transit; Robert holds the keys). (paraphrased standing rule)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-16.md (contacts-encryption section); MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "6",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 6,
+    "date": "2026-09-16",
+    "instruction_text": "\"As well one copy on multiple platforms only the big three.\" (verbatim) \u2014 the contacts-encryption key may exist as one copy each on Google Drive, OneDrive, and iCloud only.",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-16.md (contacts-encryption section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "7",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 7,
+    "date": "2026-09-16",
+    "instruction_text": "No beta push without his sign-off: after sign-off, push one final beta, then his manual review and pre-release beta review. (paraphrased from release-sequence section)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-16.md:100"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "8",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 8,
+    "date": "2026-09-16",
+    "instruction_text": "Automated login checks are check-only: verify existing sessions, never submit login forms; if one login fails, stop that process immediately and move to the next card \u2014 no retries, no lockout risk. (paraphrased)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-16.md:198"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "9",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 9,
+    "date": "2026-09-16",
+    "instruction_text": "Multiple VMs, one per testing portion, working in concert with him as owner. (paraphrased)",
+    "category": "other",
+    "status": "superseded",
+    "source": "memory/2026-09-16.md:124; superseded by \"Drop azure\" on 2026-09-19"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "10",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 10,
+    "date": "2026-09-16",
+    "instruction_text": "If all test portions pass, create a fluid, fully functional alpha and host it on Azure. (paraphrased)",
+    "category": "website",
+    "status": "superseded",
+    "source": "memory/2026-09-16.md:147; superseded by \"Drop azure\" on 2026-09-19"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "11",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 11,
+    "date": "2026-09-16",
+    "instruction_text": "Build his life from internet sources \"one memory at a time\" into an incremental memory archive, with the alpha as a single point of entry for average users, tested and secured against intrusion and cyber attacks before going live. (paraphrased)",
+    "category": "website",
+    "status": "done",
+    "source": "memory/2026-09-16.md:173"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "12",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 12,
+    "date": "2026-09-16",
+    "instruction_text": "Level 3 is \"Post Mortality,\" Level 4 is \"Spirit,\" and Level 5 covers linked levels plus time. (paraphrased from dimensional design orders)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-16.md:203-205"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "13",
+   "type": "instructions",
+   "label": "2026-09-16",
+   "detail": {
+    "id": 13,
+    "date": "2026-09-16",
+    "instruction_text": "Every public sentence about him must come from him; guard against conflating lookalikes or same-named people. (paraphrased standing rule)",
+    "category": "website",
+    "status": "done",
+    "source": "MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "14",
+   "type": "instructions",
+   "label": "2026-09-17",
+   "detail": {
+    "id": 14,
+    "date": "2026-09-17",
+    "instruction_text": "\"Update and fix all.\" (verbatim)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-17.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "15",
+   "type": "instructions",
+   "label": "2026-09-17",
+   "detail": {
+    "id": 15,
+    "date": "2026-09-17",
+    "instruction_text": "\"Sync and backup all update me with SSO in 10:00 am JIRA standup import.\" (verbatim)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-17.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "16",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 16,
+    "date": "2026-09-18",
+    "instruction_text": "Weekly new sprint: move the backlog into each sprint; schedule it Mondays 9:30 AM, before the 10 AM standup. (paraphrased)",
+    "category": "other",
+    "status": "superseded",
+    "source": "memory/2026-09-18.md:60; weekly auto-sprint later disabled \u2014 Robert alone decides when a sprint starts"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "17",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 17,
+    "date": "2026-09-18",
+    "instruction_text": "Build a personal Memories database using Azure and all available tools. (paraphrased)",
+    "category": "database",
+    "status": "superseded",
+    "source": "memory/2026-09-18.md:94; superseded by \"Drop azure\" on 2026-09-19"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "18",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 18,
+    "date": "2026-09-18",
+    "instruction_text": "\"Create everything without prompting me.\" (verbatim) \u2014 interpreted as authorized work within standing approval/security boundaries, not bypassing gates.",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-18.md (execution-preference section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "19",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 19,
+    "date": "2026-09-18",
+    "instruction_text": "\"Set security to always allow.\" (verbatim) \u2014 requested auto-approval of all authorization cards; DECLINED. Approval cards remain user-tapped by design.",
+    "category": "security",
+    "status": "blocked",
+    "source": "memory/2026-09-18.md:135"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "20",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 20,
+    "date": "2026-09-18",
+    "instruction_text": "Monopoly prototype declared beta release 1.01; standing permanent rule: \"do not sell it \u2014 ever.\" (paraphrased; beta closed the same day \u2014 no public push, no testers)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md (Monopoly sections); MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "21",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 21,
+    "date": "2026-09-18",
+    "instruction_text": "\"Re check sync three times daily\" (verbatim)",
+    "category": "other",
+    "status": "superseded",
+    "source": "memory/2026-09-18.md:252; consolidated 2026-09-19 into one daily idempotent sync"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "22",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 22,
+    "date": "2026-09-18",
+    "instruction_text": "\"Add hashtags to a new database automatically assign\" (verbatim) \u2014 tagging script built but no automatic trigger/schedule installed; auto-assign behavior unverified.",
+    "category": "database",
+    "status": "unclear",
+    "source": "memory/2026-09-18.md:253"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "23",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 23,
+    "date": "2026-09-18",
+    "instruction_text": "Build an Apple maintenance database. (paraphrased; completed)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (Apple-maintenance section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "24",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 24,
+    "date": "2026-09-18",
+    "instruction_text": "\"Sync all and add new database for each\" (verbatim) \u2014 one database per social platform. (Five per-platform DBs built and integrity-checked.)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~16:53 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "25",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 25,
+    "date": "2026-09-18",
+    "instruction_text": "\"New database one per monopoly card in all dimensions horizontally.\" (verbatim) \u2014 40 Monopoly-card databases completed.",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~16:56 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "26",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 26,
+    "date": "2026-09-18",
+    "instruction_text": "Build a new control database spanning the system plus a secure entry page. (paraphrased; local control plane completed; Exchange/domain auth remained pending)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~16:55\u201316:59 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "27",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 27,
+    "date": "2026-09-18",
+    "instruction_text": "Build a hardware/device security-gap test to run before the Monday major Jira update. (paraphrased; audit and PMC-15 completed)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~17:02\u201317:04 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "28",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 28,
+    "date": "2026-09-18",
+    "instruction_text": "Run a final beta test. (paraphrased; completed with verdict GO, zero failures)",
+    "category": "SQA",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~17:02\u201317:03 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "29",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 29,
+    "date": "2026-09-18",
+    "instruction_text": "Photos: iCloud Photos is the canonical control; mirror the other stores into it; use Rodgon tagging/reference folders. (paraphrased photo strategy)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (photo-strategy section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "30",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 30,
+    "date": "2026-09-18",
+    "instruction_text": "Build a maintenance-page management system. (paraphrased; completed locally, not published/activated)",
+    "category": "website",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~17:27\u201317:39 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "31",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 31,
+    "date": "2026-09-18",
+    "instruction_text": "Build a private server-backed app with pianomanuel@gmail.com as sole super-admin, then a fresh public static app after the private app. (paraphrased; both builds completed; public app shared at that point)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~18:07\u201318:50 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "32",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 32,
+    "date": "2026-09-18",
+    "instruction_text": "Private app: entry agreement/legal language with a required checkbox, \"FDA standards,\" MyUPMC/reMarkable styling, Apple biometric sign-in, Google sign-in/security testing, and a \"Don't Make Me Think\" flow. (paraphrased; implementation state not verified in log)",
+    "category": "ui/design",
+    "status": "unclear",
+    "source": "memory/2026-09-18.md (~18:46\u201318:54 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "33",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 33,
+    "date": "2026-09-18",
+    "instruction_text": "Tree Dimension public-alpha design: Earth origin, Synchronicities, progressively drilled-down higher levels, mirrored redundancy, hotels ending, green houses/red hotels, black/star background, angled semi-horizontal menu, true first-person line of sight, live Work Streams search. (paraphrased)",
+    "category": "ui/design",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~18:50\u201319:03 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "34",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 34,
+    "date": "2026-09-18",
+    "instruction_text": "Private app: randomized internal security tests, a security-logs database, and one-to-one findings-to-bugs mapping. (paraphrased; completed per builder report, not functionally tested)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~18:47\u201319:10 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "35",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 35,
+    "date": "2026-09-18",
+    "instruction_text": "Four private-console document import/export prototypes with Office/PDF support, Microsoft/Google/GitHub paths, ZIP packaging, integrity checks, quarantine, double-blind backup, and virus scan. (paraphrased; completed as prototype \u2014 no antivirus engine, no live OAuth)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~19:10\u201319:17 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "36",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 36,
+    "date": "2026-09-18",
+    "instruction_text": "\"Change dr. On call to gather hospital records\" (verbatim) \u2014 rename the health app concept into a hospital-records hub. (Completed; same private DB with request tracker.)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md:647"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "37",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 37,
+    "date": "2026-09-18",
+    "instruction_text": "\"Add texting and phone-number login\" (verbatim) \u2014 prototype completed; no real SMS gateway or authentication behind it.",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md:659"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "38",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 38,
+    "date": "2026-09-18",
+    "instruction_text": "Build a multi-source life timeline \"re-lived,\" radically simple and dignified for cognitive decline. (paraphrased; became the Amble product)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~19:28 EDT onward)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "39",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 39,
+    "date": "2026-09-18",
+    "instruction_text": "\"You take over and manage all. Only allow for SQA input post release.\" (verbatim; standing management direction for Amble/Pianoamble)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-18.md:695; MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "40",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 40,
+    "date": "2026-09-18",
+    "instruction_text": "\"Connect other resources for direct development automation\" (verbatim) \u2014 new connections and private databases for photos, calendar, notes, inbox, and contacts, plus new iPhone shortcuts; contacts update is the priority track. (pianomanuel-hub built; shortcuts as tap-through recipes)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-18.md:1069"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "41",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 41,
+    "date": "2026-09-18",
+    "instruction_text": "\"Sync all and unify under my domain.\" (verbatim) \u2014 everything sync-built and unify-ready under pianomanuel.com as the single hub. (pianomanuel.com had no live server; domain unregistered \u2014 still not live)",
+    "category": "website",
+    "status": "pending",
+    "source": "memory/2026-09-18.md:1053"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "42",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 42,
+    "date": "2026-09-18",
+    "instruction_text": "\"Use http to the max\" (verbatim) \u2014 built a read-only local HTTP API (127.0.0.1:8463) exposing counts/status plus approved alias and caretaker rows only; contacts/inbox/photos/health excluded.",
+    "category": "website",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:20 EDT trunk-http section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "43",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 43,
+    "date": "2026-09-18",
+    "instruction_text": "Build an \"in case of emergency, break glass\" home-page UI modeled on an industrial warehouse-crane switch: expand on hover/tap to mask the screen and halt background resources; stoplight controls \u2014 green \"Cancel, all go back,\" yellow \"I need to speak to someone now,\" red 911/local emergency dispatch. (paraphrased; static artifact completed and presented)",
+    "category": "ui/design",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:29\u201320:39 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "44",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 44,
+    "date": "2026-09-18",
+    "instruction_text": "Order 50 new Jira change requests, a target to kill 100 bugs weekly, a daily minor build pushed to trunk, and separate trunk/non-trunk queues. (paraphrased; 49 created as PMC-78\u2013PMC-126, CR-14 linked as duplicate of PMC-67; trunk/non-trunk/bug-kill queues created; weekly-bug-kill-triage and daily-trunk-build crons registered)",
+    "category": "SQA",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~22:20\u201322:29 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "45",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 45,
+    "date": "2026-09-18",
+    "instruction_text": "Prioritize the Burn Down work. (paraphrased; PMC-66 through PMC-76 placed at the top of the trunk queue)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~22:20\u201322:29 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "46",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 46,
+    "date": "2026-09-18",
+    "instruction_text": "Recreate and start the SDLC, continue unattended builds, create help documentation, prepare FDA-style paperwork containing Jira and GitHub repository reports with time-dated history, create a new database called \"audit,\" and prepare one Word document plus email covering everything for Maggie. (paraphrased; all six workstreams completed; Maggie email remains a draft awaiting his tap)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~22:29\u201322:33 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "47",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 47,
+    "date": "2026-09-18",
+    "instruction_text": "Create a new Jira epic called \"Burn Down\" with tickets for: weekday dynamic website release builds matched to the 9:30 AM ET opening bell; translation/i18n; install-time location/camera/microphone permission prompts; preserving defaults while suggesting alternatives; a one-minute timeout; fingerprint/Apple-grade reauthentication (other platforms meeting no lower standard); an Excel report of major backlog blockers; quarterly major releases; biweekly minor releases; and an automated autonomous development process. (paraphrased; Jira creation was accepted, verification pending in-window)",
+    "category": "SQA",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~21:19\u201321:38 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "48",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 48,
+    "date": "2026-09-18",
+    "instruction_text": "Build new databases: treasury (bank design laws, accounts, ledger) and church-spiritual-awareness (themes, figures, reflections), both pre-release v1.0. (paraphrased)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:02\u201320:03 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "49",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 49,
+    "date": "2026-09-18",
+    "instruction_text": "Build a caretaker database: forward-looking interaction payload so caretaker robots expected in the 2030s can one day interact in Robert's style. (paraphrased; pre-release v1.0 completed)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:09\u201320:11 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "50",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 50,
+    "date": "2026-09-18",
+    "instruction_text": "Build an alias database and stage Microsoft DB-sync automation (encrypted mirrors to OneDrive). (paraphrased; alias DB completed; sync dry-run verified but blocked on his personal Microsoft sign-in)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:07 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "51",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 51,
+    "date": "2026-09-18",
+    "instruction_text": "Build a comps database seeded from live web checks (memory-timeline, dementia-reminiscence, personal-console, contemplative-3D comps). (paraphrased; 15 comps, pre-release v1.0)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:05 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "52",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 52,
+    "date": "2026-09-18",
+    "instruction_text": "Build a submissions database with schema-enforced no-PHI policy and automatic-deletion support. (paraphrased; completed, zero seeded rows)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:34\u201320:39 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "53",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 53,
+    "date": "2026-09-18",
+    "instruction_text": "Build home-care databases: medicare-home-health (local contact directory, not a federal integration), financial-check (caregiver check-in log), care-circle (nurse/loved-one/advisor/bank contacts), organ-donation-end-of-life resources, check-ins roster, home-safety fall-prevention equipment. (paraphrased)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:40\u201320:46 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "54",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 54,
+    "date": "2026-09-18",
+    "instruction_text": "Build financial/transaction databases: finances (accounts/transactions/budgets), intake (buffered/incomplete-update store), file_transfers (upload/download registry with virus-scan and checksum validation), tx_journal (multi-step transaction tracking). (paraphrased)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~21:38\u201321:48 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "55",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 55,
+    "date": "2026-09-18",
+    "instruction_text": "Build a doctor portal pointing to patient data, a new PHI database with end-to-end security and immediate archive encryption/masking of real PHI, a separate bogus working dataset, a HIPAA-compliance database, and a Compliance Officer team role. (paraphrased; PHI DB + masking run + read-only portal demo + bogus dataset + HIPAA DB + Compliance Officer spec all completed; real-PHI intake still open)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~22:15\u201322:29 EDT section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "56",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 56,
+    "date": "2026-09-18",
+    "instruction_text": "Build an HR-owned employees database with a real reporting tree (Robert/Founder root; 17 planned seats, no real people \u2014 employee table empty until names come from him). (paraphrased)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~20:44\u201320:46 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "57",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 57,
+    "date": "2026-09-18",
+    "instruction_text": "\"Think of a way I can tell my friends about me and my joys in life in 3-D capturing\" (log's rendering of his words) \u2014 proposed as a walkable 3-D \"Garden of Joys\"; Eve builds the garden, he plants it in his own words. (No build verified in-window.)",
+    "category": "ui/design",
+    "status": "pending",
+    "source": "memory/2026-09-18.md (~21:12 EDT verified-extraction section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "58",
+   "type": "instructions",
+   "label": "2026-09-18",
+   "detail": {
+    "id": 58,
+    "date": "2026-09-18",
+    "instruction_text": "\"Push to next sprint and delete clutter.\" (verbatim) \u2014 Jira triage: move all open PMC issues to backlog/next sprint without deleting anything. (Read-only verification found no active sprint, all 64 open issues already in backlog; zero issues moved)",
+    "category": "SQA",
+    "status": "done",
+    "source": "memory/2026-09-18.md (~21:09\u201321:19 EDT sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "59",
+   "type": "instructions",
+   "label": "2026-09-19",
+   "detail": {
+    "id": 59,
+    "date": "2026-09-19",
+    "instruction_text": "Create a card-creation database, combine all databases into one, and delete all others. (paraphrased; destructive consolidation NOT performed; an additive cards database was completed instead)",
+    "category": "database",
+    "status": "blocked",
+    "source": "memory/2026-09-19.md:45"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "60",
+   "type": "instructions",
+   "label": "2026-09-19",
+   "detail": {
+    "id": 60,
+    "date": "2026-09-19",
+    "instruction_text": "\"Reset all versioning. This is beta.\" (verbatim; scope of the reset was unresolved in the log)",
+    "category": "app/beta",
+    "status": "unclear",
+    "source": "memory/2026-09-19.md (version-reset section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "61",
+   "type": "instructions",
+   "label": "2026-09-19",
+   "detail": {
+    "id": 61,
+    "date": "2026-09-19",
+    "instruction_text": "\"Drop azure\" (verbatim; later strengthened to \"Forget azure,\" \"Remove all,\" \"Clean all and delete all garbage\") \u2014 cancel Azure VM work. (Azure deployment blocked/cancelled; full cleanup remained approval-gated/pending)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-19.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "62",
+   "type": "instructions",
+   "label": "2026-09-19",
+   "detail": {
+    "id": 62,
+    "date": "2026-09-19",
+    "instruction_text": "\"Kill all Google prompts.\" (verbatim) \u2014 standing login-automation preference: no Google sign-in prompts.",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-19.md:171"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "63",
+   "type": "instructions",
+   "label": "2026-09-19",
+   "detail": {
+    "id": 63,
+    "date": "2026-09-19",
+    "instruction_text": "Trunk-push boundary: contacts and databases never go to GitHub. (paraphrased standing rule from the trunk-push discussion)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-19.md (trunk-push discussion)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "64",
+   "type": "instructions",
+   "label": "2026-09-20",
+   "detail": {
+    "id": 64,
+    "date": "2026-09-20",
+    "instruction_text": "Fix the backlog, obtain regulatory/SQA sign-off, run a final comprehensive security check, build a MAJOR RELEASE alpha, and continue unattended. (paraphrased; completion unverified in log)",
+    "category": "SQA",
+    "status": "unclear",
+    "source": "memory/2026-09-20.md:232"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "65",
+   "type": "instructions",
+   "label": "2026-09-20",
+   "detail": {
+    "id": 65,
+    "date": "2026-09-20",
+    "instruction_text": "Dark theme is the default for everything built. (paraphrased standing rule; reinforced Sep 21)",
+    "category": "ui/design",
+    "status": "done",
+    "source": "memory/2026-09-20.md:646; memory/2026-09-21.md:221"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "66",
+   "type": "instructions",
+   "label": "2026-09-21",
+   "detail": {
+    "id": 66,
+    "date": "2026-09-21",
+    "instruction_text": "\"Import all photos new database.\" (verbatim; local photos DB completed; full device-library import still incomplete)",
+    "category": "database",
+    "status": "done",
+    "source": "memory/2026-09-21.md:276"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "67",
+   "type": "instructions",
+   "label": "2026-09-21",
+   "detail": {
+    "id": 67,
+    "date": "2026-09-21",
+    "instruction_text": "\"I like this, use in all menus\" (verbatim) \u2014 the slanted overlapping 3-D card-menu reference becomes the menu style everywhere. (Applied, e.g., to the Bridge control panel restyle Sep 29)",
+    "category": "ui/design",
+    "status": "done",
+    "source": "memory/2026-09-21.md:284"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "68",
+   "type": "instructions",
+   "label": "2026-09-21",
+   "detail": {
+    "id": 68,
+    "date": "2026-09-21",
+    "instruction_text": "\"New build every day.\" (verbatim; private daily refresh requested)",
+    "category": "app/beta",
+    "status": "done",
+    "source": "memory/2026-09-21.md:286"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "69",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 69,
+    "date": "2026-09-29",
+    "instruction_text": "Restyle the Bridge control panel using the slanted 3-D UI. (paraphrased; completed, private)",
+    "category": "ui/design",
+    "status": "done",
+    "source": "memory/2026-09-29.md (Bridge sections)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "70",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 70,
+    "date": "2026-09-29",
+    "instruction_text": "\"Build the master switch\" for Jira automation. (verbatim; audit completed and a staged protocol built \u2014 no live switch flip)",
+    "category": "other",
+    "status": "done",
+    "source": "memory/2026-09-29.md:267"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "71",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 71,
+    "date": "2026-09-29",
+    "instruction_text": "Prepare FDA-style Level II-and-below hospital-risk docs and all beta test cases/docs for Sep 30, executed unattended with screen recording. (paraphrased; documentation and recording completed; verification activities remain planned, not performed)",
+    "category": "SQA",
+    "status": "done",
+    "source": "memory/2026-09-29.md:227"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "72",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 72,
+    "date": "2026-09-29",
+    "instruction_text": "Run full trunk SQA before Alpha/promotion, plus the Alpha test suite and the minions universe/flagship hierarchy. (paraphrased; completed read-only: 28/29 PASS \u2014 one FK violation in photos.sqlite3 and one zero-byte glob artifact documented, not auto-repaired)",
+    "category": "SQA",
+    "status": "done",
+    "source": "memory/2026-09-29.md:284"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "73",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 73,
+    "date": "2026-09-29",
+    "instruction_text": "Security package: permissions/inheritance model, a secured synthetic-PHI database, a security-logs database, triple backup, and a trial inventory. (paraphrased; local package completed; encrypted and cloud backups remain in Robert's hands)",
+    "category": "security",
+    "status": "done",
+    "source": "memory/2026-09-29.md (security section)"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "74",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 74,
+    "date": "2026-09-29",
+    "instruction_text": "Build a site DB demo and a SpaceX/Starship voyage design \u2014 launch, halfway, another galaxy \u2014 behind a private TTS gate; no anonymous logins, no PHI public, never public without his approval. (paraphrased; private demo built; nothing published)",
+    "category": "website",
+    "status": "done",
+    "source": "MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "75",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 75,
+    "date": "2026-09-29",
+    "instruction_text": "Build four beta databases \u2014 \"time,\" \"logs,\" \"big-picture-time,\" and a new memories database with submemories/dreams/AI requests requiring Robert's tap \u2014 plus circular contacts (5 concentric circles; no real contacts placed without his tap). (paraphrased; completed)",
+    "category": "database",
+    "status": "done",
+    "source": "MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "76",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 76,
+    "date": "2026-09-29",
+    "instruction_text": "Build a new book of his pithy short quotes \u2014 his verified words only, sourced, no invented or paraphrased quotations. (paraphrased; completed with 39 verified quotes)",
+    "category": "book",
+    "status": "done",
+    "source": "memory/2026-09-29.md:378"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "77",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 77,
+    "date": "2026-09-29",
+    "instruction_text": "Build the autobiography as a Word book (\"Chapter 1 of an Endless and live story\"), an expanded life resume as PDF + Word, and a new database aggregating all his recorded build instructions. (paraphrased; Chapter One delivered, resume and instructions DB still building)",
+    "category": "book",
+    "status": "pending",
+    "source": "MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "78",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 78,
+    "date": "2026-09-29",
+    "instruction_text": "Build four private one-tap patient-app buttons: nurse, loved one, financial advisor, bank. (paraphrased; pending names/numbers from Robert)",
+    "category": "app/beta",
+    "status": "pending",
+    "source": "memory/2026-09-29.md:42"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "79",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 79,
+    "date": "2026-09-29",
+    "instruction_text": "Patient-app UI direction: \"a UI that walks with you as a patient,\" crafted right-brain under his creative lead. (paraphrased; brief being drafted)",
+    "category": "ui/design",
+    "status": "pending",
+    "source": "MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  },
+  {
+   "entity": "instructions",
+   "id": "80",
+   "type": "instructions",
+   "label": "2026-09-29",
+   "detail": {
+    "id": 80,
+    "date": "2026-09-29",
+    "instruction_text": "Update the bridge start page: copyright notice \"Copyright TM 2026 Joseph Robert Manuel\" (his exact words), expanded Terms and Conditions with a pre-login \"all risk is on the user\" disclaimer, marked DRAFT pending attorney review. (paraphrased; edit dispatched)",
+    "category": "website",
+    "status": "pending",
+    "source": "MEMORY.md"
+   },
+   "source_db": "build-instructions",
+   "exported_at": "2026-09-30T02:38:37Z"
+  }
+ ]
+}

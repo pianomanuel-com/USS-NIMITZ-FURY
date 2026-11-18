@@ -1,0 +1,41 @@
+Quality-minded systems builder and pianist who combines structured software delivery with disciplined creative practice. Leads the ManuelOps development lifecycle as Lead Software Quality Assurance (SQA) Overseer, with hands-on work in verification and validation, release documentation, data integrity, secure backups, web systems, and cross-platform workflow design. Performs and publishes as Piano Manuel, focused on classical and film music.
+CORE STRENGTHS
+TECHNOLOGY & SQA LEADERSHIP
+Directs a normal development rhythm across Jira, GitHub, stand-ups, weekly sprints, release documentation, regression checks, and backlog management.
+Defines verification and validation coverage for backup and encryption, cloud mirrors, integrations, databases, social data, website behavior, and reusable virtual-machine test environments.
+Built and tested repeatable data controls for contact cleanup, encrypted backup and restore, metadata cataloging, issue tracking, and failure handling.
+Maintains privacy and release boundaries: private repositories, approval-gated external actions, encrypted exports, and explicit go/no-go decisions before deployment.
+Coordinates connected project data across Jira and GitHub, with issue templates, import mappings, validation gates, checkpoints, and audit-ready documentation.
+Designed reusable Python and SQLite workflows for cataloging scripts, personal memories, social platforms, PDFs, photos, metadata, and operational controls.
+Normalized a four-part cloud test-lab package for backup, mirror, integration, and site validation; the package supports repeatable dry runs before provisioning.
+MUSIC & CREATIVE PRACTICE
+Performs and presents classical and film music under the Piano Manuel name.
+Maintains a SoundCloud catalog of 24 published tracks as of September 2026, including John Williams and Handel collections and the Robert Manuel Director album.
+Develops digital score and rehearsal workflows for projects including Gloria 2201, using Dorico and Newzik.
+Brings the same revision discipline used in SQA to musical preparation, notation, documentation, and release organization.
+
+SELECTED PROJECTS
+TOOLS & METHODS
+Quality and delivery: software quality assurance, verification and validation, regression testing, beta readiness, issue triage, backlog management, weekly sprint planning, release gates, evidence tracking
+Development and data: GitHub, Jira, Python, SQL, SQLite, HTML/CSS, structured data transformation, schema design, import validation, test automation, dry-run provisioning
+Security and resilience: encrypted exports, backup and restore testing, integrity verification, least-privilege access, approval gates, audit trails, failure isolation
+Music and publishing: piano performance, classical and film music, Dorico, Newzik, digital score workflows, SoundCloud publishing
+WORKING STYLE
+Combines owner-level accountability with methodical quality control. Favors reusable systems, plain documentation, conservative security defaults, and visible evidence before declaring work complete. Moves comfortably between technical architecture and creative authorship while keeping the final decision with the human owner.
+JOSEPH ROBERT MANUEL, IV
+SOFTWARE QUALITY & DEVELOPMENT OPERATIONS  |  PIANIST & MUSIC CREATOR | pianomanuel@gmail.com
+pianomanuel.com
+linkedin.com/in/pianomanuel
+soundcloud.com/pianomanuel
+SQA leadership | Verification & validation | Release governance
+Data integrity & backup | Jira / GitHub workflows | Piano performance & music
+Lead SQA Overseer  |  ManuelOps / pianomanuel.com | 2026–Present
+Project Lead & Systems Builder  |  Personal digital infrastructure | 2026–Present
+Pianist & Music Creator  |  Piano Manuel | Ongoing
+Project | Contribution
+ManuelOps | Private personal operations and development framework joining Jira, GitHub, SQA, release documentation, automation, databases, and security controls.
+pianomanuel.com | Personal life website and single-entry architecture, with maintenance-mode management, staged alpha planning, security review, and database-backed memory concepts.
+Social Two-Way | Private GitHub project with a test suite and master SQLite database covering Instagram, Facebook, Threads, SoundCloud, and TikTok data.
+Migration toolkit | Export–transform–load design for Jira issues, Git repositories, users, and project metadata, with field mapping, dry runs, checkpoints, quarantine, and validation.
+Release book | Cumulative Word-based release documentation with daily chapters and an outstanding Jira backlog inventory.
+Five-level game | Authored a five-level Monopoly-inspired cosmology joining Earth, the Cloud, Post Mortality, the Spirit, and Time; beta 1.01 is closed and permanently not for sale.
