@@ -1,0 +1,25 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "190a3ea475909ad7",
+      "sender": "Best Buy <BestBuy@email.bestbuy.com>",
+      "endpoint_host": "trk.email.bestbuy.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19054ff2b2a45c27",
+      "sender": "Best Buy Deal of the Day <BestBuyInfo@emailinfo.bestbuy.com>",
+      "endpoint_host": "click.emailinfo2.bestbuy.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "18fe6ced2f4712a4",
+      "sender": "Speed Perks Rewards <advanceauto@e-speedperks.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    }
+  ]
+}

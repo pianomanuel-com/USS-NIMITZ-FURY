@@ -1,0 +1,144 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "19b9af994942e130",
+      "sender": "PAX US <news-us@pax.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b9acc69c2fb4c1",
+      "sender": "Intake Breathing <info@intakebreathing.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b98b8eb2eeb364",
+      "sender": "Artwod <info@artwod.com>",
+      "endpoint_host": "artwod.us20.list-manage.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b972ef21000ae7",
+      "sender": "Duolingo <hello@duolingo.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19b5609f1f1d947e",
+      "sender": "Allegiance Flag Supply <hello@showallegiance.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b4dda42e41db30",
+      "sender": "Pro Tools <pro_tools@hi.avid.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19b4ce8c07d6ee3c",
+      "sender": "ClickUp Team <team@mail.clickup.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b4c96de71a57cb",
+      "sender": "RYOBI <ryobi.news@mail.ryobitools.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b4bae3cc66ef50",
+      "sender": "Lenovo Winter Savings Sale <lenovo@ecomm.lenovo.com>",
+      "endpoint_host": "trk.ecomm.lenovo.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b4a560c6af9847",
+      "sender": "Craft Docs <team@craft.do>",
+      "endpoint_host": "list-unsubscribe.me",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b47a51fb873c97",
+      "sender": "CLEAR <hello@email.clearme.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b46edf7a2beb7d",
+      "sender": "Tunescribers <info@tunescribers.com>",
+      "endpoint_host": "ihlp.mjt.lu",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19b4621dd4b4f55d",
+      "sender": "Karaoke Version <noreply@karaoke-version.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19b2d1e21f55bd3e",
+      "sender": "Horizon Hobby <horizonhobby@email.horizonhobby.com>",
+      "endpoint_host": "click.email.horizonhobby.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "19b2d153af7a3da7",
+      "sender": "SoundCloud <alerts@notifications.soundcloud.com>",
+      "endpoint_host": "lurl.soundcloud.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 403
+    },
+    {
+      "message_id": "19b2c928d2e120a7",
+      "sender": "Steinberg <info@news.steinberg.net>",
+      "endpoint_host": "news.steinberg.net",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19b2c7f935073ec6",
+      "sender": "TechSmith <email@email.techsmith.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b2ab1203f53d4c",
+      "sender": "CARFAX Car Care <CARFAX@carcare.no-reply.carfax.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b29aa8a69e1b16",
+      "sender": "Tubi <updates@watch.tubitv.com>",
+      "endpoint_host": "01.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b19be035298b8f",
+      "sender": "Tile by Life360 <email@devices.life360.com>",
+      "endpoint_host": "06.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    }
+  ]
+}

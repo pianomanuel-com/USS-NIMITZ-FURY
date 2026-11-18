@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "pdf": "",
+  "pages": 10,
+  "pngs": [
+    "/home/hatch/workspace/investor-package/.src/validate/page-01.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-02.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-03.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-04.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-05.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-06.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-07.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-08.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-09.png",
+    "/home/hatch/workspace/investor-package/.src/validate/page-10.png"
+  ],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Bitter Thin",
+      "Playfair Display"
+    ],
+    "expected": [
+      "Playfair Display:400",
+      "Bitter:400"
+    ]
+  },
+  "overflow": [],
+  "cover_no_image": false,
+  "restraint": [],
+  "broken_images": [],
+  "fill": [
+    {
+      "index": 0,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 1,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 2,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 3,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 100
+    },
+    {
+      "index": 4,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 5,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 6,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 7,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 8,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    },
+    {
+      "index": 9,
+      "top_gap_pct": 3,
+      "v_fill_pct": 97,
+      "h_fill_pct": 98
+    }
+  ],
+  "generated_imagery": {
+    "generated": 3,
+    "drawn": 0
+  },
+  "plan": {
+    "missing_slides": [],
+    "extra_slides": []
+  },
+  "gate_failures": [],
+  "advisories": []
+}

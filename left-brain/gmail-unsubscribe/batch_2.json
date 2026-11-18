@@ -1,0 +1,143 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "1a09583ed6db5540",
+      "sender": "USPS Informed Delivery <USPSInformeddelivery@email.informeddelivery.usps.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "1a09554d04dae890",
+      "sender": "WIRED Daily <wired@newsletters.wired.com>",
+      "endpoint_host": "www.wired.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a0951d36c8795b7",
+      "sender": "Cool Frames <sales@coolframes.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a09408c59cbb214",
+      "sender": "Chaturbate <no-reply@chaturbate.com>",
+      "endpoint_host": "mail-tra.chaturbate.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a0932260946055e",
+      "sender": "Rodgon Art Academy <rodgonartacademy@h.kajabimail.net>",
+      "endpoint_host": "www.rodgonartacademy.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a092d571b8af0c9",
+      "sender": "TikTok <notification@service.tiktok.com>",
+      "endpoint_host": "www.tiktok.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a08d9a7aa12cd28",
+      "sender": "Poshmark Shopping <shop@poshmark.com>",
+      "endpoint_host": "poshmark.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "1a08b4f0f45d8d51",
+      "sender": "Patreon <no-reply@community.patreon.com>",
+      "endpoint_host": "webhooks.patreon.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a086ebbe9a6f58e",
+      "sender": "Rumble <no-reply@email.rumble.com>",
+      "endpoint_host": "asemailmgmtus.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "1a07d6bf98156560",
+      "sender": "FIXD Automotive <support@fixdapp.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a06cfb42a3c5f9b",
+      "sender": "Shibby Says <shibbysays@creator.patreon.com>",
+      "endpoint_host": "webhooks.patreon.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a06cf23358760e7",
+      "sender": "Ciari Guitars <hello@ciariguitars.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a0650947db20aee",
+      "sender": "Costco <contact@560404097.560404097.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "1a04995f48ecfd6d",
+      "sender": "Pizza Decasa <messages+ml8z91m3f9esp@squaremktg.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "1a04799073ed8c0c",
+      "sender": "Spitfire Audio <do_not_reply@spitfireaudio.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a03d662f44e3fb9",
+      "sender": "Rumble <newsletter@rumble.com>",
+      "endpoint_host": "em.rumble.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a02ba5280237078",
+      "sender": "Kristen @ Speechify <kristen@marketing.speechify.com>",
+      "endpoint_host": "e.customeriomail.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a00b60eef3b0edf",
+      "sender": "Driver <support@trydriver.com>",
+      "endpoint_host": "email.trydriver.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a0074ca22fa2c65",
+      "sender": "Manus Team <noreply@mail.manus.im>",
+      "endpoint_host": "email.mail.manus.im",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "1a00681bf8da63ab",
+      "sender": "Robert <info@practicespaceapp.com>",
+      "endpoint_host": "practicespaceapp.us19.list-manage.com",
+      "status": "request_accepted",
+      "http_status": 200
+    }
+  ]
+}

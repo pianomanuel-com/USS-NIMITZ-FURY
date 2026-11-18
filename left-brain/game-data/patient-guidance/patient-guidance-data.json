@@ -1,0 +1,80 @@
+{
+  "daily_steps": [
+    {
+      "date": "2026-09-30",
+      "title": "Welcome aboard.",
+      "detail": "One calm check-in to open the walk. How are you feeling today? Good, okay, or rough \u2014 one tap. That's the whole step.",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "One memory.",
+      "detail": "Take one memory from today and keep it safe \u2014 a sound, a face, a small good thing. One memory at a time. That is how we rise.",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "Drink some water.",
+      "detail": "A small kindness for the body that carries you. One glass. Slow. Nothing more is asked of you today.",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Open a window.",
+      "detail": "Let some air in, or step outside for one minute. Notice one thing \u2014 a bird, a cloud, the light. One thing is enough.",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "Reach one person you love.",
+      "detail": "A call, a text, a wave across the room. Companionship is the whole point of this ship. (Your own numbers only \u2014 nothing here is ever invented.)",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Play one song.",
+      "detail": "You are a piano player. Sit down for one song, or play one recording you love. Music is where this whole voyage began.",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "Rest, and look back.",
+      "detail": "Evening landing. Look at the small wins you logged this week \u2014 each one kept, each one yours. Rise again, one memory at a time.",
+      "status": "pending"
+    }
+  ],
+  "routines": [
+    {
+      "slot": "morning_launch",
+      "title": "Morning launch",
+      "detail": "One step for today. Just one. Read it here, or tap and Eve will read it aloud for you. You set the pace."
+    },
+    {
+      "slot": "midday",
+      "title": "Midday check-in",
+      "detail": "How are you feeling? Good, okay, or rough \u2014 one tap. No wrong answer. The ship adjusts to you, not the other way around."
+    },
+    {
+      "slot": "evening_landing",
+      "title": "Evening landing",
+      "detail": "One small win, logged. Tell Eve one good thing from today \u2014 however small \u2014 and it gets kept safe. One memory at a time. That is how we rise."
+    }
+  ],
+  "wins": [
+    {
+      "date": "2026-09-29",
+      "win": "Seeded example: watched the patient walkthrough all the way through \u2014 the first win on the ship.",
+      "source": "seed"
+    }
+  ],
+  "notes": {
+    "mission": "My mission is to help others.",
+    "like_me": "Helping people that are suffering at 55 like me.",
+    "walk": "A UI that walks with you as a patient.",
+    "pace": "One step at a time, at your pace.",
+    "plain_words": "One thing per screen. Plain words. No walls of buttons.",
+    "safety": "Safety is always within one reach. You are never alone on this ship.",
+    "rise": "Rise again, one memory at a time.",
+    "at_scale": "Companionship. Structure. Dignity. Patients and families, everywhere \u2014 rising together."
+  }
+}

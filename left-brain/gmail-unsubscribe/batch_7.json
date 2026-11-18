@@ -1,0 +1,149 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "19bf651d8bdb2aa6",
+      "sender": "Altwork <info@altwork.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bf6287bd93c226",
+      "sender": "The Guardian <info@email.theguardian.com>",
+      "endpoint_host": "profile.theguardian.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bf5f2962a939d9",
+      "sender": "Robert Rodriguez | Composer from OdysseyNotes <robertrodriguezmusic@substack.com>",
+      "endpoint_host": "robertrodriguezmusic.substack.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19bf595c40649999",
+      "sender": "Pinterest <recommendations@inspire.pinterest.com>",
+      "endpoint_host": "unsubscribe.spmta.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "19bf591adfdce290",
+      "sender": "Virtual Sheet Music <support@virtualsheetmusic.com>",
+      "endpoint_host": "www.virtualsheetmusic.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 403
+    },
+    {
+      "message_id": "19bf30200dbe48db",
+      "sender": "Literotica-cams Info <info@cams.com>",
+      "endpoint_host": "beta-api.cams.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bf2cbc3582d956",
+      "sender": "Pinterest <recommendations@explore.pinterest.com>",
+      "endpoint_host": "unsubscribe.spmta.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "19bf14209bcf1874",
+      "sender": "Netflix <info@join.netflix.com>",
+      "endpoint_host": "www.netflix.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 400
+    },
+    {
+      "message_id": "19bef15d47fd92ce",
+      "sender": "Katharine Viner <info@editorial.theguardian.com>",
+      "endpoint_host": "profile.theguardian.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bed40ef952e1d5",
+      "sender": "The New York Times <editorpicks@nytimes.com>",
+      "endpoint_host": "unsubscribe.spmta.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "19bebeb164c470eb",
+      "sender": "Valvoline Instant Oil Change <CustomerCare@guest.valvoline.com>",
+      "endpoint_host": "guest.valvoline.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19be1694286a8267",
+      "sender": "Schoolism <info@schoolism.com>",
+      "endpoint_host": "schoolism.us4.list-manage.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19be112e26b3fd4c",
+      "sender": "Amazon.com <store-news@amazon.com>",
+      "endpoint_host": "www.amazon.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19be1124b1d019a6",
+      "sender": "Donner Music <service@donnerdeal.com>",
+      "endpoint_host": "u45808241.ct.sendgrid.net",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bbd08e227b49e2",
+      "sender": "Musicnotes <musicnotes@musicnotes.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bb9363a14e95d0",
+      "sender": "Hallmark+ <hallmark@newsletter.hallmarkplus.com>",
+      "endpoint_host": "link.hmnow.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19ba4229a9e10b87",
+      "sender": "Yacht Racing Life <noreply@yachtracinglife.com>",
+      "endpoint_host": "www.yachtracinglife.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 404
+    },
+    {
+      "message_id": "19ba377ef229eb56",
+      "sender": "The Shapr3D Team <updates@updates.shapr3d.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19ba0130e8af0f3c",
+      "sender": "CarParts.com <carparts@pr.carparts.com>",
+      "endpoint_host": "api.getblueshift.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b9b19bd4b93ff9",
+      "sender": "Pro Tools <pro_tools@hello.avid.com>",
+      "endpoint_host": "05.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    }
+  ]
+}
