@@ -1,0 +1,40 @@
+/* USS Phoenix Fury — black & white, SpaceX-like. reMarkable-style type where installed; system fallback. */
+:root{--bg:#000;--fg:#fff;--dim:#9a9a9a;--line:#2a2a2a;
+ --font:"reMarkable Sans","Noto Sans","Helvetica Neue",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-weight:300;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line)}a:hover{border-color:var(--fg)}
+.mast{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(0,0,0,.92);backdrop-filter:blur(6px);z-index:2}
+.mark{letter-spacing:.42em;font-weight:500;font-size:13px;border:0}
+nav.top{display:flex;gap:22px;align-items:center}
+nav.top a,nav.top button{font-size:11px;letter-spacing:.25em;border:0;background:none;color:var(--fg);font-family:inherit;cursor:pointer;padding:0}
+main{max-width:980px;margin:0 auto;padding:48px 28px 80px}
+h1{font-weight:300;font-size:clamp(32px,6vw,64px);letter-spacing:.04em;text-transform:uppercase;margin:.1em 0 .3em}
+h2{font-size:12px;letter-spacing:.35em;font-weight:500;margin:56px 0 16px;color:var(--dim)}
+.rank{font-size:11px;letter-spacing:.32em;color:var(--dim);display:block}
+.holder{color:var(--dim);margin-top:0}
+.lede{font-size:20px}
+.warn{border:1px solid var(--fg);padding:10px 14px;font-size:13px;letter-spacing:.06em}
+.fine{font-size:12px;color:var(--dim)}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.9em;color:#ddd}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+th{font-size:11px;letter-spacing:.25em;color:var(--dim);font-weight:500}
+.crumbs{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:8px;font-size:11px;letter-spacing:.2em;color:var(--dim)}
+.crumbs li+li:before{content:"/";margin-right:8px;color:var(--line)}
+.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.cards li{background:var(--bg)}
+.cards a{display:block;padding:22px;border:0;min-height:120px}
+.cards a:hover{background:#0d0d0d}
+.cards b{display:block;font-weight:400;font-size:18px;margin:8px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+.cards span:last-child{color:var(--dim);font-size:13px}
+.tree,.tree ul{list-style:none;padding-left:22px;border-left:1px solid var(--line);margin:6px 0}
+.tree{padding-left:0;border:0}
+.tree li{margin:10px 0}.tree a{border:0}.tree em{color:var(--dim);font-style:normal}
+.signon{max-width:420px;margin:8vh auto 0}
+form label{display:block;font-size:11px;letter-spacing:.3em;color:var(--dim);margin:22px 0 6px}
+form input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--dim);color:var(--fg);font:inherit;font-size:18px;padding:8px 0;outline:none}
+form input:focus{border-color:var(--fg)}
+form button{margin-top:32px;width:100%;padding:14px;background:var(--fg);color:var(--bg);border:0;font:inherit;font-weight:500;letter-spacing:.35em;cursor:pointer}
+#msg{min-height:1.4em;font-size:13px}
+footer{border-top:1px solid var(--line);padding:18px 28px;font-size:10px;letter-spacing:.25em;color:var(--dim);text-align:center}

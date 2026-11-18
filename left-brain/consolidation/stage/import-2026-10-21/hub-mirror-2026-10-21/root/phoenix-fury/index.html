@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<title>Sign On — USS Phoenix Fury</title>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="stylesheet" href="./assets/style.css">
+</head><body>
+<header class="mast"><a class="mark" href="./index.html">USS PHOENIX FURY</a></header>
+<main>
+
+<section class="signon">
+<p class="rank">SINGLE SIGN-ON</p><h1>Report to the Bridge</h1>
+<form id="signon" autocomplete="off">
+<label for="who">Name</label><input id="who" name="who" value="Robert Manuel" autocomplete="username">
+<label for="pass">Passphrase</label><input id="pass" name="pass" type="password" autocomplete="current-password" required>
+<button type="submit">SIGN ON</button>
+<p id="msg" role="status"></p>
+</form>
+<p class="fine">Client-side gate only. It keeps casual visitors out; it is not real security.</p>
+</section>
+<script src="config.js"></script>
+<script src="assets/signon.js"></script>
+</main>
+<footer>PRIVATE · NOT FOR PUBLICATION · client-side gate only · build 2026-10-08 (ET)</footer>
+<script src="./assets/app.js" defer></script>
+<div id="nf-move-banner" style="position:fixed;top:0;left:0;right:0;z-index:9999;background:#0b1e3a;color:#cfe3ff;font:14px system-ui;text-align:center;padding:8px">The official Bridge is now <a href="/nimitz-fury/" style="color:#7fc4ff">USS Nimitz-Fury &rarr; /nimitz-fury/</a></div>
+</body></html>

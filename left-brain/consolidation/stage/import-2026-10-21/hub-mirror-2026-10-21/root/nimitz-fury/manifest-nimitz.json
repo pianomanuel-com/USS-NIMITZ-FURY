@@ -1,0 +1,12 @@
+{
+  "name": "USS-NIMITZ-FURY",
+  "short_name": "Nimitz Fury",
+  "id": "./login.html",
+  "start_url": "./login.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "USS-NIMITZ-FURY single point of entry. Sign in once, then the web app or the Bridge."
+}
