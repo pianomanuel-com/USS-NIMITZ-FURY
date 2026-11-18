@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="robots" content="noindex,nofollow"/><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'self'"/><title>Cross-AI Log</title><link rel="stylesheet" href="splash.css"/></head>
+<body style="overflow:auto;padding:20px"><h1 style="font-weight:300;letter-spacing:.3em">CROSS-AI LOG</h1>
+<p id="meta"></p><form id="f"><input name="from_ai" placeholder="from (Eve)" required/> <input name="to_ai" placeholder="to (Grok)" required/>
+<select name="type"><option>briefing</option><option>response</option><option>ack</option></select> <input name="parent_id" placeholder="parent id" size="8"/><br/>
+<textarea name="body" rows="5" cols="70" placeholder="Body (never private TTS/Surrender text)" required></textarea><br/><button id="skip" style="position:static" type="submit">Log entry</button> <span id="msg"></span></form>
+<p><select id="filter"><option value="">all</option><option>briefing</option><option>response</option><option>ack</option></select></p>
+<table id="t" style="border-collapse:collapse;width:100%"></table><script src="crossai.js"></script></body></html>

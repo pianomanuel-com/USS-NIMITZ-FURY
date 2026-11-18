@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<title>Security — USS NIMITZ-FURY</title>
+<script src="../assets/guard.js" data-root="../"></script>
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="mast"><a class="mark" href="../bridge/index.html">USS NIMITZ-FURY</a><nav class="top"><a href="../bridge/index.html">BRIDGE</a><a href="../sitemap.html">CHAIN OF COMMAND</a><button id="signout" type="button">SIGN OUT</button></nav></header>
+<main>
+<ol class="crumbs"><li><a href="../bridge/index.html">CAPTAIN</a></li><li><a href="../xo/index.html">EXECUTIVE OFFICER</a></li><li aria-current="page">DEPARTMENT HEAD</li></ol>
+<p class="rank">DEPARTMENT HEAD</p><h1>Security</h1><p class="holder">Talla — Dev lead, access. Owns the sign-on gate.</p>
+<p>The sign-on page is a <b>client-side gate only</b>. It keeps casual visitors out; it is not real security. Real SSO comes later behind the hub (<a href="https://pianomanuel.atlassian.net/browse/PMC-327" rel="noopener">PMC-327</a>).</p>
+<p>No passphrase is stored in the repository. The deploy step writes <code>config.js</code> (git-ignored) with a SHA-256 hash.</p>
+
+</main>
+<footer>PRIVATE · NOT FOR PUBLICATION · client-side gate only · build 2026-10-10 (ET) · PROD</footer>
+<script src="../assets/app.js" defer></script>
+</body></html>
