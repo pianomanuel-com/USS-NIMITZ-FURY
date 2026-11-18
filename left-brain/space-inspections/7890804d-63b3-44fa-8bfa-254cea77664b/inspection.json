@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "inspection_id": "7890804d-63b3-44fa-8bfa-254cea77664b",
+  "slug": "the-bridge",
+  "verbatim_request": "Conentrate on the user flow from login to bridge to tts",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791773700568,
+  "inspector_agent_id": "fd8bf405-5d83-4732-9de4-a47e4368eaa6",
+  "inspector_message_id": "0752e367-f2b2-4b94-8a22-ce1f4204c38c",
+  "snapshot": {
+    "slug": "the-bridge",
+    "current_build_id": "4b5ee7ea-a282-477f-9f83-a2c541f2e3d4",
+    "source_tree_fingerprint": "49a5424e6541aa4c95f271180cc0ee8a3d0493d3ace842ca9cf2f4d1e08d41c1",
+    "source_files": [
+      "assets/sign-in-demo.html",
+      "assets/site-database-demo.html",
+      "assets/starship-voyage.html",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "ac178738b4505e5468d1ee6fc1153faea69e5694eb63c82987034a98565e4215",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "ddf18feadb0d3bfe6edd1881cc3f0d78273facd6878174283dc7033008d1c0ef",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/7890804d-63b3-44fa-8bfa-254cea77664b/evidence.json",
+  "diagnosis": {
+    "summary": "The 'login → bridge → TTS' flow is broken by design gaps, not by a bug: login is a terms-gated mock demo with no session and no return link to the bridge; the bridge is fully ungated and stateless (START BRIDGE is a cosmetic toggle anyone can press); and TTS does not exist anywhere in the artifact. The three steps are disconnected islands. Recommended: link the mock sign-in back to the bridge with a sessionStorage demo chip, add a speechSynthesis 'Speak' demo as the TTS step (keeping Robert's NSFW-label rule for TTS output), and preserve the honest 'no real authentication' framing until a fullstack runtime can support real sessions.",
+    "direct_observations": [
+      "Login page (assets/sign-in-demo.html): terms-acceptance checkbox gates three disabled buttons (pianomanuel.com SSO, Sign in with Google, Sign in with iCloud). Accepting terms enables the buttons; each opens a modal mock account chooser with two fixed accounts (Robert Manuel / pianomanuel@gmail.com, pianomanuel@icloud.com); choosing one prints 'Mock sign-in as ... (demo only — no real session was created)'. No credentials requested, no network calls, acceptance not stored beyond the checkbox, and there is NO link back to the bridge page.",
+      "Bridge page (index.html): START BRIDGE button toggles a purely cosmetic state — aria-pressed, label 'BRIDGE ONLINE', status-rail text 'Bridge online · Captain has the conn', green beacon. Clickable by any visitor with no sign-in; it unlocks or reveals nothing.",
+      "MUSIC OFF/LINKED toggle does not play audio on-page; it opens https://soundcloud.com/pianomanuel in a new tab. 'Startup is silent by default' is the accurate copy.",
+      "Camera, microphone, and location panels are real device-permission flows (getUserMedia, Web Audio meter, geolocation) with handled error states ('permission denied', 'unavailable', 'not requested'); they are independent of any login.",
+      "Station 01 (The Voyage) opens assets/starship-voyage.html, an access-notice page stating the earlier client-side password gate was removed because static code is visible to every visitor, and secure access awaits a real server; it links back to ../index.html.",
+      "TTS is absent: no speechSynthesis usage, no speak button, no voice selector in any source file, in the built CVM bundle (script tail verified identical to source), or in the render-capture accessibility snapshot.",
+      "Audit metadata (2026-10-11 run): page loads clean (nav 200, no console errors), mobile layout passes, fonts are the only external requests; desktop audit flags 8 occluded anchor jump-links in the bridge directory submenus at 1440×900 — minor, unrelated to the flow.",
+      "Artifact catalog: static runtime, no server actions, publicly shared."
+    ],
+    "source_derived_hypotheses": [
+      "The bridge was likely designed as a narrative shell first (command page, control panels, station cards) with sign-in staged as a separate terms prototype — the two were never wired together, which is why the user perceives a broken login→bridge flow.",
+      "TTS is likely expected by the user because a separate 'Floor 13 TTS' repo exists and Robert ordered TTS audio on Oct 2, 2026 — but no TTS code was ever merged into this artifact.",
+      "The CVM build being ~2× the source size is build-wrapper instrumentation (__tunnel setAttr calls), not new features — no evidence of an unlisted TTS feature in the served bundle."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "The requested login → bridge → TTS flow does not exist as a flow: the login is a self-contained mock with no return path or session, the bridge is ungated and stateless so START BRIDGE requires and changes nothing, and TTS is not implemented anywhere in the artifact — the three pieces are disconnected islands.",
+      "evidence": [
+        "assets/sign-in-demo.html: mock chooser shows 'Mock sign-in as ... (demo only — no real session was created)'; no link back to index.html; checkbox acceptance state only, not persisted.",
+        "index.html START BRIDGE handler (lines ~1068–1074): only toggles aria-pressed/text 'BRIDGE ONLINE', status rail 'Bridge online · Captain has the conn', beacon class — no auth check, no navigation, no state.",
+        "Full source read of index.html (1204 lines), sign-in-demo.html, starship-voyage.html, and .space-build-cvm/index.html tail: zero occurrences of speechSynthesis, SpeechSynthesisUtterance, speak(), or voice UI. Capture aria snapshot of the live render lists 31 interactive nodes with no TTS affordance.",
+        "Catalog: runtime=static, has_server_actions=false; space.json entry=index.html. A static site cannot hold real sessions, so the decoupled mock login and stateless bridge are architecturally inevitable as built."
+      ]
+    },
+    "unavailable_evidence": [
+      "Live click-through in the user's own browser (generic subagent has no live browser) — behavior conclusions rest on full source-code inspection plus the automated render-capture audit, which is sufficient for a fully static site.",
+      "No user-session or analytics data exists for this artifact (static runtime, no data layer), so real-user flow drop-off cannot be measured."
+    ],
+    "preservation_requirements": [
+      "Keep the honest 'Staged demo — no real authentication' labeling on the sign-in page; any change must not imply real auth where there is none.",
+      "Keep the camera/microphone/location controls opt-in and device-permission-gated, matching the on-page copy ('stay off until you ask').",
+      "Keep the voyage access-notice refusal behavior — no private content served from the static bundle.",
+      "If TTS is added later, Robert's standing rule applies: every TTS output carries the NSFW label (ordered Oct 2, 2026); adults-only content boundary stands."
+    ],
+    "recommended_modification": "[\"Close the loop minimally and honestly: (a) add a 'Return to the Bridge' link at the end of the sign-in demo and a 'Signed in as <mock account> (demo)' chip in the bridge status rail, driven by sessionStorage, so login and bridge feel connected without claiming real auth; (b) add a TTS step to complete the requested flow — a 'Speak' button using speechSynthesis for the Sound of Music quote and/or staged prompt text, labeled clearly as device speech demo; (c) only if real login is ever wanted, that requires a fullstack runtime with server sessions — impossible under the current static runtime — so keep the mock framing until then.\"]"
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "assets/sign-in-demo.html: mock chooser shows 'Mock sign-in as ... (demo only — no real session was created)'; no link back to index.html; checkbox acceptance state only, not persisted.",
+          "index.html START BRIDGE handler (lines ~1068–1074): only toggles aria-pressed/text 'BRIDGE ONLINE', status rail 'Bridge online · Captain has the conn', beacon class — no auth check, no navigation, no state.",
+          "Full source read of index.html (1204 lines), sign-in-demo.html, starship-voyage.html, and .space-build-cvm/index.html tail: zero occurrences of speechSynthesis, SpeechSynthesisUtterance, speak(), or voice UI. Capture aria snapshot of the live render lists 31 interactive nodes with no TTS affordance.",
+          "Catalog: runtime=static, has_server_actions=false; space.json entry=index.html. A static site cannot hold real sessions, so the decoupled mock login and stateless bridge are architecturally inevitable as built."
+        ],
+        "summary": "The requested login → bridge → TTS flow does not exist as a flow: the login is a self-contained mock with no return path or session, the bridge is ungated and stateless so START BRIDGE requires and changes nothing, and TTS is not implemented anywhere in the artifact — the three pieces are disconnected islands."
+      },
+      "direct_observations": [
+        "Login page (assets/sign-in-demo.html): terms-acceptance checkbox gates three disabled buttons (pianomanuel.com SSO, Sign in with Google, Sign in with iCloud). Accepting terms enables the buttons; each opens a modal mock account chooser with two fixed accounts (Robert Manuel / pianomanuel@gmail.com, pianomanuel@icloud.com); choosing one prints 'Mock sign-in as ... (demo only — no real session was created)'. No credentials requested, no network calls, acceptance not stored beyond the checkbox, and there is NO link back to the bridge page.",
+        "Bridge page (index.html): START BRIDGE button toggles a purely cosmetic state — aria-pressed, label 'BRIDGE ONLINE', status-rail text 'Bridge online · Captain has the conn', green beacon. Clickable by any visitor with no sign-in; it unlocks or reveals nothing.",
+        "MUSIC OFF/LINKED toggle does not play audio on-page; it opens https://soundcloud.com/pianomanuel in a new tab. 'Startup is silent by default' is the accurate copy.",
+        "Camera, microphone, and location panels are real device-permission flows (getUserMedia, Web Audio meter, geolocation) with handled error states ('permission denied', 'unavailable', 'not requested'); they are independent of any login.",
+        "Station 01 (The Voyage) opens assets/starship-voyage.html, an access-notice page stating the earlier client-side password gate was removed because static code is visible to every visitor, and secure access awaits a real server; it links back to ../index.html.",
+        "TTS is absent: no speechSynthesis usage, no speak button, no voice selector in any source file, in the built CVM bundle (script tail verified identical to source), or in the render-capture accessibility snapshot.",
+        "Audit metadata (2026-10-11 run): page loads clean (nav 200, no console errors), mobile layout passes, fonts are the only external requests; desktop audit flags 8 occluded anchor jump-links in the bridge directory submenus at 1440×900 — minor, unrelated to the flow.",
+        "Artifact catalog: static runtime, no server actions, publicly shared."
+      ],
+      "preservation_requirements": [
+        "Keep the honest 'Staged demo — no real authentication' labeling on the sign-in page; any change must not imply real auth where there is none.",
+        "Keep the camera/microphone/location controls opt-in and device-permission-gated, matching the on-page copy ('stay off until you ask').",
+        "Keep the voyage access-notice refusal behavior — no private content served from the static bundle.",
+        "If TTS is added later, Robert's standing rule applies: every TTS output carries the NSFW label (ordered Oct 2, 2026); adults-only content boundary stands."
+      ],
+      "recommended_modification": "[\"Close the loop minimally and honestly: (a) add a 'Return to the Bridge' link at the end of the sign-in demo and a 'Signed in as <mock account> (demo)' chip in the bridge status rail, driven by sessionStorage, so login and bridge feel connected without claiming real auth; (b) add a TTS step to complete the requested flow — a 'Speak' button using speechSynthesis for the Sound of Music quote and/or staged prompt text, labeled clearly as device speech demo; (c) only if real login is ever wanted, that requires a fullstack runtime with server sessions — impossible under the current static runtime — so keep the mock framing until then.\"]",
+      "source_derived_hypotheses": [
+        "The bridge was likely designed as a narrative shell first (command page, control panels, station cards) with sign-in staged as a separate terms prototype — the two were never wired together, which is why the user perceives a broken login→bridge flow.",
+        "TTS is likely expected by the user because a separate 'Floor 13 TTS' repo exists and Robert ordered TTS audio on Oct 2, 2026 — but no TTS code was ever merged into this artifact.",
+        "The CVM build being ~2× the source size is build-wrapper instrumentation (__tunnel setAttr calls), not new features — no evidence of an unlisted TTS feature in the served bundle."
+      ],
+      "summary": "The 'login → bridge → TTS' flow is broken by design gaps, not by a bug: login is a terms-gated mock demo with no session and no return link to the bridge; the bridge is fully ungated and stateless (START BRIDGE is a cosmetic toggle anyone can press); and TTS does not exist anywhere in the artifact. The three steps are disconnected islands. Recommended: link the mock sign-in back to the bridge with a sessionStorage demo chip, add a speechSynthesis 'Speak' demo as the TTS step (keeping Robert's NSFW-label rule for TTS output), and preserve the honest 'no real authentication' framing until a fullstack runtime can support real sessions.",
+      "unavailable_evidence": [
+        "Live click-through in the user's own browser (generic subagent has no live browser) — behavior conclusions rest on full source-code inspection plus the automated render-capture audit, which is sufficient for a fully static site.",
+        "No user-session or analytics data exists for this artifact (static runtime, no data layer), so real-user flow drop-off cannot be measured."
+      ]
+    },
+    "inspection_id": "7890804d-63b3-44fa-8bfa-254cea77664b",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "4b5ee7ea-a282-477f-9f83-a2c541f2e3d4",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "ac178738b4505e5468d1ee6fc1153faea69e5694eb63c82987034a98565e4215"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "ddf18feadb0d3bfe6edd1881cc3f0d78273facd6878174283dc7033008d1c0ef"
+        }
+      ],
+      "slug": "the-bridge",
+      "source_files": [
+        "assets/sign-in-demo.html",
+        "assets/site-database-demo.html",
+        "assets/starship-voyage.html",
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "49a5424e6541aa4c95f271180cc0ee8a3d0493d3ace842ca9cf2f4d1e08d41c1"
+    },
+    "space_slug": "the-bridge",
+    "status": "success",
+    "summary": "The 'login → bridge → TTS' flow is broken by design gaps, not by a bug: login is a terms-gated mock demo with no session and no return link to the bridge; the bridge is fully ungated and stateless (START BRIDGE is a cosmetic toggle anyone can press); and TTS does not exist anywhere in the artifact. The three steps are disconnected islands. Recommended: link the mock sign-in back to the bridge with a sessionStorage demo chip, add a speechSynthesis 'Speak' demo as the TTS step (keeping Robert's NSFW-label rule for TTS output), and preserve the honest 'no real authentication' framing until a fullstack runtime can support real sessions."
+  }
+}

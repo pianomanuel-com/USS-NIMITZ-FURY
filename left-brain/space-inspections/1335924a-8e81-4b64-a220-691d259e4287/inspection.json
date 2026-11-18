@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "inspection_id": "1335924a-8e81-4b64-a220-691d259e4287",
+  "slug": "private-web-app",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512028862,
+  "inspector_agent_id": "89727c13-8d49-42e2-addb-2178d2b5422b",
+  "inspector_message_id": "b340968f-8e56-4457-b9d6-ad9dd0c3dda3",
+  "snapshot": {
+    "slug": "private-web-app",
+    "current_build_id": "ee52f981-60d1-4616-a9bd-9ead482bbbb5",
+    "source_tree_fingerprint": "5f56adc838f919ad1f3ca5b0181ae38794a66ab018943554b513774d3515c396",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_create_private_admin_control_center.sql",
+      "drizzle/0003_add_security_logs_and_bugs.sql",
+      "drizzle/0004_add_package_vault.sql",
+      "drizzle/0005_add_phone_login_settings.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "a44fdd8e0a976c52112f22eb352a84999eea2021d634290e482e24a6175a43d5",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "e38c770cb9d5256602a849efbcc6fc68a01572a6ae95b83cad0b63ffa33fa3a5",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/1335924a-8e81-4b64-a220-691d259e4287/evidence.json",
+  "diagnosis": {
+    "summary": "No dead-hyperlink defect was found in the private-web-app artifact. The app builds cleanly, every audit passes with zero console errors and zero broken assets, and a full code-level inventory shows the only hyperlinks are runtime-generated blob download URLs (7 of them, behind the super-admin session gate) plus a resource-locator link that is not rendered because the one resource has no locator. The \"hyperlinks are dead\" symptom could not be reproduced or traced to any defect in this artifact's code, build, or data — it most likely refers to other artifacts outside this inspection's scope.",
+    "direct_observations": [
+      "Build state is healthy: construction_status='succeeded', last_build ok (built 2026-09-20T18:11:59Z), and the latest audit (2026-09-20) reports nav_status 200, zero console errors, zero console warnings, zero broken assets, zero external fetch failures, mobile layout pass, and no unreachable controls.",
+      "Render capture shows the app correctly serving the 'Review before entering' authorized-use gate with a checkbox + Continue button that enables on agreement — designed behavior, not a dead link; audits never proceeded past this gate, so the logged-in console was never probed.",
+      "Complete hyperlink inventory from client/src/App.tsx (806 lines read in full): (1) Vault 'Source' download link -> item.download_url for 1 approved package; (2) Recovery Primary/Mirror download links -> backup.primary_url/mirror_url for 3 snapshots (6 links); (3) Bundle download/manifest/mirror links — 0 bundles exist, so none render; (4) Records 'Open resource' link — the single resource ('Pianomanuel') has locator=null, so no anchor is rendered. No href='#' placeholder links and no hardcoded external URLs exist anywhere in the client.",
+      "All download hrefs are generated at runtime by ctx.blobs.getUrl(blobKey) in server/src/actions.ts (loadPackages, loadBackups, loadBundles) — there is no static URL in the bundle that could be stale or dead at the code level.",
+      "Isolated data is intact and self-consistent: 1 resource (locator null), 1 approved document package (pkg_bd3606c23173ac4b6d751855ea115f3e, 16,180 bytes, integrity not_applicable, blob key packages/.../source), 3 verified backup snapshots (9/21, 9/25, 10/2) with primary+mirror blob keys, 0 bundles, 1 super_admin user, 27 security logs, 29 audit events.",
+      "Server actions list intact (19 actions incl. getdashboard, uploadpackage, createmirroredbackup, startsession); no published action schema involves user-facing hyperlinks."
+    ],
+    "source_derived_hypotheses": [
+      "The 'hyperlinks are dead' report most likely concerns other artifacts, not this one: the user said 'update all artifacts' and this inspection's scope is only private-web-app. No evidence ties the symptom to this artifact.",
+      "The disabled Continue button on the entry gate could be perceived as 'dead' if the agreement checkbox is missed, but the audit shows the intended checkbox-enable flow renders and behaves correctly.",
+      "The seven blob download links (1 package + 3 backups x2) could fail at runtime if ctx.blobs.getUrl returns URLs the live runtime cannot serve, but this cannot be verified from the inspection sandbox (see unavailable evidence) — code-level review gives no indication of a defect."
+    ],
+    "cause": {
+      "confidence": "undetermined",
+      "summary": "No dead-hyperlink cause could be confirmed or reproduced in private-web-app: the build succeeds, all audits pass, and the complete client hyperlink inventory contains no placeholder, broken, or stale links — all download hrefs are runtime-generated blob URLs and the one potential locator link is not rendered (locator is null).",
+      "evidence": [
+        "nav_status 200, console_errors [], broken_assets [] in the Sep 20 audit and all seven Sep 18 audits",
+        "Full read of client/src/App.tsx: only <a> tags are download_url/primary_url/mirror_url/manifest_url blob links and the conditional resource-locator link",
+        "web_artifacts.inspect_data: resources row has locator=null; bundles table is empty; document_packages and backup_snapshots rows carry valid blob keys",
+        "server/src/actions.ts: hrefs built exclusively via ctx.blobs.getUrl(blobKey) — no static or reconstructed URLs in the bundle"
+      ]
+    },
+    "unavailable_evidence": [
+      "End-to-end verification of the logged-in console's download links: the audits stop at the entry/login gate, and exercising them would require starting an authenticated session, which would mutate canonical state (session + audit rows) — not permitted during inspection.",
+      "Resolvability of the ctx.blobs.getUrl URLs for the 1 package and 3 backup snapshots in the live runtime blob store; the inspection sandbox cannot issue those signed URLs.",
+      "Which artifact(s) the user's 'hyperlinks are dead' complaint was actually observed on, and what URL was clicked."
+    ],
+    "preservation_requirements": [
+      "Do not alter user data: the 'Pianomanuel' resource record, the uploaded package (the-surrender-hours-chapter-one.txt) and its blob, the 3 backup snapshots and their blobs, the user/session tables, security logs, and the audit trail must all remain untouched.",
+      "Keep the artifact private (shared_publicly=false) and keep the entry-gate notice, checkbox agreement, and super-admin role gate exactly as they are — they are security boundaries, not defects.",
+      "No rebuild or code change is indicated by this inspection; any follow-up work must stay within the artifact's approved access model."
+    ],
+    "recommended_modification": "Do not modify code for this artifact based on the 'dead hyperlinks' complaint — none was found. Instead, have the parent orchestrator (1) confirm with Robert which artifact and which link he clicked when he saw dead hyperlinks, and (2) run a logged-in live check of the 7 blob download links (Vault source link + 6 Recovery primary/mirror links) in the real runtime, which is the only part of this artifact that could plausibly present as a dead link and the only part this inspection could not reach."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "undetermined",
+        "evidence": [
+          "nav_status 200, console_errors [], broken_assets [] in the Sep 20 audit and all seven Sep 18 audits",
+          "Full read of client/src/App.tsx: only <a> tags are download_url/primary_url/mirror_url/manifest_url blob links and the conditional resource-locator link",
+          "web_artifacts.inspect_data: resources row has locator=null; bundles table is empty; document_packages and backup_snapshots rows carry valid blob keys",
+          "server/src/actions.ts: hrefs built exclusively via ctx.blobs.getUrl(blobKey) — no static or reconstructed URLs in the bundle"
+        ],
+        "summary": "No dead-hyperlink cause could be confirmed or reproduced in private-web-app: the build succeeds, all audits pass, and the complete client hyperlink inventory contains no placeholder, broken, or stale links — all download hrefs are runtime-generated blob URLs and the one potential locator link is not rendered (locator is null)."
+      },
+      "direct_observations": [
+        "Build state is healthy: construction_status='succeeded', last_build ok (built 2026-09-20T18:11:59Z), and the latest audit (2026-09-20) reports nav_status 200, zero console errors, zero console warnings, zero broken assets, zero external fetch failures, mobile layout pass, and no unreachable controls.",
+        "Render capture shows the app correctly serving the 'Review before entering' authorized-use gate with a checkbox + Continue button that enables on agreement — designed behavior, not a dead link; audits never proceeded past this gate, so the logged-in console was never probed.",
+        "Complete hyperlink inventory from client/src/App.tsx (806 lines read in full): (1) Vault 'Source' download link -> item.download_url for 1 approved package; (2) Recovery Primary/Mirror download links -> backup.primary_url/mirror_url for 3 snapshots (6 links); (3) Bundle download/manifest/mirror links — 0 bundles exist, so none render; (4) Records 'Open resource' link — the single resource ('Pianomanuel') has locator=null, so no anchor is rendered. No href='#' placeholder links and no hardcoded external URLs exist anywhere in the client.",
+        "All download hrefs are generated at runtime by ctx.blobs.getUrl(blobKey) in server/src/actions.ts (loadPackages, loadBackups, loadBundles) — there is no static URL in the bundle that could be stale or dead at the code level.",
+        "Isolated data is intact and self-consistent: 1 resource (locator null), 1 approved document package (pkg_bd3606c23173ac4b6d751855ea115f3e, 16,180 bytes, integrity not_applicable, blob key packages/.../source), 3 verified backup snapshots (9/21, 9/25, 10/2) with primary+mirror blob keys, 0 bundles, 1 super_admin user, 27 security logs, 29 audit events.",
+        "Server actions list intact (19 actions incl. getdashboard, uploadpackage, createmirroredbackup, startsession); no published action schema involves user-facing hyperlinks."
+      ],
+      "preservation_requirements": [
+        "Do not alter user data: the 'Pianomanuel' resource record, the uploaded package (the-surrender-hours-chapter-one.txt) and its blob, the 3 backup snapshots and their blobs, the user/session tables, security logs, and the audit trail must all remain untouched.",
+        "Keep the artifact private (shared_publicly=false) and keep the entry-gate notice, checkbox agreement, and super-admin role gate exactly as they are — they are security boundaries, not defects.",
+        "No rebuild or code change is indicated by this inspection; any follow-up work must stay within the artifact's approved access model."
+      ],
+      "recommended_modification": "Do not modify code for this artifact based on the 'dead hyperlinks' complaint — none was found. Instead, have the parent orchestrator (1) confirm with Robert which artifact and which link he clicked when he saw dead hyperlinks, and (2) run a logged-in live check of the 7 blob download links (Vault source link + 6 Recovery primary/mirror links) in the real runtime, which is the only part of this artifact that could plausibly present as a dead link and the only part this inspection could not reach.",
+      "source_derived_hypotheses": [
+        "The 'hyperlinks are dead' report most likely concerns other artifacts, not this one: the user said 'update all artifacts' and this inspection's scope is only private-web-app. No evidence ties the symptom to this artifact.",
+        "The disabled Continue button on the entry gate could be perceived as 'dead' if the agreement checkbox is missed, but the audit shows the intended checkbox-enable flow renders and behaves correctly.",
+        "The seven blob download links (1 package + 3 backups x2) could fail at runtime if ctx.blobs.getUrl returns URLs the live runtime cannot serve, but this cannot be verified from the inspection sandbox (see unavailable evidence) — code-level review gives no indication of a defect."
+      ],
+      "summary": "No dead-hyperlink defect was found in the private-web-app artifact. The app builds cleanly, every audit passes with zero console errors and zero broken assets, and a full code-level inventory shows the only hyperlinks are runtime-generated blob download URLs (7 of them, behind the super-admin session gate) plus a resource-locator link that is not rendered because the one resource has no locator. The \"hyperlinks are dead\" symptom could not be reproduced or traced to any defect in this artifact's code, build, or data — it most likely refers to other artifacts outside this inspection's scope.",
+      "unavailable_evidence": [
+        "End-to-end verification of the logged-in console's download links: the audits stop at the entry/login gate, and exercising them would require starting an authenticated session, which would mutate canonical state (session + audit rows) — not permitted during inspection.",
+        "Resolvability of the ctx.blobs.getUrl URLs for the 1 package and 3 backup snapshots in the live runtime blob store; the inspection sandbox cannot issue those signed URLs.",
+        "Which artifact(s) the user's 'hyperlinks are dead' complaint was actually observed on, and what URL was clicked."
+      ]
+    },
+    "inspection_id": "1335924a-8e81-4b64-a220-691d259e4287",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "ee52f981-60d1-4616-a9bd-9ead482bbbb5",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "a44fdd8e0a976c52112f22eb352a84999eea2021d634290e482e24a6175a43d5"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "e38c770cb9d5256602a849efbcc6fc68a01572a6ae95b83cad0b63ffa33fa3a5"
+        }
+      ],
+      "slug": "private-web-app",
+      "source_files": [
+        "bun.lock",
+        "bunfig.toml",
+        "client/build.mjs",
+        "client/index.html",
+        "client/src/App.tsx",
+        "client/src/api.ts",
+        "client/src/globals.d.ts",
+        "client/src/main.tsx",
+        "client/src/theme.css",
+        "client/tsconfig.json",
+        "drizzle/0001_initial.sql",
+        "drizzle/0002_create_private_admin_control_center.sql",
+        "drizzle/0003_add_security_logs_and_bugs.sql",
+        "drizzle/0004_add_package_vault.sql",
+        "drizzle/0005_add_phone_login_settings.sql",
+        "drizzle/meta/_journal.json",
+        "package.json",
+        "server/src/actions.ts",
+        "server/src/schema.ts",
+        "server/tsconfig.json",
+        "space.json",
+        "tsconfig.base.json"
+      ],
+      "source_tree_fingerprint": "5f56adc838f919ad1f3ca5b0181ae38794a66ab018943554b513774d3515c396"
+    },
+    "space_slug": "private-web-app",
+    "status": "success",
+    "summary": "No dead-hyperlink defect was found in the private-web-app artifact. The app builds cleanly, every audit passes with zero console errors and zero broken assets, and a full code-level inventory shows the only hyperlinks are runtime-generated blob download URLs (7 of them, behind the super-admin session gate) plus a resource-locator link that is not rendered because the one resource has no locator. The \"hyperlinks are dead\" symptom could not be reproduced or traced to any defect in this artifact's code, build, or data — it most likely refers to other artifacts outside this inspection's scope."
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "inspection_id": "66e5445a-c5a2-4c26-8c3a-89c2f9c78908",
+  "slug": "public-web-app",
+  "verbatim_request": "Verify for public sharing safety: does this page contain any login or sign-in forms, password fields, private contact records, email addresses, credentials, API keys, administrative controls, database connection strings, backup material, or anything that looks like real authentication? Is every interactive element clearly part of the public presentation with no misleading auth claims?",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1789771402947,
+  "inspector_agent_id": "d23b09e7-b5f0-4db4-b174-a5e6eeacb805",
+  "inspector_message_id": "5b697b84-b829-417c-8905-98ba8da3ca13",
+  "snapshot": {
+    "slug": "public-web-app",
+    "current_build_id": "b7805a58-7a3e-4742-9cc6-04178824028a",
+    "source_tree_fingerprint": "5d291d6b424ceaf0da5395e5a3f7e8cbbfacba69cc0c155c98c4dc5bc60edcb3",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "67370ea9bdca73af092911c332bbb22cfe503e8680c5093baf9dfb051fbc1c47",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "6b9a5ae8bb4302f0522852476f30aa395c4972c84f3995c434711a8122a81bf0",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/66e5445a-c5a2-4c26-8c3a-89c2f9c78908/evidence.json",
+  "diagnosis": {
+    "summary": "VERDICT: Safe for public sharing on the requested axis. The public-web-app is a single static HTML page with zero authentication surface: no login or sign-in forms, no password fields, no administrative controls, no credentials, API keys, or connection strings, and no private contact records or email addresses. Every interactive element (nav anchors, dimension tabs, 3-D tower buttons, drag-to-orbit) is plainly part of the public presentation, and the page makes no auth claims whatsoever — the words login, sign-in, password, and admin do not appear. The only external requests are Google Fonts; the only outbound link is Robert's own public SoundCloud share URL. No modifications required for public sharing safety.",
+    "direct_observations": [
+      "index.html is a single self-contained static page (24,658 bytes): CSS + markup + one inline script for dimension tabs and the draggable 3-D tower. No forms, no inputs, no password fields.",
+      "Catalog: runtime=static, has_server_actions=false, data=null; artifact.list_actions confirms client-only, no server actions, no action worker.",
+      "Only external network requests observed in the render probe: Google Fonts stylesheet and font files. No analytics, no API calls, no data-bearing egress.",
+      "The only outbound link is the public SoundCloud share URL https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ, which Robert supplied verbatim in the parent conversation; it is a public profile link, not a credential.",
+      "Interactive nodes (14 total): skip-link, nav anchors, 'Enter the work' anchor, SoundCloud link, 4 tower level buttons, 5 dimension tab buttons, and drag-to-orbit pointer handling. All are presentation controls.",
+      "Page text contains Robert's name, public titles ('Piano Manuel', 'Lead SQA Overseer'), the Monopoly cosmology description (labeled BETA 1.01 CLOSED, never for sale), and copyright line. No email addresses, phone numbers, addresses, or private records.",
+      "No auth-adjacent vocabulary appears anywhere (login, sign-in, password, account, administrator, admin panel). No claim of secured areas or gated content.",
+      "The .space-build-cvm bundle adds only the standard host runtime wrapper (postMessage port tunnel); authored content is identical to the source.",
+      "Desktop render screenshot matches the source: portfolio hero with 3-D tower, no login UI, no admin UI."
+    ],
+    "source_derived_hypotheses": [
+      "Hypothesis (rejected): the shareable 'web-app' artifact has a demo login gate, but this inspection is of the separate fresh public build 'public-web-app', which was built without any login screen at all — the source confirms no such gate exists here.",
+      "Hypothesis (rejected): the larger .space-build-cvm bundle might inject auth or analytics scripts — inspection of its tail shows only the standard hosting port-tunnel wrapper, authored content identical to source."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "The public-web-app is a single static HTML page with no authentication surface at all. There are no login or sign-in forms, no password fields, no administrative controls, no credentials, API keys, or connection strings, and no private contact records or email addresses. The only interactive elements (anchor links, dimension tabs, 3-D tower buttons, drag-to-orbit) are plainly public presentation controls with no misleading auth claims. It is safe for public sharing on the authentication/PII axis.",
+      "evidence": [
+        "Read the complete source file /home/hatch/workspace/ts-spaces/public-web-app/index.html (24,658 bytes) end to end: zero <form>, <input>, or password elements anywhere; the only form-adjacent element is absent entirely",
+        "Runtime catalog confirms runtime=static, has_server_actions=false, data=null; artifact.list_actions confirms the artifact is client-only with no server actions and no local action worker",
+        "Read .space-build-cvm/index.html tail: extra bytes are only the standard hosting runtime wrapper (postMessage port tunnel, __tunnel DOM helpers) with no added scripts, endpoints, forms, or credentials",
+        "Render capture aria snapshot enumerates all interactive nodes: anchor links (#dimensions/#work/#listen), 5 tab buttons, 4 tower slab buttons, drag-to-orbit pointer handling; no link or button references sign-in, login, account, admin, or authentication",
+        "Transport ledger from render probe: only external hosts are fonts.googleapis.com and fonts.gstatic.com (typefaces); zero data-bearing requests, zero console errors, no analytics, no fetch/XHR in authored JS",
+        "Full text content scan: no email addresses, phone numbers, physical addresses, contact records, API keys, tokens, connection strings, backup paths, or credential-like strings; the sole external URL (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ) is a public SoundCloud share link supplied verbatim by Robert himself in the conversation",
+        "No auth claims of any kind: the words login, sign-in, password, admin panel, and administrator do not appear anywhere in the page; visual screenshot confirms a portfolio hero with no gated UI"
+      ]
+    },
+    "unavailable_evidence": [
+      "No shell/grep access in this session, so the 'no forms/inputs/secrets' conclusion rests on a full manual read of index.html rather than an automated pattern scan — the file is small (24.6 KB) and was read in full, so confidence remains high.",
+      "Runtime behavior with a real Google Fonts load was not observed (the sandbox blocked fonts.googleapis.com in one audit); the referrer policy is strict-origin-when-cross-origin and no data is posted regardless."
+    ],
+    "preservation_requirements": [
+      "Keep the artifact static (runtime=static) with no server actions and no data layer — the absence of a backend is what makes public sharing safe.",
+      "Do not add any login screen, demo gate, or auth-styled UI to this build; unlike the private-web-app, this page's safety rests on having no authentication surface at all.",
+      "Keep external requests limited to the current Google Fonts usage; adding analytics, trackers, or data-bearing endpoints would change the sharing risk profile.",
+      "Keep the SoundCloud link pointing only at Robert's public profile share URL; never embed tokens, referral codes, or private links."
+    ],
+    "recommended_modification": "None required for public-sharing safety on the requested axis: no login forms, password fields, credentials, API keys, admin controls, database connection strings, backup material, contact records, or misleading auth claims exist in this build. The page is safe to share publicly as-is. Optional polish only: the audits flagged minor layout notes (dimension tab buttons reported 'invisible' to the probe's reachability check, and two small text truncations on mobile) — cosmetic, not safety-related."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Read the complete source file /home/hatch/workspace/ts-spaces/public-web-app/index.html (24,658 bytes) end to end: zero <form>, <input>, or password elements anywhere; the only form-adjacent element is absent entirely",
+          "Runtime catalog confirms runtime=static, has_server_actions=false, data=null; artifact.list_actions confirms the artifact is client-only with no server actions and no local action worker",
+          "Read .space-build-cvm/index.html tail: extra bytes are only the standard hosting runtime wrapper (postMessage port tunnel, __tunnel DOM helpers) with no added scripts, endpoints, forms, or credentials",
+          "Render capture aria snapshot enumerates all interactive nodes: anchor links (#dimensions/#work/#listen), 5 tab buttons, 4 tower slab buttons, drag-to-orbit pointer handling; no link or button references sign-in, login, account, admin, or authentication",
+          "Transport ledger from render probe: only external hosts are fonts.googleapis.com and fonts.gstatic.com (typefaces); zero data-bearing requests, zero console errors, no analytics, no fetch/XHR in authored JS",
+          "Full text content scan: no email addresses, phone numbers, physical addresses, contact records, API keys, tokens, connection strings, backup paths, or credential-like strings; the sole external URL (https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ) is a public SoundCloud share link supplied verbatim by Robert himself in the conversation",
+          "No auth claims of any kind: the words login, sign-in, password, admin panel, and administrator do not appear anywhere in the page; visual screenshot confirms a portfolio hero with no gated UI"
+        ],
+        "summary": "The public-web-app is a single static HTML page with no authentication surface at all. There are no login or sign-in forms, no password fields, no administrative controls, no credentials, API keys, or connection strings, and no private contact records or email addresses. The only interactive elements (anchor links, dimension tabs, 3-D tower buttons, drag-to-orbit) are plainly public presentation controls with no misleading auth claims. It is safe for public sharing on the authentication/PII axis."
+      },
+      "direct_observations": [
+        "index.html is a single self-contained static page (24,658 bytes): CSS + markup + one inline script for dimension tabs and the draggable 3-D tower. No forms, no inputs, no password fields.",
+        "Catalog: runtime=static, has_server_actions=false, data=null; artifact.list_actions confirms client-only, no server actions, no action worker.",
+        "Only external network requests observed in the render probe: Google Fonts stylesheet and font files. No analytics, no API calls, no data-bearing egress.",
+        "The only outbound link is the public SoundCloud share URL https://on.soundcloud.com/RjEgBkxDoaQ3lxMVvQ, which Robert supplied verbatim in the parent conversation; it is a public profile link, not a credential.",
+        "Interactive nodes (14 total): skip-link, nav anchors, 'Enter the work' anchor, SoundCloud link, 4 tower level buttons, 5 dimension tab buttons, and drag-to-orbit pointer handling. All are presentation controls.",
+        "Page text contains Robert's name, public titles ('Piano Manuel', 'Lead SQA Overseer'), the Monopoly cosmology description (labeled BETA 1.01 CLOSED, never for sale), and copyright line. No email addresses, phone numbers, addresses, or private records.",
+        "No auth-adjacent vocabulary appears anywhere (login, sign-in, password, account, administrator, admin panel). No claim of secured areas or gated content.",
+        "The .space-build-cvm bundle adds only the standard host runtime wrapper (postMessage port tunnel); authored content is identical to the source.",
+        "Desktop render screenshot matches the source: portfolio hero with 3-D tower, no login UI, no admin UI."
+      ],
+      "preservation_requirements": [
+        "Keep the artifact static (runtime=static) with no server actions and no data layer — the absence of a backend is what makes public sharing safe.",
+        "Do not add any login screen, demo gate, or auth-styled UI to this build; unlike the private-web-app, this page's safety rests on having no authentication surface at all.",
+        "Keep external requests limited to the current Google Fonts usage; adding analytics, trackers, or data-bearing endpoints would change the sharing risk profile.",
+        "Keep the SoundCloud link pointing only at Robert's public profile share URL; never embed tokens, referral codes, or private links."
+      ],
+      "recommended_modification": "None required for public-sharing safety on the requested axis: no login forms, password fields, credentials, API keys, admin controls, database connection strings, backup material, contact records, or misleading auth claims exist in this build. The page is safe to share publicly as-is. Optional polish only: the audits flagged minor layout notes (dimension tab buttons reported 'invisible' to the probe's reachability check, and two small text truncations on mobile) — cosmetic, not safety-related.",
+      "source_derived_hypotheses": [
+        "Hypothesis (rejected): the shareable 'web-app' artifact has a demo login gate, but this inspection is of the separate fresh public build 'public-web-app', which was built without any login screen at all — the source confirms no such gate exists here.",
+        "Hypothesis (rejected): the larger .space-build-cvm bundle might inject auth or analytics scripts — inspection of its tail shows only the standard hosting port-tunnel wrapper, authored content identical to source."
+      ],
+      "summary": "VERDICT: Safe for public sharing on the requested axis. The public-web-app is a single static HTML page with zero authentication surface: no login or sign-in forms, no password fields, no administrative controls, no credentials, API keys, or connection strings, and no private contact records or email addresses. Every interactive element (nav anchors, dimension tabs, 3-D tower buttons, drag-to-orbit) is plainly part of the public presentation, and the page makes no auth claims whatsoever — the words login, sign-in, password, and admin do not appear. The only external requests are Google Fonts; the only outbound link is Robert's own public SoundCloud share URL. No modifications required for public sharing safety.",
+      "unavailable_evidence": [
+        "No shell/grep access in this session, so the 'no forms/inputs/secrets' conclusion rests on a full manual read of index.html rather than an automated pattern scan — the file is small (24.6 KB) and was read in full, so confidence remains high.",
+        "Runtime behavior with a real Google Fonts load was not observed (the sandbox blocked fonts.googleapis.com in one audit); the referrer policy is strict-origin-when-cross-origin and no data is posted regardless."
+      ]
+    },
+    "inspection_id": "66e5445a-c5a2-4c26-8c3a-89c2f9c78908",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "b7805a58-7a3e-4742-9cc6-04178824028a",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "67370ea9bdca73af092911c332bbb22cfe503e8680c5093baf9dfb051fbc1c47"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "6b9a5ae8bb4302f0522852476f30aa395c4972c84f3995c434711a8122a81bf0"
+        }
+      ],
+      "slug": "public-web-app",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "5d291d6b424ceaf0da5395e5a3f7e8cbbfacba69cc0c155c98c4dc5bc60edcb3"
+    },
+    "space_slug": "public-web-app",
+    "status": "success",
+    "summary": "VERDICT: Safe for public sharing on the requested axis. The public-web-app is a single static HTML page with zero authentication surface: no login or sign-in forms, no password fields, no administrative controls, no credentials, API keys, or connection strings, and no private contact records or email addresses. Every interactive element (nav anchors, dimension tabs, 3-D tower buttons, drag-to-orbit) is plainly part of the public presentation, and the page makes no auth claims whatsoever — the words login, sign-in, password, and admin do not appear. The only external requests are Google Fonts; the only outbound link is Robert's own public SoundCloud share URL. No modifications required for public sharing safety."
+  }
+}

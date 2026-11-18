@@ -1,0 +1,1459 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/last_audit.json",
+      "size_bytes": 149
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/plan.json",
+      "size_bytes": 7128
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/databases/0ead570c-35eb-412c-a15b-6d7f5a850fab/app.db",
+      "size_bytes": 20480
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/databases/0ead570c-35eb-412c-a15b-6d7f5a850fab/app.db-shm",
+      "size_bytes": 32768
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/databases/0ead570c-35eb-412c-a15b-6d7f5a850fab/app.db-wal",
+      "size_bytes": 0
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/databases/c55db1b2-b27a-41a1-ba8c-f0fad31734ad/app.db",
+      "size_bytes": 16384
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/databases/c55db1b2-b27a-41a1-ba8c-f0fad31734ad/app.db-shm",
+      "size_bytes": 32768
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/databases/c55db1b2-b27a-41a1-ba8c-f0fad31734ad/app.db-wal",
+      "size_bytes": 0
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/session.json",
+      "size_bytes": 367
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/probe-ui/summary.json",
+      "size_bytes": 266
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build-cvm/index.html",
+      "size_bytes": 445180
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build-cvm/manifest.json",
+      "size_bytes": 268
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build/assets/index-044j7e3f.css",
+      "size_bytes": 24122
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build/assets/index-ewqvj5dp.js",
+      "size_bytes": 261486
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build/index.html",
+      "size_bytes": 730
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build/manifest.json",
+      "size_bytes": 210
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/DATA-PLAN.md",
+      "size_bytes": 11068
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-45-41Z-612619816/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-45-41Z-612619816/report.json",
+      "size_bytes": 9016
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-45-41Z-612619816/screenshot-full.png",
+      "size_bytes": 104561
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-45-41Z-612619816/screenshot-mobile.png",
+      "size_bytes": 198566
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-45-41Z-612619816/screenshot.png",
+      "size_bytes": 104561
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-001.png",
+      "size_bytes": 69084
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-002.png",
+      "size_bytes": 78310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-003.png",
+      "size_bytes": 85808
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-004.png",
+      "size_bytes": 89014
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-005.png",
+      "size_bytes": 85100
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-006.png",
+      "size_bytes": 85100
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/act-007.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-001.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-002.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-003.png",
+      "size_bytes": 69084
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-004.png",
+      "size_bytes": 78310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-005.png",
+      "size_bytes": 85808
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-006.png",
+      "size_bytes": 89014
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-007.png",
+      "size_bytes": 85100
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-008.png",
+      "size_bytes": 85100
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-009.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/observe-010.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/report.json",
+      "size_bytes": 8285
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/screenshot-full.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/screenshot-mobile.png",
+      "size_bytes": 197372
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-46-43Z-165166302/screenshot.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/act-001.png",
+      "size_bytes": 69414
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/act-002.png",
+      "size_bytes": 78310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/act-003.png",
+      "size_bytes": 85808
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/act-004.png",
+      "size_bytes": 89014
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/act-005.png",
+      "size_bytes": 85100
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/act-006.png",
+      "size_bytes": 105953
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-001.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-002.png",
+      "size_bytes": 69414
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-003.png",
+      "size_bytes": 78310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-004.png",
+      "size_bytes": 85808
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-005.png",
+      "size_bytes": 89014
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-006.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/observe-007.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/report.json",
+      "size_bytes": 8284
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/screenshot-full.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/screenshot-mobile.png",
+      "size_bytes": 197372
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-49-46Z-131151954/screenshot.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-51-20Z-682706087/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-51-20Z-682706087/report.json",
+      "size_bytes": 8516
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-51-20Z-682706087/screenshot-full.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-51-20Z-682706087/screenshot-mobile.png",
+      "size_bytes": 197372
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-51-20Z-682706087/screenshot.png",
+      "size_bytes": 104421
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/act-001.png",
+      "size_bytes": 65522
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/act-002.png",
+      "size_bytes": 78310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/act-003.png",
+      "size_bytes": 106475
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/observe-001.png",
+      "size_bytes": 104960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/observe-002.png",
+      "size_bytes": 65522
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/observe-003.png",
+      "size_bytes": 104960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/observe-004.png",
+      "size_bytes": 104960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/report.json",
+      "size_bytes": 8425
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/screenshot-full.png",
+      "size_bytes": 104960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/screenshot-mobile.png",
+      "size_bytes": 199360
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-52-17Z-775657035/screenshot.png",
+      "size_bytes": 104960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/act-001.png",
+      "size_bytes": 52496
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/act-002.png",
+      "size_bytes": 72745
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/act-003.png",
+      "size_bytes": 68469
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/act-004.png",
+      "size_bytes": 58412
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/observe-001.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/observe-002.png",
+      "size_bytes": 52496
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/observe-003.png",
+      "size_bytes": 72745
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/observe-004.png",
+      "size_bytes": 68469
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/observe-005.png",
+      "size_bytes": 58412
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/observe-006.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/report.json",
+      "size_bytes": 11035
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/screenshot-full.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/screenshot-mobile.png",
+      "size_bytes": 198522
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T14-57-12Z-003965454/screenshot.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-01-07Z-751737148/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-01-07Z-751737148/report.json",
+      "size_bytes": 11166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-01-07Z-751737148/screenshot-full.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-01-07Z-751737148/screenshot-mobile.png",
+      "size_bytes": 198522
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-01-07Z-751737148/screenshot.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/act-001.png",
+      "size_bytes": 49426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/observe-001.png",
+      "size_bytes": 49426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/report.json",
+      "size_bytes": 11159
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/screenshot-full.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/screenshot-mobile.png",
+      "size_bytes": 198522
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-05-19Z-562750882/screenshot.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-001.png",
+      "size_bytes": 49426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-002.png",
+      "size_bytes": 49112
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-003.png",
+      "size_bytes": 52095
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-004.png",
+      "size_bytes": 49110
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-005.png",
+      "size_bytes": 66132
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-006.png",
+      "size_bytes": 65557
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-007.png",
+      "size_bytes": 70641
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-008.png",
+      "size_bytes": 66129
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/act-009.png",
+      "size_bytes": 49426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/observe-001.png",
+      "size_bytes": 49426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/observe-002.png",
+      "size_bytes": 52095
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/observe-003.png",
+      "size_bytes": 66132
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/observe-004.png",
+      "size_bytes": 65557
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/observe-005.png",
+      "size_bytes": 70641
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/observe-006.png",
+      "size_bytes": 49426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/report.json",
+      "size_bytes": 11177
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/screenshot-full.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/screenshot-mobile.png",
+      "size_bytes": 198522
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-07-00Z-434142834/screenshot.png",
+      "size_bytes": 141420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-11-56Z-711649975/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-11-56Z-711649975/report.json",
+      "size_bytes": 11169
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-11-56Z-711649975/screenshot-full.png",
+      "size_bytes": 141585
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-11-56Z-711649975/screenshot-mobile.png",
+      "size_bytes": 198823
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-11-56Z-711649975/screenshot.png",
+      "size_bytes": 141585
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-19-50Z-519880957/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-19-50Z-519880957/report.json",
+      "size_bytes": 12362
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-19-50Z-519880957/screenshot-full.png",
+      "size_bytes": 128503
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-19-50Z-519880957/screenshot-mobile.png",
+      "size_bytes": 193068
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-19-50Z-519880957/screenshot.png",
+      "size_bytes": 128503
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/act-001.png",
+      "size_bytes": 126979
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/act-002.png",
+      "size_bytes": 125087
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/act-003.png",
+      "size_bytes": 129310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/act-004.png",
+      "size_bytes": 39892
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/act-005.png",
+      "size_bytes": 39523
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/act-006.png",
+      "size_bytes": 58225
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/observe-001.png",
+      "size_bytes": 125087
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/observe-002.png",
+      "size_bytes": 125339
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/observe-003.png",
+      "size_bytes": 125339
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/observe-004.png",
+      "size_bytes": 39892
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/observe-005.png",
+      "size_bytes": 58225
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/report.json",
+      "size_bytes": 12372
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/screenshot-full.png",
+      "size_bytes": 128503
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/screenshot-mobile.png",
+      "size_bytes": 193068
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-21-43Z-031927391/screenshot.png",
+      "size_bytes": 128503
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T15-25-42Z-15/pmc-board-audit.md",
+      "size_bytes": 5795
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-001.png",
+      "size_bytes": 122618
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-002.png",
+      "size_bytes": 104669
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-003.png",
+      "size_bytes": 20945
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-004.png",
+      "size_bytes": 131258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-005.png",
+      "size_bytes": 125259
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-006.png",
+      "size_bytes": 119831
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-007.png",
+      "size_bytes": 39494
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-008.png",
+      "size_bytes": 131258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-009.png",
+      "size_bytes": 124831
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-010.png",
+      "size_bytes": 120389
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/act-011.png",
+      "size_bytes": 36199
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-001.png",
+      "size_bytes": 122618
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-002.png",
+      "size_bytes": 104669
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-003.png",
+      "size_bytes": 20945
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-004.png",
+      "size_bytes": 131258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-005.png",
+      "size_bytes": 125259
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-006.png",
+      "size_bytes": 119831
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-007.png",
+      "size_bytes": 39494
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-008.png",
+      "size_bytes": 131258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-009.png",
+      "size_bytes": 124831
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/observe-010.png",
+      "size_bytes": 120389
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/report.json",
+      "size_bytes": 12949
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/screenshot-full.png",
+      "size_bytes": 131258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/screenshot-mobile.png",
+      "size_bytes": 193725
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-32-27Z-142387817/screenshot.png",
+      "size_bytes": 131258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-46-37Z-974061864/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-46-37Z-974061864/report.json",
+      "size_bytes": 15480
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-46-37Z-974061864/screenshot-full.png",
+      "size_bytes": 134293
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-46-37Z-974061864/screenshot-mobile.png",
+      "size_bytes": 284503
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-46-37Z-974061864/screenshot.png",
+      "size_bytes": 134293
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-001.png",
+      "size_bytes": 135261
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-002.png",
+      "size_bytes": 128386
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-003.png",
+      "size_bytes": 131462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-004.png",
+      "size_bytes": 164953
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-005.png",
+      "size_bytes": 94752
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-006.png",
+      "size_bytes": 102788
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-007.png",
+      "size_bytes": 101972
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-008.png",
+      "size_bytes": 65464
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-009.png",
+      "size_bytes": 135261
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-010.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-011.png",
+      "size_bytes": 42829
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-012.png",
+      "size_bytes": 82970
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-013.png",
+      "size_bytes": 77133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-014.png",
+      "size_bytes": 82345
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-015.png",
+      "size_bytes": 82036
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-016.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/act-017.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-001.png",
+      "size_bytes": 128386
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-002.png",
+      "size_bytes": 115772
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-003.png",
+      "size_bytes": 115772
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-004.png",
+      "size_bytes": 94752
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-005.png",
+      "size_bytes": 94752
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-006.png",
+      "size_bytes": 135261
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-007.png",
+      "size_bytes": 82970
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-008.png",
+      "size_bytes": 82970
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-009.png",
+      "size_bytes": 77133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-010.png",
+      "size_bytes": 82345
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-011.png",
+      "size_bytes": 82036
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-012.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-013.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-014.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/observe-015.png",
+      "size_bytes": 43204
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/report.json",
+      "size_bytes": 15478
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/screenshot-full.png",
+      "size_bytes": 136061
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/screenshot-mobile.png",
+      "size_bytes": 295508
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits/2026-09-21T16-47-49Z-952902888/screenshot.png",
+      "size_bytes": 136061
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/bun.lock",
+      "size_bytes": 19160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/bunfig.toml",
+      "size_bytes": 497
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/build.mjs",
+      "size_bytes": 361
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/index.html",
+      "size_bytes": 636
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/App.tsx",
+      "size_bytes": 30216
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/KnowledgeDetail.tsx",
+      "size_bytes": 3895
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/Navigation.tsx",
+      "size_bytes": 1749
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/ProjectDetail.tsx",
+      "size_bytes": 9666
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/api.ts",
+      "size_bytes": 935
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/globals.d.ts",
+      "size_bytes": 48
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/main.tsx",
+      "size_bytes": 1151
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src/theme.css",
+      "size_bytes": 6613
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/tsconfig.json",
+      "size_bytes": 430
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/0001_initial.sql",
+      "size_bytes": 118
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/0002_replace_entries_with_dashboard_snapshot.sql",
+      "size_bytes": 190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/0003_add_option_decision_log.sql",
+      "size_bytes": 209
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/0004_add_database_inventory.sql",
+      "size_bytes": 208
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/0005_add_search_index_maintenance.sql",
+      "size_bytes": 217
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/0006_add_refreshed_tts_catalog.sql",
+      "size_bytes": 203
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle/meta/_journal.json",
+      "size_bytes": 975
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/package.json",
+      "size_bytes": 944
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/server/src/actions.ts",
+      "size_bytes": 35357
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/server/src/schema.ts",
+      "size_bytes": 1787
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/server/tsconfig.json",
+      "size_bytes": 343
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/space.json",
+      "size_bytes": 215
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/tsconfig.base.json",
+      "size_bytes": 635
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/space.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/src"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/migrations"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/assets"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/package.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/bun.lock"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/bunfig.toml"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/tsconfig.base.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/build.mjs"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/client/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/plan.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/dashboard/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "97176f79-723f-482d-bf91-e7903251401e",
+    "has_server_actions": true,
+    "runtime": "typescript",
+    "shared_publicly": false
+  },
+  "data": {
+    "tables": [
+      {
+        "name": "__drizzle_migrations",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 6,
+        "schema_sql": "CREATE TABLE \"__drizzle_migrations\" (\n\t\t\tid SERIAL PRIMARY KEY,\n\t\t\thash text NOT NULL,\n\t\t\tcreated_at numeric\n\t\t)"
+      },
+      {
+        "name": "dashboard_snapshot",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 1,
+        "schema_sql": "CREATE TABLE dashboard_snapshot (\n  id INTEGER PRIMARY KEY,\n  captured_at INTEGER NOT NULL,\n  timezone TEXT NOT NULL,\n  payload TEXT NOT NULL\n)"
+      },
+      {
+        "name": "database_catalog",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE database_catalog (\n  id TEXT PRIMARY KEY,\n  name TEXT NOT NULL,\n  path TEXT NOT NULL,\n  kind TEXT NOT NULL,\n  summary TEXT NOT NULL,\n  table_names TEXT NOT NULL,\n  updated_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "option_decision",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE option_decision (\n  id TEXT PRIMARY KEY,\n  prompt TEXT NOT NULL,\n  context TEXT NOT NULL,\n  options TEXT NOT NULL,\n  selected_option TEXT,\n  presented_at INTEGER NOT NULL,\n  decided_at INTEGER\n)"
+      },
+      {
+        "name": "search_maintenance",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE search_maintenance (\n  id INTEGER PRIMARY KEY,\n  cleaned_at INTEGER NOT NULL,\n  database_count INTEGER NOT NULL,\n  decision_count INTEGER NOT NULL,\n  tts_count INTEGER NOT NULL,\n  detail TEXT NOT NULL\n)"
+      },
+      {
+        "name": "tts_catalog",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE `tts_catalog` (\n  `id` text PRIMARY KEY NOT NULL,\n  `title` text NOT NULL,\n  `mood` text NOT NULL,\n  `characters` text NOT NULL,\n  `status` text NOT NULL,\n  `updated_at` integer NOT NULL\n)"
+      }
+    ]
+  },
+  "inspection_id": "7aa28295-b2ee-4cf4-843b-e5d7046d7bea",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - paragraph: BRIDGE / Monday, September 21, 2026\n  - 'heading \"Next: Take my meds\" [level=1]'\n  - paragraph: 1:30 PM · Google cal\n  - button \"Readable font off\"\n  - button \"Refresh\"\n  - navigation \"Dashboard sections\":\n    - link \"00 Search\":\n      - /url: \"#knowledge-search\"\n      - text: \"00\"\n      - strong: Search\n    - link \"01 Reminders\":\n      - /url: \"#reminders\"\n      - text: \"01\"\n      - strong: Reminders\n    - link \"02 Flight deck\":\n      - /url: \"#flight-deck\"\n      - text: \"02\"\n      - strong: Flight deck\n    - link \"03 Mission queue\":\n      - /url: \"#mission-queue\"\n      - text: \"03\"\n      - strong: Mission queue\n    - link \"04 Decision log\":\n      - /url: \"#decision-log\"\n      - text: \"04\"\n      - strong: Decision log\n    - link \"05 The Star Ship\":\n      - /url: \"#star-ship\"\n      - text: \"05\"\n      - strong: The Star Ship\n  - region:\n    - text: \"00\"\n    - heading \"Bridge search\" [level=2]\n    - button \"Index databases · 0\"\n    - search:\n      - text: Search databases, decisions, and TTS metadata\n      - searchbox \"Search databases, decisions, and TTS metadata\"\n      - button \"Search\" [disabled]\n    - paragraph: Indexes have not been cleaned yet\n  - region:\n    - text: \"01\"\n    - heading \"Today\" [level=2]\n    - article:\n      - heading \"Build review — owner view\" [level=3]\n      - paragraph: Google cal\n      - time: 9:00 AM\n    - article:\n      - heading \"Meet with Jim\" [level=3]\n      - paragraph: Family Calendar\n      - time: 10:45 AM\n    - article:\n      - heading \"Take my meds\" [level=3]\n      - paragraph: Google cal\n      - time: 1:30 PM\n    - article:\n      - heading \"Dr. Rajesh\" [level=3]\n      - paragraph: Family Calendar\n      - time: 2:45 PM\n    - article:\n      - heading \"Men’s Bible study\" [level=3]\n      - paragraph: Google cal\n      - time: 3:00 PM\n    - article:\n      - heading \"Accordion squeeze\" [level=3]\n      - paragraph: Google cal · Home\n      - time: 4:30 PM\n    - article:\n      - heading \"Men’s group\" [level=3]\n      - paragraph: Google cal\n      - time: 5:00 PM\n    - article:\n      - heading \"Check trickle charge on car\" [level=3]\n      - paragraph: Google cal\n      - time: 8:00 PM\n    - paragraph: REMINDERS\n    - paragraph: Live iPad pull · 445 open reminders\n    - text: 445 OPEN\n    - article:\n      - paragraph: Practice the RC\n      - paragraph: To Do\n    - article:\n      - paragraph: Call Mark Woodard\n      - paragraph: To Do\n    - article:\n      - paragraph: Buy better hangers for the closet\n      - paragraph: To Do\n    - article:\n      - paragraph: Go to karaoke version\n      - paragraph: To Do\n    - article:\n      - paragraph: Work with Moyses app\n      - paragraph: To Do\n    - article:\n      - paragraph: Make a phone plane\n      - paragraph: To Do\n    - article:\n      - paragraph: Go to men's group\n      - paragraph: To Do · Weekly Mondays\n    - article:\n      - paragraph: Cool Change with Moises and tracks site.\n      - paragraph: Music-Scores\n    - article:\n      - paragraph: Hook up the outdoor speakers\n      - paragraph: To Do\n    - article:\n      - paragraph: Get a ready for men's Bible study\n      - paragraph: To Do · Weekly Mondays\n    - article:\n      - paragraph: Call Kelli Nan\n      - paragraph: To Do\n    - article:\n      - paragraph: Play Barry Manilow\n      - paragraph: To Do\n    - article:\n      - paragraph: Get the stuff from the garage and put it in the third-floor blackout\n      - paragraph: To Do\n    - article:\n      - paragraph: Install Audiio score in forScore on the Mac\n      - paragraph: Music-Scores\n    - article:\n      - paragraph: Sing and play Piano Man with the harmonica\n      - paragraph: Music-Scores\n    - paragraph: + 430 more\n  - region:\n    - text: \"02\"\n    - heading \"Flight deck\" [level=2]\n    - article:\n      - heading \"Lira hourly build\" [level=3]\n      - paragraph: 1.22 — PASS\n      - paragraph: sqlite_dbs=27, logs_present=22; 2026-09-21 09:56 ET\n    - article:\n      - heading \"Lira daily build\" [level=3]\n      - paragraph: 1.18 — PASS\n      - paragraph: integrity checked=27 failed=0; 2026-09-21 06:05 ET\n    - article:\n      - heading \"Release documentation\" [level=3]\n      - paragraph: Edition 8 r2 (2026-09-21)\n      - paragraph: 131 Jira issues staged; .docx 72,196 bytes, built 11:08 AM ET; edition 8 emailed 8:00 AM\n    - article:\n      - heading \"Jira open issues\" [level=3]\n      - paragraph: 131 open\n      - paragraph: jira_open_issues.json staged in release-docs, refreshed Sep 21 8:12 AM ET\n    - article:\n      - heading \"Dev lifecycle / PMC Sprint 1\" [level=3]\n      - paragraph: Sprint 1 active\n      - paragraph: \"Sep 20–Oct 4; unattended dev-cycle 9:14 AM run failed — missing dev-team operating model doc; GitHub #38 sign-off pending\"\n      - link \"Project detail →\":\n        - /url: \"#/project/PMC\"\n    - article:\n      - heading \"Workspace backup\" [level=3]\n      - paragraph: Partial backups today; last full Sep 19 12:42 ET\n      - paragraph: Staging + TTS backups ran today 10:40/10:54 AM ET; last full workspace backup Sep 19 12:42 ET (~47 h)\n    - article:\n      - heading \"Scheduler health\" [level=3]\n      - paragraph: Running\n      - paragraph: Recent heartbeat, feed-pulse, standup, and lira-hourly runs succeeded; 16 non-system tasks listed (14 active, 2 paused)\n    - article:\n      - heading \"Photo catalog\" [level=3]\n      - paragraph: 11 files, integrity ok\n      - paragraph: Aggressive dedupe executed Sep 20; recoverable from encrypted mirror\n  - region:\n    - text: \"03\"\n    - heading \"Mission queue\" [level=2]\n    - text: 1 active goal\n    - heading \"SCHEDULED TASKS\" [level=3]\n    - text: 20 listed\n    - article:\n      - paragraph: Daily release-documentation book\n      - paragraph: Daily · 8:00 AM America/New_York\n      - text: active\n      - paragraph: \"Last run Sep 21: edition 8, 131 Jira issues staged, email sent. Next run Tue Sep 22 at 8:00 AM EDT.\"\n    - article:\n      - paragraph: Daily trunk build\n      - paragraph: Daily\n      - text: active\n      - paragraph: \"Last run Sep 21 at 6:14 AM EDT: 0.3.0 → 0.4.0; queue empty; verification passed. GitHub push blocked — no checkout at ~/workspace/manuelops.\"\n    - article:\n      - paragraph: Lira hourly builds\n      - paragraph: Hourly\n      - text: active\n      - paragraph: \"Latest verified: build 1.9 PASS at 2026-09-21T01:56:33Z; 27 SQLite databases verified.\"\n    - article:\n      - paragraph: dev-lifecycle-administration\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: photo-library-dedupe-and-sync-fix\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: icloud-contacts-deduplication\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: metadata-backup-scrape-sprint-read-only\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: mira-card-web-app-lockdown-security\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: monopoly-levels-2-5-board-game\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: pianomanuel-com-memory-archive-alpha\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: save-all-photos-to-new-database\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: meta-data-import-to-github-and-pianomanuel-com\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: ship-s-world-demo-for-10am-standup\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: two-section-resume-update-remarkable-sentinel\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: letter-to-a-modern-day-diane-bish-superstar\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: dark-meridian-age-restricted-18-mirror-of-ship-s-world\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: evening-reminder-batch-sep-20\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: cognitive-test-appointment-sep-17\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: compose-reminder-database-ideas-book-written-material\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - article:\n      - paragraph: parallel-one-sprint-bridge-crew-autonomous-development\n      - paragraph: Schedule exists in workspace\n      - text: listed\n    - heading \"ACTIVE GOAL\" [level=3]\n    - article:\n      - heading \"Meta data import to GitHub and pianomanuel.com\" [level=3]\n      - paragraph: Scaffold built; GitHub repo creation waiting on access token.\n      - paragraph: waiting\n  - region:\n    - text: \"04\"\n    - heading \"Decision log\" [level=2]\n    - text: 0 recorded\n    - paragraph: No option decisions have been recorded yet.\n  - region \"The Star Ship\":\n    - paragraph: 05 / PRIVATE\n    - heading \"The Star Ship\" [level=2]\n    - paragraph: Secret Room — private\n    - text: Password\n    - textbox \"Secret Room password\"\n    - button \"Enter the private Secret Room\": Enter\n    - paragraph: \"Hint: three letters — the collection's initials.\"\n    - status\n  - paragraph: Snapshot Sep 21, 12:02 PM\n  - paragraph: America/New_York\n- navigation \"Primary dashboard menu\":\n  - link \"Bridge\":\n    - /url: \"#\"\n  - link \"Search\":\n    - /url: \"#knowledge-search\"\n  - link \"Flight deck\":\n    - /url: \"#flight-deck\"\n  - link \"Missions\":\n    - /url: \"#mission-queue\"\n  - link \"The Star Ship\":\n    - /url: \"#star-ship\"",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "22f49a15-c56e-4f2a-ad83-f5d2c642ec3e",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [
+        {
+          "bbox": [
+            175,
+            457,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 353,
+          "tag": "label",
+          "text": "Search databases, decisions, and TTS metadata"
+        },
+        {
+          "bbox": [
+            553,
+            855,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 49,
+          "tag": "span",
+          "text": "Bridge"
+        },
+        {
+          "bbox": [
+            636,
+            855,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 50,
+          "tag": "span",
+          "text": "Search"
+        },
+        {
+          "bbox": [
+            719,
+            855,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 80,
+          "tag": "span",
+          "text": "Flight deck"
+        },
+        {
+          "bbox": [
+            802,
+            855,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 64,
+          "tag": "span",
+          "text": "Missions"
+        },
+        {
+          "bbox": [
+            885,
+            855,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 98,
+          "tag": "span",
+          "text": "The Star Ship"
+        }
+      ],
+      "mobile": [
+        {
+          "bbox": [
+            15,
+            684,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 353,
+          "tag": "label",
+          "text": "Search databases, decisions, and TTS metadata"
+        },
+        {
+          "bbox": [
+            54,
+            799,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 49,
+          "tag": "span",
+          "text": "Bridge"
+        },
+        {
+          "bbox": [
+            124,
+            799,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 50,
+          "tag": "span",
+          "text": "Search"
+        },
+        {
+          "bbox": [
+            194,
+            799,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 80,
+          "tag": "span",
+          "text": "Flight deck"
+        },
+        {
+          "bbox": [
+            265,
+            799,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 64,
+          "tag": "span",
+          "text": "Missions"
+        },
+        {
+          "bbox": [
+            335,
+            799,
+            1,
+            1
+          ],
+          "kind": "text_truncated",
+          "overflow_px": 98,
+          "tag": "span",
+          "text": "The Star Ship"
+        }
+      ]
+    },
+    "cold_launch_ms": 496.5907330000001,
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 4443.038037,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 5754.021875,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 16,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 4636.231265,
+    "nav_status": 200,
+    "notary_mint_ms": 368,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/7aa28295-b2ee-4cf4-843b-e5d7046d7bea/captures/render",
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 3533,
+        "bytes_up": 4022,
+        "connects": 2,
+        "host": "f09f07fd-c924-441d-a5a3-cb0386b6cb07.metaaivm.com",
+        "port": 4431
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://f09f07fd-c924-441d-a5a3-cb0386b6cb07.metaaivm.com:4431/spaces/v2/hatch-audit-2f6f609c-0052-48f4-bdc8-a34ac713b255/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/7aa28295-b2ee-4cf4-843b-e5d7046d7bea/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/7aa28295-b2ee-4cf4-843b-e5d7046d7bea/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/7aa28295-b2ee-4cf4-843b-e5d7046d7bea/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "dashboard",
+  "snapshot": {
+    "current_build_id": "97176f79-723f-482d-bf91-e7903251401e",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "2c66398d50c9c878bd40783f0d2b6f6e6903daff2262430128618183b255ecb6"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "313bca962416829fd285dceceb28e53cda557a9fa36ce3e4024775d00feff876"
+      }
+    ],
+    "slug": "dashboard",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/KnowledgeDetail.tsx",
+      "client/src/Navigation.tsx",
+      "client/src/ProjectDetail.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_replace_entries_with_dashboard_snapshot.sql",
+      "drizzle/0003_add_option_decision_log.sql",
+      "drizzle/0004_add_database_inventory.sql",
+      "drizzle/0005_add_search_index_maintenance.sql",
+      "drizzle/0006_add_refreshed_tts_catalog.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "source_tree_fingerprint": "d67b65ada085c776c4ec28388ca2988d90c017139857514dc9aaa96bbdecc14c"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}
