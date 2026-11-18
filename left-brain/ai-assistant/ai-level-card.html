@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Lantern — AI-01 · Card Preview</title>
+<style>
+  :root{
+    --green:#35d07f;   /* houses */
+    --red:#e5484d;     /* hotels */
+    --ink:#f2f4f8;
+    --dim:#9aa3b2;
+    --card-bg:rgba(10,14,22,.86);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:#000;color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
+    overflow:hidden;
+  }
+  #stars{position:fixed;inset:0;z-index:0}
+
+  .draft{
+    position:fixed;top:0;left:0;right:0;z-index:20;
+    background:rgba(20,8,8,.85);border-bottom:1px solid var(--red);
+    color:#ffd7d7;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    text-align:center;padding:8px 12px;
+  }
+  .draft b{color:var(--red)}
+
+  .stage{
+    position:relative;z-index:1;height:100vh;
+    display:flex;align-items:center;justify-content:center;
+    gap:48px;padding:70px 24px 24px;flex-wrap:wrap;
+  }
+
+  /* ---- angled low-to-high menu ---- */
+  .menu{
+    transform:skewY(-7deg);
+    list-style:none;
+    display:flex;flex-direction:column;gap:14px;
+    min-width:230px;
+  }
+  .menu li{
+    border:1px solid rgba(154,163,178,.35);
+    background:rgba(8,10,16,.7);
+    padding:10px 16px 10px 14px;
+    font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--dim);cursor:pointer;
+    transition:all .25s ease;
+    border-left:3px solid transparent;
+  }
+  .menu li:nth-child(1){margin-left:36px}
+  .menu li:nth-child(2){margin-left:24px}
+  .menu li:nth-child(3){margin-left:12px}
+  .menu li:nth-child(4){margin-left:0}
+  .menu li:hover{color:var(--ink);border-color:rgba(242,244,248,.5)}
+  .menu li.top{
+    color:#06130b;background:linear-gradient(135deg,#123524,#0b1f16);
+    border-color:var(--green);border-left:3px solid var(--green);
+    color:var(--green);font-weight:700;
+    box-shadow:0 0 22px rgba(53,208,127,.25);
+  }
+  .menu .pri{float:right;opacity:.7;font-size:11px}
+
+  /* ---- the card ---- */
+  .tilt{perspective:1200px}
+  .card{
+    width:min(420px,88vw);
+    background:var(--card-bg);
+    border:1px solid rgba(53,208,127,.55);
+    border-radius:14px;
+    box-shadow:0 0 45px rgba(53,208,127,.18), 0 30px 80px rgba(0,0,0,.7);
+    padding:30px 30px 26px;
+    transform-style:preserve-3d;
+    transition:transform .18s ease-out;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(120% 90% at 50% 0%,rgba(53,208,127,.10),transparent 55%);
+  }
+  .card .cid{
+    font-size:12px;letter-spacing:.3em;color:var(--dim);
+    text-transform:uppercase;margin-bottom:10px;
+  }
+  .card h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:38px;font-weight:400;letter-spacing:.02em;
+    color:var(--ink);margin-bottom:4px;
+    text-shadow:0 0 26px rgba(242,244,248,.25);
+  }
+  .card .flame{color:var(--green)}
+  .card .rule{height:1px;background:linear-gradient(90deg,var(--green),transparent);margin:16px 0}
+  .card .text{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:16.5px;line-height:1.65;color:#dfe5ee;
+  }
+  .card .effect{
+    margin-top:20px;padding:12px 14px;
+    border:1px solid rgba(229,72,77,.55);border-radius:8px;
+    background:rgba(229,72,77,.08);
+    font-size:13.5px;letter-spacing:.04em;color:#ffc9cb;
+  }
+  .card .effect b{color:var(--red);text-transform:uppercase;font-size:11px;letter-spacing:.2em;display:block;margin-bottom:6px}
+  .card .foot{
+    margin-top:18px;display:flex;justify-content:space-between;align-items:center;
+    font-size:12px;color:var(--dim);letter-spacing:.14em;text-transform:uppercase;
+  }
+  .badge{
+    border:1px solid var(--green);color:var(--green);
+    padding:5px 12px;border-radius:20px;font-size:11px;letter-spacing:.2em;
+  }
+
+  .draw-btn{
+    margin-top:26px;width:100%;padding:14px;
+    background:transparent;border:1px solid var(--green);border-radius:10px;
+    color:var(--green);font-size:14px;letter-spacing:.22em;text-transform:uppercase;
+    cursor:pointer;transition:all .25s ease;font-weight:600;
+  }
+  .draw-btn:hover{background:rgba(53,208,127,.12);box-shadow:0 0 26px rgba(53,208,127,.35)}
+
+  /* ---- chat demo ---- */
+  .chat{
+    width:min(380px,88vw);max-height:70vh;
+    background:rgba(8,10,16,.92);border:1px solid rgba(53,208,127,.4);
+    border-radius:14px;display:none;flex-direction:column;overflow:hidden;
+    box-shadow:0 0 40px rgba(53,208,127,.15);
+  }
+  .chat.open{display:flex;animation:rise .4s ease}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .chat header{
+    padding:14px 18px;border-bottom:1px solid rgba(53,208,127,.25);
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);
+  }
+  .chat .log{padding:16px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;min-height:180px}
+  .msg{max-width:88%;padding:10px 14px;border-radius:12px;font-size:14px;line-height:1.5}
+  .msg.them{align-self:flex-start;background:rgba(53,208,127,.10);border:1px solid rgba(53,208,127,.3)}
+  .msg.me{align-self:flex-end;background:rgba(229,72,77,.10);border:1px solid rgba(229,72,77,.35)}
+  .chat form{display:flex;border-top:1px solid rgba(53,208,127,.25)}
+  .chat input{
+    flex:1;background:transparent;border:0;outline:0;color:var(--ink);
+    padding:14px 16px;font-size:14px;
+  }
+  .chat button{
+    background:transparent;border:0;color:var(--green);cursor:pointer;
+    padding:0 18px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;
+  }
+  .chat .note{padding:10px 16px;font-size:11.5px;color:var(--dim);border-top:1px dashed rgba(154,163,178,.3)}
+
+  .copy{position:fixed;bottom:10px;left:0;right:0;text-align:center;z-index:5;
+    font-size:11px;color:#5b6472;letter-spacing:.08em}
+  @media (max-width:900px){ .menu{display:none} body{overflow:auto} .stage{height:auto;min-height:100vh} }
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<div class="draft"><b>Draft preview</b> &nbsp;·&nbsp; not placed in the world — placement happens only after approval</div>
+
+<div class="stage">
+  <ul class="menu" id="menu">
+    <li data-q="walk">Walk the Earth <span class="pri">···</span></li>
+    <li data-q="search">Search the sixteen cards <span class="pri">···</span></li>
+    <li data-q="climb">Climb the levels <span class="pri">···</span></li>
+    <li class="top" data-q="lantern">Draw the Lantern <span class="pri">P1</span></li>
+  </ul>
+
+  <div class="tilt">
+    <div class="card" id="card">
+      <div class="cid">Card · AI-01</div>
+      <h1><span class="flame">◈</span> The Lantern</h1>
+      <div class="rule"></div>
+      <p class="text">On the road, the traveler finds a lantern that never goes out.
+      Ask it anything about the journey — the controls, the cards, the levels —
+      and it answers in plain words, right where you stand.
+      The road is still yours to walk; the light only makes the path clearer.
+      The same self, all the way through.</p>
+      <div class="effect"><b>Effect</b>Opens the live help chat on the start page.</div>
+      <div class="foot"><span>AI Deck · First of its line</span><span class="badge">Priority 1</span></div>
+      <button class="draw-btn" id="drawBtn">Draw the Lantern</button>
+    </div>
+  </div>
+
+  <div class="chat" id="chat">
+    <header>◈ The Lantern answers</header>
+    <div class="log" id="log">
+      <div class="msg them">Ask me about the controls, the cards, or the levels — I answer in plain words, right where you stand.</div>
+    </div>
+    <form id="askForm">
+      <input id="askInput" type="text" placeholder="Ask the Lantern…" autocomplete="off">
+      <button type="submit">Ask</button>
+    </form>
+    <div class="note">Preview demo — the full help chat opens on the start page.</div>
+  </div>
+</div>
+
+<div class="copy">© 2026 Joseph Robert Manuel, IV. All rights reserved. Never for sale.</div>
+
+<script>
+/* ---------- starfield ---------- */
+(function(){
+  const c=document.getElementById('stars'),x=c.getContext('2d');
+  let W,H,stars=[];
+  function size(){W=c.width=innerWidth;H=c.height=innerHeight;
+    stars=Array.from({length:Math.min(340,W*H/5200)},()=>({
+      x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,
+      p:Math.random()*Math.PI*2,s:.4+Math.random()*1.4,
+      hue:Math.random()<.06?'53,208,127':(Math.random()<.05?'229,72,77':'255,255,255')
+    }));
+  }
+  size();addEventListener('resize',size);
+  let t=0;
+  (function loop(){
+    t+=.016;x.clearRect(0,0,W,H);
+    for(const s of stars){
+      s.y+=s.s*.12;if(s.y>H)s.y=0;
+      const a=.35+.65*Math.abs(Math.sin(t*s.s+s.p));
+      x.beginPath();x.arc(s.x,s.y,s.r,0,7);
+      x.fillStyle=`rgba(${s.hue},${a.toFixed(2)})`;x.fill();
+    }
+    requestAnimationFrame(loop);
+  })();
+})();
+
+/* ---------- card tilt ---------- */
+(function(){
+  const card=document.getElementById('card');
+  addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const dx=(e.clientX-(r.left+r.width/2))/r.width;
+    const dy=(e.clientY-(r.top+r.height/2))/r.height;
+    card.style.transform=`rotateY(${(dx*10).toFixed(2)}deg) rotateX(${(-dy*10).toFixed(2)}deg)`;
+  });
+})();
+
+/* ---------- lantern demo (sample of the seeded help topics) ---------- */
+const QA=[
+  {k:["walk","move","look","control","navigate","first person"],
+   a:"You explore in first person, at eye level. Use W A S D or the arrow keys to walk, and drag (or move the mouse) to look around. You only see what is in your line of sight — like walking the world yourself, not looking down at it from above."},
+  {k:["search","find","where","jump","locate"],
+   a:"Use the search box to look for a Work Streams card by name or text. Pick a result and the view moves you straight to that card in the world."},
+  {k:["house","hotel","green","red","build"],
+   a:"Houses are green and hotels are red, just like the classic game. Build houses on a color set, then upgrade to a hotel — the hotel is the ending every traveler builds toward."},
+  {k:["level","earth","dimension"],
+   a:"The world is built in five levels. Level 1 is Earth — the classic Monopoly origin board, unchanged. Level 2 is Synchronicities, connecting squares, cards, and work streams. Levels 3 and above go deeper and more specific, each one mirroring the levels above it."},
+  {k:["help","lantern","stuck","lost","question"],
+   a:"This is the Lantern — the world's help guide. Ask about controls, cards, levels, or anything you see, and you will get a plain answer. No traveler walks alone."}
+];
+const FALLBACK="The full help chat opens on the start page — this preview answers a few sample questions. Try asking about walking, searching, houses, or levels.";
+const log=document.getElementById('log'),
+      chat=document.getElementById('chat'),
+      form=document.getElementById('askForm'),
+      input=document.getElementById('askInput');
+function say(text,me){
+  const d=document.createElement('div');
+  d.className='msg '+(me?'me':'them');d.textContent=text;
+  log.appendChild(d);log.scrollTop=log.scrollHeight;
+}
+function answer(q){
+  q=q.toLowerCase();
+  for(const e of QA){if(e.k.some(k=>q.includes(k)))return e.a;}
+  return FALLBACK;
+}
+function openChat(seed){
+  chat.classList.add('open');
+  chat.scrollIntoView({behavior:'smooth',block:'nearest'});
+  if(seed){say(seed,true);setTimeout(()=>say(answer(seed),false),450);}
+  setTimeout(()=>input.focus(),300);
+}
+document.getElementById('drawBtn').addEventListener('click',()=>openChat());
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const q=input.value.trim();if(!q)return;
+  say(q,true);input.value='';
+  setTimeout(()=>say(answer(q),false),450);
+});
+document.getElementById('menu').addEventListener('click',e=>{
+  const li=e.target.closest('li');if(!li)return;
+  openChat(li.dataset.q==='lantern'?'What is the Lantern?':li.textContent.trim());
+});
+</script>
+</body>
+</html>
