@@ -1,0 +1,16 @@
+{
+ "brief": "MANDATORY VISUAL DIRECTION, do not override: dark theme throughout. Near-black navy background (#0B0E13 or similar dark), light warm text, GOLD accent (#D8A93C or similar gold), used sparingly like a ship's bridge console. This is the founder's standing brand direction for the USS Phoenix Ascendant bridge UI ('I like this, use in all menus'). No light backgrounds. Fonts: strong display + clean body. Private DRAFT investor package for the Captain (Joseph Robert Manuel IV), September 29, 2026. Pitch deck for USS Phoenix Ascendant, a patient-centered beta: 'a UI that walks with you as a patient.' Mission in his words: 'My mission is to help others.' Problem: helping people suffering at 55 like him (bvFTD journey), one memory at a time. Product: the patient beta (test-only, synthetic data, no medical claims). At-scale vision: companionship, structure, dignity at scale \u2014 hopeful, grounded, never promising medical outcomes. Platform: Microsoft leverage for eventual launch, open-source app shell (Apache-2.0), Google Play + Microsoft Store compatibility, read-only UPMC health connection. Team: Robert, Captain/Owner; Eve, Second in Command/Chief of Staff/CEO. Roadmap and the ask \u2014 no financials, valuations, revenue, user counts, or clinical claims; mark all such slots 'Captain to confirm.' Visual direction: dark styling with gold accents (the Bridge look Robert chose: 'I like this, use in all menus'), clean typographic brand marks only \u2014 NO original logos exist (only a generic powered-by logo found), so build wordmarks 'Piano Manuel', 'ManuelOps', 'USS Phoenix Ascendant' and leave a marked logo placeholder on the cover for his originals. Never invent logo artwork as his. Every public sentence clean, factual, professional, plain text. DRAFT watermark on every slide. Omit tam_sam_som and traction_graph blocks: the founder forbids invented market or traction numbers; mark all financial slots 'Captain to confirm.'",
+ "slide_ids": [
+  "cover",
+  "mission",
+  "problem",
+  "product",
+  "scale-vision",
+  "platform",
+  "team",
+  "roadmap",
+  "ask",
+  "closing"
+ ],
+ "title": "USS Phoenix Ascendant \u2014 investor package"
+}

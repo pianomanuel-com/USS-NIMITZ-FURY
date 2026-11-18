@@ -1,0 +1,8 @@
+verify:
+  PASS leg1-onedrive/look-back-2026-10-21.md
+  PASS leg2-googledocs/look-back-2026-10-21.md
+  PASS leg3-gmail/look-back-2026-10-21.md
+  PASS leg1-onedrive/story-alignment-map-2026-10-21.md
+  PASS leg2-googledocs/story-alignment-map-2026-10-21.md
+  PASS leg3-gmail/story-alignment-map-2026-10-21.md
+verify_result: ok=6 bad=0

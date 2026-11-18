@@ -1,0 +1,105 @@
+{
+  "catalog_version": "clippy-slides-port",
+  "archetype": "startup_pitch",
+  "theme": "cause_warmstone",
+  "palette": {
+    "paper": "#FFF4ED",
+    "ink": "#241E18",
+    "primary": "#BA5632",
+    "accent": "#2F6B43"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Bitter"
+  },
+  "voice": [
+    "visionary",
+    "narrative",
+    "founder-driven"
+  ],
+  "preferred_layouts": [
+    "cover",
+    "statement",
+    "hero-stats",
+    "two-column",
+    "bento",
+    "steps",
+    "closing"
+  ],
+  "preferred_charts": [
+    "area",
+    "line",
+    "doughnut"
+  ],
+  "required_content_blocks": [
+    "vision_statement",
+    "problem_solution",
+    "product_demo",
+    "tam_sam_som",
+    "traction_graph",
+    "team_grid",
+    "ask"
+  ],
+  "image_style": "hopeful, grounded, human aesthetic, with natural negative space",
+  "tone": "cool",
+  "weight": "regular",
+  "density": "dense",
+  "display_weight": 700,
+  "body_weight": 400,
+  "display_scale": 1.0,
+  "layout_plan": [
+    {
+      "id": "cover",
+      "layout": "cover"
+    },
+    {
+      "id": "mission",
+      "layout": "gallery"
+    },
+    {
+      "id": "problem",
+      "layout": "statement"
+    },
+    {
+      "id": "product",
+      "layout": "statement"
+    },
+    {
+      "id": "scale-vision",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "platform",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "team",
+      "layout": "steps"
+    },
+    {
+      "id": "roadmap",
+      "layout": "bento"
+    },
+    {
+      "id": "ask",
+      "layout": "steps"
+    },
+    {
+      "id": "closing",
+      "layout": "closing"
+    }
+  ],
+  "lockups": [
+    "L2 right-heavy",
+    "L4 asymmetric-bleed"
+  ],
+  "css_variables": {
+    "--slide-accent": "#2F6B43",
+    "--slide-bg": "#FFF4ED",
+    "--slide-fg": "#241E18",
+    "--slide-font-body": "\"Bitter\"",
+    "--slide-font-display": "\"Playfair Display\"",
+    "--slide-muted": "color-mix(in srgb, var(--slide-fg) 80%, var(--slide-bg))",
+    "--slide-primary": "#BA5632"
+  }
+}

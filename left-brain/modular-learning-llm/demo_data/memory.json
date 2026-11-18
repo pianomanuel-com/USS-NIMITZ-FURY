@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "observations": [],
+  "knowledge": [
+    {
+      "kind": "fact",
+      "salience": "high",
+      "text": "- [fact|high] DEMO: Captain Ada was born in the fictional port of Greyharbor.",
+      "event_type": "fact",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.6097846
+    },
+    {
+      "kind": "preference",
+      "salience": "medium",
+      "text": "- [preference|medium] DEMO: Captain Ada prefers tea over coffee on night watches.",
+      "event_type": "preference",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.6097903
+    },
+    {
+      "kind": "fact",
+      "salience": "medium",
+      "text": "- [fact|medium] DEMO: watch for tide changes at Greyharbor",
+      "event_type": "watch",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.609793
+    },
+    {
+      "kind": "fact",
+      "salience": "medium",
+      "text": "- [fact|medium] DEMO: The spinnaker was quiet at 3am and the harbor lights were few.",
+      "event_type": "fragment",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.6097949
+    },
+    {
+      "kind": "fact",
+      "salience": "medium",
+      "text": "- [fact|medium] DEMO: We rode the tide through the narrows and the harbor opened up before us.",
+      "event_type": "fragment",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.609796
+    }
+  ],
+  "meta": {
+    "created": 1790749475.605717,
+    "learn_runs": 1,
+    "last_learn": 1790749475.6098008
+  }
+}

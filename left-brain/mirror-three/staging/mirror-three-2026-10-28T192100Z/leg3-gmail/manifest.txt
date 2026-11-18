@@ -1,0 +1,8 @@
+mirror-three manifest
+created_utc: 2026-10-28T192100Z
+source_files:
+  e3d38446ed9a16413c0bd736d1fcfd38e0294f5afc436e0f8bf440e730e02709  9343  /home/hatch/workspace/your_files/look-back-2026-10-21.md
+  42baa4fae51d45738d8a539bf8adff3f38cd4a152f8b6b18696a577a0b37dfa9  12313  /home/hatch/workspace/your_files/story-alignment-map-2026-10-21.md
+leg1_onedrive: encrypted archive + manifest go here; upload via Mac OneDrive folder or signed-in browser session (no connector on VM)
+leg2_googledocs: text docs staged for Google Docs import on Robert's tap
+leg3_gmail: manifest + text docs staged for email to pianomanuel@gmail.com on Robert's tap
