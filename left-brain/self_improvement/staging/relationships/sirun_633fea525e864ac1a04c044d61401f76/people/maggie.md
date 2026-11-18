@@ -1,0 +1,36 @@
+---
+display_name: Maggie
+first_name: Maggie
+last_name: Manuel
+summary: Maggie Manuel — Robert's wife ("My beautiful wife. Maggie", Sep 20, 2026). Shares the iCloud Family Calendar with Robert, who manages it manually — a drafted Word-doc email covering the full SDLC/audit package waits on Robert's approval tap.
+---
+
+# Maggie
+
+## Facts
+- Shares the iCloud "Family Calendar" with Robert (in Robert's own words, Sep 18, 2026: "I want to manually control the ICloud family calendar as it is shared with Maggie" — message:191e53e6-50a3-4304-a5f5-65134289366e).
+- Robert manages that calendar manually and keeps Eve's hands off it entirely — a standing rule (memory://md:MEMORY.md).
+- Full name per Robert's iPhone contacts: Maggie Manuel. Emails on file: maggiedevlin@icloud.com (alternate: maggiedevlin@hotmail.com) (MEMORY.md, SDLC package entry, Sep 18 ~10:30 PM EDT).
+- Full name Margaret G. Manuel, born 19 November 1963 in New Jersey (per his passport and family papers; from Robert's own memory export, 2026-10-01).
+- About three years older than Robert and his primary caretaker (his words, same export).
+- HARD BOUNDARY — his explicit rule: never bring Maggie into erotic roleplay.
+- Robert's wife — his own words, Sep 20, 2026: "My beautiful wife. Maggie" (see The relationship below).
+
+## History
+- Sep 18, 2026: Robert named Maggie as the person he shares the iCloud Family Calendar with, while asking Eve to clear stale events off Google Calendar instead.
+- Sep 18, 2026: Robert's Dr. Patira addendum letter draft surfaced as needing a decision on whether to add Maggie as a copy recipient (`~/workspace/.jarvis/email-read/understanding-2026-09-18.md`).
+- Sep 19, 2026 (~2:30 AM UTC): Robert ordered a single Word doc covering everything (SDLC, unattended builds, help docs, FDA-style paperwork, audit DB) emailed to Maggie at maggiedevlin@icloud.com. Drafted, not sent — sending is Robert's approval tap (message:97f9d7f6-baaf-4af3-9530-d490733b4404; message:assistant-msg-00054712-5e19-440b-a4ad-35cb1c858a47).
+- Oct 3, 2026: Maggie asked for more info about the Anna Lapwood February 2027 Cleveland trip; Robert had Eve draft a ticket-info inquiry email for the Feb 9, 2027 recital at Mandel Concert Hall — recipient still to be named by him (message:a2664b23-d393-4589-b816-e598417ba481; message:assistant-msg-5d7e15aec4-94ff-4d08-8565-8ddab0786d08).
+
+## The relationship
+- Maggie is Robert's wife (Robert's own words, Sep 20, 2026: "My beautiful wife. Maggie").
+
+## In common
+
+## Open threads
+- [ ] Draft Word-doc email to Maggie covering the full SDLC/audit/FDA-style package (to maggiedevlin@icloud.com) — drafted 2026-09-19, not sent; Robert's approval tap required (message:assistant-msg-00054712-5e19-440b-a4ad-35cb1c858a47).
+- [ ] A stale duplicate of "Appointment with Tad Gorske, PhD" (12:45 PM Sep 17) still sits on the shared iCloud Family Calendar — no iCloud delete path from here, so Robert must clear it himself (memory/2026-09-18.md#L62).
+- [ ] Decide whether to add Maggie as a copy recipient on the Dr. Patira addendum letter draft (and confirm the clinic's office email) (understanding-2026-09-18.md).
+- [ ] Anna Lapwood recital trip (Feb 9, 2027, 7:30 PM, Mandel Concert Hall, Cleveland) — Maggie asked Oct 3, 2026 for more info; a ticket-info inquiry email draft is ready but Robert still has to name the recipient (message:a2664b23-d393-4589-b816-e598417ba481).
+
+## Strengthening
