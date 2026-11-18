@@ -1,0 +1,12 @@
+{
+  "schema": "nimitz.daily_tasks.v1",
+  "date": "2026-10-10",
+  "source": "stub seeded from Google Calendar for Sat go-live preview. Replace with /api/daily-tasks (Google Calendar + Gmail extract). Apple shared calendar is never read.",
+  "tasks": [
+    {"id": "t1", "time": null, "title": "PCS Sprint Go Live target (SPR-GL-2026-10-10)", "kind": "milestone", "prep": "Local preview + merge-ready on PR #62. Azure hosting is blocked (PMC-350).", "done": false},
+    {"id": "t2", "time": "13:30", "title": "Take my meds", "kind": "reminder", "prep": "", "done": false},
+    {"id": "t3", "time": "16:30", "title": "Accordion squeeze (30 min)", "kind": "practice", "prep": "Stop when the block ends", "done": false},
+    {"id": "t4", "time": null, "title": "Review PR #62 login + Captain's Chair", "kind": "review", "prep": "https://github.com/pianomanuel/Starship-Poenix-Ascent/pull/62", "done": false},
+    {"id": "t5", "time": null, "title": "MRI prep (Tue Oct 13 noon, Wexford)", "kind": "prep", "prep": "Confirm day/time in MyChart. Stent, L4-L5 hardware, metformin + contrast, alprazolam needs a driver. Radiology 12680 Perry Hwy.", "done": false}
+  ]
+}

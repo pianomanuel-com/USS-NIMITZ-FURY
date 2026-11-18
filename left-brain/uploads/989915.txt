@@ -1,0 +1,55 @@
+---
+pid: 41170
+cwd: "/Users/pianomanuel"
+command: "sleep 30\ntail -40 /Users/pianomanuel/terminals/989914.txt\nps -p 41140 >/dev/null && echo RUNNING || echo DONE\nfind /Users/pianomanuel/Documents -maxdepth 1 -iname '*.pdf' | wc -l\ndu -sh \"/Users/pianomanuel/Desktop/Save tts copy 2.zip\" 2>/dev/null\ndu -sh \"/Volumes/1TB EXT USB/Mac-Offload/Desktop/Save tts copy 2.zip\" 2>/dev/null\n"
+title: "Check rsync/job and zip progress"
+status: failed   
+started_at: 2026-09-04T04:02:42.817Z
+running_for_ms: 30099    
+---
+---
+pid: 41140
+cwd: "/Users/pianomanuel"
+command: "# Kill slow per-file mv\nkill 41087 2>/dev/null\npkill -P 41087 2>/dev/null\nsleep 1\nsetopt NULL_GLOB\nmkdir -p \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\"\n# One rsync of all PDFs then delete sources\ncd /Users/pianomanuel/Documents\nrsync -a --info=progress2 --include='*.pdf' --include='*.PDF' --exclude='*' ./ \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs/\"\necho RSYNC_EXIT=$?\n# Remove only files that exist on both sides\nn=0\nfor f in *.pdf *.PDF; do\n  [ -e \"$f\" ] || continue\n  if [ -f \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs/$f\" ]; then\n    rm -f \"$f\" && n=$((n+1))\n  fi\ndone\necho REMOVED=$n\nusb=$(ls \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\" | wc -l | tr -d ' ')\nleft=$(find /Users/pianomanuel/Documents -maxdepth 1 -iname '*.pdf' | wc -l | tr -d ' ')\necho \"USB_PDFS=$usb LEFT=$left\"\n# Desktop clutter\ncd /Users/pianomanuel\nfor item in \"Save tts copy 2.zip\" \"_users_d4371f42-1663-48ba-8559-ba31022cbb06_generated_49aed5fc-3e8f-4bc1-b9ca-4b8330ca28eb_generated_video.MP4\" \"iiphone\" \"iphone\" \"ttl\" \"ttl 3\" \"Pictures(1)\" \"Extensions.json\" \"History.json\"; do\n  if [ -e \"/Users/pianomanuel/Desktop/$item\" ]; then\n    echo \"OFF $item\"\n    rsync -a \"/Users/pianomanuel/Desktop/$item\" \"/Volumes/1TB EXT USB/Mac-Offload/Desktop/\" && rm -rf \"/Users/pianomanuel/Desktop/$item\"\n  fi\ndone\necho '=== summary ==='\ndu -sh /Users/pianomanuel/Desktop /Users/pianomanuel/Documents /Users/pianomanuel/Music 2>/dev/null\ndu -sh \"/Volumes/1TB EXT USB/Mac-Offload\"/* 2>/dev/null | sort -hr\ndf -h /System/Volumes/Data | tail -1\necho Desktop:; ls /Users/pianomanuel/Desktop\necho Documents:; ls /Users/pianomanuel/Documents\ngrep -E 'progress|RESUME|DONE' /tmp/photos-icloud-import.log | tail -5\npgrep -lf 'TOTAL=18201|photos-icloud' | head -5 || echo NEED_IMPORT_CHECK\n"
+title: "Rsync all PDFs then delete; Desktop offload"
+status: running  
+started_at: 2026-09-04T04:00:37.936Z
+running_for_ms: 150024   
+---
+rsync: unrecognized option `--info=progress2'
+usage: rsync [-0468BCDEFHIKLOPRSTWVabcdghiklnopqrtuvxyz] [-e program]
+	[-f filter] [--8-bit-output] [--address=sourceaddr] [--append]
+	[--backup-dir=dir] [--bwlimit=limit] [--cache | --no-cache]
+	[--checksum-seed=NUM] [--chmod=mode] [--compare-dest=dir] [--compress]
+	[--compress-level=NUM] [--contimeout] [--copy-dest=dir]
+	[--copy-unsafe-links] [--del]
+	[--delete-after | --delete-before | --delete-delay | --delete-during]
+	[--delete-excluded] [--delay-updates] [--dirs] [--no-dirs]
+	[--existing] [--exclude=pattern] [--exclude-from=file] [--executability]
+	[--extended-attributes]
+	[--existing] [--files-from=filespec] [--force] [--ignore-errors]
+	[--ignore-existing] [--ignore-non-existing] [--include=pattern]
+	[--include-from=file] [--inplace] [--itemize-changes]
+	[--keep-dirlinks] [--link-dest=dir] [--list-only]
+	[--max-delete=NUM] [--max-size=SIZE] [--min-size=SIZE]
+	[--modify-window=sec] [--no-implied-dirs] [--no-motd] [--numeric-ids]
+	[--out-format=FMT] [--partial] [--partial-dir] [--password-file=pwfile]
+	[--port=portnumber] [--progress] [--protocol=NUM] [--prune-empty-dirs]
+	[--read-batch=file] [--remove-source-files] [--rsync-path=program]
+	[--safe-links] [--size-only] [--sockopts=sockopts] [--specials]
+	[--stats] [--suffix] [--super] [--timeout=seconds]
+	[--only-write-batch=file | --write-batch=file]
+	source ... directory
+RSYNC_EXIT=1
+REMOVED=1
+USB_PDFS=1 LEFT=626
+OFF Save tts copy 2.zip
+RUNNING
+     626
+  0B	/Users/pianomanuel/Desktop/Save tts copy 2.zip
+
+---
+exit_code: 1
+elapsed_ms: 30099
+ended_at: 2026-09-04T04:03:12.916Z
+---

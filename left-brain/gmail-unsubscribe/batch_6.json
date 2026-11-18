@@ -1,0 +1,140 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "19c2a49c6a573bfb",
+      "sender": "Pluto TV <hello@notifications.pluto.tv>",
+      "endpoint_host": "01.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c29d21b19f7ce4",
+      "sender": "Gap Factory <gapfactory@email.gapfactory.com>",
+      "endpoint_host": "click.email.gapfactory.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19c29d01df1b3224",
+      "sender": "Motion Array <Team@newsletter.motionarray.com>",
+      "endpoint_host": "01.emailinboundprocessing.eu",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c29c87203bf8cf",
+      "sender": "Mike at VI-Control Forum <vicontrolforum@83517493.mailchimpapp.com>",
+      "status": "unsupported",
+      "reason": "ambiguous_or_missing_dkim_signature"
+    },
+    {
+      "message_id": "19c2963e43f1bcea",
+      "sender": "Audiio <no-reply@audiio.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c0084ccccf9b73",
+      "sender": "Dollar Shave Club <members@dollarshaveclub.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c002f4e181d0a8",
+      "sender": "Adobe <mail@mail.adobe.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19c001c8fe8a1573",
+      "sender": "Moleskine <info@update.moleskine.com>",
+      "endpoint_host": "click.update.moleskine.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19bffe400de5d7a0",
+      "sender": "Envato <news@m.elements.envato.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bff9b07ab8d9cf",
+      "sender": "Bose <email@email.bose.com>",
+      "endpoint_host": "click.email.bose.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "19bff95450fcdafc",
+      "sender": "Canvas <hello@canvas.io>",
+      "endpoint_host": "canvas.us1.list-manage.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bfd18a2dbec6cf",
+      "sender": "Pinterest <recommendations@discover.pinterest.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19bfc739cf97f755",
+      "sender": "Pinterest <pinterest-recommendations@ideas.pinterest.com>",
+      "endpoint_host": "unsubscribe.spmta.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "19bfbe460e861c43",
+      "sender": "GIDDI <hello@mygiddi.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bfbcb77ebcf475",
+      "sender": "Cubebrush <info@cubebrush.co>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19bfb6ffb2bbdaea",
+      "sender": "Blick Art Materials SALE <offers@cmail.dickblick.com>",
+      "status": "unsupported",
+      "reason": "ambiguous_or_missing_dkim_signature"
+    },
+    {
+      "message_id": "19bfb21a7ff73c57",
+      "sender": "Sweetwater <yourfriends@e.sweetwater.com>",
+      "endpoint_host": "api.getblueshift.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bfaa91688c2428",
+      "sender": "NAPA Auto Parts <exclusives@napaautoparts.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bfa76ebb65960d",
+      "sender": "Udemy <hello@students.udemy.com>",
+      "endpoint_host": "03.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19bf8af5fe1bf906",
+      "sender": "Gap Factory Email Exclusive <gap@email.gapfactory.com>",
+      "endpoint_host": "click.email.gapfactory.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>ManuelOps Release Event</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f2f2f4;
+        --surface: #ffffff;
+        --surface-2: #e8e9ed;
+        --ink: #090a0c;
+        --muted: #51545d;
+        --hairline: rgba(9, 10, 12, .13);
+        --accent: #007a55;
+        --accent-strong: #005d40;
+        --accent-soft: #d5f2e7;
+        --blue: #0071e3;
+        --amber: #9b5b00;
+        --amber-soft: #fff0cf;
+        --red: #bc2c32;
+        --red-soft: #ffe4e6;
+        --shadow: 0 18px 50px rgba(18, 22, 28, .10);
+        --radius-lg: 28px;
+        --radius-md: 18px;
+        --radius-sm: 11px;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #060708;
+          --surface: #111317;
+          --surface-2: #1a1d22;
+          --ink: #f5f6f7;
+          --muted: #b4b7bd;
+          --hairline: rgba(255, 255, 255, .14);
+          --accent: #5de0ae;
+          --accent-strong: #8eefd0;
+          --accent-soft: #123d32;
+          --blue: #68aef7;
+          --amber: #ffbd58;
+          --amber-soft: #3f3015;
+          --red: #ff858c;
+          --red-soft: #4a2025;
+          --shadow: 0 24px 60px rgba(0, 0, 0, .42);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        min-width: 0;
+        overflow-x: hidden;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, a { font: inherit; }
+      button { color: inherit; }
+      a { color: inherit; }
+      .wrap { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+      .eyebrow {
+        margin: 0 0 15px;
+        color: var(--accent-strong);
+        font-size: .78rem;
+        font-weight: 760;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+
+      .hero {
+        min-height: min(820px, 90svh);
+        display: grid;
+        place-items: center;
+        position: relative;
+        padding: 86px 0 64px;
+        overflow: hidden;
+        background: var(--surface);
+      }
+      .hero::before,
+      .hero::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 56%;
+        translate: -50% -50%;
+        border: 1px solid var(--hairline);
+        border-radius: 50%;
+        pointer-events: none;
+      }
+      .hero::before { width: min(68vw, 820px); aspect-ratio: 1; }
+      .hero::after { width: min(47vw, 560px); aspect-ratio: 1; }
+      .orbit {
+        position: absolute;
+        width: min(31vw, 370px);
+        aspect-ratio: 1;
+        border: 1px solid var(--hairline);
+        border-radius: 50%;
+        left: 50%; top: 56%; translate: -50% -50%;
+      }
+      .orbit::after {
+        content: "";
+        width: 12px; height: 12px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent) 18%, transparent);
+        position: absolute;
+        left: 49%; top: -6px;
+      }
+      .hero-copy { position: relative; z-index: 1; text-align: center; max-width: 830px; }
+      .hero h1 {
+        margin: 0;
+        font-size: clamp(3.1rem, 9vw, 7.8rem);
+        line-height: .86;
+        letter-spacing: -.075em;
+        font-weight: 780;
+      }
+      .hero h1 span { display: block; color: var(--accent-strong); }
+      .hero .lede {
+        max-width: 670px;
+        margin: 30px auto 0;
+        color: var(--muted);
+        font-size: clamp(1.04rem, 2vw, 1.3rem);
+        line-height: 1.55;
+      }
+      .hero-actions { margin-top: 31px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+      .button {
+        border: 0;
+        border-radius: 999px;
+        padding: 13px 20px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        min-height: 48px;
+        font-weight: 700;
+        transition: background .18s ease, color .18s ease, transform .18s ease;
+      }
+      .button.primary { background: var(--ink); color: var(--surface); }
+      .button.secondary { background: var(--surface-2); color: var(--ink); }
+      .button:hover { transform: translateY(-1px); }
+      .button:focus-visible, .tab:focus-visible, .stage:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+      .button svg { width: 18px; height: 18px; }
+      .snapshot { margin: 23px 0 0; font-size: .82rem; color: var(--muted); }
+
+      .chapter-nav {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid var(--hairline);
+        background: color-mix(in srgb, var(--surface) 91%, transparent);
+        backdrop-filter: blur(16px);
+      }
+      .chapter-nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 58px; }
+      .chapter-nav strong { font-size: .92rem; }
+      .chapter-links { display: flex; gap: 4px; }
+      .chapter-links a {
+        color: var(--muted);
+        text-decoration: none;
+        padding: 9px 11px;
+        border-radius: 9px;
+        font-size: .86rem;
+        font-weight: 650;
+      }
+      .chapter-links a:hover { background: var(--surface-2); color: var(--ink); }
+
+      section { padding: 100px 0; }
+      .section-head { display: grid; grid-template-columns: .65fr 1.35fr; gap: 48px; align-items: end; margin-bottom: 42px; }
+      .section-head h2 {
+        margin: 0;
+        font-size: clamp(2.35rem, 5vw, 4.7rem);
+        line-height: .98;
+        letter-spacing: -.055em;
+      }
+      .section-head p { margin: 0; color: var(--muted); max-width: 620px; line-height: 1.65; font-size: 1.02rem; }
+
+      .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); border-radius: var(--radius-lg); overflow: hidden; }
+      .metric { background: var(--surface); padding: 31px 25px 27px; min-height: 180px; }
+      .metric b { display: block; font-size: clamp(2.7rem, 5vw, 4.8rem); line-height: 1; letter-spacing: -.065em; }
+      .metric span { display: block; color: var(--muted); margin-top: 17px; line-height: 1.35; }
+      .metric small { display: inline-block; margin-top: 12px; color: var(--accent-strong); font-weight: 700; }
+
+      .status-line { margin-top: 18px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }
+      .status-card { padding: 26px; background: var(--surface); border-radius: var(--radius-md); border: 1px solid var(--hairline); }
+      .status-card h3 { margin: 0 0 8px; font-size: 1.2rem; }
+      .status-card p { color: var(--muted); line-height: 1.55; margin: 0; }
+      .status-mark { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px; font-weight: 750; color: var(--accent-strong); }
+      .status-mark::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 17%, transparent); }
+
+      .dark-stage { background: #050607; color: #f7f7f8; position: relative; overflow: hidden; }
+      .dark-stage::before {
+        content: ""; position: absolute; inset: 0; opacity: .35; pointer-events: none;
+        background-image: radial-gradient(circle at center, rgba(255,255,255,.62) 0 1px, transparent 1.2px);
+        background-size: 82px 82px;
+      }
+      .dark-stage .section-head p, .dark-stage .eyebrow { color: #aeb2b9; }
+      .release-path { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .stage {
+        appearance: none;
+        border: 1px solid rgba(255,255,255,.18);
+        color: #fff;
+        background: rgba(255,255,255,.055);
+        padding: 25px;
+        border-radius: var(--radius-md);
+        min-height: 210px;
+        text-align: left;
+        cursor: pointer;
+      }
+      .stage.active { background: #f3f5f7; color: #090a0c; }
+      .stage .num { font-variant-numeric: tabular-nums; color: #66e0b1; font-weight: 800; font-size: .78rem; }
+      .stage.active .num { color: #007a55; }
+      .stage h3 { margin: 55px 0 8px; font-size: 1.45rem; }
+      .stage p { margin: 0; opacity: .72; line-height: 1.45; font-size: .92rem; }
+      .stage-detail { position: relative; z-index: 1; margin-top: 18px; padding: 28px; border-radius: var(--radius-md); background: #f3f5f7; color: #090a0c; display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; }
+      .stage-detail h3 { margin: 0 0 8px; font-size: 1.35rem; }
+      .stage-detail p { margin: 0; color: #535861; line-height: 1.55; max-width: 760px; }
+      .stage-detail .pill { background: #d5f2e7; color: #005d40; border-radius: 999px; padding: 9px 13px; font-weight: 800; white-space: nowrap; }
+
+      .workbook { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-lg); box-shadow: var(--shadow); overflow: hidden; }
+      .workbook-head { padding: 22px 24px 0; border-bottom: 1px solid var(--hairline); }
+      .workbook-topline { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 15px; }
+      .workbook-topline h3 { margin: 0; font-size: 1.15rem; }
+      .tabs { display: flex; gap: 7px; flex-wrap: wrap; }
+      .tab { border: 0; border-radius: 9px 9px 0 0; background: transparent; padding: 11px 15px; cursor: pointer; color: var(--muted); font-weight: 700; }
+      .tab.active { background: var(--surface-2); color: var(--ink); }
+      .table-area { padding: 0 24px 24px; overflow: hidden; }
+      table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+      th, td { padding: 17px 13px; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top; }
+      th { color: var(--muted); font-size: .76rem; text-transform: uppercase; letter-spacing: .08em; }
+      tbody tr:last-child td { border-bottom: 0; }
+      td:first-child { font-weight: 750; }
+      .state { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: .78rem; font-weight: 760; padding: 6px 9px; border-radius: 999px; }
+      .state.ready { color: var(--accent-strong); background: var(--accent-soft); }
+      .state.hold { color: var(--amber); background: var(--amber-soft); }
+      .state.watch { color: var(--red); background: var(--red-soft); }
+      .workbook-foot { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 17px 24px; background: var(--surface-2); color: var(--muted); font-size: .82rem; }
+      .download { border: 0; background: transparent; padding: 7px 0; color: var(--blue); cursor: pointer; font-weight: 750; }
+
+      .template-grid { display: grid; grid-template-columns: 1.12fr .88fr; gap: 18px; }
+      .jira-card, .evidence-card { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-md); padding: 28px; }
+      .jira-key { color: var(--blue); font-weight: 800; font-size: .82rem; }
+      .jira-card h3 { font-size: 1.55rem; margin: 9px 0 24px; letter-spacing: -.025em; }
+      .field { padding: 15px 0; border-top: 1px solid var(--hairline); display: grid; grid-template-columns: 130px 1fr; gap: 18px; }
+      .field b { font-size: .82rem; color: var(--muted); }
+      .field span { line-height: 1.5; }
+      .evidence-card h3 { margin: 0 0 22px; }
+      .evidence-list { list-style: none; padding: 0; margin: 0; }
+      .evidence-list li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; padding: 13px 0; border-top: 1px solid var(--hairline); }
+      .evidence-list li:first-child { border-top: 0; }
+      .check { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-strong); display: grid; place-items: center; font-weight: 900; font-size: .78rem; }
+      .evidence-list strong { display: block; margin-bottom: 4px; }
+      .evidence-list span { color: var(--muted); font-size: .9rem; line-height: 1.45; }
+      .copy-row { margin-top: 22px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+      .copy-feedback { color: var(--accent-strong); font-size: .84rem; font-weight: 700; min-height: 1.2em; }
+
+      .decision { padding-bottom: 120px; }
+      .decision-card { background: var(--surface); border-radius: var(--radius-lg); border: 1px solid var(--hairline); overflow: hidden; }
+      .decision-copy { padding: 44px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 55px; }
+      .decision h2 { margin: 0; font-size: clamp(2.4rem, 5vw, 5rem); letter-spacing: -.06em; line-height: .95; }
+      .decision p { color: var(--muted); line-height: 1.65; margin: 21px 0 0; }
+      .next-list { list-style: none; padding: 0; margin: 0; counter-reset: next; }
+      .next-list li { counter-increment: next; padding: 15px 0 15px 48px; border-bottom: 1px solid var(--hairline); position: relative; line-height: 1.45; }
+      .next-list li:last-child { border-bottom: 0; }
+      .next-list li::before { content: counter(next, decimal-leading-zero); position: absolute; left: 0; top: 15px; color: var(--accent-strong); font-weight: 800; font-variant-numeric: tabular-nums; }
+      .decision-footer { border-top: 1px solid var(--hairline); padding: 22px 44px; display: flex; justify-content: space-between; align-items: center; gap: 18px; background: var(--surface-2); }
+      .decision-footer p { margin: 0; font-size: .86rem; }
+      footer { padding: 34px 0 52px; color: var(--muted); font-size: .8rem; }
+      footer .wrap { display: flex; justify-content: space-between; gap: 20px; }
+
+      .toast { position: fixed; left: 50%; bottom: 28px; translate: -50% 20px; opacity: 0; z-index: 50; background: var(--ink); color: var(--surface); border-radius: 999px; padding: 12px 18px; font-weight: 700; pointer-events: none; transition: .2s ease; box-shadow: var(--shadow); }
+      .toast.show { opacity: 1; translate: -50% 0; }
+
+      @media (max-width: 850px) {
+        .wrap { width: min(100% - 28px, 700px); }
+        .hero { min-height: 760px; padding-top: 70px; }
+        .hero h1 { font-size: clamp(3.2rem, 17vw, 6rem); }
+        .hero::before { width: 104vw; }
+        .hero::after { width: 76vw; }
+        .orbit { width: 52vw; }
+        .chapter-nav .wrap { justify-content: center; }
+        .chapter-nav strong { display: none; }
+        .chapter-links { width: 100%; justify-content: space-between; }
+        .chapter-links a { padding-inline: 6px; font-size: .78rem; }
+        section { padding: 72px 0; }
+        .section-head { grid-template-columns: 1fr; gap: 19px; }
+        .metrics { grid-template-columns: 1fr 1fr; }
+        .status-line, .template-grid, .decision-copy { grid-template-columns: 1fr; }
+        .release-path { grid-template-columns: 1fr; }
+        .stage { min-height: 150px; }
+        .stage h3 { margin-top: 26px; }
+        .stage-detail { grid-template-columns: 1fr; }
+        .stage-detail .pill { justify-self: start; }
+        .decision-copy { padding: 30px 24px; gap: 30px; }
+        .decision-footer { padding: 18px 24px; align-items: flex-start; flex-direction: column; }
+        footer .wrap { flex-direction: column; }
+      }
+
+      @media (max-width: 640px) {
+        .metrics { grid-template-columns: 1fr; }
+        .metric { min-height: auto; }
+        .workbook-topline { align-items: flex-start; flex-direction: column; }
+        .table-area { padding-inline: 16px; }
+        table, tbody, tr, td { display: block; }
+        thead { display: none; }
+        tbody { display: grid; gap: 12px; padding-top: 16px; }
+        tr { border: 1px solid var(--hairline); border-radius: 14px; padding: 14px; }
+        td { display: grid; grid-template-columns: 102px minmax(0, 1fr); gap: 12px; padding: 8px 0; border: 0; overflow-wrap: anywhere; }
+        td::before { content: attr(data-label); color: var(--muted); font-size: .72rem; font-weight: 750; text-transform: uppercase; letter-spacing: .06em; }
+        .workbook-foot { align-items: flex-start; flex-direction: column; }
+        .field { grid-template-columns: 1fr; gap: 5px; }
+        .button { width: 100%; }
+        .hero-actions .button { width: auto; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition: none !important; animation: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="wrap hero-copy">
+        <p class="eyebrow">Release 2026.09 · Owner briefing</p>
+        <h1>Build. Verify. <span>Decide.</span></h1>
+        <p class="lede">One clear release story for ManuelOps: what shipped, what passed V&amp;V, what remains blocked, and the exact owner decisions that move the trunk forward.</p>
+        <div class="hero-actions">
+          <button class="button primary" id="beginBriefing" type="button" aria-controls="snapshot">Begin the briefing
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="button secondary" id="briefDownload" type="button">Download owner brief</button>
+        </div>
+        <p class="snapshot">Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT</p>
+      </div>
+    </header>
+
+    <nav class="chapter-nav" aria-label="Report chapters">
+      <div class="wrap">
+        <strong>Release briefing</strong>
+        <div class="chapter-links">
+          <a href="#snapshot">Snapshot</a>
+          <a href="#story">Story</a>
+          <a href="#workbook">Workbook</a>
+          <a href="#handoff">Handoff</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="snapshot">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Executive snapshot</p>
+              <h2>The signal, not the noise.</h2>
+            </div>
+            <p>This edition separates completed evidence from work still in flight. Counts below come from the final SDLC package, the Jira inventory, and the last consolidated security audit.</p>
+          </div>
+
+          <div class="metrics" aria-label="Release metrics">
+            <article class="metric"><b>121</b><span>Jira issues confirmed open after the change-request batch</span><small>Source checked</small></article>
+            <article class="metric"><b>49 / 50</b><span>planned change requests created; the duplicate was linked instead</span><small>49 created · 1 linked</small></article>
+            <article class="metric"><b>13</b><span>time-dated events in the append-only audit database</span><small>Integrity checked</small></article>
+            <article class="metric"><b>0 / 0</b><span>critical / high findings in the last consolidated security audit</span><small>One medium remains</small></article>
+          </div>
+
+          <div class="status-line">
+            <article class="status-card">
+              <div class="status-mark">V&amp;V lane selected</div>
+              <h3>Verification is now the release contract.</h3>
+              <p>Every deliverable must be shown to be built right and built for the right purpose. Documentation, evidence, integrity checks, and rollback intent travel with the work.</p>
+            </article>
+            <article class="status-card">
+              <div class="status-mark">Trunk defined</div>
+              <h3>GitHub, Microsoft-compatible.</h3>
+              <p>The ManuelOps repository is the chosen trunk. The daily build design passed dry-run, but a local checkout is still required before a real push can occur.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="dark-stage" id="story">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Release story</p>
+              <h2>Three acts. One operating rhythm.</h2>
+            </div>
+            <p>Choose a chapter to see the release gate. This is the same story the team should hear at stand-up, retro, and owner review.</p>
+          </div>
+
+          <div class="release-path" role="tablist" aria-label="Release stages">
+            <button class="stage active" type="button" role="tab" aria-selected="true" data-stage="document">
+              <span class="num">01</span><h3>Document</h3><p>One SDLC, one help library, one audit trail.</p>
+            </button>
+            <button class="stage" type="button" role="tab" aria-selected="false" data-stage="verify">
+              <span class="num">02</span><h3>Verify</h3><p>V&amp;V evidence, integrity checks, and explicit boundaries.</p>
+            </button>
+            <button class="stage" type="button" role="tab" aria-selected="false" data-stage="release">
+              <span class="num">03</span><h3>Release</h3><p>Quarterly majors, biweekly minors, daily trunk readiness.</p>
+            </button>
+          </div>
+
+          <div class="stage-detail" aria-live="polite">
+            <div><h3 id="stageTitle">The operating system is written down.</h3><p id="stageCopy">Eight SDLC phases, a 12-page help library, release documentation, Jira and GitHub reports, and an append-only audit database now describe how work moves.</p></div>
+            <span class="pill" id="stagePill">Complete</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="workbook">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Embedded workbook</p>
+              <h2>The report behaves like a spreadsheet.</h2>
+            </div>
+            <p>Switch sheets to inspect blockers, releases, and security. Each view reflows for phone screens and can be exported as CSV for Excel.</p>
+          </div>
+
+          <div class="workbook">
+            <div class="workbook-head">
+              <div class="workbook-topline">
+                <h3 id="sheetTitle">Major blockers</h3>
+                <button class="download" id="csvDownload" type="button">Download this sheet for Excel</button>
+              </div>
+              <div class="tabs" role="tablist" aria-label="Workbook sheets">
+                <button class="tab active" type="button" role="tab" aria-selected="true" data-sheet="blockers">Blockers</button>
+                <button class="tab" type="button" role="tab" aria-selected="false" data-sheet="releases">Releases</button>
+                <button class="tab" type="button" role="tab" aria-selected="false" data-sheet="security">Security</button>
+              </div>
+            </div>
+            <div class="table-area">
+              <table id="sheetTable">
+                <thead></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <div class="workbook-foot">
+              <span id="rowCount">9 rows · release snapshot</span>
+              <span>CSV opens in Excel, Numbers, or Google Sheets</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="template">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Jira release template</p>
+              <h2>Every ticket tells the whole truth.</h2>
+            </div>
+            <p>A reusable change-request shape that carries intent, acceptance criteria, V&amp;V evidence, rollback, and the release gate in one place.</p>
+          </div>
+
+          <div class="template-grid">
+            <article class="jira-card">
+              <span class="jira-key">PMC-XXX · CHANGE REQUEST</span>
+              <h3>[Area] Clear outcome in user language</h3>
+              <div class="field"><b>Intent</b><span>As a [user], I need [capability] so that [measurable outcome].</span></div>
+              <div class="field"><b>Acceptance</b><span>Given / When / Then criteria with mobile, desktop, failure, and empty states.</span></div>
+              <div class="field"><b>V&amp;V</b><span>Build evidence, validation evidence, source provenance, and test identifiers.</span></div>
+              <div class="field"><b>Security</b><span>Normalized input, secure container boundary, least privilege, and no secret logging.</span></div>
+              <div class="field"><b>Rollback</b><span>Explicit restore point, owner, trigger, and verification after rollback.</span></div>
+              <div class="copy-row">
+                <button class="button secondary" id="copyTemplate" type="button">Copy Jira template</button>
+                <span class="copy-feedback" id="copyFeedback" role="status"></span>
+              </div>
+            </article>
+
+            <aside class="evidence-card">
+              <h3>Definition of release-ready</h3>
+              <ul class="evidence-list">
+                <li><span class="check">✓</span><div><strong>Intent is traceable</strong><span>The requested outcome and owner decision are explicit.</span></div></li>
+                <li><span class="check">✓</span><div><strong>Evidence is attached</strong><span>Functional, security, integrity, and negative-path checks are named.</span></div></li>
+                <li><span class="check">✓</span><div><strong>Data is honest</strong><span>Real, synthetic, empty, and unavailable states are unmistakable.</span></div></li>
+                <li><span class="check">✓</span><div><strong>Rollback is possible</strong><span>The build can return to the last verified state without guessing.</span></div></li>
+                <li><span class="check">✓</span><div><strong>Owner gate is preserved</strong><span>No spend, publish, legal filing, or irreversible action is automatic.</span></div></li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="decision" id="handoff">
+        <div class="wrap">
+          <div class="decision-card">
+            <div class="decision-copy">
+              <div>
+                <p class="eyebrow">Owner handoff</p>
+                <h2>Ready for the next call.</h2>
+                <p>The work is organized. The important distinction is now visible: verified deliverables can move, while infrastructure-dependent work remains held at explicit gates.</p>
+              </div>
+              <ol class="next-list">
+                <li>Create the local ManuelOps checkout before enabling real daily pushes.</li>
+                <li>Confirm the Microsoft connection before activating OneDrive and Teams mirrors.</li>
+                <li>Re-run the consolidated security audit after the latest private-app changes.</li>
+                <li>Review the 49 created Jira change requests; keep the linked duplicate out of the queue.</li>
+              </ol>
+            </div>
+            <div class="decision-footer">
+              <p><strong>Release posture:</strong> documentation and dry-run automation are ready; production gates remain owner-controlled.</p>
+              <a class="button primary" href="https://pianomanuel.atlassian.net/jira/dashboards/10000" target="_blank" rel="noopener noreferrer">Open Jira dashboard</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Joseph Robert Manuel, IV. All rights reserved.</span>
+        <span>Snapshot sources: Jira inventory, V&amp;V records, security audit, and local SDLC documentation.</span>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      document.getElementById('beginBriefing').addEventListener('click', () => {
+        const root = document.documentElement;
+        root.style.scrollBehavior = 'auto';
+        document.getElementById('snapshot').scrollIntoView({ block: 'start' });
+        requestAnimationFrame(() => root.style.removeProperty('scroll-behavior'));
+      });
+
+      const sheets = {
+        blockers: {
+          title: 'Major blockers',
+          columns: ['Item', 'Area', 'State', 'Next action'],
+          rows: [
+            ['PMC-66 Burn Down', 'Jira', 'Ready', 'Keep at top of trunk queue'],
+            ['Local repo checkout', 'GitHub', 'Hold', 'Create checkout before first push'],
+            ['Azure subscription', 'Infrastructure', 'Hold', 'Confirm active subscription'],
+            ['Microsoft connection', 'Identity', 'Hold', 'Connect personal account for mirrors'],
+            ['Apple Account', 'Identity', 'Watch', 'Complete account unlock'],
+            ['Private auth flows', 'Application', 'Hold', 'Verify provider-backed login'],
+            ['iOS token validation', 'Security', 'Watch', 'Require token validation before ship'],
+            ['Contacts sync anomaly', 'Data', 'Watch', 'Compare live count to verified backup'],
+            ['FDA-style package', 'Regulatory', 'Ready', 'Keep documentation-only; do not file']
+          ]
+        },
+        releases: {
+          title: 'Release train',
+          columns: ['Deliverable', 'Cadence', 'State', 'Evidence'],
+          rows: [
+            ['Public web experience', 'Snapshot', 'Ready', 'No credentials or private records'],
+            ['Private console', 'Owner review', 'Hold', 'Latest auth changes need fresh audit'],
+            ['iOS scaffold', 'Pre-release', 'Watch', 'Structural validation only; Xcode build pending'],
+            ['VM package rev-1.04', 'Reusable', 'Ready', 'Dry-run passed; zero cloud calls'],
+            ['Daily trunk build', 'Daily', 'Hold', 'Local checkout required'],
+            ['Minor release', 'Biweekly', 'Ready', 'Release versions defined'],
+            ['Major release', 'Quarterly', 'Ready', 'Release versions defined'],
+            ['Release documentation book', 'Daily', 'Ready', 'Cumulative edition process active']
+          ]
+        },
+        security: {
+          title: 'Security & V&V',
+          columns: ['Control', 'Result', 'State', 'Follow-up'],
+          rows: [
+            ['Critical findings', '0', 'Ready', 'Maintain release gate'],
+            ['High findings', '0', 'Ready', 'Maintain release gate'],
+            ['Medium findings', '1', 'Watch', 'Fix iOS token validation'],
+            ['Low findings', '5', 'Watch', 'Track through normal backlog'],
+            ['PHI test data', 'Synthetic only', 'Ready', 'Keep real-patient tables empty'],
+            ['Audit database', '13 events', 'Ready', 'Append-only integrity checks'],
+            ['Virus scanning', 'Engine unavailable', 'Hold', 'Run with signatures on provisioned VM'],
+            ['Owner approvals', 'Required', 'Ready', 'Never automate approval taps']
+          ]
+        }
+      };
+
+      const stateClass = { Ready: 'ready', Hold: 'hold', Watch: 'watch' };
+      let currentSheet = 'blockers';
+
+      function renderSheet(name) {
+        currentSheet = name;
+        const sheet = sheets[name];
+        document.getElementById('sheetTitle').textContent = sheet.title;
+        document.getElementById('rowCount').textContent = `${sheet.rows.length} rows · release snapshot`;
+        const thead = document.querySelector('#sheetTable thead');
+        const tbody = document.querySelector('#sheetTable tbody');
+        thead.innerHTML = `<tr>${sheet.columns.map(c => `<th scope="col">${c}</th>`).join('')}</tr>`;
+        tbody.innerHTML = sheet.rows.map(row => `<tr>${row.map((cell, i) => {
+          const label = sheet.columns[i];
+          if (label === 'State') return `<td data-label="${label}"><span class="state ${stateClass[cell] || ''}">${cell}</span></td>`;
+          return `<td data-label="${label}">${cell}</td>`;
+        }).join('')}</tr>`).join('');
+      }
+
+      document.querySelectorAll('.tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+          renderSheet(tab.dataset.sheet);
+        });
+      });
+
+      const stages = {
+        document: ['The operating system is written down.', 'Eight SDLC phases, a 12-page help library, release documentation, Jira and GitHub reports, and an append-only audit database now describe how work moves.', 'Complete'],
+        verify: ['Evidence travels with the build.', 'The V&V lane is selected. Dry-run automation, integrity checks, and the latest consolidated security result are documented. Later private-app changes still require a fresh security pass.', 'Verify again'],
+        release: ['Cadence is designed; production remains gated.', 'Daily trunk readiness, biweekly minors, and quarterly majors are defined. Real pushes wait on the local Git checkout, and cloud mirrors wait on Microsoft connection.', 'Owner gate']
+      };
+
+      document.querySelectorAll('.stage').forEach(stage => {
+        stage.addEventListener('click', () => {
+          document.querySelectorAll('.stage').forEach(s => { s.classList.remove('active'); s.setAttribute('aria-selected', 'false'); });
+          stage.classList.add('active');
+          stage.setAttribute('aria-selected', 'true');
+          const [title, copy, pill] = stages[stage.dataset.stage];
+          document.getElementById('stageTitle').textContent = title;
+          document.getElementById('stageCopy').textContent = copy;
+          document.getElementById('stagePill').textContent = pill;
+        });
+      });
+
+      function downloadFile(filename, content, type) {
+        const blob = new Blob([content], { type });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      function csvCell(value) { return `"${String(value).replace(/"/g, '""')}"`; }
+      document.getElementById('csvDownload').addEventListener('click', () => {
+        const sheet = sheets[currentSheet];
+        const csv = '\uFEFF' + [sheet.columns, ...sheet.rows].map(row => row.map(csvCell).join(',')).join('\r\n');
+        downloadFile(`manuelops-${currentSheet}-2026-09-18.csv`, csv, 'text/csv;charset=utf-8');
+        showToast(`${sheet.title} downloaded`);
+      });
+
+      const brief = `MANUELOPS RELEASE 2026.09\nOwner briefing — Friday, September 18, 2026\nSnapshot prepared 10:39 PM EDT\n\nEXECUTIVE SNAPSHOT\n• 121 Jira issues confirmed open after the change-request batch\n• 49 of 50 planned change requests created and verified; the duplicate was linked instead\n• 13 time-dated audit events\n• Last consolidated security audit: 0 critical, 0 high, 1 medium, 5 low\n\nRELEASE POSTURE\nDocumentation and dry-run automation are ready. Real trunk pushes require a local ManuelOps checkout. Cloud mirrors require the Microsoft connection. Latest private-app changes require a fresh consolidated security audit.\n\nOWNER ACTIONS\n1. Create the local ManuelOps checkout before real daily pushes.\n2. Confirm the Microsoft connection before OneDrive and Teams mirrors.\n3. Re-run the consolidated security audit after latest private-app changes.\n4. Review the 49 created Jira change requests.\n\n© 2026 Joseph Robert Manuel, IV. All rights reserved.\n`;
+
+      document.getElementById('briefDownload').addEventListener('click', () => {
+        downloadFile('ManuelOps-Release-2026.09-Owner-Brief.txt', brief, 'text/plain;charset=utf-8');
+        showToast('Owner brief downloaded');
+      });
+
+      const jiraTemplate = `[Area] Clear outcome in user language\n\nIntent\nAs a [user], I need [capability] so that [measurable outcome].\n\nAcceptance criteria\n- Given / When / Then for the primary path\n- Mobile and desktop behavior\n- Failure and empty states\n\nV&V evidence\n- Verification evidence:\n- Validation evidence:\n- Source provenance:\n- Test identifiers:\n\nSecurity\n- Normalized input\n- Secure container boundary\n- Least privilege\n- No secret logging\n\nRollback\n- Restore point:\n- Owner:\n- Trigger:\n- Post-rollback verification:\n\nRelease gate\n- Owner decision required: yes/no`;
+
+      document.getElementById('copyTemplate').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(jiraTemplate);
+          document.getElementById('copyFeedback').textContent = 'Copied';
+          showToast('Jira template copied');
+        } catch (error) {
+          downloadFile('manuelops-jira-change-request-template.txt', jiraTemplate, 'text/plain;charset=utf-8');
+          document.getElementById('copyFeedback').textContent = 'Downloaded instead';
+          showToast('Template downloaded');
+        }
+      });
+
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      function showToast(message) {
+        clearTimeout(toastTimer);
+        toast.textContent = message;
+        toast.classList.add('show');
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      renderSheet('blockers');
+    </script>
+  </body>
+</html>

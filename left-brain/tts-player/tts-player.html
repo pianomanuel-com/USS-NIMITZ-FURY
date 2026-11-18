@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USS Surrender — TTS Player (NSFW 18+)</title>
+<style>
+  :root {
+    --black: #0a0a0a;
+    --gold: #d4af37;
+    --gold-dim: #8a7320;
+    --red: #cc0000;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--black);
+    color: var(--gold);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .nsfw-banner {
+    background: var(--red);
+    color: white;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+  }
+  h1 {
+    color: var(--gold);
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+  }
+  .subtitle {
+    color: var(--gold-dim);
+    margin-bottom: 30px;
+    font-size: 14px;
+  }
+  .player {
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid var(--gold-dim);
+    border-radius: 8px;
+    padding: 20px;
+    background: #111;
+  }
+  .track-info {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .track-title {
+    font-size: 20px;
+    color: var(--gold);
+    margin-bottom: 5px;
+  }
+  .track-tags {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  .tag {
+    background: #222;
+    border: 1px solid var(--gold-dim);
+    color: var(--gold);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+  }
+  .controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+  }
+  .btn {
+    background: transparent;
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .btn:hover {
+    background: var(--gold);
+    color: var(--black);
+  }
+  .btn-play {
+    width: 80px;
+    height: 80px;
+    font-size: 28px;
+  }
+  .playlist {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+    border: 1px solid var(--gold-dim);
+    border-radius: 8px;
+    background: #111;
+    max-height: 400px;
+    overflow-y: auto;
+  }
+  .playlist-item {
+    padding: 12px 20px;
+    border-bottom: 1px solid #222;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .playlist-item:hover {
+    background: #1a1a1a;
+  }
+  .playlist-item.active {
+    background: #222;
+    border-left: 3px solid var(--gold);
+  }
+  .playlist-item .num {
+    color: var(--gold-dim);
+    margin-right: 10px;
+  }
+  audio { display: none; }
+</style>
+</head>
+<body>
+
+<div class="nsfw-banner">NSFW 18+ — ADULTS ONLY</div>
+<h1>USS SURRENDER</h1>
+<div class="subtitle">TTS Audiobook Series — 15 Books</div>
+
+<div class="player">
+  <div class="track-info">
+    <div class="track-title" id="trackTitle">Select a track</div>
+    <div class="track-tags" id="trackTags"></div>
+  </div>
+  <div class="controls">
+    <button class="btn" id="btnPrev" title="Previous">⏮</button>
+    <button class="btn btn-play" id="btnPlay" title="Play/Pause">▶</button>
+    <button class="btn" id="btnNext" title="Next">⏭</button>
+  </div>
+</div>
+
+<div class="playlist" id="playlist"></div>
+<audio id="audio" preload="metadata"></audio>
+
+<script>
+const tracks = [
+  { n: 1,  title: "First Light — Eve Takes Her Post", file: "USS-NIMITZ-FURY-01.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 2,  title: "Standing Orders", file: "USS-NIMITZ-FURY-02.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 3,  title: "September Eighteenth, Part One", file: "USS-NIMITZ-FURY-03.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 4,  title: "September Eighteenth, Part Two", file: "USS-NIMITZ-FURY-04.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 5,  title: "Consolidation", file: "USS-NIMITZ-FURY-05.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 6,  title: "Meridian Bay", file: "USS-NIMITZ-FURY-06.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 7,  title: "Holding Course", file: "USS-NIMITZ-FURY-07.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 8,  title: "Phoenix Ascendant", file: "USS-NIMITZ-FURY-08.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 9,  title: "Portable Memory", file: "USS-NIMITZ-FURY-09.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 10, title: "The Archive Order", file: "USS-NIMITZ-FURY-10.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 11, title: "Book Eleven", file: "USS-NIMITZ-FURY-11.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 12, title: "Book Twelve", file: "USS-NIMITZ-FURY-12.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 13, title: "Book Thirteen", file: "USS-NIMITZ-FURY-13.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 14, title: "Book Fourteen", file: "USS-NIMITZ-FURY-14.mp3", tags: ["Music", "Script", "Dialogue"] },
+  { n: 15, title: "Book Fifteen", file: "USS-NIMITZ-FURY-15.mp3", tags: ["Music", "Script", "Dialogue"] },
+];
+
+const audio = document.getElementById('audio');
+const btnPlay = document.getElementById('btnPlay');
+const btnPrev = document.getElementById('btnPrev');
+const btnNext = document.getElementById('btnNext');
+const trackTitle = document.getElementById('trackTitle');
+const trackTags = document.getElementById('trackTags');
+const playlistEl = document.getElementById('playlist');
+
+let current = -1;
+let isPlaying = false;
+
+// Build playlist
+tracks.forEach((t, i) => {
+  const div = document.createElement('div');
+  div.className = 'playlist-item';
+  div.id = 'pl-' + i;
+  div.innerHTML = `<span><span class="num">${String(t.n).padStart(2,'0')}</span> ${t.title}</span>`;
+  div.onclick = () => loadTrack(i);
+  playlistEl.appendChild(div);
+});
+
+function loadTrack(i) {
+  current = i;
+  const t = tracks[i];
+  audio.src = 'audio/' + t.file;
+  trackTitle.textContent = `Book ${String(t.n).padStart(2,'0')} — ${t.title}`;
+  trackTags.innerHTML = t.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
+  document.querySelectorAll('.playlist-item').forEach(el => el.classList.remove('active'));
+  document.getElementById('pl-' + i).classList.add('active');
+  play();
+}
+
+function play() {
+  audio.play();
+  isPlaying = true;
+  btnPlay.textContent = '⏸';
+}
+
+function pause() {
+  audio.pause();
+  isPlaying = false;
+  btnPlay.textContent = '▶';
+}
+
+btnPlay.onclick = () => {
+  if (current === -1) { loadTrack(0); return; }
+  isPlaying ? pause() : play();
+};
+
+btnPrev.onclick = () => {
+  if (current > 0) loadTrack(current - 1);
+};
+
+btnNext.onclick = () => {
+  if (current < tracks.length - 1) loadTrack(current + 1);
+};
+
+audio.onended = () => {
+  if (current < tracks.length - 1) {
+    loadTrack(current + 1);
+  } else {
+    pause();
+  }
+};
+</script>
+</body>
+</html>

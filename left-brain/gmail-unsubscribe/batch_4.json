@@ -1,0 +1,132 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "19fb4c15c78086f",
+      "status": "unknown",
+      "reason": "metadata_unavailable"
+    },
+    {
+      "message_id": "19fb46830c8d1ad1",
+      "sender": "Robert <rob@ramstudioscomics.com>",
+      "endpoint_host": "www.online-courses.ramstudioscomics.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19de51d3ddf1c196",
+      "sender": "WP Intelligence <wpintelligence@washingtonpost.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19de3323b59ce5db",
+      "sender": "IK Multimedia Newsletter <news@connect.iknewsletter.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19de18d65f7565df",
+      "sender": "Nextdoor Local News <no-reply@rs.email.nextdoor.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19de04e6834f666f",
+      "sender": "PAScribe Community <no-reply@notification.circle.so>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19dd4817af95a273",
+      "sender": "Accordion Time (Skool) <noreply@skool.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19dd4769e943b0b4",
+      "sender": "Udemy Instructor: Eduonix Learning Solutions <no-reply@e.udemymail.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19dd0618982527c5",
+      "sender": "noreply@flightready.net <noreply@flightready.net>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19dc20ee5f56f221",
+      "sender": "YouTube Gaming <no-reply@youtube.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19d9706ec640149d",
+      "sender": "Maxon <info@news.maxon.net>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19d8700def94f677",
+      "sender": "Dropbox <no-reply@em-s.dropbox.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19cbebba4e305b06",
+      "sender": "A&E <ae@e.aetv.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c921b6275e677d",
+      "sender": "Jim Shorkey Toyota of North Hills <JimShorkeyToyotaofNorthHills@send.dsplustoyotadealer.com>",
+      "endpoint_host": "unsubscribe.spmta.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "19c91c8d72c8ae3d",
+      "sender": "Leonardo.Ai <hello@m.leonardo.ai>",
+      "endpoint_host": "07.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c9149d0cc165b7",
+      "sender": "Microsoft Store <Microsoftstore@microsoftstore.microsoft.com>",
+      "status": "unsupported",
+      "reason": "invalid_unsubscribe_header"
+    },
+    {
+      "message_id": "19c9122e7b309228",
+      "sender": "Truth Social <truthteam@email.truthsocial.com>",
+      "endpoint_host": "truth.nucleusemail.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c910d7fc6d63a8",
+      "sender": "Artlist <team@newsletter.artlist.io>",
+      "endpoint_host": "01.emailinboundprocessing.eu",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c9107ba5a0cb63",
+      "sender": "The DroneDeploy Team <dronedeployteam@info.dronedeploy.com>",
+      "endpoint_host": "click.dronedeploy.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c90c0573a9b709",
+      "sender": "Orbitz <Orbitz@ac.orbitz.com>",
+      "endpoint_host": "m.acweb.orbitz.com",
+      "status": "request_accepted",
+      "http_status": 200
+    }
+  ]
+}

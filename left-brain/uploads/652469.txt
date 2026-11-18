@@ -1,0 +1,32 @@
+---
+pid: 8000
+cwd: "/Users/pianomanuel"
+command: "pagesize=$(pagesize); free_pages=$(vm_stat | awk '/Pages free/ {gsub(/\\./,\"\",$3); print $3}'); purgeable=$(vm_stat | awk '/Pages purgeable/ {gsub(/\\./,\"\",$3); print $3}'); echo \"RAM_BEFORE2_FREE_GB=$(python3 -c \"print(round(($free_pages+$purgeable)*$pagesize/1024/1024/1024,2))\")\"\nosascript -e 'tell application \"Safari\" to quit' 2>/dev/null || true\nosascript -e 'tell application \"Adobe Acrobat\" to quit' 2>/dev/null || true\nosascript -e 'tell application \"Acrobat\" to quit' 2>/dev/null || true\npkill -x AdobeAcrobat 2>/dev/null || true\nsleep 4\nfree_pages=$(vm_stat | awk '/Pages free/ {gsub(/\\./,\"\",$3); print $3}'); purgeable=$(vm_stat | awk '/Pages purgeable/ {gsub(/\\./,\"\",$3); print $3}'); echo \"RAM_AFTER2_FREE_GB=$(python3 -c \"print(round(($free_pages+$purgeable)*$pagesize/1024/1024/1024,2))\")\"\nmemory_pressure 2>/dev/null | grep percentage\npgrep -x Safari >/dev/null && echo Safari_still || echo Safari_quit\npgrep -x AdobeAcrobat >/dev/null && echo Acrobat_still || echo Acrobat_quit\npgrep -lf 'OneDrive.app/Contents/MacOS/OneDrive|Grok Bot.app/Contents/MacOS/Grok Bot|Moises Live.app/Contents/MacOS/Moises Live' | head -5\nps -axo rss,comm | sort -nr | head -10\n"
+title: "Quit Safari Acrobat; remeasure RAM"
+status: succeeded
+started_at: 2026-09-05T19:43:32.973Z
+running_for_ms: 187425   
+---
+RAM_BEFORE2_FREE_GB=0.78
+RAM_AFTER2_FREE_GB=4.94
+System-wide memory free percentage: 93%
+Safari_quit
+Acrobat_quit
+3890 /Applications/Moises Live.app/Contents/MacOS/Moises Live
+4575 /Applications/OneDrive.app/Contents/MacOS/OneDrive
+1107456 /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+756976 /System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+528704 /Applications/OneDrive.app/Contents/MacOS/OneDrive
+389024 /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+330864 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+273008 /Applications/Grok Bot.app/Contents/MacOS/Grok Bot
+269280 /Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper (Renderer).app/Contents/MacOS/Grok Bot Helper (Renderer)
+244912 /System/iOSSupport/System/Library/PrivateFrameworks/AvatarUI.framework/PlugIns/AvatarPickerMemojiPicker.appex/Contents/MacOS/AvatarPickerMemojiPicker
+243312 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+242832 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+
+---
+exit_code: 0
+elapsed_ms: 187425
+ended_at: 2026-09-05T19:46:40.398Z
+---

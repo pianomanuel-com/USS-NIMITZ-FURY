@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USS-NIMITZ-FURY &mdash; Piano Manuel</title>
+<meta name="description" content="USS-NIMITZ-FURY. Piano Manuel &mdash; Joseph Robert Manuel, IV. Organist, pianist, composer, teacher. My mission is to help others.">
+<style>
+:root{--gold:#e8c566;--gold-dim:#8a7648;--bg:#000;--panel:#0d0d0d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--gold);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+a{color:var(--gold)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:28px;justify-content:center;padding:16px;
+ background:linear-gradient(to bottom,rgba(0,0,0,.9),rgba(0,0,0,0));font-size:13px;letter-spacing:3px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;text-decoration:underline}
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+ background:radial-gradient(ellipse at 50% 120%, #1a1405 0%, #000 60%)}
+#hero h1{font-size:clamp(42px,8vw,96px);letter-spacing:12px;font-weight:normal;margin-bottom:8px}
+#hero .sub{font-size:clamp(14px,2.5vw,22px);letter-spacing:6px;color:var(--gold-dim);margin-bottom:30px}
+#hero .mission{max-width:640px;font-style:italic;font-size:17px;line-height:1.7;color:var(--gold);opacity:.9;padding:0 24px}
+#hero .scroll{margin-top:60px;font-size:12px;letter-spacing:4px;color:var(--gold-dim);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+section{padding:90px 24px;max-width:1200px;margin:0 auto}
+section h2{font-size:15px;letter-spacing:6px;color:var(--gold-dim);text-align:center;margin-bottom:14px;font-weight:normal}
+section h3{font-size:clamp(26px,4vw,40px);text-align:center;font-weight:normal;margin-bottom:40px;letter-spacing:2px}
+.about p{max-width:720px;margin:0 auto 18px;line-height:1.9;font-size:17px;text-align:center;color:#d8c58a}
+#gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+#gallery-grid img{width:100%;height:150px;object-fit:cover;display:block;border:1px solid #221c0e;transition:transform .25s,border-color .25s}
+#gallery-grid img:hover{transform:scale(1.04);border-color:var(--gold)}
+#gallery-note{text-align:center;color:var(--gold-dim);font-size:13px;margin-top:26px;letter-spacing:1px}
+#links-frame{width:100%;height:70vh;border:1px solid #221c0e;background:#000}
+footer{text-align:center;padding:60px 24px 40px;color:var(--gold-dim);font-size:13px;letter-spacing:2px;line-height:2}
+footer .rule{width:120px;height:1px;background:var(--gold-dim);margin:0 auto 24px;opacity:.5}
+</style></head>
+<body>
+<nav><a href="#hero">SHIP</a><a href="#about">ABOUT</a><a href="#gallery">GALLERY</a><a href="#links">LINKS</a></nav>
+<div id="hero">
+  <h1>USS-NIMITZ-FURY</h1>
+  <div class="sub">PIANO MANUEL</div>
+  <p class="mission">&ldquo;My mission is to help others.&rdquo;</p>
+  <div class="scroll">▼ SET SAIL ▼</div>
+</div>
+<section id="about" class="about">
+  <h2>THE CAPTAIN</h2><h3>Joseph Robert Manuel, IV</h3>
+  <p>Organist, pianist, composer, teacher. Lead SQA Overseer.</p>
+  <p>From the Naval Academy Chapel to King&rsquo;s College, Cambridge &mdash; a life at the keys, now building a ship of memory: one moment at a time.</p>
+</section>
+<section id="gallery">
+  <h2>SHIP&rsquo;S LOG</h2><h3>Gallery</h3>
+  <div id="gallery-grid"></div>
+  <p id="gallery-note">DRAFT &mdash; PHOTOS AWAITING THE CAPTAIN&rsquo;S REVIEW BEFORE ANY PUBLIC RELEASE</p>
+</section>
+<section id="links">
+  <h2>NAVIGATION</h2><h3>Links &mdash; 3D Mind Map</h3>
+  <iframe id="links-frame" src="links.html" title="3D links mind map" loading="lazy"></iframe>
+  <p id="gallery-note">DRAG TO ROTATE &middot; SCROLL TO ZOOM &middot; CLICK A NODE TO OPEN</p>
+</section>
+<footer><div class="rule"></div>
+  &copy; 2026 Joseph Robert Manuel, IV. All rights reserved.<br>
+  DRAFT BUILD &mdash; NOT FOR PUBLICATION WITHOUT THE CAPTAIN&rsquo;S TAP
+</footer>
+<script>
+(function(){
+  const grid=document.getElementById('gallery-grid');
+  let html='';
+  for(let i=1;i<=1280;i++){ html+='<img loading="lazy" src="photos/thumbs/thumb-'+i+'.jpg" alt="ship photo '+i+'">'; }
+  grid.innerHTML=html;
+})();
+</script>
+</body></html>

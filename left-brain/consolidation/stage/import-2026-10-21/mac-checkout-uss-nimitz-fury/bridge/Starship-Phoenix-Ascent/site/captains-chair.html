@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="referrer" content="no-referrer"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="theme-color" content="#000000"/>
+<link rel="manifest" href="manifest-nimitz.json"/>
+<title>Captain's Chair · USS-NIMITZ-FURY</title>
+<style>
+:root{--hull:#000;--panel:#0b0b0d;--line:rgba(255,255,255,.14);--gold:#c9a227;--ink:#e6e6e6;--dim:#9a9a9a;--focus:#ffd85a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--hull);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:.5rem;background:var(--gold);color:#000;padding:.5rem 1rem;z-index:9}
+header{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-weight:300;letter-spacing:.24em;text-transform:uppercase;font-size:1.05rem;color:#fff}
+header small{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.7rem}
+.wrap{display:grid;grid-template-columns:15rem 1fr;min-height:calc(100vh - 64px)}
+nav.rail{border-right:1px solid var(--line);padding:1rem .75rem}
+nav a{display:flex;justify-content:space-between;align-items:center;min-height:44px;padding:.5rem .75rem;margin-bottom:.25rem;border-radius:10px;color:var(--ink);text-decoration:none;border:1px solid transparent}
+nav a kbd{font:inherit;font-size:.7rem;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:0 .35rem}
+nav a[aria-current="page"]{border-color:var(--gold);color:var(--gold);background:rgba(201,162,39,.08)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+main{padding:1.25rem}
+section.panel{display:none}section.panel.active{display:block}
+h2{color:var(--gold);font-weight:400;letter-spacing:.14em;text-transform:uppercase;font-size:1rem;margin:0 0 1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.card h3{margin:0 0 .5rem;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.card a.go{color:var(--gold)}
+ul.tasks{list-style:none;margin:0;padding:0}ul.tasks li{padding:.5rem 0;border-bottom:1px solid var(--line)}ul.tasks time{color:var(--gold);margin-right:.5rem;font-variant-numeric:tabular-nums}
+ul.tasks small{display:block;color:var(--dim)}
+button.signout{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:10px;min-height:40px;padding:0 .9rem;font:inherit;cursor:pointer}
+nav.dock{display:none}
+@media (max-width:760px){.wrap{grid-template-columns:1fr}nav.rail{display:none}
+ nav.dock{display:flex;position:fixed;bottom:0;left:0;right:0;background:#000;border-top:1px solid var(--line);overflow-x:auto;padding:.25rem .25rem calc(.25rem + env(safe-area-inset-bottom))}
+ nav.dock a{flex:1 0 auto;font-size:.75rem;justify-content:center;margin:0}main{padding-bottom:5rem}}
+@media (forced-colors:active){nav a[aria-current="page"]{border:2px solid Highlight}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div><small>USS-NIMITZ-FURY · Start page</small><h1>Captain's Chair</h1></div>
+  <button class="signout" id="signout" type="button">Sign out</button>
+</header>
+<div class="wrap">
+  <nav class="rail" aria-label="Sections" id="rail"></nav>
+  <main id="main" tabindex="-1">
+    <section class="panel" id="panel-chair" aria-labelledby="h-chair">
+      <h2 id="h-chair">Today</h2>
+      <div class="grid">
+        <div class="card"><h3>Schedule &amp; tasks</h3><ul class="tasks" id="today" aria-live="polite"><li>Loading…</li></ul></div>
+        <div class="card"><h3>Ship status</h3><p id="ship">All systems nominal. Go-live tomorrow.</p><a class="go" href="#bridge">Open Bridge</a></div>
+        <div class="card"><h3>Sprint</h3><p>USS-NIMITZ-FURY Sprint 1</p><a class="go" href="#missions">Missions &amp; sprints</a></div>
+        <div class="card" id="ci-card"><h3>CI status</h3><ul class="tasks" id="ci-status" aria-live="polite"><li>Loading…</li></ul><p><small id="ci-generated"></small></p></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-bridge" aria-labelledby="h-bridge"><h2 id="h-bridge">Bridge</h2><div class="card"><p>Ship status, crew stations and alerts.</p><a class="go" href="index.html">Enter the Bridge</a></div></section>
+    <section class="panel" id="panel-missions" aria-labelledby="h-missions"><h2 id="h-missions">Missions &amp; sprints</h2><div class="card"><p>Jira PMC board 37 · USS-NIMITZ-FURY Sprint 1.</p><a class="go" href="board.html">Open the board</a></div></section>
+    <section class="panel" id="panel-crew" aria-labelledby="h-crew"><h2 id="h-crew">Crew</h2><div class="card"><p>Captain Robert Manuel, Chief of Staff, Eve and the AI crew.</p><a class="go" href="index.html#crew">Crew roster</a></div></section>
+    <section class="panel" id="panel-data" aria-labelledby="h-data"><h2 id="h-data">Data</h2><div class="card"><p>BETA combined database, imports and integrity checks.</p><a class="go" href="beta-environments.html">BETA environments</a></div></section>
+    <section class="panel" id="panel-links" aria-labelledby="h-links"><h2 id="h-links">Links</h2><div class="card"><p>favorite_links · dev team view (GitHub, Jira, Confluence, Azure, docs).</p><a class="go" href="bookmarks.html">Open favorite links</a></div></section>
+    <section class="panel" id="panel-calendar" aria-labelledby="h-calendar"><h2 id="h-calendar">Calendar &amp; daily tasks</h2><div class="card"><ul class="tasks" id="tasks-full"><li>Loading…</li></ul><p><small>Source: Google Calendar + Gmail. The Apple calendar shared with Maggie is never read.</small></p></div></section>
+    <section class="panel" id="panel-settings" aria-labelledby="h-settings"><h2 id="h-settings">Settings</h2><div class="card"><p>Second factors, sessions, notifications.</p><a class="go" href="legal.html">Privacy, terms &amp; IP</a></div></section>
+    <section class="panel" id="panel-memory" aria-labelledby="h-memory"><h2 id="h-memory">Memory</h2><div class="card"><p>Private memory recall: search by era, person or place, with the parallel-life view (Music &amp; Creative | Engineering &amp; SQA). Signed-in crew only.</p><a class="go" href="memory.html">Open Memory</a></div></section>
+  </main>
+</div>
+<nav class="dock" aria-label="Sections (mobile)" id="dock"></nav>
+<script src="captains-chair.js"></script>
+<script src="ci-status.js"></script>
+</body>
+</html>

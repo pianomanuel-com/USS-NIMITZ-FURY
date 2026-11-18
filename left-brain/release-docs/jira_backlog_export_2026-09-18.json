@@ -1,0 +1,106 @@
+{
+ "generated": "2026-09-18",
+ "project": "PMC",
+ "total_open": 72,
+ "blockers": [
+  {
+   "key": "PMC-31",
+   "type": "Sub-task",
+   "summary": "Provision a new VM for SQA builds",
+   "status": "To Do",
+   "parent": "PMC-12 / Azure VM test lab",
+   "reason": "Provisioning \u2014 no VM exists; Azure signup pending"
+  },
+  {
+   "key": "PMC-32",
+   "type": "Sub-task",
+   "summary": "Configure Azure network access",
+   "status": "To Do",
+   "parent": "PMC-12 / Azure VM test lab",
+   "reason": "Access \u2014 blocked on Azure provisioning"
+  },
+  {
+   "key": "PMC-12",
+   "type": "Task",
+   "summary": "Snapshot: Azure VM test lab",
+   "status": "To Do",
+   "parent": "PMC-7 / ManuelOps program snapshots",
+   "reason": "VM \u2014 no test lab exists; UI testing blocked"
+  },
+  {
+   "key": "PMC-34",
+   "type": "Sub-task",
+   "summary": "Complete the 134 pending deletions (iPad offline)",
+   "status": "To Do",
+   "parent": "PMC-11 / contacts deduplication",
+   "reason": "Pending \u2014 iPad offline, deletions can't run"
+  },
+  {
+   "key": "PMC-40",
+   "type": "Sub-task",
+   "summary": "Complete the 4 PENDING-BROWSER beta checks",
+   "status": "To Do",
+   "parent": "PMC-9 / beta test pass",
+   "reason": "Pending \u2014 browser checks outstanding"
+  },
+  {
+   "key": "PMC-41",
+   "type": "Sub-task",
+   "summary": "Obtain Robert's sign-off on the last beta (release gate)",
+   "status": "To Do",
+   "parent": "PMC-9 / beta test pass",
+   "reason": "Awaiting decision \u2014 owner's beta sign-off required"
+  },
+  {
+   "key": "PMC-42",
+   "type": "Sub-task",
+   "summary": "Decide the single SQA lane (V&V, QTP, or ALM)",
+   "status": "To Do",
+   "parent": "PMC-8 / GitHub repo & SQA state",
+   "reason": "Pending decision \u2014 owner has not picked a lane"
+  },
+  {
+   "key": "PMC-43",
+   "type": "Sub-task",
+   "summary": "Verify SQA issues #13 and #16-#23 assignment to pianomanuel",
+   "status": "To Do",
+   "parent": "PMC-8 / GitHub repo & SQA state",
+   "reason": "Awaiting assignment"
+  },
+  {
+   "key": "PMC-19",
+   "type": "Sub-task",
+   "summary": "Unlock Apple Account (locked since 2026-09-16)",
+   "status": "To Do",
+   "parent": "PMC-15 / Weekly major update",
+   "reason": "Blocked \u2014 Apple Account locked; Apple SSO unusable"
+  }
+ ],
+ "burn_down": {
+  "epic": "PMC-66",
+  "children": [
+   "PMC-67",
+   "PMC-68",
+   "PMC-69",
+   "PMC-70",
+   "PMC-71",
+   "PMC-72",
+   "PMC-73",
+   "PMC-74",
+   "PMC-75",
+   "PMC-76"
+  ]
+ },
+ "versions": [
+  "Major Q4 2026",
+  "Major Q1 2027",
+  "Minor 2026-10-02",
+  "Minor 2026-10-16",
+  "Minor 2026-10-30",
+  "Minor 2026-11-13",
+  "Minor 2026-11-27",
+  "Minor 2026-12-11",
+  "Minor 2026-12-25",
+  "Minor 2027-01-08"
+ ]
+}

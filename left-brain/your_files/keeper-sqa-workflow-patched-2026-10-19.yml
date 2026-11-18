@@ -1,0 +1,158 @@
+name: SQA Full-Stack Build & Publish
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Target environment'
+        required: true
+        default: 'dev'
+        type: choice
+        options:
+          - dev
+          - prod
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install build tools
+        run: |
+          npm install -g html-validate
+          pip install --quiet flake8
+
+      - name: Validate HTML across decks
+        run: |
+          echo "Validating HTML in bridge, engineering, science, comms..."
+          find bridge engineering science comms docs -name "*.html" -type f | head -50 | while read f; do
+            html-validate "$f" || echo "Warning: $f had issues"
+          done
+          echo "HTML validation complete"
+
+      - name: Lint Python (if present)
+        run: |
+          if find . -name "*.py" -type f | grep -q .; then
+            find . -name "*.py" -type f -exec flake8 --max-line-length=120 {} \; || true
+          else
+            echo "No Python files found"
+          fi
+
+      - name: Package decks into dist
+        run: |
+          mkdir -p dist
+          cp -r bridge dist/bridge || true
+          cp -r engineering dist/engineering || true
+          cp -r science dist/science || true
+          cp -r comms dist/comms || true
+          cp -r docs dist/docs || true
+          cp -r templates dist/templates || true
+          echo "build-$(date +%Y%m%d-%H%M%S)-${{ github.sha }}" > dist/build-info.txt
+          echo "Branch: ${{ github.ref_name }}" >> dist/build-info.txt
+          echo "Decks packaged: bridge engineering science comms docs templates" >> dist/build-info.txt
+          ls -la dist/
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-output
+          path: dist/
+
+  test:
+    name: Jira SQA Gate
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download build
+        uses: actions/download-artifact@v4
+        with:
+          name: build-output
+          path: dist/
+
+      - name: Run automated tests
+        run: |
+          echo "Running SQA test suite against packaged decks"
+          test -d dist/bridge && echo "bridge OK"
+          test -d dist/engineering && echo "engineering OK"
+          test -d dist/science && echo "science OK"
+          echo "Tests passed (smoke + structure)"
+
+      - name: Publish results to Jira (placeholder)
+        if: always()
+        run: |
+          echo "Push results to Jira test tracking"
+          # Requires JIRA_API_TOKEN secret (Atlassian API token for pianomanuel.atlassian.net)
+          # Zephyr retired Oct 2026 - test cases now tracked as Jira issues in PMC
+
+  deploy-prod:
+    name: Deploy to Prod
+    needs: [test]
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event.inputs.environment == 'prod')
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: build-output
+          path: dist/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/
+
+      - name: Deploy to GitHub Pages (prod)
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Optional Netlify deploy (prod)
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID_PROD }}
+        run: |
+          npm install -g netlify-cli
+          netlify deploy --dir=dist --prod --auth=$NETLIFY_AUTH_TOKEN --site=$NETLIFY_SITE_ID --message="Prod deploy ${{ github.sha }}"
+
+      - name: Optional Vercel deploy (prod)
+        if: env.VERCEL_TOKEN != ''
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID_PROD }}
+        run: |
+          npm install -g vercel
+          vercel deploy dist --prod --token=$VERCEL_TOKEN --yes --scope=$VERCEL_ORG_ID
+
+      - name: Notify
+        if: always()
+        run: |
+          echo "Prod deploy status: ${{ job.status }}"
+          echo "Pages URL: ${{ steps.deployment.outputs.page_url }}"

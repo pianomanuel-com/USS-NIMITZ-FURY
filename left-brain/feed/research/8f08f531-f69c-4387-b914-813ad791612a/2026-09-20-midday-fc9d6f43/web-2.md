@@ -1,0 +1,16 @@
+Beat: web
+Angle: Pittsburgh classical, organ, and choral concerts happening Monday Sep 21 through Sunday Sep 27 — recitals, choir concerts, evensong/compline, orchestra programs. The paper already covered today's Shadyside fall choir concert, Resonance Works' season opener, and the free Sep 24 Arts Landing concert — do not refile those; report only events this reader hasn't been shown yet. Stake: Robert is a Pittsburgh-area piano/organ musician tracking the local concert scene.
+
+## Finding 1
+The Pittsburgh Symphony Orchestra's Opening Night Gala takes place Saturday, September 26, 2026, at 8:00 pm at Heinz Hall, 600 Penn Avenue, Pittsburgh, with music director Manfred Honeck conducting and Lang Lang as guest piano soloist. The program: Bernstein's Candide Overture, Bizet's Carmen Suite in Honeck's arrangement, Corea's La Fiesta for 2 cellos, strings and percussion, and Beethoven's Piano Concerto No. 5 in E-flat Major, Op. 73. Soloists are Lang Lang (piano), Anne Williams (cello), and Dale Jeong (cello). The Gala Dinner and Gala Reception experiences are sold out; concert-only tickets remain available via the PSO gala site, and the evening aims to raise $80,000 for the PSO's Learning & Engagement programs. The official PSO gala page states no publication date.
+- https://pittsburghsymphony.org/production/104222/opening-night-gala-with-lang-lang (undated)
+- https://onstagepittsburgh.com/2026/09/20/whats-on-stage-pittsburgh-september-21st-to-the-end-of-october-2026/ (published 2026-09-20)
+
+## Finding 2
+Chamber Music Pittsburgh opens its 66th MainStage Live season on Monday, September 28, 2026, at Carnegie Music Hall with the Takacs Quartet. The program pairs Beethoven's String Quartet No. 6 in B-flat Major, Op. 18, No. 6 and Brahms's String Quartet No. 1 in C minor, Op. 51, No. 1 with American composer Carlos Simon's Warmth From Other Suns, inspired by Isabel Wilkerson's The Great Migration. The September 28 stop is part of the quartet's fall tour, its first season with new cellist Mihai Marica after founding cellist Andras Fejer's retirement. Note: September 28 is one day past the Sep 21-27 window, but it is the week's nearest classical chamber concert.
+- https://onstagepittsburgh.com/2026/09/20/whats-on-stage-pittsburgh-september-21st-to-the-end-of-october-2026/ (published 2026-09-20)
+- https://www.broadwayworld.com/bwwmusic/article/TAKCS-QUARTET-to-Perform-at-Carnegie-Hall-with-Jeremy-Denk-20260915 (published 2026-09-15)
+
+## Finding 3
+The St. Paul Cathedral Choir (Oakland) published its Fall 2026 choral repertoire schedule. For Sunday, September 27 (Twenty-sixth Sunday in Ordinary Time), the listed music is Anerio's Christus factus est and Kreutz's O Lord, We Believe. The preceding Sunday, September 20, featured Missa Seraphica (K), Byrd's Teach Me, O Lord, and Cruger's Deck Thyself, My Soul, with Gladness. The repertoire sheet, dated as of June 17, 2026, also previews November 1 All Saints (Victoria's Missa O quam gloriosum) and the October 25 dedication anniversary (Vaughan Williams's O How Amiable, Bruckner's Locus Iste). The page states no publication date beyond the repertoire sheet's own June 2026 note.
+- https://files.ecatholic.com/22378/documents/2026/7/Fall%202026.pdf?t=1784729300000 (undated)

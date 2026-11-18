@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revelation — NIV | The Message</title>
+<style>
+  :root { --gold: #c9a227; --black: #0a0a0a; --dark: #141414; --light: #f5f0e1; }
+  * { box-sizing: border-box; }
+  body { background: var(--black); color: var(--light); font-family: Georgia, 'Times New Roman', serif; line-height: 1.7; margin: 0; padding: 0; }
+  header { background: var(--dark); border-bottom: 2px solid var(--gold); padding: 1.5rem 1rem; text-align: center; position: sticky; top: 0; z-index: 10; }
+  header h1 { color: var(--gold); margin: 0 0 0.3rem; font-size: 1.6rem; letter-spacing: 0.05em; }
+  header p { margin: 0.2rem 0; color: #aaa; font-size: 0.9rem; }
+  .controls { margin-top: 0.8rem; display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
+  .controls button { background: transparent; border: 1px solid var(--gold); color: var(--gold); padding: 0.4rem 1rem; cursor: pointer; border-radius: 4px; font-size: 0.9rem; }
+  .controls button.active { background: var(--gold); color: var(--black); }
+  nav.chapters { display: flex; flex-wrap: wrap; gap: 0.3rem; justify-content: center; padding: 1rem; background: var(--dark); border-bottom: 1px solid #333; }
+  nav.chapters a { color: var(--gold); text-decoration: none; border: 1px solid #444; padding: 0.25rem 0.6rem; border-radius: 3px; font-size: 0.85rem; }
+  nav.chapters a:hover { border-color: var(--gold); }
+  main { max-width: 800px; margin: 0 auto; padding: 1rem 1.2rem 3rem; }
+  .chapter { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid #333; }
+  .chapter h2 { color: var(--gold); font-size: 1.4rem; border-bottom: 1px solid var(--gold); padding-bottom: 0.3rem; }
+  .trans h3 { color: var(--gold); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+  .trans p { margin: 0.8em 0; text-align: left; }
+  .trans.niv-block p { color: #e8e0c8; }
+  .trans.msg-block p { color: #c8d0e8; font-style: italic; }
+  body.show-niv .msg-block { display: none; }
+  body.show-msg .niv-block { display: none; }
+  body.show-both .trans { display: block; }
+  footer { max-width: 800px; margin: 0 auto; padding: 2rem 1.2rem; color: #888; font-size: 0.8rem; border-top: 1px solid #333; }
+  footer p { margin: 0.5em 0; }
+  @media (max-width: 600px) { main { padding: 1rem 0.8rem 2rem; } }
+</style>
+</head>
+<body class="show-both">
+<header>
+  <h1>REVELATION</h1>
+  <p>NIV &amp; The Message &mdash; parallel, selectable text</p>
+  <div class="controls">
+    <button id="btn-both" class="active" onclick="setView('both')">Both</button>
+    <button id="btn-niv" onclick="setView('niv')">NIV only</button>
+    <button id="btn-msg" onclick="setView('msg')">Message only</button>
+  </div>
+</header>
+<nav class="chapters">
+  <a href="#ch-1">1</a><a href="#ch-2">2</a><a href="#ch-3">3</a><a href="#ch-4">4</a><a href="#ch-5">5</a><a href="#ch-6">6</a><a href="#ch-7">7</a><a href="#ch-8">8</a><a href="#ch-9">9</a><a href="#ch-10">10</a><a href="#ch-11">11</a><a href="#ch-12">12</a><a href="#ch-13">13</a><a href="#ch-14">14</a><a href="#ch-15">15</a><a href="#ch-16">16</a><a href="#ch-17">17</a><a href="#ch-18">18</a><a href="#ch-19">19</a><a href="#ch-20">20</a><a href="#ch-21">21</a><a href="#ch-22">22</a>
+</nav>
+<main>
+
+<section class="chapter" id="ch-1" data-chapter="1">
+  <h2>Revelation 1</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>Prologue 1 The revelation from Jesus Christ, which God gave him to show his servants what must soon take place. He made it known by sending his angel to his servant John, who testifies to everything he saw—that is, the word of God and the testimony of Jesus Christ. Blessed is the one who reads aloud the words of this prophecy, and blessed are those who hear it and take to heart what is written in it, because the time is near.</p>
+<p>Greetings and Doxology John,</p>
+<p>To the seven churches in the province of Asia:</p>
+<p>Grace and peace to you from him who is, and who was, and who is to come, and from the seven spirits before his throne, and from Jesus Christ, who is the faithful witness, the firstborn from the dead, and the ruler of the kings of the earth.</p>
+<p>To him who loves us and has freed us from our sins by his blood, and has made us to be a kingdom and priests to serve his God and Father—to him be glory and power for ever and ever! Amen.</p>
+<p>“Look, he is coming with the clouds,” and “every eye will see him, even those who pierced him”; and all peoples on earth “will mourn because of him.” So shall it be! Amen.</p>
+<p>“I am the Alpha and the Omega,” says the Lord God, “who is, and who was, and who is to come, the Almighty.”</p>
+<p>John’s Vision of Christ I, John, your brother and companion in the suffering and kingdom and patient endurance that are ours in Jesus, was on the island of Patmos because of the word of God and the testimony of Jesus. On the Lord’s Day I was in the Spirit, and I heard behind me a loud voice like a trumpet, which said: “Write on a scroll what you see and send it to the seven churches: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea.”</p>
+<p>I turned around to see the voice that was speaking to me. And when I turned I saw seven golden lampstands, and among the lampstands was someone like a son of man, dressed in a robe reaching down to his feet and with a golden sash around his chest. The hair on his head was white like wool, as white as snow, and his eyes were like blazing fire. His feet were like bronze glowing in a furnace, and his voice was like the sound of rushing waters. In his right hand he held seven stars, and coming out of his mouth was a sharp, double-edged sword. His face was like the sun shining in all its brilliance.</p>
+<p>When I saw him, I fell at his feet as though dead. Then he placed his right hand on me and said: “Do not be afraid. I am the First and the Last. I am the Living One; I was dead, and now look, I am alive for ever and ever! And I hold the keys of death and Hades.</p>
+<p>“Write, therefore, what you have seen, what is now and what will take place later. The mystery of the seven stars that you saw in my right hand and of the seven golden lampstands is this: The seven stars are the angels of the seven churches, and the seven lampstands are the seven churches.</p>
+<p>Footnotes Revelation 1:4 That is, the sevenfold Spirit</p>
+<p>Revelation 1:7 Daniel 7:13</p>
+<p>Revelation 1:7 Zech. 12:10</p>
+<p>Revelation 1:13 See Daniel 7:13.</p>
+<p>Revelation 1:20 Or messengers</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>1 A revealing of Jesus, the Messiah. God gave it to make plain to his servants what is about to happen. He published and delivered it by Angel to his servant John. And John told everything he saw: God’s Word—the witness of Jesus Christ!</p>
+<p>How blessed the reader! How blessed the hearers and keepers of these oracle words, all the words written in this book!</p>
+<p>Time is just about up.</p>
+<p>His Eyes Pouring Fire-Blaze I, John, am writing this to the seven churches in Asia province: All the best to you from The God Who Is, The God Who Was, and The God About to Arrive , and from the Seven Spirits assembled before his throne, and from Jesus Christ—Loyal Witness, Firstborn from the dead, Ruler of all earthly kings.</p>
+<p>Glory and strength to Christ, who loves us, who blood-washed our sins from our lives, Who made us a Kingdom, Priests for his Father, forever—and yes, he’s on his way! Riding the clouds, he’ll be seen by every eye, those who mocked and killed him will see him, People from all nations and all times will tear their clothes in lament. Oh, Yes.</p>
+<p>The Master declares, “I’m A to Z. I’m The God Who Is, The God Who Was, and The God About to Arrive . I’m the Sovereign-Strong.”</p>
+<p>I, John, with you all the way in the trial and the Kingdom and the passion of patience in Jesus, was on the island called Patmos because of God’s Word, the witness of Jesus. It was Sunday and I was in the Spirit, praying. I heard a loud voice behind me, trumpet-clear and piercing: “Write what you see into a book. Send it to the seven churches: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, Laodicea.” I turned and saw the voice.</p>
+<p>I saw a gold menorah with seven branches, And in the center, the Son of Man, in a robe and gold breastplate, hair a blizzard of white, Eyes pouring fire-blaze, both feet furnace-fired bronze, His voice a roar, right hand holding the Seven Stars, His mouth a sharp-biting sword, his face a blinding sun.</p>
+<p>I saw this and fainted dead at his feet. His right hand pulled me upright, his voice reassured me:</p>
+<p>“Don’t fear: I am First, I am Last, I’m Alive. I died, but I came to life, and my life is now forever. See these keys in my hand? They open and lock Death’s doors, they open and lock Hell’s gates. Now write down everything you see: things that are, things about to be. The Seven Stars you saw in my right hand and the seven-branched gold menorah—do you want to know what’s behind them? The Seven Stars are the Angels of the seven churches; the menorah’s seven branches are the seven churches.”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-2" data-chapter="2">
+  <h2>Revelation 2</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>To the Church in Ephesus 2 “To the angel of the church in Ephesus write:</p>
+<p>These are the words of him who holds the seven stars in his right hand and walks among the seven golden lampstands. I know your deeds, your hard work and your perseverance. I know that you cannot tolerate wicked people, that you have tested those who claim to be apostles but are not, and have found them false. You have persevered and have endured hardships for my name, and have not grown weary.</p>
+<p>Yet I hold this against you: You have forsaken the love you had at first. Consider how far you have fallen! Repent and do the things you did at first. If you do not repent, I will come to you and remove your lampstand from its place. But you have this in your favor: You hate the practices of the Nicolaitans, which I also hate.</p>
+<p>Whoever has ears, let them hear what the Spirit says to the churches. To the one who is victorious, I will give the right to eat from the tree of life, which is in the paradise of God.</p>
+<p>To the Church in Smyrna “To the angel of the church in Smyrna write:</p>
+<p>These are the words of him who is the First and the Last, who died and came to life again. I know your afflictions and your poverty—yet you are rich! I know about the slander of those who say they are Jews and are not, but are a synagogue of Satan. Do not be afraid of what you are about to suffer. I tell you, the devil will put some of you in prison to test you, and you will suffer persecution for ten days. Be faithful, even to the point of death, and I will give you life as your victor’s crown.</p>
+<p>Whoever has ears, let them hear what the Spirit says to the churches. The one who is victorious will not be hurt at all by the second death.</p>
+<p>To the Church in Pergamum “To the angel of the church in Pergamum write:</p>
+<p>These are the words of him who has the sharp, double-edged sword. I know where you live—where Satan has his throne. Yet you remain true to my name. You did not renounce your faith in me, not even in the days of Antipas, my faithful witness, who was put to death in your city—where Satan lives.</p>
+<p>Nevertheless, I have a few things against you: There are some among you who hold to the teaching of Balaam, who taught Balak to entice the Israelites to sin so that they ate food sacrificed to idols and committed sexual immorality. Likewise, you also have those who hold to the teaching of the Nicolaitans. Repent therefore! Otherwise, I will soon come to you and will fight against them with the sword of my mouth.</p>
+<p>Whoever has ears, let them hear what the Spirit says to the churches. To the one who is victorious, I will give some of the hidden manna. I will also give that person a white stone with a new name written on it, known only to the one who receives it.</p>
+<p>To the Church in Thyatira “To the angel of the church in Thyatira write:</p>
+<p>These are the words of the Son of God, whose eyes are like blazing fire and whose feet are like burnished bronze. I know your deeds, your love and faith, your service and perseverance, and that you are now doing more than you did at first.</p>
+<p>Nevertheless, I have this against you: You tolerate that woman Jezebel, who calls herself a prophet. By her teaching she misleads my servants into sexual immorality and the eating of food sacrificed to idols. I have given her time to repent of her immorality, but she is unwilling. So I will cast her on a bed of suffering, and I will make those who commit adultery with her suffer intensely, unless they repent of her ways. I will strike her children dead. Then all the churches will know that I am he who searches hearts and minds, and I will repay each of you according to your deeds.</p>
+<p>Now I say to the rest of you in Thyatira, to you who do not hold to her teaching and have not learned Satan’s so-called deep secrets, ‘I will not impose any other burden on you, except to hold on to what you have until I come.’</p>
+<p>To the one who is victorious and does my will to the end, I will give authority over the nations— that one ‘will rule them with an iron scepter and will dash them to pieces like pottery’—just as I have received authority from my Father. I will also give that one the morning star. Whoever has ears, let them hear what the Spirit says to the churches.</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>To Ephesus 2 Write this to Ephesus, to the Angel of the church. The One with Seven Stars in his right-fist grip, striding through the golden seven-lights’ circle, speaks:</p>
+<p>“I see what you’ve done, your hard, hard work, your refusal to quit. I know you can’t stomach evil, that you weed out apostolic pretenders. I know your persistence, your courage in my cause, that you never wear out.</p>
+<p>“But you walked away from your first love—why? What’s going on with you, anyway? Do you have any idea how far you’ve fallen? A Lucifer fall!</p>
+<p>“Turn back! Recover your dear early love. No time to waste, for I’m well on my way to removing your light from the golden circle.</p>
+<p>“You do have this to your credit: You hate the Nicolaitan business. I hate it, too.</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches. I’m about to call each conqueror to dinner. I’m spreading a banquet of Tree-of-Life fruit, a supper plucked from God’s orchard.”</p>
+<p>To Smyrna Write this to Smyrna, to the Angel of the church. The Beginning and Ending, the First and Final One, the Once Dead and Then Come Alive, speaks:</p>
+<p>“I can see your pain and poverty—constant pain, dire poverty—but I also see your wealth. And I hear the lie in the claims of those who pretend to be good Jews, who in fact belong to Satan’s crowd.</p>
+<p>“Fear nothing in the things you’re about to suffer—but stay on guard! Fear nothing! The Devil is about to throw you in jail for a time of testing—ten days. It won’t last forever.</p>
+<p>“Don’t quit, even if it costs you your life. Stay there believing. I have a Life-Crown sized and ready for you.</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches. Christ-conquerors are safe from Devil-death.”</p>
+<p>To Pergamum Write this to Pergamum, to the Angel of the church. The One with the sharp-biting sword draws from the sheath of his mouth—out come the sword words:</p>
+<p>“I see where you live, right under the shadow of Satan’s throne. But you continue boldly in my Name; you never once denied my Name, even when the pressure was worst, when they martyred Antipas, my witness who stayed faithful to me on Satan’s turf.</p>
+<p>“But why do you indulge that Balaam crowd? Don’t you remember that Balaam was an enemy agent, seducing Balak and sabotaging Israel’s holy pilgrimage by throwing unholy parties? And why do you put up with the Nicolaitans, who do the same thing?</p>
+<p>“Enough! Don’t give in to them; I’ll be with you soon. I’m fed up and about to cut them to pieces with my sword-sharp words.</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches. I’ll give the sacred manna to every conqueror; I’ll also give a clear, smooth stone inscribed with your new name, your secret new name.”</p>
+<p>To Thyatira Write this to Thyatira, to the Angel of the church. God’s Son, eyes pouring fire-blaze, standing on feet of furnace-fired bronze, says this:</p>
+<p>“I see everything you’re doing for me. Impressive! The love and the faith, the service and persistence. Yes, very impressive! You get better at it every day.</p>
+<p>“But why do you let that Jezebel who calls herself a prophet mislead my dear servants into Cross-denying, self-indulging religion? I gave her a chance to change her ways, but she has no intention of giving up a career in the god-business. I’m about to lay her low, along with her partners, as they play their sex-and-religion games. The bastard offspring of their idol-whoring I’ll kill. Then every church will know that appearances don’t impress me. I x-ray every motive and make sure you get what’s coming to you.</p>
+<p>“The rest of you Thyatirans, who have nothing to do with this outrage, who scorn this playing around with the Devil that gets paraded as profundity, be assured I’ll not make life any harder for you than it already is. Hold on to the truth you have until I get there.</p>
+<p>“Here’s the reward I have for every conqueror, everyone who keeps at it, refusing to give up: You’ll rule the nations, your Shepherd-King rule as firm as an iron staff, their resistance fragile as clay pots. This was the gift my Father gave me; I pass it along to you—and with it, the Morning Star!</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches.”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-3" data-chapter="3">
+  <h2>Revelation 3</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>To the Church in Sardis 3 “To the angel of the church in Sardis write:</p>
+<p>These are the words of him who holds the seven spirits of God and the seven stars. I know your deeds; you have a reputation of being alive, but you are dead. Wake up! Strengthen what remains and is about to die, for I have found your deeds unfinished in the sight of my God. Remember, therefore, what you have received and heard; hold it fast, and repent. But if you do not wake up, I will come like a thief, and you will not know at what time I will come to you.</p>
+<p>Yet you have a few people in Sardis who have not soiled their clothes. They will walk with me, dressed in white, for they are worthy. The one who is victorious will, like them, be dressed in white. I will never blot out the name of that person from the book of life, but will acknowledge that name before my Father and his angels. Whoever has ears, let them hear what the Spirit says to the churches.</p>
+<p>To the Church in Philadelphia “To the angel of the church in Philadelphia write:</p>
+<p>These are the words of him who is holy and true, who holds the key of David. What he opens no one can shut, and what he shuts no one can open. I know your deeds. See, I have placed before you an open door that no one can shut. I know that you have little strength, yet you have kept my word and have not denied my name. I will make those who are of the synagogue of Satan, who claim to be Jews though they are not, but are liars—I will make them come and fall down at your feet and acknowledge that I have loved you. Since you have kept my command to endure patiently, I will also keep you from the hour of trial that is going to come on the whole world to test the inhabitants of the earth.</p>
+<p>I am coming soon. Hold on to what you have, so that no one will take your crown. The one who is victorious I will make a pillar in the temple of my God. Never again will they leave it. I will write on them the name of my God and the name of the city of my God, the new Jerusalem, which is coming down out of heaven from my God; and I will also write on them my new name. Whoever has ears, let them hear what the Spirit says to the churches.</p>
+<p>To the Church in Laodicea “To the angel of the church in Laodicea write:</p>
+<p>These are the words of the Amen, the faithful and true witness, the ruler of God’s creation. I know your deeds, that you are neither cold nor hot. I wish you were either one or the other! So, because you are lukewarm—neither hot nor cold—I am about to spit you out of my mouth. You say, ‘I am rich; I have acquired wealth and do not need a thing.’ But you do not realize that you are wretched, pitiful, poor, blind and naked. I counsel you to buy from me gold refined in the fire, so you can become rich; and white clothes to wear, so you can cover your shameful nakedness; and salve to put on your eyes, so you can see.</p>
+<p>Those whom I love I rebuke and discipline. So be earnest and repent. Here I am! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in and eat with that person, and they with me.</p>
+<p>To the one who is victorious, I will give the right to sit with me on my throne, just as I was victorious and sat down with my Father on his throne. Whoever has ears, let them hear what the Spirit says to the churches.”</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>To Sardis 3 Write this to Sardis, to the Angel of the church. The One holding the Seven Spirits of God in one hand, a firm grip on the Seven Stars with the other, speaks:</p>
+<p>“I see right through your work. You have a reputation for vigor and zest, but you’re dead, stone-dead.</p>
+<p>“Up on your feet! Take a deep breath! Maybe there’s life in you yet. But I wouldn’t know it by looking at your busywork; nothing of God’s work has been completed. Your condition is desperate. Think of the gift you once had in your hands, the Message you heard with your ears—grasp it again and turn back to God.</p>
+<p>“If you pull the covers back over your head and sleep on, oblivious to God, I’ll return when you least expect it, break into your life like a thief in the night.</p>
+<p>“You still have a few followers of Jesus in Sardis who haven’t ruined themselves wallowing in the muck of the world’s ways. They’ll walk with me on parade! They’ve proved their worth!</p>
+<p>“Conquerors will march in the victory parade, their names indelible in the Book of Life. I’ll lead them up and present them by name to my Father and his Angels.</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches.”</p>
+<p>To Philadelphia Write this to Philadelphia, to the Angel of the church. The Holy, the True—David’s key in his hand, opening doors no one can lock, locking doors no one can open—speaks:</p>
+<p>“I see what you’ve done. Now see what I’ve done. I’ve opened a door before you that no one can slam shut. You don’t have much strength, I know that; you used what you had to keep my Word. You didn’t deny me when times were rough.</p>
+<p>“And watch as I take those who call themselves true believers but are nothing of the kind, pretenders whose true membership is in the club of Satan—watch as I strip off their pretensions and they’re forced to acknowledge it’s you that I’ve loved.</p>
+<p>“Because you kept my Word in passionate patience, I’ll keep you safe in the time of testing that will be here soon, and all over the earth, every man, woman, and child put to the test.</p>
+<p>“I’m on my way; I’ll be there soon. Keep a tight grip on what you have so no one distracts you and steals your crown.</p>
+<p>“I’ll make each conqueror a pillar in the sanctuary of my God, a permanent position of honor. Then I’ll write names on you, the pillars: the Name of my God, the Name of God’s City—the new Jerusalem coming down out of Heaven—and my new Name.</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches.”</p>
+<p>To Laodicea Write to Laodicea, to the Angel of the church. God’s Yes, the Faithful and Accurate Witness, the First of God’s creation, says:</p>
+<p>“I know you inside and out, and find little to my liking. You’re not cold, you’re not hot—far better to be either cold or hot! You’re stale. You’re stagnant. You make me want to vomit. You brag, ‘I’m rich, I’ve got it made, I need nothing from anyone,’ oblivious that in fact you’re a pitiful, blind beggar, threadbare and homeless.</p>
+<p>“Here’s what I want you to do: Buy your gold from me, gold that’s been through the refiner’s fire. Then you’ll be rich. Buy your clothes from me, clothes designed in Heaven. You’ve gone around half-naked long enough. And buy medicine for your eyes from me so you can see, really see.</p>
+<p>“The people I love, I call to account—prod and correct and guide so that they’ll live at their best. Up on your feet, then! About face! Run after God!</p>
+<p>“Look at me. I stand at the door. I knock. If you hear me call and open the door, I’ll come right in and sit down to supper with you. Conquerors will sit alongside me at the head table, just as I, having conquered, took the place of honor at the side of my Father. That’s my gift to the conquerors!</p>
+<p>“Are your ears awake? Listen. Listen to the Wind Words, the Spirit blowing through the churches.”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-4" data-chapter="4">
+  <h2>Revelation 4</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Throne in Heaven 4 After this I looked, and there before me was a door standing open in heaven. And the voice I had first heard speaking to me like a trumpet said, “Come up here, and I will show you what must take place after this.” At once I was in the Spirit, and there before me was a throne in heaven with someone sitting on it. And the one who sat there had the appearance of jasper and ruby. A rainbow that shone like an emerald encircled the throne. Surrounding the throne were twenty-four other thrones, and seated on them were twenty-four elders. They were dressed in white and had crowns of gold on their heads. From the throne came flashes of lightning, rumblings and peals of thunder. In front of the throne, seven lamps were blazing. These are the seven spirits of God. Also in front of the throne there was what looked like a sea of glass, clear as crystal.</p>
+<p>In the center, around the throne, were four living creatures, and they were covered with eyes, in front and in back. The first living creature was like a lion, the second was like an ox, the third had a face like a man, the fourth was like a flying eagle. Each of the four living creatures had six wings and was covered with eyes all around, even under its wings. Day and night they never stop saying:</p>
+<p>“‘Holy, holy, holy</p>
+<p>is the Lord God Almighty,’</p>
+<p>who was, and is, and is to come.”</p>
+<p>Whenever the living creatures give glory, honor and thanks to him who sits on the throne and who lives for ever and ever, the twenty-four elders fall down before him who sits on the throne and worship him who lives for ever and ever. They lay their crowns before the throne and say:</p>
+<p>“You are worthy, our Lord and God, to receive glory and honor and power, for you created all things, and by your will they were created and have their being.”</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>A Door into Heaven 4 Then I looked, and, oh!—a door open into Heaven. The trumpet-voice, the first voice in my vision, called out, “Ascend and enter. I’ll show you what happens next.”</p>
+<p>I was caught up at once in deep worship and, oh!—a Throne set in Heaven with One Seated on the Throne, suffused in gem hues of amber and flame with a nimbus of emerald. Twenty-four thrones circled the Throne, with Twenty-four Elders seated, white-robed, gold-crowned. Lightning flash and thunder crash pulsed from the Throne. Seven fire-blazing torches fronted the Throne (these are the Sevenfold Spirit of God). Before the Throne it was like a clear crystal sea.</p>
+<p>Prowling around the Throne were Four Animals, all eyes. Eyes to look ahead, eyes to look behind. The first Animal like a lion, the second like an ox, the third with a human face, the fourth like an eagle in flight. The Four Animals were winged, each with six wings. They were all eyes, seeing around and within. And they chanted night and day, never taking a break:</p>
+<p>Holy, holy, holy Is God our Master, Sovereign-Strong, The Was, The Is, The Coming.</p>
+<p>Every time the Animals gave glory and honor and thanks to the One Seated on the Throne—the age-after-age Living One—the Twenty-four Elders would fall prostrate before the One Seated on the Throne. They worshiped the age-after-age Living One. They threw their crowns at the foot of the Throne, chanting,</p>
+<p>Worthy, O Master! Yes, our God! Take the glory! the honor! the power! You created it all; It was created because you wanted it.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-5" data-chapter="5">
+  <h2>Revelation 5</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Scroll and the Lamb 5 Then I saw in the right hand of him who sat on the throne a scroll with writing on both sides and sealed with seven seals. And I saw a mighty angel proclaiming in a loud voice, “Who is worthy to break the seals and open the scroll?” But no one in heaven or on earth or under the earth could open the scroll or even look inside it. I wept and wept because no one was found who was worthy to open the scroll or look inside. Then one of the elders said to me, “Do not weep! See, the Lion of the tribe of Judah, the Root of David, has triumphed. He is able to open the scroll and its seven seals.”</p>
+<p>Then I saw a Lamb, looking as if it had been slain, standing at the center of the throne, encircled by the four living creatures and the elders. The Lamb had seven horns and seven eyes, which are the seven spirits of God sent out into all the earth. He went and took the scroll from the right hand of him who sat on the throne. And when he had taken it, the four living creatures and the twenty-four elders fell down before the Lamb. Each one had a harp and they were holding golden bowls full of incense, which are the prayers of God’s people. And they sang a new song, saying:</p>
+<p>“You are worthy to take the scroll and to open its seals, because you were slain, and with your blood you purchased for God persons from every tribe and language and people and nation. You have made them to be a kingdom and priests to serve our God, and they will reign on the earth.”</p>
+<p>Then I looked and heard the voice of many angels, numbering thousands upon thousands, and ten thousand times ten thousand. They encircled the throne and the living creatures and the elders. In a loud voice they were saying:</p>
+<p>“Worthy is the Lamb, who was slain, to receive power and wealth and wisdom and strength and honor and glory and praise!”</p>
+<p>Then I heard every creature in heaven and on earth and under the earth and on the sea, and all that is in them, saying:</p>
+<p>“To him who sits on the throne and to the Lamb be praise and honor and glory and power, for ever and ever!”</p>
+<p>The four living creatures said, “Amen,” and the elders fell down and worshiped.</p>
+<p>Footnotes Revelation 5:6 That is, the sevenfold Spirit</p>
+<p>Revelation 5:10 Some manuscripts they reign</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Lion Is a Lamb 5 I saw a scroll in the right hand of the One Seated on the Throne. It was written on both sides, fastened with seven seals. I also saw a powerful Angel, calling out in a voice like thunder, “Is there anyone who can open the scroll, who can break its seals?”</p>
+<p>There was no one—no one in Heaven, no one on earth, no one from the underworld—able to break open the scroll and read it.</p>
+<p>I wept and wept and wept that no one was found able to open the scroll, able to read it. One of the Elders said, “Don’t weep. Look—the Lion from Tribe Judah, the Root of David’s Tree, has conquered. He can open the scroll, can rip through the seven seals.”</p>
+<p>So I looked, and there, surrounded by Throne, Animals, and Elders, was a Lamb, slaughtered but standing tall. Seven horns he had, and seven eyes, the Seven Spirits of God sent into all the earth. He came to the One Seated on the Throne and took the scroll from his right hand. The moment he took the scroll, the Four Animals and Twenty-four Elders fell down and worshiped the Lamb. Each had a harp and each had a bowl, a gold bowl filled with incense, the prayers of God’s holy people. And they sang a new song:</p>
+<p>Worthy! Take the scroll, open its seals. Slain! Paying in blood, you bought men and women, Bought them back from all over the earth, Bought them back for God. Then you made them a Kingdom, Priests for our God, Priest-kings to rule over the earth.</p>
+<p>I looked again. I heard a company of Angels around the Throne, the Animals, and the Elders—ten thousand times ten thousand their number, thousand after thousand after thousand in full song:</p>
+<p>The slain Lamb is worthy! Take the power, the wealth, the wisdom, the strength! Take the honor, the glory, the blessing!</p>
+<p>Then I heard every creature in Heaven and earth, in underworld and sea, join in, all voices in all places, singing:</p>
+<p>To the One on the Throne! To the Lamb! The blessing, the honor, the glory, the strength, For age after age after age.</p>
+<p>The Four Animals called out, “Oh, Yes!” The Elders fell to their knees and worshiped.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-6" data-chapter="6">
+  <h2>Revelation 6</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Seals 6 I watched as the Lamb opened the first of the seven seals. Then I heard one of the four living creatures say in a voice like thunder, “Come!” I looked, and there before me was a white horse! Its rider held a bow, and he was given a crown, and he rode out as a conqueror bent on conquest.</p>
+<p>When the Lamb opened the second seal, I heard the second living creature say, “Come!” Then another horse came out, a fiery red one. Its rider was given power to take peace from the earth and to make people kill each other. To him was given a large sword.</p>
+<p>When the Lamb opened the third seal, I heard the third living creature say, “Come!” I looked, and there before me was a black horse! Its rider was holding a pair of scales in his hand. Then I heard what sounded like a voice among the four living creatures, saying, “Two pounds of wheat for a day’s wages, and six pounds of barley for a day’s wages, and do not damage the oil and the wine!”</p>
+<p>When the Lamb opened the fourth seal, I heard the voice of the fourth living creature say, “Come!” I looked, and there before me was a pale horse! Its rider was named Death, and Hades was following close behind him. They were given power over a fourth of the earth to kill by sword, famine and plague, and by the wild beasts of the earth.</p>
+<p>When he opened the fifth seal, I saw under the altar the souls of those who had been slain because of the word of God and the testimony they had maintained. They called out in a loud voice, “How long, Sovereign Lord, holy and true, until you judge the inhabitants of the earth and avenge our blood?” Then each of them was given a white robe, and they were told to wait a little longer, until the full number of their fellow servants, their brothers and sisters, were killed just as they had been.</p>
+<p>I watched as he opened the sixth seal. There was a great earthquake. The sun turned black like sackcloth made of goat hair, the whole moon turned blood red, and the stars in the sky fell to earth, as figs drop from a fig tree when shaken by a strong wind. The heavens receded like a scroll being rolled up, and every mountain and island was removed from its place.</p>
+<p>Then the kings of the earth, the princes, the generals, the rich, the mighty, and everyone else, both slave and free, hid in caves and among the rocks of the mountains. They called to the mountains and the rocks, “Fall on us and hide us from the face of him who sits on the throne and from the wrath of the Lamb! For the great day of their wrath has come, and who can withstand it?”</p>
+<p>Footnotes Revelation 6:6 Or about 1 kilogram</p>
+<p>Revelation 6:6 Greek a denarius</p>
+<p>Revelation 6:6 Or about 3 kilograms</p>
+<p>Revelation 6:6 Greek a denarius</p>
+<p>Revelation 6:11 The Greek word for brothers and sisters ( adelphoi ) refers here to believers, both men and women, as part of God’s family; also in 12:10; 19:10.</p>
+<p>Revelation 6:16 See Hosea 10:8.</p>
+<p>Revelation 6:17 Some manuscripts his</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>Unsealing the Scroll 6 I watched while the Lamb ripped off the first of the seven seals. I heard one of the Animals roar, “Come out!” I looked—I saw a white horse. Its rider carried a bow and was given a victory garland. He rode off victorious, conquering right and left.</p>
+<p>When the Lamb ripped off the second seal, I heard the second Animal cry, “Come out!” Another horse appeared, this one red. Its rider was off to take peace from the earth, setting people at each other’s throats, killing one another. He was given a huge sword.</p>
+<p>When he ripped off the third seal, I heard the third Animal cry, “Come out!” I looked. A black horse this time. Its rider carried a set of scales in his hand. I heard a message (it seemed to issue from the Four Animals): “A quart of wheat for a day’s wages, or three quarts of barley, but don’t lay even a finger on the oil and wine.”</p>
+<p>When he ripped off the fourth seal, I heard the fourth Animal cry, “Come out!” I looked. A colorless horse, sickly pale. Its rider was Death, and Hell was close on its heels. They were given power to destroy a fourth of the earth by war, famine, disease, and wild beasts.</p>
+<p>When he ripped off the fifth seal, I saw the souls of those killed because they had held firm in their witness to the Word of God. They were gathered under the Altar, and cried out in loud prayers, “How long, Strong God, Holy and True? How long before you step in and avenge our murders?” Then each martyr was given a white robe and told to sit back and wait until the full number of martyrs was filled from among their servant companions and friends in the faith.</p>
+<p>I watched while he ripped off the sixth seal: a bone-jarring earthquake, sun turned black as ink, moon all bloody, stars falling out of the sky like figs shaken from a tree in a high wind, sky snapped shut like a book, islands and mountains sliding this way and that. And then pandemonium, everyone and his dog running for cover—kings, princes, generals, rich and strong, along with every commoner, slave or free. They hid in mountain caves and rocky dens, calling out to mountains and rocks, “Refuge! Hide us from the One Seated on the Throne and the wrath of the Lamb! The great Day of their wrath has come—who can stand it?”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-7" data-chapter="7">
+  <h2>Revelation 7</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>144,000 Sealed 7 After this I saw four angels standing at the four corners of the earth, holding back the four winds of the earth to prevent any wind from blowing on the land or on the sea or on any tree. Then I saw another angel coming up from the east, having the seal of the living God. He called out in a loud voice to the four angels who had been given power to harm the land and the sea: “Do not harm the land or the sea or the trees until we put a seal on the foreheads of the servants of our God.” Then I heard the number of those who were sealed: 144,000 from all the tribes of Israel.</p>
+<p>From the tribe of Judah 12,000 were sealed,</p>
+<p>from the tribe of Reuben 12,000,</p>
+<p>from the tribe of Gad 12,000,</p>
+<p>from the tribe of Asher 12,000,</p>
+<p>from the tribe of Naphtali 12,000,</p>
+<p>from the tribe of Manasseh 12,000,</p>
+<p>from the tribe of Simeon 12,000,</p>
+<p>from the tribe of Levi 12,000,</p>
+<p>from the tribe of Issachar 12,000,</p>
+<p>from the tribe of Zebulun 12,000,</p>
+<p>from the tribe of Joseph 12,000,</p>
+<p>from the tribe of Benjamin 12,000.</p>
+<p>The Great Multitude in White Robes After this I looked, and there before me was a great multitude that no one could count, from every nation, tribe, people and language, standing before the throne and before the Lamb. They were wearing white robes and were holding palm branches in their hands. And they cried out in a loud voice:</p>
+<p>“Salvation belongs to our God, who sits on the throne, and to the Lamb.”</p>
+<p>All the angels were standing around the throne and around the elders and the four living creatures. They fell down on their faces before the throne and worshiped God, saying:</p>
+<p>“Amen! Praise and glory and wisdom and thanks and honor and power and strength be to our God for ever and ever. Amen!”</p>
+<p>Then one of the elders asked me, “These in white robes—who are they, and where did they come from?”</p>
+<p>I answered, “Sir, you know.”</p>
+<p>And he said, “These are they who have come out of the great tribulation; they have washed their robes and made them white in the blood of the Lamb. Therefore,</p>
+<p>“they are before the throne of God and serve him day and night in his temple; and he who sits on the throne will shelter them with his presence. ‘Never again will they hunger; never again will they thirst. The sun will not beat down on them,’ nor any scorching heat. For the Lamb at the center of the throne will be their shepherd; ‘he will lead them to springs of living water.’ ‘And God will wipe away every tear from their eyes.’”</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Servants of God 7 Immediately I saw Four Angels standing at the four corners of earth, standing steady with a firm grip on the four winds so no wind would blow on earth or sea, not even rustle a tree.</p>
+<p>Then I saw another Angel rising from where the sun rose, carrying the seal of the Living God. He thundered to the Four Angels assigned the task of hurting earth and sea, “Don’t hurt the earth! Don’t hurt the sea! Don’t so much as hurt a tree until I’ve sealed the servants of our God on their foreheads!”</p>
+<p>I heard the count of those who were sealed: 144,000! They were sealed out of every Tribe of Israel: 12,000 sealed from Judah, 12,000 from Reuben, 12,000 from Gad, 12,000 from Asher, 12,000 from Naphtali, 12,000 from Manasseh, 12,000 from Simeon, 12,000 from Levi, 12,000 from Issachar, 12,000 from Zebulun, 12,000 from Joseph, 12,000 sealed from Benjamin.</p>
+<p>* * *</p>
+<p>I looked again. I saw a huge crowd, too huge to count. Everyone was there—all nations and tribes, all races and languages. And they were standing , dressed in white robes and waving palm branches, standing before the Throne and the Lamb and heartily singing:</p>
+<p>Salvation to our God on his Throne! Salvation to the Lamb!</p>
+<p>All who were standing around the Throne—Angels, Elders, Animals—fell on their faces before the Throne and worshiped God, singing:</p>
+<p>Oh, Yes! The blessing and glory and wisdom and thanksgiving, The honor and power and strength, To our God forever and ever and ever! Oh, Yes!</p>
+<p>Just then one of the Elders addressed me: “Who are these dressed in white robes, and where did they come from?” Taken aback, I said, “O Sir, I have no idea—but you must know.”</p>
+<p>Then he told me, “These are those who come from the great tribulation, and they’ve washed their robes, scrubbed them clean in the blood of the Lamb. That’s why they’re standing before God’s Throne. They serve him day and night in his Temple. The One on the Throne will pitch his tent there for them: no more hunger, no more thirst, no more scorching heat. The Lamb on the Throne will shepherd them, will lead them to spring waters of Life. And God will wipe every last tear from their eyes.”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-8" data-chapter="8">
+  <h2>Revelation 8</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Seventh Seal and the Golden Censer 8 When he opened the seventh seal, there was silence in heaven for about half an hour.</p>
+<p>And I saw the seven angels who stand before God, and seven trumpets were given to them.</p>
+<p>Another angel, who had a golden censer, came and stood at the altar. He was given much incense to offer, with the prayers of all God’s people, on the golden altar in front of the throne. The smoke of the incense, together with the prayers of God’s people, went up before God from the angel’s hand. Then the angel took the censer, filled it with fire from the altar, and hurled it on the earth; and there came peals of thunder, rumblings, flashes of lightning and an earthquake.</p>
+<p>The Trumpets Then the seven angels who had the seven trumpets prepared to sound them.</p>
+<p>The first angel sounded his trumpet, and there came hail and fire mixed with blood, and it was hurled down on the earth. A third of the earth was burned up, a third of the trees were burned up, and all the green grass was burned up.</p>
+<p>The second angel sounded his trumpet, and something like a huge mountain, all ablaze, was thrown into the sea. A third of the sea turned into blood, a third of the living creatures in the sea died, and a third of the ships were destroyed.</p>
+<p>The third angel sounded his trumpet, and a great star, blazing like a torch, fell from the sky on a third of the rivers and on the springs of water— the name of the star is Wormwood. A third of the waters turned bitter, and many people died from the waters that had become bitter.</p>
+<p>The fourth angel sounded his trumpet, and a third of the sun was struck, a third of the moon, and a third of the stars, so that a third of them turned dark. A third of the day was without light, and also a third of the night.</p>
+<p>As I watched, I heard an eagle that was flying in midair call out in a loud voice: “Woe! Woe! Woe to the inhabitants of the earth, because of the trumpet blasts about to be sounded by the other three angels!”</p>
+<p>Footnotes Revelation 8:11 Wormwood is a bitter substance.</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>8 When the Lamb ripped off the seventh seal, Heaven fell quiet—complete silence for about half an hour.</p>
+<p>Blowing the Trumpets I saw the Seven Angels who are always in readiness before God handed seven trumpets. Then another Angel, carrying a gold censer, came and stood at the Altar. He was given a great quantity of incense so that he could offer up the prayers of all the holy people of God on the Golden Altar before the Throne. Smoke billowed up from the incense-laced prayers of the holy ones, rose before God from the hand of the Angel.</p>
+<p>Then the Angel filled the censer with fire from the Altar and heaved it to earth. It set off thunders, voices, lightnings, and an earthquake.</p>
+<p>The Seven Angels with the trumpets got ready to blow them. At the first trumpet blast, hail and fire mixed with blood were dumped on earth. A third of the earth was scorched, a third of the trees, and every blade of green grass—burned to a crisp.</p>
+<p>The second Angel trumpeted. Something like a huge mountain blazing with fire was flung into the sea. A third of the sea turned to blood, a third of the living sea creatures died, and a third of the ships sank.</p>
+<p>The third Angel trumpeted. A huge Star, blazing like a torch, fell from Heaven, wiping out a third of the rivers and a third of the springs. The Star’s name was Wormwood. A third of the water turned bitter, and many people died from the poisoned water.</p>
+<p>The fourth Angel trumpeted. A third of the sun, a third of the moon, and a third of the stars were hit, blacked out by a third, both day and night in one-third blackout.</p>
+<p>I looked hard; I heard a lone eagle, flying through Middle-Heaven, crying out ominously, “Doom! Doom! Doom to everyone left on earth! There are three more Angels about to blow their trumpets. Doom is on its way!”</p>
+<p>* * *</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-9" data-chapter="9">
+  <h2>Revelation 9</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>9 The fifth angel sounded his trumpet, and I saw a star that had fallen from the sky to the earth. The star was given the key to the shaft of the Abyss. When he opened the Abyss, smoke rose from it like the smoke from a gigantic furnace. The sun and sky were darkened by the smoke from the Abyss. And out of the smoke locusts came down on the earth and were given power like that of scorpions of the earth. They were told not to harm the grass of the earth or any plant or tree, but only those people who did not have the seal of God on their foreheads. They were not allowed to kill them but only to torture them for five months. And the agony they suffered was like that of the sting of a scorpion when it strikes. During those days people will seek death but will not find it; they will long to die, but death will elude them.</p>
+<p>The locusts looked like horses prepared for battle. On their heads they wore something like crowns of gold, and their faces resembled human faces. Their hair was like women’s hair, and their teeth were like lions’ teeth. They had breastplates like breastplates of iron, and the sound of their wings was like the thundering of many horses and chariots rushing into battle. They had tails with stingers, like scorpions, and in their tails they had power to torment people for five months. They had as king over them the angel of the Abyss, whose name in Hebrew is Abaddon and in Greek is Apollyon (that is, Destroyer).</p>
+<p>The first woe is past; two other woes are yet to come.</p>
+<p>The sixth angel sounded his trumpet, and I heard a voice coming from the four horns of the golden altar that is before God. It said to the sixth angel who had the trumpet, “Release the four angels who are bound at the great river Euphrates.” And the four angels who had been kept ready for this very hour and day and month and year were released to kill a third of mankind. The number of the mounted troops was twice ten thousand times ten thousand. I heard their number.</p>
+<p>The horses and riders I saw in my vision looked like this: Their breastplates were fiery red, dark blue, and yellow as sulfur. The heads of the horses resembled the heads of lions, and out of their mouths came fire, smoke and sulfur. A third of mankind was killed by the three plagues of fire, smoke and sulfur that came out of their mouths. The power of the horses was in their mouths and in their tails; for their tails were like snakes, having heads with which they inflict injury.</p>
+<p>The rest of mankind who were not killed by these plagues still did not repent of the work of their hands; they did not stop worshiping demons, and idols of gold, silver, bronze, stone and wood—idols that cannot see or hear or walk. Nor did they repent of their murders, their magic arts, their sexual immorality or their thefts.</p>
+<p>Cross references Revelation 9:1 : Rev 8:10</p>
+<p>Revelation 9:1 : Rev 1:18</p>
+<p>Revelation 9:1 : ver 2, 11; S Lk 8:31</p>
+<p>Revelation 9:2 : Ge 19:28; Ex 19:18</p>
+<p>Revelation 9:2 : Joel 2:2, 10</p>
+<p>Revelation 9:2 : ver 1, 11; S Lk 8:31</p>
+<p>Revelation 9:3 : Ex 10:12-15</p>
+<p>Revelation 9:3 : ver 5, 10</p>
+<p>Revelation 9:4 : S Rev 6:6</p>
+<p>Revelation 9:4 : Rev 8:7</p>
+<p>Revelation 9:4 : S Rev 7:2, 3</p>
+<p>Revelation 9:5 : ver 10</p>
+<p>Revelation 9:5 : ver 3</p>
+<p>Revelation 9:6 : Job 3:21; 7:15; Jer 8:3; Rev 6:16</p>
+<p>Revelation 9:7 : Joel 2:4</p>
+<p>Revelation 9:7 : Da 7:8</p>
+<p>Revelation 9:8 : Joel 1:6</p>
+<p>Revelation 9:9 : Joel 2:5</p>
+<p>Revelation 9:10 : ver 3, 5, 19</p>
+<p>Revelation 9:11 : ver 1, 2; S Lk 8:31</p>
+<p>Revelation 9:11 : Rev 16:16</p>
+<p>Revelation 9:11 : Job 26:6; 28:22; 31:12; Ps 88:11</p>
+<p>Revelation 9:12 : S Rev 8:13</p>
+<p>Revelation 9:13 : Ex 30:1-3</p>
+<p>Revelation 9:13 : Rev 8:3</p>
+<p>Revelation 9:14 : Rev 7:1</p>
+<p>Revelation 9:14 : Ge 15:18; Dt 1:7; Jos 1:4; Isa 11:15; Rev 16:12</p>
+<p>Revelation 9:15 : Rev 20:7</p>
+<p>Revelation 9:15 : S Rev 8:7</p>
+<p>Revelation 9:15 : ver 18</p>
+<p>Revelation 9:16 : Rev 5:11; 7:4</p>
+<p>Revelation 9:17 : Rev 11:5</p>
+<p>Revelation 9:17 : ver 18; Ps 11:6; Isa 30:33; Eze 38:22; Rev 14:10; 19:20; 20:10; 21:8</p>
+<p>Revelation 9:18 : S Rev 8:7</p>
+<p>Revelation 9:18 : ver 15</p>
+<p>Revelation 9:18 : S ver 17</p>
+<p>Revelation 9:20 : S Rev 2:21</p>
+<p>Revelation 9:20 : Dt 4:28; 31:29; Jer 1:16; Mic 5:13; Ac 7:41</p>
+<p>Revelation 9:20 : S 1Co 10:20</p>
+<p>Revelation 9:20 : Ps 115:4-7; 135:15-17; Da 5:23</p>
+<p>Revelation 9:21 : S Rev 2:21</p>
+<p>Revelation 9:21 : Isa 47:9, 12; Rev 18:23</p>
+<p>Revelation 9:21 : Rev 17:2, 5</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>9 The fifth Angel trumpeted. I saw a Star plummet from Heaven to earth. The Star was handed a key to the Well of the Abyss. He unlocked the Well of the Abyss—smoke poured out of the Well, billows and billows of smoke, sun and air in blackout from smoke pouring out of the Well.</p>
+<p>Then out of the smoke crawled locusts with the venom of scorpions. They were given their orders: “Don’t hurt the grass, don’t hurt anything green, don’t hurt a single tree—only men and women, and then only those who lack the seal of God on their foreheads.” They were ordered to torture but not kill, torture them for five months, the pain like a scorpion sting. When this happens, people are going to prefer death to torture, look for ways to kill themselves. But they won’t find a way—death will have gone into hiding.</p>
+<p>The locusts looked like horses ready for war. They had gold crowns, human faces, women’s hair, the teeth of lions, and iron breastplates. The sound of their wings was the sound of horse-drawn chariots charging into battle. Their tails were equipped with stings, like scorpion tails. With those tails they were ordered to torture the human race for five months. They had a king over them, the Angel of the Abyss. His name in Hebrew is Abaddon , in Greek, Apollyon —“Destroyer.”</p>
+<p>The first doom is past. Two dooms yet to come.</p>
+<p>The sixth Angel trumpeted. I heard a voice speaking to the sixth Angel from the horns of the Golden Altar before God: “Let the Four Angels loose, the Angels confined at the great River Euphrates.”</p>
+<p>The Four Angels were untied and let loose, Four Angels all prepared for the exact year, month, day, and even hour when they were to kill a third of the human race. The number of the army of horsemen was twice ten thousand times ten thousand. I heard the count and saw both horses and riders in my vision: fiery breastplates on the riders, lion heads on the horses breathing out fire and smoke and brimstone. With these three weapons—fire and smoke and brimstone—they killed a third of the human race. The horses killed with their mouths and tails; their serpentlike tails also had heads that wreaked havoc.</p>
+<p>The remaining men and women who weren’t killed by these weapons went on their merry way—didn’t change their way of life, didn’t quit worshiping demons, didn’t quit centering their lives around lumps of gold and silver and brass, hunks of stone and wood that couldn’t see or hear or move. There wasn’t a sign of a change of heart. They plunged right on in their murderous, occult, promiscuous, and thieving ways.</p>
+<p>* * *</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-10" data-chapter="10">
+  <h2>Revelation 10</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Angel and the Little Scroll 10 Then I saw another mighty angel coming down from heaven. He was robed in a cloud, with a rainbow above his head; his face was like the sun, and his legs were like fiery pillars. He was holding a little scroll, which lay open in his hand. He planted his right foot on the sea and his left foot on the land, and he gave a loud shout like the roar of a lion. When he shouted, the voices of the seven thunders spoke. And when the seven thunders spoke, I was about to write; but I heard a voice from heaven say, “Seal up what the seven thunders have said and do not write it down.”</p>
+<p>Then the angel I had seen standing on the sea and on the land raised his right hand to heaven. And he swore by him who lives for ever and ever, who created the heavens and all that is in them, the earth and all that is in it, and the sea and all that is in it, and said, “There will be no more delay! But in the days when the seventh angel is about to sound his trumpet, the mystery of God will be accomplished, just as he announced to his servants the prophets.”</p>
+<p>Then the voice that I had heard from heaven spoke to me once more: “Go, take the scroll that lies open in the hand of the angel who is standing on the sea and on the land.”</p>
+<p>So I went to the angel and asked him to give me the little scroll. He said to me, “Take it and eat it. It will turn your stomach sour, but ‘in your mouth it will be as sweet as honey.’” I took the little scroll from the angel’s hand and ate it. It tasted as sweet as honey in my mouth, but when I had eaten it, my stomach turned sour. Then I was told, “You must prophesy again about many peoples, nations, languages and kings.”</p>
+<p>Footnotes Revelation 10:9 Ezek. 3:3</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>10 I saw another powerful Angel coming down out of Heaven wrapped in a cloud. There was a rainbow over his head, his face was sun-radiant, his legs pillars of fire. He had a small book open in his hand. He placed his right foot on the sea and his left foot on land, then called out thunderously, a lion roar. When he called out, the Seven Thunders called back. When the Seven Thunders spoke, I started to write it all down, but a voice out of Heaven stopped me, saying, “Seal with silence the Seven Thunders; don’t write a word.”</p>
+<p>Then the Angel I saw astride sea and land lifted his right hand to Heaven and swore by the One Living Forever and Ever, who created Heaven and everything in it, earth and everything in it, sea and everything in it, that time was up—that when the seventh Angel blew his trumpet, which he was about to do, the Mystery of God, all the plans he had revealed to his servants, the prophets, would be completed.</p>
+<p>The voice out of Heaven spoke to me again: “Go, take the book held open in the hand of the Angel astride sea and earth.” I went up to the Angel and said, “Give me the little book.” He said, “Take it, then eat it. It will taste sweet like honey, but turn sour in your stomach.” I took the little book from the Angel’s hand and it was sweet honey in my mouth, but when I swallowed, my stomach curdled. Then I was told, “You must go back and prophesy again over many peoples and nations and languages and kings.”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-11" data-chapter="11">
+  <h2>Revelation 11</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Two Witnesses 11 I was given a reed like a measuring rod and was told, “Go and measure the temple of God and the altar, with its worshipers. But exclude the outer court; do not measure it, because it has been given to the Gentiles. They will trample on the holy city for 42 months. And I will appoint my two witnesses, and they will prophesy for 1,260 days, clothed in sackcloth.” They are “the two olive trees” and the two lampstands, and “they stand before the Lord of the earth.” If anyone tries to harm them, fire comes from their mouths and devours their enemies. This is how anyone who wants to harm them must die. They have power to shut up the heavens so that it will not rain during the time they are prophesying; and they have power to turn the waters into blood and to strike the earth with every kind of plague as often as they want.</p>
+<p>Now when they have finished their testimony, the beast that comes up from the Abyss will attack them, and overpower and kill them. Their bodies will lie in the public square of the great city—which is figuratively called Sodom and Egypt—where also their Lord was crucified. For three and a half days some from every people, tribe, language and nation will gaze on their bodies and refuse them burial. The inhabitants of the earth will gloat over them and will celebrate by sending each other gifts, because these two prophets had tormented those who live on the earth.</p>
+<p>But after the three and a half days the breath of life from God entered them, and they stood on their feet, and terror struck those who saw them. Then they heard a loud voice from heaven saying to them, “Come up here.” And they went up to heaven in a cloud, while their enemies looked on.</p>
+<p>At that very hour there was a severe earthquake and a tenth of the city collapsed. Seven thousand people were killed in the earthquake, and the survivors were terrified and gave glory to the God of heaven.</p>
+<p>The second woe has passed; the third woe is coming soon.</p>
+<p>The Seventh Trumpet The seventh angel sounded his trumpet, and there were loud voices in heaven, which said:</p>
+<p>“The kingdom of the world has become the kingdom of our Lord and of his Messiah, and he will reign for ever and ever.”</p>
+<p>And the twenty-four elders, who were seated on their thrones before God, fell on their faces and worshiped God, saying:</p>
+<p>“We give thanks to you, Lord God Almighty, the One who is and who was, because you have taken your great power and have begun to reign. The nations were angry, and your wrath has come. The time has come for judging the dead, and for rewarding your servants the prophets and your people who revere your name, both great and small— and for destroying those who destroy the earth.”</p>
+<p>Then God’s temple in heaven was opened, and within his temple was seen the ark of his covenant. And there came flashes of lightning, rumblings, peals of thunder, an earthquake and a severe hailstorm.</p>
+<p>Footnotes Revelation 11:4 See Zech. 4:3,11,14.</p>
+<p>Revelation 11:11 Or Spirit (see Ezek. 37:5,14)</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Two Witnesses 11 I was given a stick for a measuring rod and told, “Get up and measure God’s Temple and Altar and everyone worshiping in it. Exclude the outside court; don’t measure it. It’s been handed over to non-Jewish outsiders. They’ll desecrate the Holy City for forty-two months.</p>
+<p>“Meanwhile, I’ll provide my two Witnesses. Dressed in sackcloth, they’ll prophesy for 1,260 days. These are the two Olive Trees, the two Lampstands, standing at attention before God on earth. If anyone tries to hurt them, a blast of fire from their mouths will incinerate them—burn them to a crisp just like that. They’ll have power to seal the sky so that it doesn’t rain for the time of their prophesying, power to turn rivers and springs to blood, power to hit earth with any and every disaster as often as they want.</p>
+<p>“When they’ve completed their witness, the Beast from the Abyss will emerge and fight them, conquer and kill them, leaving their corpses exposed on the street of the Great City spiritually called Sodom and Egypt, the same City where their Master was crucified. For three and a half days they’ll be there—exposed, prevented from getting a decent burial, stared at by the curious from all over the world. Those people will cheer at the spectacle, shouting ‘Good riddance!’ and calling for a celebration, for these two prophets pricked the conscience of all the people on earth, made it impossible for them to enjoy their sins.</p>
+<p>“Then, after three and a half days, the Living Spirit of God will enter them—they’re on their feet!—and all those gloating spectators will be scared to death.”</p>
+<p>I heard a strong voice out of Heaven calling, “Come up here!” and up they went to Heaven, wrapped in a cloud, their enemies watching it all. At that moment there was a gigantic earthquake—a tenth of the city fell to ruin, seven thousand perished in the earthquake, the rest frightened to the core of their being, frightened into giving honor to the God-of-Heaven.</p>
+<p>The second doom is past, the third doom coming right on its heels.</p>
+<p>The Last Trumpet Sounds The seventh Angel trumpeted. A crescendo of voices in Heaven sang out,</p>
+<p>The kingdom of the world is now the Kingdom of our God and his Messiah! He will rule forever and ever!</p>
+<p>The Twenty-four Elders seated before God on their thrones fell to their knees, worshiped, and sang,</p>
+<p>We thank you, O God, Sovereign-Strong, Who Is and Who Was . You took your great power and took over—reigned! The angry nations now get a taste of your anger. The time has come to judge the dead, to reward your servants, all prophets and saints, Reward small and great who fear your Name, and destroy the destroyers of earth.</p>
+<p>The doors of God’s Temple in Heaven flew open, and the Ark of his Covenant was clearly seen surrounded by flashes of lightning, loud shouts, peals of thunder, an earthquake, and a fierce hailstorm.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-12" data-chapter="12">
+  <h2>Revelation 12</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Woman and the Dragon 12 A great sign appeared in heaven: a woman clothed with the sun, with the moon under her feet and a crown of twelve stars on her head. She was pregnant and cried out in pain as she was about to give birth. Then another sign appeared in heaven: an enormous red dragon with seven heads and ten horns and seven crowns on its heads. Its tail swept a third of the stars out of the sky and flung them to the earth. The dragon stood in front of the woman who was about to give birth, so that it might devour her child the moment he was born. She gave birth to a son, a male child, who “will rule all the nations with an iron scepter.” And her child was snatched up to God and to his throne. The woman fled into the wilderness to a place prepared for her by God, where she might be taken care of for 1,260 days.</p>
+<p>Then war broke out in heaven. Michael and his angels fought against the dragon, and the dragon and his angels fought back. But he was not strong enough, and they lost their place in heaven. The great dragon was hurled down—that ancient serpent called the devil, or Satan, who leads the whole world astray. He was hurled to the earth, and his angels with him.</p>
+<p>Then I heard a loud voice in heaven say:</p>
+<p>“Now have come the salvation and the power and the kingdom of our God, and the authority of his Messiah. For the accuser of our brothers and sisters, who accuses them before our God day and night, has been hurled down. They triumphed over him by the blood of the Lamb and by the word of their testimony; they did not love their lives so much as to shrink from death. Therefore rejoice, you heavens and you who dwell in them! But woe to the earth and the sea, because the devil has gone down to you! He is filled with fury, because he knows that his time is short.”</p>
+<p>When the dragon saw that he had been hurled to the earth, he pursued the woman who had given birth to the male child. The woman was given the two wings of a great eagle, so that she might fly to the place prepared for her in the wilderness, where she would be taken care of for a time, times and half a time, out of the serpent’s reach. Then from his mouth the serpent spewed water like a river, to overtake the woman and sweep her away with the torrent. But the earth helped the woman by opening its mouth and swallowing the river that the dragon had spewed out of his mouth. Then the dragon was enraged at the woman and went off to wage war against the rest of her offspring—those who keep God’s commands and hold fast their testimony about Jesus.</p>
+<p>Footnotes Revelation 12:5 Psalm 2:9</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Woman, Her Son, and the Dragon 12 A great Sign appeared in Heaven: a Woman dressed all in sunlight, standing on the moon, and crowned with Twelve Stars. She was giving birth to a Child and cried out in the pain of childbirth.</p>
+<p>And then another Sign alongside the first: a huge and fiery Dragon! It had seven heads and ten horns, a crown on each of the seven heads. With one flick of its tail it knocked a third of the Stars from the sky and dumped them on earth. The Dragon crouched before the Woman in childbirth, poised to eat up the Child when it came.</p>
+<p>The Woman gave birth to a Son who will shepherd all nations with an iron rod. Her Son was seized and placed safely before God on his Throne. The Woman herself escaped to the desert to a place of safety prepared by God, all comforts provided her for 1,260 days.</p>
+<p>War broke out in Heaven. Michael and his Angels fought the Dragon. The Dragon and his Angels fought back, but were no match for Michael. They were cleared out of Heaven, not a sign of them left. The great Dragon—ancient Serpent, the one called Devil and Satan, the one who led the whole earth astray—thrown out, and all his Angels thrown out with him, thrown down to earth. Then I heard a strong voice out of Heaven saying,</p>
+<p>Salvation and power are established! Kingdom of our God, authority of his Messiah! The Accuser of our brothers and sisters thrown out, who accused them day and night before God. They defeated him through the blood of the Lamb and the bold word of their witness. They weren’t in love with themselves; they were willing to die for Christ. So rejoice, O Heavens, and all who live there, but doom to earth and sea, For the Devil’s come down on you with both feet; he’s had a great fall; He’s wild and raging with anger; he hasn’t much time and he knows it.</p>
+<p>When the Dragon saw he’d been thrown to earth, he went after the Woman who had given birth to the Man-Child. The Woman was given wings of a great eagle to fly to a place in the desert to be kept in safety and comfort for a time and times and half a time, safe and sound from the Serpent. The Serpent vomited a river of water to swamp and drown her, but earth came to her help, swallowing the water the Dragon spewed from its mouth. Helpless with rage, the Dragon raged at the Woman, then went off to make war with the rest of her children, the children who keep God’s commands and hold firm to the witness of Jesus.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-13" data-chapter="13">
+  <h2>Revelation 13</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Beast out of the Sea 13 The dragon stood on the shore of the sea. And I saw a beast coming out of the sea. It had ten horns and seven heads, with ten crowns on its horns, and on each head a blasphemous name. The beast I saw resembled a leopard, but had feet like those of a bear and a mouth like that of a lion. The dragon gave the beast his power and his throne and great authority. One of the heads of the beast seemed to have had a fatal wound, but the fatal wound had been healed. The whole world was filled with wonder and followed the beast. People worshiped the dragon because he had given authority to the beast, and they also worshiped the beast and asked, “Who is like the beast? Who can wage war against it?”</p>
+<p>The beast was given a mouth to utter proud words and blasphemies and to exercise its authority for forty-two months. It opened its mouth to blaspheme God, and to slander his name and his dwelling place and those who live in heaven. It was given power to wage war against God’s holy people and to conquer them. And it was given authority over every tribe, people, language and nation. All inhabitants of the earth will worship the beast—all whose names have not been written in the Lamb’s book of life, the Lamb who was slain from the creation of the world.</p>
+<p>Whoever has ears, let them hear.</p>
+<p>“If anyone is to go into captivity, into captivity they will go. If anyone is to be killed with the sword, with the sword they will be killed.”</p>
+<p>This calls for patient endurance and faithfulness on the part of God’s people.</p>
+<p>The Beast out of the Earth Then I saw a second beast, coming out of the earth. It had two horns like a lamb, but it spoke like a dragon. It exercised all the authority of the first beast on its behalf, and made the earth and its inhabitants worship the first beast, whose fatal wound had been healed. And it performed great signs, even causing fire to come down from heaven to the earth in full view of the people. Because of the signs it was given power to perform on behalf of the first beast, it deceived the inhabitants of the earth. It ordered them to set up an image in honor of the beast who was wounded by the sword and yet lived. The second beast was given power to give breath to the image of the first beast, so that the image could speak and cause all who refused to worship the image to be killed. It also forced all people, great and small, rich and poor, free and slave, to receive a mark on their right hands or on their foreheads, so that they could not buy or sell unless they had the mark, which is the name of the beast or the number of its name.</p>
+<p>This calls for wisdom. Let the person who has insight calculate the number of the beast, for it is the number of a man. That number is 666.</p>
+<p>Footnotes Revelation 13:1 Some manuscripts And I</p>
+<p>Revelation 13:8 Or written from the creation of the world in the book of life belonging to the Lamb who was slain</p>
+<p>Revelation 13:10 Some manuscripts anyone kills</p>
+<p>Revelation 13:10 Jer. 15:2</p>
+<p>Revelation 13:18 Or is humanity’s number</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Beast from the Sea 13 And the Dragon stood on the shore of the sea. I saw a Beast rising from the sea. It had ten horns and seven heads—on each horn a crown, and each head inscribed with a blasphemous name. The Beast I saw looked like a leopard with bear paws and a lion’s mouth. The Dragon turned over its power to it, its throne and great authority.</p>
+<p>One of the Beast’s heads looked as if it had been struck a deathblow, and then healed. The whole earth was agog, gaping at the Beast. They worshiped the Dragon who gave the Beast authority, and they worshiped the Beast, exclaiming, “There’s never been anything like the Beast! No one would dare go to war with the Beast!”</p>
+<p>The Beast had a loud mouth, boastful and blasphemous. It could do anything it wanted for forty-two months. It yelled blasphemies against God, blasphemed his Name, blasphemed his Church, especially those already dwelling with God in Heaven. It was permitted to make war on God’s holy people and conquer them. It held absolute sway over all tribes and peoples, tongues and races. Everyone on earth whose name was not written from the world’s foundation in the slaughtered Lamb’s Book of Life will worship the Beast.</p>
+<p>Are you listening to this? They’ve made their bed; now they must lie in it. Anyone marked for prison goes straight to prison; anyone pulling a sword goes down by the sword. Meanwhile, God’s holy people passionately and faithfully stand their ground.</p>
+<p>The Beast from Under the Ground I saw another Beast rising out of the ground. It had two horns like a lamb but sounded like a dragon when it spoke. It was a puppet of the first Beast, made earth and everyone in it worship the first Beast, which had been healed of its deathblow.</p>
+<p>This second Beast worked magical signs, dazzling people by making fire come down from Heaven. It used the magic it got from the Beast to dupe earth dwellers, getting them to make an image of the Beast that received the deathblow and lived. It was able to animate the image of the Beast so that it talked, and then arrange that anyone not worshiping the Beast would be killed. It forced all people, small and great, rich and poor, free and slave, to have a mark on the right hand or forehead. Without the mark of the name of the Beast or the number of its name, it was impossible to buy or sell anything.</p>
+<p>Solve a riddle: Put your heads together and figure out the meaning of the number of the Beast. It’s a human number: 666.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-14" data-chapter="14">
+  <h2>Revelation 14</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Lamb and the 144,000 14 Then I looked, and there before me was the Lamb, standing on Mount Zion, and with him 144,000 who had his name and his Father’s name written on their foreheads. And I heard a sound from heaven like the roar of rushing waters and like a loud peal of thunder. The sound I heard was like that of harpists playing their harps. And they sang a new song before the throne and before the four living creatures and the elders. No one could learn the song except the 144,000 who had been redeemed from the earth. These are those who did not defile themselves with women, for they remained virgins. They follow the Lamb wherever he goes. They were purchased from among mankind and offered as firstfruits to God and the Lamb. No lie was found in their mouths; they are blameless.</p>
+<p>The Three Angels Then I saw another angel flying in midair, and he had the eternal gospel to proclaim to those who live on the earth—to every nation, tribe, language and people. He said in a loud voice, “Fear God and give him glory, because the hour of his judgment has come. Worship him who made the heavens, the earth, the sea and the springs of water.”</p>
+<p>A second angel followed and said, “‘Fallen! Fallen is Babylon the Great,’ which made all the nations drink the maddening wine of her adulteries.”</p>
+<p>A third angel followed them and said in a loud voice: “If anyone worships the beast and its image and receives its mark on their forehead or on their hand, they, too, will drink the wine of God’s fury, which has been poured full strength into the cup of his wrath. They will be tormented with burning sulfur in the presence of the holy angels and of the Lamb. And the smoke of their torment will rise for ever and ever. There will be no rest day or night for those who worship the beast and its image, or for anyone who receives the mark of its name.” This calls for patient endurance on the part of the people of God who keep his commands and remain faithful to Jesus.</p>
+<p>Then I heard a voice from heaven say, “Write this: Blessed are the dead who die in the Lord from now on.”</p>
+<p>“Yes,” says the Spirit, “they will rest from their labor, for their deeds will follow them.”</p>
+<p>Harvesting the Earth and Trampling the Winepress I looked, and there before me was a white cloud, and seated on the cloud was one like a son of man with a crown of gold on his head and a sharp sickle in his hand. Then another angel came out of the temple and called in a loud voice to him who was sitting on the cloud, “Take your sickle and reap, because the time to reap has come, for the harvest of the earth is ripe.” So he who was seated on the cloud swung his sickle over the earth, and the earth was harvested.</p>
+<p>Another angel came out of the temple in heaven, and he too had a sharp sickle. Still another angel, who had charge of the fire, came from the altar and called in a loud voice to him who had the sharp sickle, “Take your sharp sickle and gather the clusters of grapes from the earth’s vine, because its grapes are ripe.” The angel swung his sickle on the earth, gathered its grapes and threw them into the great winepress of God’s wrath. They were trampled in the winepress outside the city, and blood flowed out of the press, rising as high as the horses’ bridles for a distance of 1,600 stadia.</p>
+<p>Footnotes Revelation 14:8 Isaiah 21:9</p>
+<p>Revelation 14:14 See Daniel 7:13.</p>
+<p>Revelation 14:20 That is, about 180 miles or about 300 kilometers</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>A Perfect Offering 14 I saw—it took my breath away!—the Lamb standing on Mount Zion, 144,000 standing there with him, his Name and the Name of his Father inscribed on their foreheads. And I heard a voice out of Heaven, the sound like rapids, like the crash of thunder.</p>
+<p>And then I heard music, harp music and the harpists singing a new song before the Throne and the Four Animals and the Elders. Only the 144,000 could learn to sing the song. They were bought from earth, lived without compromise, virgin-fresh before God. Wherever the Lamb went, they followed. They were bought from humankind, firstfruits of the harvest for God and the Lamb. Not a false word in their mouths. A perfect offering.</p>
+<p>Voices from Heaven I saw another Angel soaring in Middle-Heaven. He had an Eternal Message to preach to all who were still on earth, every nation and tribe, every tongue and people. He preached in a loud voice, “Fear God and give him glory! His hour of judgment has come! Worship the Maker of Heaven and earth, salt sea and fresh water!”</p>
+<p>A second Angel followed, calling out, “Ruined, ruined, Great Babylon ruined! She made all the nations drunk on the wine of her whoring!”</p>
+<p>A third Angel followed, shouting, warning, “If anyone worships the Beast and its image and takes the mark on forehead or hand, that person will drink the wine of God’s wrath, prepared unmixed in his chalice of anger, and suffer torment from fire and brimstone in the presence of Holy Angels, in the presence of the Lamb. Smoke from their torment will rise age after age. No respite for those who worship the Beast and its image, who take the mark of its name.”</p>
+<p>Meanwhile, the saints stand passionately patient, keeping God’s commands, staying faithful to Jesus.</p>
+<p>I heard a voice out of Heaven, “Write this: Blessed are those who die in the Master from now on; how blessed to die that way!”</p>
+<p>“Yes,” says the Spirit, “and blessed rest from their hard, hard work. None of what they’ve done is wasted; God blesses them for it all in the end.”</p>
+<p>Harvest Time I looked up, I caught my breath!—a white cloud and one like the Son of Man sitting on it. He wore a gold crown and held a sharp sickle. Another Angel came out of the Temple, shouting to the Cloud-Enthroned, “Swing your sickle and reap. It’s harvest time. Earth’s harvest is ripe for reaping.” The Cloud-Enthroned gave a mighty sweep of his sickle, began harvesting earth in a stroke.</p>
+<p>Then another Angel came out of the Temple in Heaven. He also had a sharp sickle. Yet another Angel, the one in charge of tending the fire, came from the Altar. He thundered to the Angel who held the sharp sickle, “Swing your sharp sickle. Harvest earth’s vineyard. The grapes are bursting with ripeness.”</p>
+<p>The Angel swung his sickle, harvested earth’s vintage, and heaved it into the winepress, the giant winepress of God’s wrath. The winepress was outside the City. As the vintage was trodden, blood poured from the winepress as high as a horse’s bridle, a river of blood for two hundred miles.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-15" data-chapter="15">
+  <h2>Revelation 15</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>Seven Angels With Seven Plagues 15 I saw in heaven another great and marvelous sign: seven angels with the seven last plagues—last, because with them God’s wrath is completed. And I saw what looked like a sea of glass glowing with fire and, standing beside the sea, those who had been victorious over the beast and its image and over the number of its name. They held harps given them by God and sang the song of God’s servant Moses and of the Lamb:</p>
+<p>“Great and marvelous are your deeds, Lord God Almighty. Just and true are your ways, King of the nations. Who will not fear you, Lord, and bring glory to your name? For you alone are holy. All nations will come and worship before you, for your righteous acts have been revealed.”</p>
+<p>After this I looked, and I saw in heaven the temple—that is, the tabernacle of the covenant law—and it was opened. Out of the temple came the seven angels with the seven plagues. They were dressed in clean, shining linen and wore golden sashes around their chests. Then one of the four living creatures gave to the seven angels seven golden bowls filled with the wrath of God, who lives for ever and ever. And the temple was filled with smoke from the glory of God and from his power, and no one could enter the temple until the seven plagues of the seven angels were completed.</p>
+<p>Footnotes Revelation 15:3 Some manuscripts ages</p>
+<p>Revelation 15:4 Phrases in this song are drawn from Psalm 111:2,3; Deut. 32:4; Jer. 10:7; Psalms 86:9; 98:2.</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Song of Moses, the Song of the Lamb 15 I saw another Sign in Heaven, huge and breathtaking: seven Angels with seven disasters. These are the final disasters, the wrap-up of God’s wrath.</p>
+<p>I saw something like a sea made of glass, the glass all shot through with fire. Carrying harps of God, triumphant over the Beast, its image, and the number of its name, the saved ones stood on the sea of glass. They sang the Song of Moses, servant of God; they sang the Song of the Lamb:</p>
+<p>Mighty your acts and marvelous, O God, the Sovereign-Strong! Righteous your ways and true, King of the nations! Who can fail to fear you, God, give glory to your Name? Because you and you only are holy, all nations will come and worship you, because they see your judgments are right.</p>
+<p>Then I saw the doors of the Temple, the Tent of Witness in Heaven, open wide. The Seven Angels carrying the seven disasters came out of the Temple. They were dressed in clean, bright linen and wore gold vests. One of the Four Animals handed the Seven Angels seven gold bowls, brimming with the wrath of God, who lives forever and ever. Smoke from God’s glory and power poured out of the Temple. No one was permitted to enter the Temple until the seven disasters of the Seven Angels were finished.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-16" data-chapter="16">
+  <h2>Revelation 16</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Seven Bowls of God’s Wrath 16 Then I heard a loud voice from the temple saying to the seven angels, “Go, pour out the seven bowls of God’s wrath on the earth.”</p>
+<p>The first angel went and poured out his bowl on the land, and ugly, festering sores broke out on the people who had the mark of the beast and worshiped its image.</p>
+<p>The second angel poured out his bowl on the sea, and it turned into blood like that of a dead person, and every living thing in the sea died.</p>
+<p>The third angel poured out his bowl on the rivers and springs of water, and they became blood. Then I heard the angel in charge of the waters say:</p>
+<p>“You are just in these judgments, O Holy One, you who are and who were; for they have shed the blood of your holy people and your prophets, and you have given them blood to drink as they deserve.”</p>
+<p>And I heard the altar respond:</p>
+<p>“Yes, Lord God Almighty, true and just are your judgments.”</p>
+<p>The fourth angel poured out his bowl on the sun, and the sun was allowed to scorch people with fire. They were seared by the intense heat and they cursed the name of God, who had control over these plagues, but they refused to repent and glorify him.</p>
+<p>The fifth angel poured out his bowl on the throne of the beast, and its kingdom was plunged into darkness. People gnawed their tongues in agony and cursed the God of heaven because of their pains and their sores, but they refused to repent of what they had done.</p>
+<p>The sixth angel poured out his bowl on the great river Euphrates, and its water was dried up to prepare the way for the kings from the East. Then I saw three impure spirits that looked like frogs; they came out of the mouth of the dragon, out of the mouth of the beast and out of the mouth of the false prophet. They are demonic spirits that perform signs, and they go out to the kings of the whole world, to gather them for the battle on the great day of God Almighty.</p>
+<p>“Look, I come like a thief! Blessed is the one who stays awake and remains clothed, so as not to go naked and be shamefully exposed.”</p>
+<p>Then they gathered the kings together to the place that in Hebrew is called Armageddon.</p>
+<p>The seventh angel poured out his bowl into the air, and out of the temple came a loud voice from the throne, saying, “It is done!” Then there came flashes of lightning, rumblings, peals of thunder and a severe earthquake. No earthquake like it has ever occurred since mankind has been on earth, so tremendous was the quake. The great city split into three parts, and the cities of the nations collapsed. God remembered Babylon the Great and gave her the cup filled with the wine of the fury of his wrath. Every island fled away and the mountains could not be found. From the sky huge hailstones, each weighing about a hundred pounds, fell on people. And they cursed God on account of the plague of hail, because the plague was so terrible.</p>
+<p>Footnotes Revelation 16:21 Or about 45 kilograms</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>Pouring Out the Seven Disasters 16 I heard a shout of command from the Temple to the Seven Angels: “Begin! Pour out the seven bowls of God’s wrath on earth!”</p>
+<p>The first Angel stepped up and poured his bowl out on earth: Loathsome, stinking sores erupted on all who had taken the mark of the Beast and worshiped its image.</p>
+<p>The second Angel poured his bowl on the sea: The sea coagulated into blood, and everything in it died.</p>
+<p>The third Angel poured his bowl on rivers and springs: The waters turned to blood. I heard the Angel of Waters say,</p>
+<p>Righteous you are, and your judgments are righteous, The Is, The Was, The Holy. They poured out the blood of saints and prophets so you’ve given them blood to drink— they’ve gotten what they deserve!</p>
+<p>Just then I heard the Altar chime in,</p>
+<p>Yes, O God, the Sovereign-Strong! Your judgments are true and just!</p>
+<p>The fourth Angel poured his bowl on the sun: Fire blazed from the sun and scorched men and women. Burned and blistered, they cursed God’s Name, the God behind these disasters. They refused to repent, refused to honor God.</p>
+<p>The fifth Angel poured his bowl on the throne of the Beast: Its kingdom fell into sudden eclipse. Mad with pain, men and women bit and chewed their tongues, cursed the God-of-Heaven for their torment and sores, and refused to repent and change their ways.</p>
+<p>The sixth Angel poured his bowl on the great Euphrates River: It dried up to nothing. The dry riverbed became a fine roadbed for the kings from the East. From the mouths of the Dragon, the Beast, and the False Prophet I saw three foul demons crawl out—they looked like frogs. These are demon spirits performing signs. They’re after the kings of the whole world to get them gathered for battle on the Great Day of God, the Sovereign-Strong.</p>
+<p>“Keep watch! I come unannounced, like a thief. You’re blessed if, awake and dressed, you’re ready for me. Too bad if you’re found running through the streets, naked and ashamed.”</p>
+<p>The frog-demons gathered the kings together at the place called in Hebrew Armageddon .</p>
+<p>The seventh Angel poured his bowl into the air: From the Throne in the Temple came a shout, “Done!” followed by lightning flashes and shouts, thunder crashes and a colossal earthquake—a huge and devastating earthquake, never an earthquake like it since time began. The Great City split three ways, the cities of the nations toppled to ruin. Great Babylon had to drink the wine of God’s raging anger—God remembered to give her the cup! Every island fled and not a mountain was to be found. Hailstones weighing close to a hundred pounds plummeted, crushing and smashing men and women as they cursed God for the hail, the epic disaster of hail.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-17" data-chapter="17">
+  <h2>Revelation 17</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>Babylon, the Prostitute on the Beast 17 One of the seven angels who had the seven bowls came and said to me, “Come, I will show you the punishment of the great prostitute, who sits by many waters. With her the kings of the earth committed adultery, and the inhabitants of the earth were intoxicated with the wine of her adulteries.”</p>
+<p>Then the angel carried me away in the Spirit into a wilderness. There I saw a woman sitting on a scarlet beast that was covered with blasphemous names and had seven heads and ten horns. The woman was dressed in purple and scarlet, and was glittering with gold, precious stones and pearls. She held a golden cup in her hand, filled with abominable things and the filth of her adulteries. The name written on her forehead was a mystery:</p>
+<p>babylon the great</p>
+<p>the mother of prostitutes</p>
+<p>and of the abominations of the earth .</p>
+<p>I saw that the woman was drunk with the blood of God’s holy people, the blood of those who bore testimony to Jesus.</p>
+<p>When I saw her, I was greatly astonished. Then the angel said to me: “Why are you astonished? I will explain to you the mystery of the woman and of the beast she rides, which has the seven heads and ten horns. The beast, which you saw, once was, now is not, and yet will come up out of the Abyss and go to its destruction. The inhabitants of the earth whose names have not been written in the book of life from the creation of the world will be astonished when they see the beast, because it once was, now is not, and yet will come.</p>
+<p>“This calls for a mind with wisdom. The seven heads are seven hills on which the woman sits. They are also seven kings. Five have fallen, one is, the other has not yet come; but when he does come, he must remain for only a little while. The beast who once was, and now is not, is an eighth king. He belongs to the seven and is going to his destruction.</p>
+<p>“The ten horns you saw are ten kings who have not yet received a kingdom, but who for one hour will receive authority as kings along with the beast. They have one purpose and will give their power and authority to the beast. They will wage war against the Lamb, but the Lamb will triumph over them because he is Lord of lords and King of kings—and with him will be his called, chosen and faithful followers.”</p>
+<p>Then the angel said to me, “The waters you saw, where the prostitute sits, are peoples, multitudes, nations and languages. The beast and the ten horns you saw will hate the prostitute. They will bring her to ruin and leave her naked; they will eat her flesh and burn her with fire. For God has put it into their hearts to accomplish his purpose by agreeing to hand over to the beast their royal authority, until God’s words are fulfilled. The woman you saw is the great city that rules over the kings of the earth.”</p>
+<p>Cross references Revelation 17:1 : S Rev 15:1</p>
+<p>Revelation 17:1 : Rev 15:7</p>
+<p>Revelation 17:1 : Rev 16:19</p>
+<p>Revelation 17:1 : ver 5, 15, 16; Isa 23:17; Rev 19:2</p>
+<p>Revelation 17:1 : Jer 51:13</p>
+<p>Revelation 17:2 : S Rev 14:8</p>
+<p>Revelation 17:3 : S Rev 1:10</p>
+<p>Revelation 17:3 : Rev 12:6, 14</p>
+<p>Revelation 17:3 : Rev 18:12, 16</p>
+<p>Revelation 17:3 : Rev 13:1</p>
+<p>Revelation 17:3 : S Rev 12:3</p>
+<p>Revelation 17:4 : Eze 28:13; Rev 18:16</p>
+<p>Revelation 17:4 : Jer 51:7; Rev 18:6</p>
+<p>Revelation 17:4 : ver 2; S Rev 14:8</p>
+<p>Revelation 17:5 : ver 7</p>
+<p>Revelation 17:5 : S Rev 14:8</p>
+<p>Revelation 17:5 : ver 1, 2</p>
+<p>Revelation 17:6 : Rev 16:6; 18:24</p>
+<p>Revelation 17:7 : ver 5</p>
+<p>Revelation 17:7 : ver 3; S Rev 12:3</p>
+<p>Revelation 17:8 : S Lk 8:31</p>
+<p>Revelation 17:8 : Rev 13:10</p>
+<p>Revelation 17:8 : S Rev 3:10</p>
+<p>Revelation 17:8 : S Rev 20:12</p>
+<p>Revelation 17:8 : Rev 13:3</p>
+<p>Revelation 17:9 : Rev 13:18</p>
+<p>Revelation 17:9 : ver 3</p>
+<p>Revelation 17:11 : ver 8</p>
+<p>Revelation 17:12 : S Rev 12:3</p>
+<p>Revelation 17:12 : Rev 18:10, 17, 19</p>
+<p>Revelation 17:13 : ver 17</p>
+<p>Revelation 17:14 : S Rev 16:14</p>
+<p>Revelation 17:14 : S Jn 16:33</p>
+<p>Revelation 17:14 : S 1Ti 6:15</p>
+<p>Revelation 17:14 : Mt 22:14</p>
+<p>Revelation 17:15 : ver 1; Isa 8:7; Jer 47:2</p>
+<p>Revelation 17:15 : S Rev 13:7</p>
+<p>Revelation 17:16 : S Rev 12:3</p>
+<p>Revelation 17:16 : ver 1</p>
+<p>Revelation 17:16 : Rev 18:17, 19</p>
+<p>Revelation 17:16 : Eze 16:37, 39</p>
+<p>Revelation 17:16 : Rev 19:18</p>
+<p>Revelation 17:16 : Rev 18:8</p>
+<p>Revelation 17:17 : 2Co 8:16</p>
+<p>Revelation 17:17 : ver 13</p>
+<p>Revelation 17:17 : Jer 39:16; Rev 10:7</p>
+<p>Revelation 17:18 : Rev 16:19; 18:10, 18, 19, 21</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>Great Babylon, Mother of Whores 17 One of the Seven Angels who carried the seven bowls came and invited me, “Come, I’ll show you the judgment of the great Whore who sits enthroned over many waters, the Whore with whom the kings of the earth have gone whoring, show you the judgment on earth dwellers drunk on her whorish lust.”</p>
+<p>In the Spirit he carried me out in the desert. I saw a woman mounted on a Scarlet Beast. Stuffed with blasphemies, the Beast had seven heads and ten horns. The woman was dressed in purple and scarlet, festooned with gold and gems and pearls. She held a gold chalice in her hand, brimming with defiling obscenities, her foul fornications. A riddle-name was branded on her forehead: great babylon, mother of whores and abominations of the earth . I could see that the woman was drunk, drunk on the blood of God’s holy people, drunk on the blood of the martyrs of Jesus.</p>
+<p>Astonished, I rubbed my eyes. I shook my head in wonder. The Angel said, “Does this surprise you? Let me tell you the riddle of the woman and the Beast she rides, the Beast with seven heads and ten horns. The Beast you saw once was, is no longer, and is about to ascend from the Abyss and head straight for Hell. Earth dwellers whose names weren’t written in the Book of Life from the foundation of the world will be dazzled when they see the Beast that once was, is no longer, and is to come.</p>
+<p>“But don’t drop your guard. Use your head. The seven heads are seven hills; they are where the woman sits. They are also seven kings: five dead, one living, the other not yet here—and when he does come his time will be brief. The Beast that once was and is no longer is both an eighth and one of the seven—and headed for Hell.</p>
+<p>“The ten horns you saw are ten kings, but they’re not yet in power. They will come to power with the Scarlet Beast, but won’t last long—a very brief reign. These kings will agree to turn over their power and authority to the Beast. They will go to war against the Lamb but the Lamb will defeat them, proof that he is Lord over all lords, King over all kings, and those with him will be the called, chosen, and faithful.”</p>
+<p>The Angel continued, “The waters you saw on which the Whore was enthroned are peoples and crowds, nations and languages. And the ten horns you saw, together with the Beast, will turn on the Whore—they’ll hate her, violate her, strip her naked, rip her apart with their teeth, then set fire to her. It was God who put the idea in their heads to turn over their rule to the Beast until the words of God are completed. The woman you saw is the great city, tyrannizing the kings of the earth.”</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-18" data-chapter="18">
+  <h2>Revelation 18</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>Lament Over Fallen Babylon 18 After this I saw another angel coming down from heaven. He had great authority, and the earth was illuminated by his splendor. With a mighty voice he shouted:</p>
+<p>“‘Fallen! Fallen is Babylon the Great!’ She has become a dwelling for demons and a haunt for every impure spirit, a haunt for every unclean bird, a haunt for every unclean and detestable animal. For all the nations have drunk the maddening wine of her adulteries. The kings of the earth committed adultery with her, and the merchants of the earth grew rich from her excessive luxuries.”</p>
+<p>Warning to Escape Babylon’s Judgment Then I heard another voice from heaven say:</p>
+<p>“‘Come out of her, my people,’ so that you will not share in her sins, so that you will not receive any of her plagues; for her sins are piled up to heaven, and God has remembered her crimes. Give back to her as she has given; pay her back double for what she has done. Pour her a double portion from her own cup. Give her as much torment and grief as the glory and luxury she gave herself. In her heart she boasts, ‘I sit enthroned as queen. I am not a widow; I will never mourn.’ Therefore in one day her plagues will overtake her: death, mourning and famine. She will be consumed by fire, for mighty is the Lord God who judges her.</p>
+<p>Threefold Woe Over Babylon’s Fall “When the kings of the earth who committed adultery with her and shared her luxury see the smoke of her burning, they will weep and mourn over her. Terrified at her torment, they will stand far off and cry:</p>
+<p>“‘Woe! Woe to you, great city, you mighty city of Babylon! In one hour your doom has come!’</p>
+<p>“The merchants of the earth will weep and mourn over her because no one buys their cargoes anymore— cargoes of gold, silver, precious stones and pearls; fine linen, purple, silk and scarlet cloth; every sort of citron wood, and articles of every kind made of ivory, costly wood, bronze, iron and marble; cargoes of cinnamon and spice, of incense, myrrh and frankincense, of wine and olive oil, of fine flour and wheat; cattle and sheep; horses and carriages; and human beings sold as slaves.</p>
+<p>“They will say, ‘The fruit you longed for is gone from you. All your luxury and splendor have vanished, never to be recovered.’ The merchants who sold these things and gained their wealth from her will stand far off, terrified at her torment. They will weep and mourn and cry out:</p>
+<p>“‘Woe! Woe to you, great city, dressed in fine linen, purple and scarlet, and glittering with gold, precious stones and pearls! In one hour such great wealth has been brought to ruin!’</p>
+<p>“Every sea captain, and all who travel by ship, the sailors, and all who earn their living from the sea, will stand far off. When they see the smoke of her burning, they will exclaim, ‘Was there ever a city like this great city?’ They will throw dust on their heads, and with weeping and mourning cry out:</p>
+<p>“‘Woe! Woe to you, great city, where all who had ships on the sea became rich through her wealth! In one hour she has been brought to ruin!’</p>
+<p>“Rejoice over her, you heavens! Rejoice, you people of God! Rejoice, apostles and prophets! For God has judged her with the judgment she imposed on you.”</p>
+<p>The Finality of Babylon’s Doom Then a mighty angel picked up a boulder the size of a large millstone and threw it into the sea, and said:</p>
+<p>“With such violence the great city of Babylon will be thrown down, never to be found again. The music of harpists and musicians, pipers and trumpeters, will never be heard in you again. No worker of any trade will ever be found in you again. The sound of a millstone will never be heard in you again. The light of a lamp will never shine in you again. The voice of bridegroom and bride will never be heard in you again. Your merchants were the world’s important people. By your magic spell all the nations were led astray. In her was found the blood of prophets and of God’s holy people, of all who have been slaughtered on the earth.”</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>Doom to the City of Darkness 18 Following this I saw another Angel descend from Heaven. His authority was immense, his glory flooded earth with brightness, his voice thunderous:</p>
+<p>Ruined, ruined, Great Babylon, ruined! A ghost town for demons is all that’s left! A garrison of carrion spirits, garrison of loathsome, carrion birds. All nations drank the wild wine of her whoring; kings of the earth went whoring with her; entrepreneurs made millions exploiting her.</p>
+<p>Just then I heard another shout out of Heaven:</p>
+<p>Get out, my people, as fast as you can, so you don’t get mixed up in her sins, so you don’t get caught in her doom. Her sins stink to high Heaven; God has remembered every evil she’s done. Give her back what she’s given, double what she’s doubled in her works, double the recipe in the cup she mixed; Bring her flaunting and wild ways to torment and tears. Because she gloated, “I’m queen over all, and no widow, never a tear on my face,” In one day, disasters will crush her— death, heartbreak, and famine— Then she’ll be burned by fire, because God, the Strong God who judges her, has had enough.</p>
+<p>“The kings of the earth will see the smoke of her burning, and they’ll cry and carry on, the kings who went night after night to her brothel. They’ll keep their distance for fear they’ll get burned, and they’ll cry their lament:</p>
+<p>Doom, doom, the great city doomed! City of Babylon, strong city! In one hour it’s over, your judgment come!</p>
+<p>“The traders will cry and carry on because the bottom dropped out of business, no more market for their goods: gold, silver, precious gems, pearls; fabrics of fine linen, purple, silk, scarlet; perfumed wood and vessels of ivory, precious woods, bronze, iron, and marble; cinnamon and spice, incense, myrrh, and frankincense; wine and oil, flour and wheat; cattle, sheep, horses, and chariots. And slaves—their terrible traffic in human lives.</p>
+<p>Everything you’ve lived for, gone! All delicate and delectable luxury, lost! Not a scrap, not a thread to be found!</p>
+<p>“The traders who made millions off her kept their distance for fear of getting burned, and cried and carried on all the more:</p>
+<p>Doom, doom, the great city doomed! Dressed in the latest fashions, adorned with the finest jewels, in one hour such wealth wiped out!</p>
+<p>“All the ship captains and travelers by sea, sailors and toilers of the sea, stood off at a distance and cried their lament when they saw the smoke from her burning: ‘Oh, what a city! There was never a city like her!’ They threw dust on their heads and cried as if the world had come to an end:</p>
+<p>Doom, doom, the great city doomed! All who owned ships or did business by sea Got rich on her getting and spending. And now it’s over—wiped out in one hour!</p>
+<p>“O Heaven, celebrate! And join in, saints, apostles, and prophets! God has judged her; every wrong you suffered from her has been judged.”</p>
+<p>A strong Angel reached for a boulder—huge, like a millstone—and heaved it into the sea, saying,</p>
+<p>Heaved and sunk, the great city Babylon, sunk in the sea, not a sign of her ever again. Silent the music of harpists and singers— you’ll never hear flutes and trumpets again. Artisans of every kind—gone; you’ll never see their likes again. The voice of a millstone grinding falls dumb; you’ll never hear that sound again. The light from lamps, never again; never again laughter of bride and groom. Her traders robbed the whole earth blind, and by black-magic arts deceived the nations. The only thing left of Babylon is blood— the blood of saints and prophets, the murdered and the martyred.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-19" data-chapter="19">
+  <h2>Revelation 19</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>Threefold Hallelujah Over Babylon’s Fall 19 After this I heard what sounded like the roar of a great multitude in heaven shouting:</p>
+<p>“Hallelujah! Salvation and glory and power belong to our God, for true and just are his judgments. He has condemned the great prostitute who corrupted the earth by her adulteries. He has avenged on her the blood of his servants.”</p>
+<p>And again they shouted:</p>
+<p>“Hallelujah! The smoke from her goes up for ever and ever.”</p>
+<p>The twenty-four elders and the four living creatures fell down and worshiped God, who was seated on the throne. And they cried:</p>
+<p>“Amen, Hallelujah!”</p>
+<p>Then a voice came from the throne, saying:</p>
+<p>“Praise our God, all you his servants, you who fear him, both great and small!”</p>
+<p>Then I heard what sounded like a great multitude, like the roar of rushing waters and like loud peals of thunder, shouting:</p>
+<p>“Hallelujah! For our Lord God Almighty reigns. Let us rejoice and be glad and give him glory! For the wedding of the Lamb has come, and his bride has made herself ready. Fine linen, bright and clean, was given her to wear.”</p>
+<p>(Fine linen stands for the righteous acts of God’s holy people.)</p>
+<p>Then the angel said to me, “Write this: Blessed are those who are invited to the wedding supper of the Lamb!” And he added, “These are the true words of God.”</p>
+<p>At this I fell at his feet to worship him. But he said to me, “Don’t do that! I am a fellow servant with you and with your brothers and sisters who hold to the testimony of Jesus. Worship God! For it is the Spirit of prophecy who bears testimony to Jesus.”</p>
+<p>The Heavenly Warrior Defeats the Beast I saw heaven standing open and there before me was a white horse, whose rider is called Faithful and True. With justice he judges and wages war. His eyes are like blazing fire, and on his head are many crowns. He has a name written on him that no one knows but he himself. He is dressed in a robe dipped in blood, and his name is the Word of God. The armies of heaven were following him, riding on white horses and dressed in fine linen, white and clean. Coming out of his mouth is a sharp sword with which to strike down the nations. “He will rule them with an iron scepter.” He treads the winepress of the fury of the wrath of God Almighty. On his robe and on his thigh he has this name written:</p>
+<p>king of kings and lord of lords .</p>
+<p>And I saw an angel standing in the sun, who cried in a loud voice to all the birds flying in midair, “Come, gather together for the great supper of God, so that you may eat the flesh of kings, generals, and the mighty, of horses and their riders, and the flesh of all people, free and slave, great and small.”</p>
+<p>Then I saw the beast and the kings of the earth and their armies gathered together to wage war against the rider on the horse and his army. But the beast was captured, and with it the false prophet who had performed the signs on its behalf. With these signs he had deluded those who had received the mark of the beast and worshiped its image. The two of them were thrown alive into the fiery lake of burning sulfur. The rest were killed with the sword coming out of the mouth of the rider on the horse, and all the birds gorged themselves on their flesh.</p>
+<p>Footnotes Revelation 19:15 Psalm 2:9</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>The Sound of Hallelujahs 19 I heard a sound like massed choirs in Heaven singing,</p>
+<p>Hallelujah! The salvation and glory and power are God’s— his judgments true, his judgments just. He judged the great Whore who corrupted the earth with her lust. He avenged on her the blood of his servants.</p>
+<p>Then, more singing:</p>
+<p>Hallelujah! The smoke from her burning billows up to high Heaven forever and ever and ever.</p>
+<p>The Twenty-four Elders and the Four Animals fell to their knees and worshiped God on his Throne, praising,</p>
+<p>Amen! Yes! Hallelujah!</p>
+<p>From the Throne came a shout, a command:</p>
+<p>Praise our God, all you his servants, All you who fear him, small and great!</p>
+<p>Then I heard the sound of massed choirs, the sound of mighty rapids, the sound of strong thunder:</p>
+<p>Hallelujah! The Master reigns, our God, the Sovereign-Strong! Let us celebrate, let us rejoice, let us give him the glory! The Marriage of the Lamb has come; his Wife has made herself ready. She was given a bridal gown of bright and shining linen. The linen is the righteousness of the saints.</p>
+<p>The Angel said to me, “Write this: ‘Blessed are those invited to the Wedding Supper of the Lamb.’” He added, “These are the true words of God!”</p>
+<p>I fell at his feet to worship him, but he wouldn’t let me. “Don’t do that,” he said. “I’m a servant just like you, and like your brothers and sisters who hold to the witness of Jesus. The witness of Jesus is the spirit of prophecy.”</p>
+<p>A White Horse and Its Rider Then I saw Heaven open wide—and oh! a white horse and its Rider. The Rider, named Faithful and True, judges and makes war in pure righteousness. His eyes are a blaze of fire, on his head many crowns. He has a Name inscribed that’s known only to himself. He is dressed in a robe soaked with blood, and he is addressed as “Word of God.” The armies of Heaven, mounted on white horses and dressed in dazzling white linen, follow him. A sharp sword comes out of his mouth so he can subdue the nations, then rule them with a rod of iron. He treads the winepress of the raging wrath of God, the Sovereign-Strong. On his robe and thigh is written, King of kings, Lord of lords.</p>
+<p>I saw an Angel standing in the sun, shouting to all flying birds in Middle-Heaven, “Come to the Great Supper of God! Feast on the flesh of kings and captains and champions, horses and their riders. Eat your fill of them all—free and slave, small and great!”</p>
+<p>I saw the Beast and, assembled with him, earth’s kings and their armies, ready to make war against the One on the horse and his army. The Beast was taken, and with him, his puppet, the False Prophet, who used signs to dazzle and deceive those who had taken the mark of the Beast and worshiped his image. They were thrown alive, those two, into Lake Fire and Brimstone. The rest were killed by the sword of the One on the horse, the sword that comes from his mouth. All the birds held a feast on their flesh.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-20" data-chapter="20">
+  <h2>Revelation 20</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>The Thousand Years 20 And I saw an angel coming down out of heaven, having the key to the Abyss and holding in his hand a great chain. He seized the dragon, that ancient serpent, who is the devil, or Satan, and bound him for a thousand years. He threw him into the Abyss, and locked and sealed it over him, to keep him from deceiving the nations anymore until the thousand years were ended. After that, he must be set free for a short time.</p>
+<p>I saw thrones on which were seated those who had been given authority to judge. And I saw the souls of those who had been beheaded because of their testimony about Jesus and because of the word of God. They had not worshiped the beast or its image and had not received its mark on their foreheads or their hands. They came to life and reigned with Christ a thousand years. (The rest of the dead did not come to life until the thousand years were ended.) This is the first resurrection. Blessed and holy are those who share in the first resurrection. The second death has no power over them, but they will be priests of God and of Christ and will reign with him for a thousand years.</p>
+<p>The Judgment of Satan When the thousand years are over, Satan will be released from his prison and will go out to deceive the nations in the four corners of the earth—Gog and Magog—and to gather them for battle. In number they are like the sand on the seashore. They marched across the breadth of the earth and surrounded the camp of God’s people, the city he loves. But fire came down from heaven and devoured them. And the devil, who deceived them, was thrown into the lake of burning sulfur, where the beast and the false prophet had been thrown. They will be tormented day and night for ever and ever.</p>
+<p>The Judgment of the Dead Then I saw a great white throne and him who was seated on it. The earth and the heavens fled from his presence, and there was no place for them. And I saw the dead, great and small, standing before the throne, and books were opened. Another book was opened, which is the book of life. The dead were judged according to what they had done as recorded in the books. The sea gave up the dead that were in it, and death and Hades gave up the dead that were in them, and each person was judged according to what they had done. Then death and Hades were thrown into the lake of fire. The lake of fire is the second death. Anyone whose name was not found written in the book of life was thrown into the lake of fire.</p>
+<p>Footnotes Revelation 20:4 Or God; I also saw those who</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>A Thousand Years 20 I saw an Angel descending out of Heaven. He carried the key to the Abyss and a chain—a huge chain. He grabbed the Dragon, that old Snake—the very Devil, Satan himself!—chained him up for a thousand years, dumped him into the Abyss, slammed it shut and sealed it tight. No more trouble out of him, deceiving the nations—until the thousand years are up. After that he has to be let loose briefly.</p>
+<p>I saw thrones. Those put in charge of judgment sat on the thrones. I also saw the souls of those beheaded because of their witness to Jesus and the Word of God, who refused to worship either the Beast or his image, refused to take his mark on forehead or hand—they lived and reigned with Christ for a thousand years! The rest of the dead did not live until the thousand years were up. This is the first resurrection—and those involved most blessed, most holy. No second death for them! They’re priests of God and Christ; they’ll reign with him a thousand years.</p>
+<p>When the thousand years are up, Satan will be let loose from his cell, and will launch again his old work of deceiving the nations, searching out victims in every nook and cranny of earth, even Gog and Magog! He’ll talk them into going to war and will gather a huge army, millions strong. They’ll stream across the earth, surround and lay siege to the camp of God’s holy people, the Beloved City. They’ll no sooner get there than fire will pour out of Heaven and burn them up. The Devil who deceived them will be hurled into Lake Fire and Brimstone, joining the Beast and False Prophet, the three in torment around the clock for ages without end.</p>
+<p>Judgment I saw a Great White Throne and the One Enthroned. Nothing could stand before or against the Presence, nothing in Heaven, nothing on earth. And then I saw all the dead, great and small, standing there—before the Throne! And books were opened. Then another book was opened: the Book of Life. The dead were judged by what was written in the books, by the way they had lived. Sea released its dead, Death and Hell turned in their dead. Each man and woman was judged by the way he or she had lived. Then Death and Hell were hurled into Lake Fire. This is the second death—Lake Fire. Anyone whose name was not found inscribed in the Book of Life was hurled into Lake Fire.</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-21" data-chapter="21">
+  <h2>Revelation 21</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>A New Heaven and a New Earth 21 Then I saw “a new heaven and a new earth,” for the first heaven and the first earth had passed away, and there was no longer any sea. I saw the Holy City, the new Jerusalem, coming down out of heaven from God, prepared as a bride beautifully dressed for her husband. And I heard a loud voice from the throne saying, “Look! God’s dwelling place is now among the people, and he will dwell with them. They will be his people, and God himself will be with them and be their God. ‘He will wipe every tear from their eyes. There will be no more death’ or mourning or crying or pain, for the old order of things has passed away.”</p>
+<p>He who was seated on the throne said, “I am making everything new!” Then he said, “Write this down, for these words are trustworthy and true.”</p>
+<p>He said to me: “It is done. I am the Alpha and the Omega, the Beginning and the End. To the thirsty I will give water without cost from the spring of the water of life. Those who are victorious will inherit all this, and I will be their God and they will be my children. But the cowardly, the unbelieving, the vile, the murderers, the sexually immoral, those who practice magic arts, the idolaters and all liars—they will be consigned to the fiery lake of burning sulfur. This is the second death.”</p>
+<p>The New Jerusalem, the Bride of the Lamb One of the seven angels who had the seven bowls full of the seven last plagues came and said to me, “Come, I will show you the bride, the wife of the Lamb.” And he carried me away in the Spirit to a mountain great and high, and showed me the Holy City, Jerusalem, coming down out of heaven from God. It shone with the glory of God, and its brilliance was like that of a very precious jewel, like a jasper, clear as crystal. It had a great, high wall with twelve gates, and with twelve angels at the gates. On the gates were written the names of the twelve tribes of Israel. There were three gates on the east, three on the north, three on the south and three on the west. The wall of the city had twelve foundations, and on them were the names of the twelve apostles of the Lamb.</p>
+<p>The angel who talked with me had a measuring rod of gold to measure the city, its gates and its walls. The city was laid out like a square, as long as it was wide. He measured the city with the rod and found it to be 12,000 stadia in length, and as wide and high as it is long. The angel measured the wall using human measurement, and it was 144 cubits thick. The wall was made of jasper, and the city of pure gold, as pure as glass. The foundations of the city walls were decorated with every kind of precious stone. The first foundation was jasper, the second sapphire, the third agate, the fourth emerald, the fifth onyx, the sixth ruby, the seventh chrysolite, the eighth beryl, the ninth topaz, the tenth turquoise, the eleventh jacinth, and the twelfth amethyst. The twelve gates were twelve pearls, each gate made of a single pearl. The great street of the city was of gold, as pure as transparent glass.</p>
+<p>I did not see a temple in the city, because the Lord God Almighty and the Lamb are its temple. The city does not need the sun or the moon to shine on it, for the glory of God gives it light, and the Lamb is its lamp. The nations will walk by its light, and the kings of the earth will bring their splendor into it. On no day will its gates ever be shut, for there will be no night there. The glory and honor of the nations will be brought into it. Nothing impure will ever enter it, nor will anyone who does what is shameful or deceitful, but only those whose names are written in the Lamb’s book of life.</p>
+<p>Footnotes Revelation 21:1 Isaiah 65:17</p>
+<p>Revelation 21:4 Isaiah 25:8</p>
+<p>Revelation 21:16 That is, about 1,400 miles or about 2,200 kilometers</p>
+<p>Revelation 21:17 That is, about 200 feet or about 65 meters</p>
+<p>Revelation 21:17 Or high</p>
+<p>Revelation 21:20 The precise identification of some of these precious stones is uncertain.</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>Everything New 21 I saw Heaven and earth new-created. Gone the first Heaven, gone the first earth, gone the sea.</p>
+<p>I saw Holy Jerusalem, new-created, descending resplendent out of Heaven, as ready for God as a bride for her husband.</p>
+<p>I heard a voice thunder from the Throne: “Look! Look! God has moved into the neighborhood, making his home with men and women! They’re his people, he’s their God. He’ll wipe every tear from their eyes. Death is gone for good—tears gone, crying gone, pain gone—all the first order of things gone.” The Enthroned continued, “Look! I’m making everything new. Write it all down—each word dependable and accurate.”</p>
+<p>Then he said, “It’s happened. I’m A to Z. I’m the Beginning, I’m the Conclusion. From Water-of-Life Well I give freely to the thirsty. Conquerors inherit all this. I’ll be God to them, they’ll be sons and daughters to me. But for the rest—the feckless and faithless, degenerates and murderers, sex peddlers and sorcerers, idolaters and all liars—for them it’s Lake Fire and Brimstone. Second death!”</p>
+<p>The City of Light One of the Seven Angels who had carried the bowls filled with the seven final disasters spoke to me: “Come here. I’ll show you the Bride, the Wife of the Lamb.” He took me away in the Spirit to an enormous, high mountain and showed me Holy Jerusalem descending out of Heaven from God, resplendent in the bright glory of God.</p>
+<p>The City shimmered like a precious gem, light-filled, pulsing light. She had a wall majestic and high with twelve gates. At each gate stood an Angel, and on the gates were inscribed the names of the Twelve Tribes of the sons of Israel: three gates on the east, three gates on the north, three gates on the south, three gates on the west. The wall was set on twelve foundations, the names of the Twelve Apostles of the Lamb inscribed on them.</p>
+<p>The Angel speaking with me had a gold measuring stick to measure the City, its gates, and its wall. The City was laid out in a perfect square. He measured the City with the measuring stick: fifteen hundred miles, its length, width, and height all equal. Using the standard measure, the Angel measured the thickness of its wall: seventy-two yards. The wall was jasper, the color of Glory, and the City was pure gold, translucent as glass. The foundations of the City walls were garnished with every precious gem imaginable: the first foundation jasper, the second sapphire, the third agate, the fourth emerald, the fifth onyx, the sixth carnelian, the seventh chrysolite, the eighth beryl, the ninth topaz, the tenth chrysoprase, the eleventh jacinth, the twelfth amethyst. The twelve gates were twelve pearls, each gate a single pearl.</p>
+<p>The main street of the City was pure gold, translucent as glass. But there was no sign of a Temple, for the Lord God—the Sovereign-Strong—and the Lamb are the Temple. The City doesn’t need sun or moon for light. God’s Glory is its light, the Lamb its lamp! The nations will walk in its light and earth’s kings bring in their splendor. Its gates will never be shut by day, and there won’t be any night. They’ll bring the glory and honor of the nations into the City. Nothing dirty or defiled will get into the City, and no one who defiles or deceives. Only those whose names are written in the Lamb’s Book of Life will get in.</p>
+<p>* * *</p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-22" data-chapter="22">
+  <h2>Revelation 22</h2>
+  <div class="trans niv-block">
+    <h3>NIV</h3>
+    <p>Eden Restored 22 Then the angel showed me the river of the water of life, as clear as crystal, flowing from the throne of God and of the Lamb down the middle of the great street of the city. On each side of the river stood the tree of life, bearing twelve crops of fruit, yielding its fruit every month. And the leaves of the tree are for the healing of the nations. No longer will there be any curse. The throne of God and of the Lamb will be in the city, and his servants will serve him. They will see his face, and his name will be on their foreheads. There will be no more night. They will not need the light of a lamp or the light of the sun, for the Lord God will give them light. And they will reign for ever and ever.</p>
+<p>John and the Angel The angel said to me, “These words are trustworthy and true. The Lord, the God who inspires the prophets, sent his angel to show his servants the things that must soon take place.”</p>
+<p>“Look, I am coming soon! Blessed is the one who keeps the words of the prophecy written in this scroll.”</p>
+<p>I, John, am the one who heard and saw these things. And when I had heard and seen them, I fell down to worship at the feet of the angel who had been showing them to me. But he said to me, “Don’t do that! I am a fellow servant with you and with your fellow prophets and with all who keep the words of this scroll. Worship God!”</p>
+<p>Then he told me, “Do not seal up the words of the prophecy of this scroll, because the time is near. Let the one who does wrong continue to do wrong; let the vile person continue to be vile; let the one who does right continue to do right; and let the holy person continue to be holy.”</p>
+<p>Epilogue: Invitation and Warning “Look, I am coming soon! My reward is with me, and I will give to each person according to what they have done. I am the Alpha and the Omega, the First and the Last, the Beginning and the End.</p>
+<p>“Blessed are those who wash their robes, that they may have the right to the tree of life and may go through the gates into the city. Outside are the dogs, those who practice magic arts, the sexually immoral, the murderers, the idolaters and everyone who loves and practices falsehood.</p>
+<p>“I, Jesus, have sent my angel to give you this testimony for the churches. I am the Root and the Offspring of David, and the bright Morning Star.”</p>
+<p>The Spirit and the bride say, “Come!” And let the one who hears say, “Come!” Let the one who is thirsty come; and let the one who wishes take the free gift of the water of life.</p>
+<p>I warn everyone who hears the words of the prophecy of this scroll: If anyone adds anything to them, God will add to that person the plagues described in this scroll. And if anyone takes words away from this scroll of prophecy, God will take away from that person any share in the tree of life and in the Holy City, which are described in this scroll.</p>
+<p>He who testifies to these things says, “Yes, I am coming soon.”</p>
+<p>Amen. Come, Lord Jesus.</p>
+<p>The grace of the Lord Jesus be with God’s people. Amen.</p>
+<p>Footnotes Revelation 22:16 The Greek is plural.</p>
+  </div>
+  <div class="trans msg-block">
+    <h3>The Message</h3>
+    <p>22 Then the Angel showed me Water-of-Life River, crystal bright. It flowed from the Throne of God and the Lamb, right down the middle of the street. The Tree of Life was planted on each side of the River, producing twelve kinds of fruit, a ripe fruit each month. The leaves of the Tree are for healing the nations. Never again will anything be cursed. The Throne of God and of the Lamb is at the center. His servants will offer God service—worshiping, they’ll look on his face, their foreheads mirroring God. Never again will there be any night. No one will need lamplight or sunlight. The shining of God, the Master, is all the light anyone needs. And they will rule with him age after age after age.</p>
+<p>Don’t Put It Away on the Shelf The Angel said to me, “These are dependable and accurate words, every one. The God and Master of the spirits of the prophets sent his Angel to show his servants what must take place, and soon. And tell them, ‘Yes, I’m on my way!’ Blessed be the one who keeps the words of the prophecy of this book.”</p>
+<p>I, John, saw all these things with my own eyes, heard them with my ears. Immediately when I heard and saw, I fell on my face to worship at the feet of the Angel who laid it all out before me. He objected, “No you don’t! I’m a servant just like you and your companions, the prophets, and all who keep the words of this book. Worship God!”</p>
+<p>The Angel continued, “Don’t seal the words of the prophecy of this book; don’t put it away on the shelf. Time is just about up. Let evildoers do their worst and the dirty-minded go all out in pollution, but let the righteous maintain a straight course and the holy continue on in holiness.”</p>
+<p>* * *</p>
+<p>“Yes, I’m on my way! I’ll be there soon! I’m bringing my payroll with me. I’ll pay all people in full for their life’s work. I’m A to Z, the First and the Final, Beginning and Conclusion.</p>
+<p>“How blessed are those who wash their robes! The Tree of Life is theirs for good, and they’ll walk through the gates to the City. But outside for good are the filthy curs: sorcerers, fornicators, murderers, idolaters—all who love and live lies.</p>
+<p>“I, Jesus, sent my Angel to testify to these things for the churches. I’m the Root and Branch of David, the Bright Morning Star.”</p>
+<p>“Come!” say the Spirit and the Bride. Whoever hears, echo, “Come!” Is anyone thirsty? Come! All who will, come and drink, Drink freely of the Water of Life!</p>
+<p>I give fair warning to all who hear the words of the prophecy of this book: If you add to the words of this prophecy, God will add to your life the disasters written in this book; if you subtract from the words of the book of this prophecy, God will subtract your part from the Tree of Life and the Holy City that are written in this book.</p>
+<p>He who testifies to all these things says it again: “I’m on my way! I’ll be there soon!”</p>
+<p>Yes! Come, Master Jesus!</p>
+<p>The grace of the Master Jesus be with all of you. Oh, Yes!</p>
+  </div>
+</section>
+</main>
+<footer>
+  <p><strong>Scripture attributions:</strong></p>
+  <p>NIV &mdash; Scripture quotations taken from The Holy Bible, New International Version&reg;, NIV&reg;. Copyright &copy; 1973, 1978, 1984, 2011 by Biblica, Inc.&trade; Used by permission. All rights reserved worldwide.</p>
+  <p>The Message &mdash; Scripture taken from The Message. Copyright &copy; 1993, 1994, 1995, 1996, 2000, 2001, 2002 by Eugene H. Peterson. Used by permission of NavPress. All rights reserved. Represented by Tyndale House Publishers, Inc.</p>
+  <p>Shared for personal study. Royalties covered by Impact Christian Church.</p>
+</footer>
+<script>
+function setView(v) {
+  document.body.className = 'show-' + v;
+  document.querySelectorAll('.controls button').forEach(b => b.classList.remove('active'));
+  document.getElementById('btn-' + v).classList.add('active');
+  localStorage.setItem('rev-view', v);
+}
+(function() {
+  var v = localStorage.getItem('rev-view') || 'both';
+  setView(v);
+})();
+</script>
+</body>
+</html>

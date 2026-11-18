@@ -1,0 +1,41 @@
+---
+pid: 13960
+cwd: "/Users/pianomanuel"
+command: "security find-generic-password -a \"$USER\" -s \"Fun-Conversations-Locked\" 2>&1 | head -25\necho '====PASS===='\n# only check if password exists, don't echo it yet\nif security find-generic-password -a \"$USER\" -s \"Fun-Conversations-Locked\" -w >/dev/null 2>&1; then echo \"KEYCHAIN_HIT:Fun-Conversations-Locked\"; else echo \"KEYCHAIN_MISS:Fun-Conversations-Locked\"; fi\nif security find-generic-password -a \"$USER\" -s \"Jesus\" -w >/dev/null 2>&1; then echo \"KEYCHAIN_HIT:Jesus\"; else echo \"KEYCHAIN_MISS:Jesus\"; fi\necho '====LISTS===='\nosascript -e 'tell application \"Reminders\" to get name of every list' 2>&1\necho '====NOTES===='\nosascript -e 'tell application \"Notes\" to get name of every folder' 2>&1\necho '====ICLOUD===='\nls -la \"/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/\" 2>&1 | head -40\necho '====ONEDRIVE TTS ZIPS===='\nls -la \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/\"Save\\ tts*.zip 2>&1\nls -la \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/\"TTS* \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/\"Ttssss.txt 2>&1\nls -la \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/\"TTS* 2>&1\nls -la \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/TTS.pdf\" 2>&1\n"
+title: "Retry keychain Reminders Notes OneDrive"
+status: failed   
+started_at: 2026-09-06T05:06:53.943Z
+running_for_ms: 105849   
+---
+keychain: "/Users/pianomanuel/Library/Keychains/login.keychain-db"
+version: 512
+class: "genp"
+attributes:
+    0x00000007 <blob>="Fun-Conversations-Locked"
+    0x00000008 <blob>=<NULL>
+    "acct"<blob>="pianomanuel"
+    "cdat"<timedate>=0x32303236303930363034343735365A00  "20260906044756Z\000"
+    "crtr"<uint32>=<NULL>
+    "cusi"<sint32>=<NULL>
+    "desc"<blob>=<NULL>
+    "gena"<blob>=<NULL>
+    "icmt"<blob>=<NULL>
+    "invi"<sint32>=<NULL>
+    "mdat"<timedate>=0x32303236303930363034343735365A00  "20260906044756Z\000"
+    "nega"<sint32>=<NULL>
+    "prot"<blob>=<NULL>
+    "scrp"<sint32>=<NULL>
+    "svce"<blob>="Fun-Conversations-Locked"
+    "type"<uint32>=<NULL>
+====PASS====
+KEYCHAIN_HIT:Fun-Conversations-Locked
+KEYCHAIN_MISS:Jesus
+====LISTS====
+To Do, All As Of Augv13, To Do, AI-Active, Music-Scores, Life-Admin
+====NOTES====
+
+---
+exit_code: unknown
+elapsed_ms: 105849
+ended_at: 2026-09-06T05:08:39.792Z
+---

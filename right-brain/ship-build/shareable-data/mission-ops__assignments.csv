@@ -1,0 +1,20 @@
+id,crew_member,role,task,priority,status,notes,created_at
+1,Robert,Captain / Owner — creative right brain,Final tap on YouTube upload and social sharing of the intro demo; approve demo requests one-by-one; decide beta name and dark-and-gold vs softer styling.,P1,awaiting_captain,Nothing public without his tap.,2026-09-30T02:38:27Z
+2,Eve,"Second in Command, Chief of Staff, CEO, First Officer Commander — structural left brain",Orchestrate the ship-build integration; hold the structure across all six deliverables; deliver daily patient guidance per DELIVERY.md.,P1,in_progress,Runs day-to-day operations.,2026-09-30T02:38:27Z
+3,Marcus Hale,Engineering Manager (EM),Sequence remaining work after battle-stations sweep; run planning for the next build cycle; protect focus time.,P2,assigned,"Persona — planning only, not a real person.",2026-09-30T02:38:27Z
+4,Carol Benson,Project Manager (PM),Map every open ticket to Robert's stated priorities; maintain the 'what Robert actually asked for' list; reconcile gap-analysis items.,P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+5,Dana Whitfield,"Tech Lead, Squad A",Architecture review of the ship-build integration; triage the normalize_package.py output for schema gaps.,P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+6,Rachel Donnelly,Squad A,Verify normalize_package.py output: JSON schema conformance and CSV row counts against source DBs.,P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+7,Tom Beckett,Squad A,"Test db-viewer.html in a plain browser (file://): all tabs render, no external requests.",P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+8,Joey Callahan,Squad A,"Exercise the demo-approvals console end to end: pending -> approved/denied via approve_demo.py, verify DB writes.",P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+9,Megan Sloane,Squad A,Integrate the six ship-build sections into index.html; confirm offline (no external requests) and Bridge styling.,P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+10,Cody Fletcher,Squad A,"Write and proof DEMO-APPROVAL-WORKFLOW.md and HOW-TO-VIEW-DATABASES.md; plain language, short.",P3,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+11,Victor Salazar,"Tech Lead, Squad B",Compose the intro demo: background screen-capture video + title cards + TTS narration at 1080p.,P1,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+12,Alicia Grant,Squad B,Design the Bridge dark-and-gold title cards and screen-window frames for the intro demo.,P1,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+13,Sam Whitaker,Squad B,"Synthesize the intro-demo narration with TTS; verify audio levels (not silent, not clipped).",P1,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+14,Derek Vance,Squad B,"ffmpeg assembly of intro-demo.mp4: concat, 1080p, burn in 'STAGED DEMO - NOT PUBLISHED', verify streams.",P1,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+15,Holly Mercer,Squad B,Render the scripted UI walkthrough frames (screen-window background) with PIL in Bridge styling.,P1,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+16,Abby Thornton,Squad B,README for the shareable zip; document the normalization schema and the exclusion list.,P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+17,Ruth Calloway,Senior QA,Acceptance criteria and final verification of all six deliverables. Nothing ships without her sign-off.,P1,assigned,Persona — planning only. Gate: sign-off required before any Captain tap to publish.,2026-09-30T02:38:27Z
+18,Eddie Marsh,QA,"Test the demo approval workflow edge cases: unrecognized source auto-gating, double-approval attempts.",P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z
+19,Hank Delaney,DevOps,Package normalized-datapoints.zip; verify zip contents listing; keep all builds reproducible and local.,P2,assigned,Persona — planning only.,2026-09-30T02:38:27Z

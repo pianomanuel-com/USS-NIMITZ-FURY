@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "inspection_id": "2c5b8fae-bc82-4ce7-94f2-fd3d0238c7ee",
+  "slug": "ship-s-world",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512055727,
+  "inspector_agent_id": "e12ba16d-4605-434e-ac85-54a35a07b0bc",
+  "inspector_message_id": "970f0b50-3c03-4c46-990e-9a28a47b14fb",
+  "snapshot": {
+    "slug": "ship-s-world",
+    "current_build_id": "9d3e3962-3462-4a5b-bbbb-e18bc7337382",
+    "source_tree_fingerprint": "043531884f4f6c8dc922ab4b2aaf00c542e1d4d0b93f374543cdb46e014b6ead",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_create_crew_and_ship_logs.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "96ca00b3302cfcc4be10471511e65867740d506435847f43df2423a46eeb4332",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "a46e2eb57cc343f4e6b29504c2c68e16822cb5dcc2e580297b218ed51e5edaf2",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/2c5b8fae-bc82-4ce7-94f2-fd3d0238c7ee/evidence.json",
+  "diagnosis": {
+    "summary": "Inspection of Ship's World finds no dead hyperlinks inside the artifact — there are none to be dead. The app builds, audits, and renders cleanly (HTTP 200, no console errors, no broken assets); all navigation is internal React tab state. The 'hyperlinks are dead' complaint must come from outside this artifact's code — likely a share/catalog/Ideas-tab link to it (it is not shared publicly) or a different site — and Robert should say which link he clicked so the right target gets fixed.",
+    "direct_observations": [
+      "Zero hyperlinks in source: App.tsx (32,080 bytes) uses buttons + React state for the four tabs (Memories, Bridge, Space, Crew) and six bridge stations; index.html has only a data: favicon and a relative script tag; api.ts and actions.ts contain no URLs.",
+      "Latest harness audit report (2026-09-20T22-50-44Z, audits/2026-09-20T22-50-44Z-065721797/report.json): ok=true, nav_status 200, no console errors/warnings, no broken assets, no blocked requests, no external requests, mobile layout pass.",
+      "This inspection's render capture: nav_status 200, no console errors/warnings, no broken assets; the app renders the authenticated-only airlock gate ('Identity required at the airlock. Open this artifact from a signed-in Muse account') because the audit viewer is anonymous — expected behavior, not a failure.",
+      "Published manifests exist and reference existing index.html entrypoints for both .space-build and .space-build-cvm builds; construction_status=succeeded; artifact is not archived.",
+      "All seven published server actions (addlog, deletelog, getsession, listcrew, listlogs, registercrew, updatelog) are defined and auth-gated; DATA-PLAN.md states no external data sources.",
+      "Database tables crew_profiles, ship_logs, entries all contain 0 rows in the isolated capture — no user-entered content exists yet."
+    ],
+    "source_derived_hypotheses": [
+      "If the dead link was a share/catalog/Ideas-tab link pointing at Ship's World itself: catalog shows shared_publicly=false, so a public share URL would fail — plausible source of a 'dead hyperlink' even though the artifact itself is healthy.",
+      "If the dead links Robert saw were on other artifacts or his own sites: earlier in the parent conversation his MacBook-hosted site was unreachable (Mac offline) and pianomanuel.com no longer resolves (domain expired) — he may be conflating those outages with artifact hyperlinks.",
+      "A third possibility is stale share URLs from before a rebuild (the artifact has two published manifests across build ids), but nothing in the code or audits indicates link rot inside the app."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "The 'dead hyperlinks' complaint has no origin inside the Ship's World artifact: the app contains no hyperlinks at all. All navigation is internal tab/state buttons, and the app builds, audits, and renders cleanly. The dead link Robert saw must come from outside this artifact (e.g., an Ideas-tab/catalog card link to the artifact itself, its share page, or a different site such as his Mac-hosted site/pianomanuel.com) — none of those are in this artifact's code or data.",
+      "evidence": [
+        "Full source review of client/src/App.tsx, client/index.html, client/src/api.ts, client/src/main.tsx, server/src/actions.ts: zero <a> elements and zero external href/URL strings exist in the entire app. All navigation (Memories/Bridge/Space/Crew tabs, six bridge-station controls, tab-to-tab buttons) is in-app React state — there is no hyperlink anywhere to be 'dead'.",
+        "Inspection render capture: nav_status 200, zero console errors, zero console warnings, zero broken assets, zero external fetch failures, images verdict pass, mobile layout pass — the app renders healthy (sign-in airlock gate shown because the audit viewer is anonymous).",
+        "Last recorded harness audit (2026-09-20T22-50-44Z): ok=true, nav_status 200, no broken assets, no unreachable controls, no clipped content, no text issues.",
+        "Catalog: construction_status=succeeded, archived=false, has_server_actions=true, both published manifests exist (.space-build and .space-build-cvm) with index.html entrypoint present.",
+        "Isolated data: crew_profiles, ship_logs, entries tables all 0 rows; no user data is at risk."
+      ]
+    },
+    "unavailable_evidence": [
+      "The exact link Robert clicked when he said 'hyperlinks are dead' — not identifiable from this artifact's evidence; would require Robert to name it.",
+      "Live-browser verification of a public share URL for this artifact — not available in this subagent environment (no live browser), and the artifact is shared_publicly=false.",
+      "Whether other artifacts in the catalog contain dead hyperlinks — out of scope for this single-artifact inspection; each artifact needs its own inspection."
+    ],
+    "preservation_requirements": [
+      "No user data exists (all tables empty), so there is no content to preserve — keep the schema (crew_profiles, ship_logs) and server actions intact so first-run enrollment/log creation keeps working.",
+      "Keep the authenticated-only gate behavior: the app deliberately shows the airlock to anonymous viewers and binds every log to an authenticated Muse identity; do not convert it to anonymous access.",
+      "Keep the in-app internal navigation pattern — do not add external hyperlinks as a 'fix', since there is no hyperlink bug to fix."
+    ],
+    "recommended_modification": "No code modification is needed for this artifact — there are no dead hyperlinks inside it, and it builds, audits, and renders cleanly. To resolve Robert's actual complaint, the parent should ask Robert which link he clicked and where (e.g., an Ideas-tab card, the artifact catalog, a chat widget, or a different artifact's page). Notable lead: Ship's World is shared_publicly=false, so any public-facing share URL to it would not load — if that is the 'dead' link, enabling sharing or refreshing the share link is the fix, and that needs his explicit tap. If his dead links were to other artifacts, each one needs its own inspection."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Full source review of client/src/App.tsx, client/index.html, client/src/api.ts, client/src/main.tsx, server/src/actions.ts: zero <a> elements and zero external href/URL strings exist in the entire app. All navigation (Memories/Bridge/Space/Crew tabs, six bridge-station controls, tab-to-tab buttons) is in-app React state — there is no hyperlink anywhere to be 'dead'.",
+          "Inspection render capture: nav_status 200, zero console errors, zero console warnings, zero broken assets, zero external fetch failures, images verdict pass, mobile layout pass — the app renders healthy (sign-in airlock gate shown because the audit viewer is anonymous).",
+          "Last recorded harness audit (2026-09-20T22-50-44Z): ok=true, nav_status 200, no broken assets, no unreachable controls, no clipped content, no text issues.",
+          "Catalog: construction_status=succeeded, archived=false, has_server_actions=true, both published manifests exist (.space-build and .space-build-cvm) with index.html entrypoint present.",
+          "Isolated data: crew_profiles, ship_logs, entries tables all 0 rows; no user data is at risk."
+        ],
+        "summary": "The 'dead hyperlinks' complaint has no origin inside the Ship's World artifact: the app contains no hyperlinks at all. All navigation is internal tab/state buttons, and the app builds, audits, and renders cleanly. The dead link Robert saw must come from outside this artifact (e.g., an Ideas-tab/catalog card link to the artifact itself, its share page, or a different site such as his Mac-hosted site/pianomanuel.com) — none of those are in this artifact's code or data."
+      },
+      "direct_observations": [
+        "Zero hyperlinks in source: App.tsx (32,080 bytes) uses buttons + React state for the four tabs (Memories, Bridge, Space, Crew) and six bridge stations; index.html has only a data: favicon and a relative script tag; api.ts and actions.ts contain no URLs.",
+        "Latest harness audit report (2026-09-20T22-50-44Z, audits/2026-09-20T22-50-44Z-065721797/report.json): ok=true, nav_status 200, no console errors/warnings, no broken assets, no blocked requests, no external requests, mobile layout pass.",
+        "This inspection's render capture: nav_status 200, no console errors/warnings, no broken assets; the app renders the authenticated-only airlock gate ('Identity required at the airlock. Open this artifact from a signed-in Muse account') because the audit viewer is anonymous — expected behavior, not a failure.",
+        "Published manifests exist and reference existing index.html entrypoints for both .space-build and .space-build-cvm builds; construction_status=succeeded; artifact is not archived.",
+        "All seven published server actions (addlog, deletelog, getsession, listcrew, listlogs, registercrew, updatelog) are defined and auth-gated; DATA-PLAN.md states no external data sources.",
+        "Database tables crew_profiles, ship_logs, entries all contain 0 rows in the isolated capture — no user-entered content exists yet."
+      ],
+      "preservation_requirements": [
+        "No user data exists (all tables empty), so there is no content to preserve — keep the schema (crew_profiles, ship_logs) and server actions intact so first-run enrollment/log creation keeps working.",
+        "Keep the authenticated-only gate behavior: the app deliberately shows the airlock to anonymous viewers and binds every log to an authenticated Muse identity; do not convert it to anonymous access.",
+        "Keep the in-app internal navigation pattern — do not add external hyperlinks as a 'fix', since there is no hyperlink bug to fix."
+      ],
+      "recommended_modification": "No code modification is needed for this artifact — there are no dead hyperlinks inside it, and it builds, audits, and renders cleanly. To resolve Robert's actual complaint, the parent should ask Robert which link he clicked and where (e.g., an Ideas-tab card, the artifact catalog, a chat widget, or a different artifact's page). Notable lead: Ship's World is shared_publicly=false, so any public-facing share URL to it would not load — if that is the 'dead' link, enabling sharing or refreshing the share link is the fix, and that needs his explicit tap. If his dead links were to other artifacts, each one needs its own inspection.",
+      "source_derived_hypotheses": [
+        "If the dead link was a share/catalog/Ideas-tab link pointing at Ship's World itself: catalog shows shared_publicly=false, so a public share URL would fail — plausible source of a 'dead hyperlink' even though the artifact itself is healthy.",
+        "If the dead links Robert saw were on other artifacts or his own sites: earlier in the parent conversation his MacBook-hosted site was unreachable (Mac offline) and pianomanuel.com no longer resolves (domain expired) — he may be conflating those outages with artifact hyperlinks.",
+        "A third possibility is stale share URLs from before a rebuild (the artifact has two published manifests across build ids), but nothing in the code or audits indicates link rot inside the app."
+      ],
+      "summary": "Inspection of Ship's World finds no dead hyperlinks inside the artifact — there are none to be dead. The app builds, audits, and renders cleanly (HTTP 200, no console errors, no broken assets); all navigation is internal React tab state. The 'hyperlinks are dead' complaint must come from outside this artifact's code — likely a share/catalog/Ideas-tab link to it (it is not shared publicly) or a different site — and Robert should say which link he clicked so the right target gets fixed.",
+      "unavailable_evidence": [
+        "The exact link Robert clicked when he said 'hyperlinks are dead' — not identifiable from this artifact's evidence; would require Robert to name it.",
+        "Live-browser verification of a public share URL for this artifact — not available in this subagent environment (no live browser), and the artifact is shared_publicly=false.",
+        "Whether other artifacts in the catalog contain dead hyperlinks — out of scope for this single-artifact inspection; each artifact needs its own inspection."
+      ]
+    },
+    "inspection_id": "2c5b8fae-bc82-4ce7-94f2-fd3d0238c7ee",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "9d3e3962-3462-4a5b-bbbb-e18bc7337382",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "96ca00b3302cfcc4be10471511e65867740d506435847f43df2423a46eeb4332"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "a46e2eb57cc343f4e6b29504c2c68e16822cb5dcc2e580297b218ed51e5edaf2"
+        }
+      ],
+      "slug": "ship-s-world",
+      "source_files": [
+        "bun.lock",
+        "bunfig.toml",
+        "client/build.mjs",
+        "client/index.html",
+        "client/src/App.tsx",
+        "client/src/api.ts",
+        "client/src/globals.d.ts",
+        "client/src/main.tsx",
+        "client/src/theme.css",
+        "client/tsconfig.json",
+        "drizzle/0001_initial.sql",
+        "drizzle/0002_create_crew_and_ship_logs.sql",
+        "drizzle/meta/_journal.json",
+        "package.json",
+        "server/src/actions.ts",
+        "server/src/schema.ts",
+        "server/tsconfig.json",
+        "space.json",
+        "tsconfig.base.json"
+      ],
+      "source_tree_fingerprint": "043531884f4f6c8dc922ab4b2aaf00c542e1d4d0b93f374543cdb46e014b6ead"
+    },
+    "space_slug": "ship-s-world",
+    "status": "success",
+    "summary": "Inspection of Ship's World finds no dead hyperlinks inside the artifact — there are none to be dead. The app builds, audits, and renders cleanly (HTTP 200, no console errors, no broken assets); all navigation is internal React tab state. The 'hyperlinks are dead' complaint must come from outside this artifact's code — likely a share/catalog/Ideas-tab link to it (it is not shared publicly) or a different site — and Robert should say which link he clicked so the right target gets fixed."
+  }
+}

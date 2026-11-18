@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "inspection_id": "e8ab0bc3-0c08-4449-a3a2-0e562301265d",
+  "slug": "ship-s-world-demo",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512055727,
+  "inspector_agent_id": "79ed8518-cfd7-44f8-8633-ae631247999f",
+  "inspector_message_id": "0175b156-6046-4b80-a214-5f445c5e158b",
+  "snapshot": {
+    "slug": "ship-s-world-demo",
+    "current_build_id": "5f22ff88-ccfe-4178-a852-155bc946db91",
+    "source_tree_fingerprint": "2fbd7e5acba6958b1a9b4541893677c9e83cfaa24db05163c495168d0bdad238",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "e40265bbaf88d7931e800570d59bb24eea1cae71ed9e5b30d029029e471dbd03",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "dac27c1e421a23ecf0a0d680081ffa74e6bca2191141aca61f6cf99c2382e88e",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/e8ab0bc3-0c08-4449-a3a2-0e562301265d/evidence.json",
+  "diagnosis": {
+    "summary": "Ship's World Demo renders and audits cleanly — all probed controls work, no build or console errors, both builds match the same source. The page contains exactly one real hyperlink (a Macworld source citation in the Phone fix tab), whose live status could not be verified from this session and was never exercised by any audit; everything else is JavaScript buttons. The concrete confirmed defect is that 'Start the brief' is wired to the already-active World demo view, making it appear to do nothing. Recommend verifying/replacing the Macworld URL and fixing the button's target view.",
+    "direct_observations": [
+      "The artifact (slug ship-s-world-demo, static runtime, publicly shared) builds successfully; both published builds (.space-build built 2026-09-20, .space-build-cvm rebuilt 2026-09-26) derive from the identical source SHA, so there is no version skew.",
+      "The isolated render capture returns HTTP 200 with ok:true, zero console errors or warnings, zero broken assets, passing mobile layout, and all 11 interactive nodes reachable with no blocked affordances.",
+      "The Sep 20 probe audit clicked through 11 actions (acts_ok: 11 of 11) with zero findings.",
+      "The page contains exactly ONE <a href> element: the Macworld source-note link in the Phone fix tab. Every other piece of navigation (tabs 'World demo / Briefing / Task map / Phone fix', demo-rail 'Meet the crew / Bridge / Meridian Bay Logs / Doctrine', 'Start the brief', 'Copy 60-second version', 'Presenter mode') is a <button> wired with JavaScript — there are no other hyperlinks to be dead.",
+      "Code inspection confirms a wiring bug: the 'Start the brief' hero button calls openView('world'), but the world view is already the default active view. Clicking it changes no tab state and only scrolls to the section the user is already viewing — visually indistinguishable from a dead control.",
+      "No data layer or published server actions exist (data: null, has_server_actions: false); the artifact is a single self-contained index.html."
+    ],
+    "source_derived_hypotheses": [
+      "The Macworld legacy article URL (https://www.macworld.com/article/670698/how-to-cool-down-a-hot-iphone.html) is dead or redirects to an unrelated page after Macworld's site restructuring — this would be the literal dead hyperlink the user saw, but its liveness was not testable from this inspection session.",
+      "The user clicked 'Start the brief', saw nothing happen, and described it as a dead hyperlink — the openView('world') miswiring fully explains this.",
+      "The user may have opened the artifact in a context where JavaScript did not execute (an embed/preview frame or script blocking), which would make every button-based tab and screen-switcher inert at once — consistent with 'hyperlinks are dead' across the whole page; no evidence for this was captured in the audits, which all ran JS successfully."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "The artifact's interactive controls work in the audited environment; the 'dead hyperlinks' report most plausibly comes from the single external Macworld hyperlink in the Phone fix tab (live status unverified and never exercised by any audit), and/or from the 'Start the brief' button being miswired to the already-active World demo view so it appears to do nothing.",
+      "evidence": [
+        "The page contains exactly one true hyperlink (<a href>), so the 'dead hyperlink' complaint can only refer to the Macworld source-note link or be a misreading of the JS-button navigation.",
+        "The Macworld link (https://www.macworld.com/article/670698/how-to-cool-down-a-hot-iphone.html) was never fetched or clicked in any audit or render capture (external_requests show only Google Fonts), so its live status is unverified; Macworld has restructured legacy /article/NNNNNN/ URLs, making a dead or redirecting link the leading hypothesis.",
+        "The 'Start the brief' button is wired to openView('world') while the world view is already active, so clicking it produces no visible state change beyond a scroll — indistinguishable from a dead control, and plausibly what the user experienced.",
+        "All 11 probe actions succeeded with no findings, both audits returned ok:true with zero console errors, and both published builds derive from the identical source SHA — so the artifact's controls are not broken in the audited environment."
+      ]
+    },
+    "unavailable_evidence": [
+      "The live status of the Macworld hyperlink could not be tested from this inspection session: this subagent has no web-fetch tool, and no audit or render capture ever requested that URL (external traffic showed only Google Fonts).",
+      "The user's exact viewing environment (device, browser, share/preview context) was not captured, so it could not be reproduced whether JavaScript failed to execute for them.",
+      "No user click-report or support ticket text beyond 'hyperlinks are dead' was available to identify which control was actually clicked."
+    ],
+    "preservation_requirements": [
+      "Keep the static single-file architecture: one self-contained index.html with no server, database, or migrations.",
+      "Preserve all existing working behavior: tab switching across the four views, the demo-rail screen switching, presenter mode, clipboard copy with toast feedback, responsive mobile layout, and the dark Meridian Bay theme.",
+      "Do not remove or alter the existing content (crew profiles, briefing runway, task map, phone cool-down protocol) — changes should be limited to link/view-target fixes.",
+      "Keep the artifact publicly shared as-is; any rebuild must re-verify via the builder audit flow before publish."
+    ],
+    "recommended_modification": "[\"Verify the Macworld source-note URL live and replace it with a confirmed working citation (verify first via a builder-session fetch; do not guess a replacement URL). If it is dead, swap in a verified live source covering Apple's iPhone overheating guidance.\",\"Rewire 'Start the brief' to openView('briefing') instead of openView('world'), so the label matches the destination view.\",\"Optional hardening: give each view deep-linkable fragment URLs (e.g. #briefing) so tabs are real navigable links that also work without JavaScript, eliminating the 'dead link' appearance in JS-disabled or embedded contexts.\",\"Note: the user's verbatim request says 'update all artifacts' — this diagnosis covers ship-s-world-demo only; other artifacts need their own inspections before changes.\"]"
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "The page contains exactly one true hyperlink (<a href>), so the 'dead hyperlink' complaint can only refer to the Macworld source-note link or be a misreading of the JS-button navigation.",
+          "The Macworld link (https://www.macworld.com/article/670698/how-to-cool-down-a-hot-iphone.html) was never fetched or clicked in any audit or render capture (external_requests show only Google Fonts), so its live status is unverified; Macworld has restructured legacy /article/NNNNNN/ URLs, making a dead or redirecting link the leading hypothesis.",
+          "The 'Start the brief' button is wired to openView('world') while the world view is already active, so clicking it produces no visible state change beyond a scroll — indistinguishable from a dead control, and plausibly what the user experienced.",
+          "All 11 probe actions succeeded with no findings, both audits returned ok:true with zero console errors, and both published builds derive from the identical source SHA — so the artifact's controls are not broken in the audited environment."
+        ],
+        "summary": "The artifact's interactive controls work in the audited environment; the 'dead hyperlinks' report most plausibly comes from the single external Macworld hyperlink in the Phone fix tab (live status unverified and never exercised by any audit), and/or from the 'Start the brief' button being miswired to the already-active World demo view so it appears to do nothing."
+      },
+      "direct_observations": [
+        "The artifact (slug ship-s-world-demo, static runtime, publicly shared) builds successfully; both published builds (.space-build built 2026-09-20, .space-build-cvm rebuilt 2026-09-26) derive from the identical source SHA, so there is no version skew.",
+        "The isolated render capture returns HTTP 200 with ok:true, zero console errors or warnings, zero broken assets, passing mobile layout, and all 11 interactive nodes reachable with no blocked affordances.",
+        "The Sep 20 probe audit clicked through 11 actions (acts_ok: 11 of 11) with zero findings.",
+        "The page contains exactly ONE <a href> element: the Macworld source-note link in the Phone fix tab. Every other piece of navigation (tabs 'World demo / Briefing / Task map / Phone fix', demo-rail 'Meet the crew / Bridge / Meridian Bay Logs / Doctrine', 'Start the brief', 'Copy 60-second version', 'Presenter mode') is a <button> wired with JavaScript — there are no other hyperlinks to be dead.",
+        "Code inspection confirms a wiring bug: the 'Start the brief' hero button calls openView('world'), but the world view is already the default active view. Clicking it changes no tab state and only scrolls to the section the user is already viewing — visually indistinguishable from a dead control.",
+        "No data layer or published server actions exist (data: null, has_server_actions: false); the artifact is a single self-contained index.html."
+      ],
+      "preservation_requirements": [
+        "Keep the static single-file architecture: one self-contained index.html with no server, database, or migrations.",
+        "Preserve all existing working behavior: tab switching across the four views, the demo-rail screen switching, presenter mode, clipboard copy with toast feedback, responsive mobile layout, and the dark Meridian Bay theme.",
+        "Do not remove or alter the existing content (crew profiles, briefing runway, task map, phone cool-down protocol) — changes should be limited to link/view-target fixes.",
+        "Keep the artifact publicly shared as-is; any rebuild must re-verify via the builder audit flow before publish."
+      ],
+      "recommended_modification": "[\"Verify the Macworld source-note URL live and replace it with a confirmed working citation (verify first via a builder-session fetch; do not guess a replacement URL). If it is dead, swap in a verified live source covering Apple's iPhone overheating guidance.\",\"Rewire 'Start the brief' to openView('briefing') instead of openView('world'), so the label matches the destination view.\",\"Optional hardening: give each view deep-linkable fragment URLs (e.g. #briefing) so tabs are real navigable links that also work without JavaScript, eliminating the 'dead link' appearance in JS-disabled or embedded contexts.\",\"Note: the user's verbatim request says 'update all artifacts' — this diagnosis covers ship-s-world-demo only; other artifacts need their own inspections before changes.\"]",
+      "source_derived_hypotheses": [
+        "The Macworld legacy article URL (https://www.macworld.com/article/670698/how-to-cool-down-a-hot-iphone.html) is dead or redirects to an unrelated page after Macworld's site restructuring — this would be the literal dead hyperlink the user saw, but its liveness was not testable from this inspection session.",
+        "The user clicked 'Start the brief', saw nothing happen, and described it as a dead hyperlink — the openView('world') miswiring fully explains this.",
+        "The user may have opened the artifact in a context where JavaScript did not execute (an embed/preview frame or script blocking), which would make every button-based tab and screen-switcher inert at once — consistent with 'hyperlinks are dead' across the whole page; no evidence for this was captured in the audits, which all ran JS successfully."
+      ],
+      "summary": "Ship's World Demo renders and audits cleanly — all probed controls work, no build or console errors, both builds match the same source. The page contains exactly one real hyperlink (a Macworld source citation in the Phone fix tab), whose live status could not be verified from this session and was never exercised by any audit; everything else is JavaScript buttons. The concrete confirmed defect is that 'Start the brief' is wired to the already-active World demo view, making it appear to do nothing. Recommend verifying/replacing the Macworld URL and fixing the button's target view.",
+      "unavailable_evidence": [
+        "The live status of the Macworld hyperlink could not be tested from this inspection session: this subagent has no web-fetch tool, and no audit or render capture ever requested that URL (external traffic showed only Google Fonts).",
+        "The user's exact viewing environment (device, browser, share/preview context) was not captured, so it could not be reproduced whether JavaScript failed to execute for them.",
+        "No user click-report or support ticket text beyond 'hyperlinks are dead' was available to identify which control was actually clicked."
+      ]
+    },
+    "inspection_id": "e8ab0bc3-0c08-4449-a3a2-0e562301265d",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "5f22ff88-ccfe-4178-a852-155bc946db91",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "e40265bbaf88d7931e800570d59bb24eea1cae71ed9e5b30d029029e471dbd03"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "dac27c1e421a23ecf0a0d680081ffa74e6bca2191141aca61f6cf99c2382e88e"
+        }
+      ],
+      "slug": "ship-s-world-demo",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "2fbd7e5acba6958b1a9b4541893677c9e83cfaa24db05163c495168d0bdad238"
+    },
+    "space_slug": "ship-s-world-demo",
+    "status": "success",
+    "summary": "Ship's World Demo renders and audits cleanly — all probed controls work, no build or console errors, both builds match the same source. The page contains exactly one real hyperlink (a Macworld source citation in the Phone fix tab), whose live status could not be verified from this session and was never exercised by any audit; everything else is JavaScript buttons. The concrete confirmed defect is that 'Start the brief' is wired to the already-active World demo view, making it appear to do nothing. Recommend verifying/replacing the Macworld URL and fixing the button's target view."
+  }
+}

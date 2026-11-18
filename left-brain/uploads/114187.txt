@@ -1,0 +1,30 @@
+---
+pid: 11495
+cwd: "/Users/pianomanuel"
+command: "VOL=\"/Volumes/Fun Conversations Locked\"\nDEST=\"$VOL/06-TTS-Candidates\"\nmkdir -p \"$DEST\"\nINDEX=\"$DEST/CANDIDATE-INDEX.txt\"\necho \"TTS candidates $(date)\" > \"$INDEX\"\necho \"Skipped: Pittsburgh, Rascal Flatts, system TTS, Toontrack\" >> \"$INDEX\"\necho \"\" >> \"$INDEX\"\n\nfor src in \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts.zip\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts copy.zip\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts copy 3.zip\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/TTS.pdf\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS.pdf\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS 2.pdf\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS (1).pdf\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/TTS1.docx\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/TTS -1 copy.docx\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/Ttssss.txt\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Text(1)/TTS -1 copy copy.docx\" \\\n  \"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Text(1)/TTS -1 copy copy 2.docx\"\ndo\n  if [ ! -f \"$src\" ]; then echo \"MISSING $src\" >> \"$INDEX\"; continue; fi\n  base=$(basename \"$src\")\n  sum=$(shasum -a 256 \"$src\" | awk '{print $1}')\n  if grep -q \"$sum\" \"$INDEX\"; then echo \"DEDUP $base\" >> \"$INDEX\"; continue; fi\n  dest=\"$DEST/$base\"\n  i=1\n  while [ -e \"$dest\" ]; do dest=\"$DEST/$i-$base\"; i=$((i+1)); done\n  cp -f \"$src\" \"$dest\"\n  echo \"COPIED $(du -h \"$src\" | awk '{print $1}') $base $sum\" >> \"$INDEX\"\ndone\nls -la \"$DEST\"\nwc -l \"$INDEX\"\n# Re-ditto vault to iCloud after TTS add\nICLOUD=\"$HOME/Library/Mobile Documents/com~apple~CloudDocs/Manuel-Organized/Private-Locked\"\nditto \"$HOME/Desktop/Fun-Conversations-Locked.sparsebundle\" \"$ICLOUD/Fun-Conversations-Locked.sparsebundle\"\nsync\nhdiutil detach \"$VOL\" 2>&1 || hdiutil detach \"$VOL\" -force 2>&1\necho DONE\n"
+title: "Add TTS files to vault, re-sync iCloud, eject"
+status: succeeded
+started_at: 2026-09-06T04:50:18.924Z
+running_for_ms: 174067   
+---
+total 3122880
+drwxr-xr-x@ 10 pianomanuel  staff        320 Sep  6 00:53 .
+drwxr-xr-x@ 10 pianomanuel  staff        320 Sep  6 00:48 ..
+-rwx------@  1 pianomanuel  staff  799189355 Sep  6 00:50 1-Save tts.zip
+-rw-r--r--@  1 pianomanuel  staff       2379 Sep  6 00:53 CANDIDATE-INDEX.txt
+-rwx------@  1 pianomanuel  staff  799189355 Sep  6 00:50 Save tts.zip
+-rwx------@  1 pianomanuel  staff     229651 Sep  6 00:53 TTS (1).pdf
+-rwx------@  1 pianomanuel  staff      23816 Sep  6 00:53 TTS -1 copy.docx
+-rwx------@  1 pianomanuel  staff     229651 Sep  6 00:53 TTS.pdf
+-rwx------@  1 pianomanuel  staff      28869 Sep  6 00:53 TTS1.docx
+-rwx------@  1 pianomanuel  staff         83 Sep  6 00:53 Ttssss.txt
+      28 /Volumes/Fun Conversations Locked/06-TTS-Candidates/CANDIDATE-INDEX.txt
+hdiutil: detach failed - No such file or directory
+hdiutil: detach failed - No such file or directory
+DONE
+
+---
+exit_code: 0
+elapsed_ms: 174067
+ended_at: 2026-09-06T04:53:12.991Z
+---

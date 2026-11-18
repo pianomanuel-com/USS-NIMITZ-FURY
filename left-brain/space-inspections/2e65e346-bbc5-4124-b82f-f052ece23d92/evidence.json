@@ -1,0 +1,472 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/last_audit.json",
+      "size_bytes": 148
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/probe-ui/session.json",
+      "size_bytes": 365
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/probe-ui/summary.json",
+      "size_bytes": 277
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build-cvm/assets/mind-box-room.jpg",
+      "size_bytes": 343215
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build-cvm/index.html",
+      "size_bytes": 62802
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build/assets/mind-box-room.jpg",
+      "size_bytes": 343215
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build/index.html",
+      "size_bytes": 13629
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/assets/mind-box-room.jpg",
+      "size_bytes": 343215
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-001.png",
+      "size_bytes": 899098
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-002.png",
+      "size_bytes": 1019537
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-003.png",
+      "size_bytes": 983416
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-004.png",
+      "size_bytes": 1026142
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-005.png",
+      "size_bytes": 1017209
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-006.png",
+      "size_bytes": 1036231
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-007.png",
+      "size_bytes": 1028059
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-008.png",
+      "size_bytes": 1027625
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-009.png",
+      "size_bytes": 994217
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-010.png",
+      "size_bytes": 1037132
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-011.png",
+      "size_bytes": 408890
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/act-012.png",
+      "size_bytes": 438214
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/observe-001.png",
+      "size_bytes": 970370
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/observe-002.png",
+      "size_bytes": 972123
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/observe-003.png",
+      "size_bytes": 973429
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/observe-004.png",
+      "size_bytes": 981056
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/observe-005.png",
+      "size_bytes": 438206
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/observe-006.png",
+      "size_bytes": 350584
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/probe-network.json",
+      "size_bytes": 850
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/report.json",
+      "size_bytes": 4458
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/screenshot-full.png",
+      "size_bytes": 1035758
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/screenshot-mobile.png",
+      "size_bytes": 2594164
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits/2026-09-20T20-02-17Z-117052710/screenshot.png",
+      "size_bytes": 1035758
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/index.html",
+      "size_bytes": 13629
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/space.json",
+      "size_bytes": 145
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/drizzle"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/mind-box/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "1f25f683-1cdb-4cbd-bbe1-e0ae05741599",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "2e65e346-bbc5-4124-b82f-f052ece23d92",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - region \"Step inside your thinking.\":\n    - heading \"Step inside your thinking.\" [level=1]\n    - paragraph: A quiet room for examining an idea from every side. Begin at the glowing box, or explore the room.\n  - region \"Mind Box room, viewed from above and over the visitor's shoulder\":\n    - img \"Top-down, over-the-shoulder view into a stone study with a glowing cube, writing desk and shelves\"\n    - text: Overlook · Room 01\n    - button \"Clear\" [pressed]\n    - button \"Quiet\"\n    - button \"Open the Mind Box\"\n    - button \"Examine the desk\"\n    - button \"Browse the shelf\"\n    - button \"Go to the door\"\n    - heading \"The center holds one thought.\" [level=2]\n    - paragraph: Everything else in the room helps you see it clearly.\n  - strong: Four points to explore\n  - text: Nothing must be solved all at once.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "11d55a0c-d591-432d-819d-2c3c4e5f29dd",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2295.1758030000005,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 18994.967671,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 2,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 23572.557034,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFI2_tTDB4M7-auWDN0ahZJW1gb8tc.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYapyK4.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527LvspYY.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e9c9eb1-0926-4a8b-82a1-888777b5409f/assets/mind-box-room.jpg"
+      ],
+      "total": 1,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 6,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 17727.501698,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/2e65e346-bbc5-4124-b82f-f052ece23d92/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4476,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4275,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2486,
+        "bytes_up": 4100,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9706,
+        "bytes_up": 9532,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 350945,
+        "bytes_up": 28667,
+        "connects": 12,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [
+        {
+          "bbox": [
+            319,
+            612,
+            36,
+            36
+          ],
+          "name": "Go to the door",
+          "occluder": "h2",
+          "reason": "occluded",
+          "tag": "button"
+        }
+      ],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e9c9eb1-0926-4a8b-82a1-888777b5409f/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/2e65e346-bbc5-4124-b82f-f052ece23d92/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/2e65e346-bbc5-4124-b82f-f052ece23d92/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/2e65e346-bbc5-4124-b82f-f052ece23d92/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "mind-box",
+  "snapshot": {
+    "current_build_id": "1f25f683-1cdb-4cbd-bbe1-e0ae05741599",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "dfd846f3d6590d8a560822584e1966d68bb0b40f6cf971c51c7d163db2453004"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "87fbe0d3c9096df17f1b4f19ce0bed10b7ff6a5f86ba7bd7f0c049ce44668c98"
+      }
+    ],
+    "slug": "mind-box",
+    "source_files": [
+      "assets/mind-box-room.jpg",
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "4e134175da985807a36c207775aba67b7a0a5222cc4259497fc42b935ae3bcbf"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

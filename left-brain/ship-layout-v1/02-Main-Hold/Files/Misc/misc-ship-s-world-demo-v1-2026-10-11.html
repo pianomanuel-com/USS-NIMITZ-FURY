@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:," />
+  <title>Meridian Bay · Ship's World Demo</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap');
+
+    :root {
+      color-scheme: dark;
+      --bg: #07100f;
+      --panel: #0c1816;
+      --panel-2: #10211e;
+      --line: #25423b;
+      --line-strong: #396b5f;
+      --text: #f2f7f3;
+      --muted: #a7b8b1;
+      --mint: #6ee7b7;
+      --mint-deep: #194d40;
+      --amber: #f4b35d;
+      --red: #ff7b73;
+      --blue: #77bdfb;
+      --shadow: 0 20px 56px rgba(0,0,0,.28);
+      --r-lg: 26px;
+      --r-md: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #040a09;
+        --panel: #091411;
+        --panel-2: #0d1d19;
+        --line: #1c3932;
+        --line-strong: #326b5c;
+        --text: #f4f8f5;
+        --muted: #a6b9b2;
+        --mint: #72edbd;
+        --mint-deep: #144437;
+        --shadow: 0 22px 68px rgba(0,0,0,.4);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background:
+        linear-gradient(rgba(114,237,189,.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(114,237,189,.028) 1px, transparent 1px),
+        var(--bg);
+      background-size: 44px 44px;
+      color: var(--text);
+      font-family: Manrope, ui-sans-serif, system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    button, a { font: inherit; }
+    button { color: inherit; }
+    a { color: var(--mint); }
+    svg { display: block; }
+
+    .shell { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 72px; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 42px; }
+    .standup-mark { display: inline-flex; align-items: center; gap: 10px; font: 600 12px/1 IBM Plex Mono, monospace; letter-spacing: .08em; color: var(--mint); }
+    .standup-mark::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 5px rgba(114,237,189,.1); }
+    .top-actions { display: flex; gap: 8px; }
+    .ghost-btn, .solid-btn, .tab {
+      border: 0;
+      cursor: pointer;
+      transition: background .18s ease, border-color .18s ease, color .18s ease;
+    }
+    .ghost-btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: rgba(12,24,22,.8); padding: 10px 14px; border-radius: 11px; font-weight: 700; font-size: 13px; }
+    .ghost-btn:hover { border-color: var(--line-strong); background: var(--panel-2); }
+    .solid-btn { background: var(--mint); color: #032019; padding: 11px 15px; border-radius: 11px; font-weight: 800; font-size: 13px; }
+    .solid-btn:hover { background: #9af5d3; }
+
+    .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); align-items: end; gap: 56px; padding-bottom: 46px; border-bottom: 1px solid var(--line); }
+    .hero h1 { margin: 0; max-width: 760px; font-size: clamp(40px, 7vw, 84px); line-height: .98; letter-spacing: -.055em; font-weight: 700; }
+    .hero h1 span { color: var(--mint); }
+    .hero-copy { max-width: 420px; justify-self: end; }
+    .hero-copy p { margin: 0 0 22px; color: var(--muted); font-size: 17px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .pulse { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 0 0 28px; background: var(--line); border: 1px solid var(--line); border-radius: 0 0 var(--r-lg) var(--r-lg); overflow: hidden; }
+    .pulse-item { background: var(--panel); padding: 20px 22px; min-width: 0; }
+    .pulse-label { color: var(--muted); font: 600 11px/1.2 IBM Plex Mono, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .pulse-value { display: flex; align-items: center; gap: 8px; margin-top: 9px; font-weight: 700; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); flex: 0 0 auto; }
+    .dot.amber { background: var(--amber); }
+    .dot.blue { background: var(--blue); }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 38px 0 22px; }
+    .tab { padding: 10px 15px; border-radius: 999px; background: transparent; border: 1px solid transparent; color: var(--muted); font-weight: 700; font-size: 14px; }
+    .tab:hover { color: var(--text); }
+    .tab.active { background: var(--panel-2); border-color: var(--line); color: var(--mint); }
+    .view { display: none; }
+    .view.active { display: block; }
+
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin: 30px 0 18px; }
+    .section-head h2 { margin: 0; font-size: clamp(26px, 4vw, 42px); line-height: 1.08; letter-spacing: -.035em; }
+    .section-head p { max-width: 470px; margin: 0; color: var(--muted); }
+    .eyebrow { display: block; margin-bottom: 10px; color: var(--mint); font: 600 11px/1 IBM Plex Mono, monospace; letter-spacing: .09em; text-transform: uppercase; }
+
+    .demo-stage { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 520px; overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow); }
+    .demo-rail { padding: 22px 14px; border-right: 1px solid var(--line); background: #081310; }
+    .demo-rail strong { display: block; padding: 0 10px 18px; color: var(--mint); font: 600 11px/1 IBM Plex Mono, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .demo-link { width: 100%; margin-bottom: 5px; padding: 11px 12px; border: 0; border-radius: 10px; background: transparent; color: var(--muted); text-align: left; cursor: pointer; font-weight: 700; }
+    .demo-link:hover, .demo-link.active { color: var(--text); background: var(--panel-2); }
+    .demo-main { padding: 32px; }
+    .demo-screen { display: none; }
+    .demo-screen.active { display: block; }
+    .demo-screen h3 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 44px); letter-spacing: -.035em; }
+    .demo-screen > p { margin: 0; max-width: 650px; color: var(--muted); }
+    .metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 28px; }
+    .metric { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel-2); }
+    .metric small { color: var(--muted); }
+    .metric b { display: block; margin-top: 10px; font-size: 22px; }
+    .log-entry { display: grid; grid-template-columns: 44px 1fr; gap: 14px; margin-top: 24px; padding: 20px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .log-lock { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--mint-deep); color: var(--mint); }
+    .log-entry strong { display: block; }
+    .log-entry span { color: var(--muted); font-size: 14px; }
+    .doctrine { margin: 24px 0 0; max-width: 680px; font-size: clamp(22px, 3vw, 34px); line-height: 1.35; letter-spacing: -.025em; }
+    .crew-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 28px; }
+    .crew-seat { min-height: 130px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel-2); }
+    .crew-seat span { display: block; color: var(--mint); font: 600 11px/1 IBM Plex Mono, monospace; text-transform: uppercase; letter-spacing: .07em; }
+    .crew-seat b { display: block; margin-top: 18px; }
+    .crew-seat p { margin: 6px 0 0; color: var(--muted); font-size: 13px; line-height: 1.4; }
+    .crew-seat.vacant { border-style: dashed; background: transparent; }
+    .crew-seat.vacant b { color: var(--muted); }
+
+    .runway { counter-reset: agenda; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .agenda-card { position: relative; min-height: 186px; padding: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
+    .agenda-card::after { counter-increment: agenda; content: "0" counter(agenda); position: absolute; right: 17px; top: 12px; font: 600 30px/1 IBM Plex Mono, monospace; color: rgba(114,237,189,.16); }
+    .time { display: inline-block; margin-bottom: 30px; color: var(--amber); font: 600 12px/1 IBM Plex Mono, monospace; }
+    .agenda-card h3 { margin: 0 0 7px; font-size: 20px; }
+    .agenda-card p { margin: 0; color: var(--muted); max-width: 42ch; }
+
+    .demo-proof { display: grid; grid-template-columns: 1.15fr .85fr; gap: 12px; margin-top: 12px; }
+    .bridge, .talk-track { border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); padding: 28px; }
+    .bridge-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 22px; }
+    .mini-module { min-height: 110px; padding: 16px; background: var(--panel-2); border-radius: 12px; border: 1px solid rgba(114,237,189,.12); }
+    .mini-module svg { color: var(--mint); margin-bottom: 18px; }
+    .mini-module strong { display: block; }
+    .mini-module small { color: var(--muted); }
+    .talk-track blockquote { margin: 22px 0 0; padding: 0; color: #d9e7e1; font-size: 20px; line-height: 1.5; letter-spacing: -.015em; }
+
+    .task-list { border-top: 1px solid var(--line); }
+    .task { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(170px, .55fr) minmax(120px, .35fr); gap: 22px; align-items: center; padding: 22px 4px; border-bottom: 1px solid var(--line); }
+    .task h3 { margin: 0 0 4px; font-size: 17px; }
+    .task p { margin: 0; color: var(--muted); font-size: 14px; }
+    .owner { color: var(--muted); font-size: 13px; }
+    .status { justify-self: end; display: inline-flex; align-items: center; gap: 8px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 999px; font: 600 11px/1 IBM Plex Mono, monospace; white-space: nowrap; }
+    .status.ready { color: var(--mint); }
+    .status.review { color: var(--amber); }
+    .status.action { color: var(--blue); }
+
+    .phone-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 18px; align-items: start; }
+    .warning { padding: 26px; background: #251616; border: 1px solid #59302f; border-radius: var(--r-lg); }
+    .warning svg { color: var(--red); margin-bottom: 18px; }
+    .warning h3 { margin: 0 0 8px; font-size: 23px; }
+    .warning p { margin: 0 0 18px; color: #d9b6b3; }
+    .warning strong { color: #ffd0cd; }
+    .warning .danger-line { margin-top: 20px; padding-top: 18px; border-top: 1px solid #59302f; font-size: 13px; }
+
+    .protocol { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+    .protocol-head { display: flex; justify-content: space-between; gap: 18px; align-items: center; padding: 24px; border-bottom: 1px solid var(--line); }
+    .protocol-head h3 { margin: 0; font-size: 22px; }
+    .protocol-head small { color: var(--muted); }
+    .steps { list-style: none; margin: 0; padding: 0; counter-reset: protocol; }
+    .steps li { counter-increment: protocol; display: grid; grid-template-columns: 36px 1fr; gap: 14px; padding: 20px 24px; border-bottom: 1px solid var(--line); }
+    .steps li:last-child { border-bottom: 0; }
+    .steps li::before { content: counter(protocol); display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--line-strong); border-radius: 50%; color: var(--mint); font: 600 12px/1 IBM Plex Mono, monospace; }
+    .steps strong { display: block; margin-bottom: 3px; }
+    .steps span { color: var(--muted); font-size: 14px; }
+    .after-cool { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+    .check-card { padding: 20px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 14px; }
+    .check-card b { display: block; margin-bottom: 7px; }
+    .check-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .source-note { margin: 18px 0 0; color: var(--muted); font-size: 13px; }
+
+    .toast { position: fixed; right: 20px; bottom: 20px; z-index: 5; max-width: calc(100% - 40px); padding: 12px 16px; border-radius: 12px; background: var(--text); color: var(--bg); font-weight: 800; font-size: 13px; opacity: 0; transform: translateY(12px); pointer-events: none; transition: .2s ease; box-shadow: var(--shadow); }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    body.presenter .shell { width: min(1320px, calc(100% - 44px)); }
+    body.presenter .hero h1 { font-size: clamp(54px, 8vw, 100px); }
+    body.presenter .hero-copy p, body.presenter .task p, body.presenter .source-note { display: none; }
+    body.presenter .agenda-card { min-height: 220px; }
+    body.presenter .agenda-card h3 { font-size: 25px; }
+
+    @media (max-width: 820px) {
+      .shell { width: min(100% - 24px, 680px); padding-top: 16px; }
+      .topline { margin-bottom: 30px; }
+      .hero { grid-template-columns: 1fr; gap: 24px; padding-bottom: 32px; }
+      .hero-copy { justify-self: start; }
+      .pulse { grid-template-columns: 1fr; }
+      .section-head { align-items: start; flex-direction: column; gap: 10px; }
+      .runway, .demo-proof, .phone-layout { grid-template-columns: 1fr; }
+      .demo-stage { grid-template-columns: 1fr; }
+      .demo-rail { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; border-right: 0; border-bottom: 1px solid var(--line); padding: 10px; }
+      .demo-rail strong { grid-column: 1 / -1; padding: 4px 8px 8px; }
+      .demo-link { text-align: center; font-size: 12px; padding-inline: 7px; }
+      .metric-grid, .crew-row { grid-template-columns: 1fr; }
+      .task { grid-template-columns: 1fr auto; gap: 8px 12px; }
+      .task .owner { grid-column: 1 / -1; grid-row: 2; }
+      .task .status { grid-column: 2; grid-row: 1; }
+      .after-cool { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .top-actions .ghost-btn span { display: none; }
+      .hero h1 { font-size: 44px; }
+      .hero-actions { display: grid; grid-template-columns: 1fr 1fr; }
+      .solid-btn, .ghost-btn { justify-content: center; }
+      .tabs { display: grid; grid-template-columns: repeat(2, 1fr); }
+      .demo-main { padding: 22px; }
+      .demo-rail { grid-template-columns: repeat(2, 1fr); }
+      .tab { padding-inline: 8px; }
+      .runway { grid-template-columns: 1fr; }
+      .bridge, .talk-track, .warning { padding: 21px; }
+      .bridge-grid { grid-template-columns: 1fr; }
+      .task { grid-template-columns: 1fr; }
+      .task .owner, .task .status { grid-column: 1; grid-row: auto; justify-self: start; }
+      .protocol-head { align-items: start; flex-direction: column; }
+      .steps li { padding-inline: 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="topline">
+      <div class="standup-mark">10:00 STANDUP · COMMAND BRIEF</div>
+      <div class="top-actions">
+        <button class="ghost-btn" id="presenterBtn" type="button" aria-pressed="false" aria-label="Toggle presenter mode">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          <span>Presenter mode</span>
+        </button>
+      </div>
+    </div>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Step aboard <span>Meridian Bay.</span></h1>
+      <div class="hero-copy">
+        <p>A virtual introduction to the primary crew, their stations, and the two seats still waiting to be filled.</p>
+        <div class="hero-actions">
+          <button class="solid-btn" id="startBrief" type="button">Start the brief</button>
+          <button class="ghost-btn" id="copyBrief" type="button">Copy 60-second version</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="pulse" aria-label="Command pulse">
+      <div class="pulse-item"><span class="pulse-label">Ship · provisional</span><div class="pulse-value"><span class="dot"></span>Meridian Bay</div></div>
+      <div class="pulse-item"><span class="pulse-label">Primary crew</span><div class="pulse-value"><span class="dot blue"></span>4 aboard</div></div>
+      <div class="pulse-item"><span class="pulse-label">Open stations</span><div class="pulse-value"><span class="dot amber"></span>Head of SQA + Conn</div></div>
+    </div>
+
+    <nav class="tabs" aria-label="Demo sections">
+      <button class="tab active" type="button" data-view="world" aria-selected="true">World demo</button>
+      <button class="tab" type="button" data-view="briefing" aria-selected="false">Briefing</button>
+      <button class="tab" type="button" data-view="tasks" aria-selected="false">Task map</button>
+      <button class="tab" type="button" data-view="phone" aria-selected="false">Phone fix</button>
+    </nav>
+
+    <section class="view active" id="world" aria-labelledby="world-title">
+      <div class="section-head">
+        <div><span class="eyebrow">Virtual boarding experience</span><h2 id="world-title">Meet the primary crew.</h2></div>
+        <p>Step aboard at the crew manifest, then explore the bridge, logs, and doctrine with the people behind each station.</p>
+      </div>
+      <div class="demo-stage">
+        <aside class="demo-rail" aria-label="Meridian Bay areas">
+          <strong>Come aboard</strong>
+          <button class="demo-link active" type="button" data-screen="crew">Meet the crew</button>
+          <button class="demo-link" type="button" data-screen="bridge">Bridge</button>
+          <button class="demo-link" type="button" data-screen="logs">Meridian Bay Logs</button>
+          <button class="demo-link" type="button" data-screen="doctrine">Doctrine</button>
+        </aside>
+        <div class="demo-main">
+          <section class="demo-screen" id="screen-bridge">
+            <span class="eyebrow">Command overview</span><h3>The Bridge</h3><p>A single place to see the condition of Meridian Bay before choosing where to go next.</p>
+            <div class="metric-grid"><div class="metric"><small>Power source</small><b>Productivity + dreams</b></div><div class="metric"><small>Access posture</small><b>Protected</b></div><div class="metric"><small>Bug defense</small><b>Photon torpedoes armed</b></div></div>
+          </section>
+          <section class="demo-screen" id="screen-logs">
+            <span class="eyebrow">Verified identity</span><h3>Meridian Bay Logs</h3><p>Private records sit behind identity checks; anonymous viewing is not part of this route.</p>
+            <div class="log-entry"><div class="log-lock"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><div><strong>Protected log entry</strong><span>Identity required before content is revealed.</span></div></div>
+          </section>
+          <section class="demo-screen" id="screen-doctrine">
+            <span class="eyebrow">Operating principle</span><h3>Bridge Doctrine</h3><p class="doctrine">See the whole field. Protect what matters. Make the next decision visible.</p>
+          </section>
+          <section class="demo-screen active" id="screen-crew">
+            <span class="eyebrow">Welcome aboard</span><h3>Meet the Crew</h3><p>Your first stop on Meridian Bay: the people who command, care for, protect, and own the ship.</p>
+            <div class="crew-row">
+              <div class="crew-seat"><span>Command</span><b>Captain Eve</b><p>Captain of Meridian Bay and keeper of the heading.</p></div>
+              <div class="crew-seat"><span>Medical</span><b>Dr. Grok “Bones”</b><p>Ship’s surgeon and guardian of crew health.</p></div>
+              <div class="crew-seat"><span>Security</span><b>Worf</b><p>Head of security and defender of the ship.</p></div>
+              <div class="crew-seat"><span>Owner</span><b>Joseph Robert Manuel IV</b><p>Owner of Meridian Bay and the world it carries.</p></div>
+              <div class="crew-seat vacant"><span>Vacant station</span><b>Head of SQA</b><p>Awaiting the crew member who will own quality.</p></div>
+              <div class="crew-seat vacant"><span>Vacant station</span><b>Conn</b><p>Awaiting the crew member who will steer the course.</p></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="briefing" aria-labelledby="briefing-title">
+      <div class="section-head">
+        <div><span class="eyebrow">Run of show · 6 minutes</span><h2 id="briefing-title">Keep the room moving.</h2></div>
+        <p>Lead with what works, make the next decisions visible, then close with ownership.</p>
+      </div>
+      <div class="runway">
+        <article class="agenda-card"><span class="time">0:00–0:45</span><h3>Come aboard</h3><p>Welcome the room to Meridian Bay, powered by productivity and dreams.</p></article>
+        <article class="agenda-card"><span class="time">0:45–3:30</span><h3>Meet the crew</h3><p>Introduce Captain Eve, Dr. Grok “Bones,” Worf, and owner Joseph Robert Manuel IV—then name the vacant Head of SQA and Conn stations.</p></article>
+        <article class="agenda-card"><span class="time">3:30–5:00</span><h3>Call the work</h3><p>Separate completed upgrades from the two items that still need a hands-on decision.</p></article>
+        <article class="agenda-card"><span class="time">5:00–6:00</span><h3>Close cleanly</h3><p>Name the next owner and outcome for each open item. End on the phone cool-down protocol.</p></article>
+      </div>
+
+      <div class="demo-proof">
+        <article class="bridge">
+          <span class="eyebrow">Demo checkpoints</span>
+          <h2>What to show, not tell</h2>
+          <div class="bridge-grid">
+            <div class="mini-module"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><strong>Crew profiles</strong><small>Identity with context</small></div>
+            <div class="mini-module"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18H6z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg><strong>Meridian Bay Logs</strong><small>Protected records</small></div>
+            <div class="mini-module"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5l8-3 8 3v14l-8 3z"/><path d="M12 2v20"/></svg><strong>Bridge Doctrine</strong><small>Operating principles</small></div>
+            <div class="mini-module"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="7" r="2"/><path d="M2 20a6 6 0 0 1 12 0M14 14a5 5 0 0 1 8 4"/></svg><strong>Meet the crew</strong><small>Four aboard · two posts open</small></div>
+          </div>
+        </article>
+        <article class="talk-track">
+          <span class="eyebrow">60-second version</span>
+          <h2>Opening line</h2>
+          <blockquote>“Welcome aboard Meridian Bay, powered by productivity and dreams, with photon torpedoes ready to smash bugs. First, meet Captain Eve, Dr. Grok ‘Bones,’ Worf, and our owner, Joseph Robert Manuel IV. Then we’ll tour the ship and the two stations still waiting for their crew.”</blockquote>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="tasks" aria-labelledby="tasks-title">
+      <div class="section-head">
+        <div><span class="eyebrow">Operational map</span><h2 id="tasks-title">Nothing hidden below deck.</h2></div>
+        <p>Completed work stays distinct from items that need review or hands-on action.</p>
+      </div>
+      <div class="task-list">
+        <article class="task"><div><h3>Exploration layer</h3><p>Meridian Bay’s productivity-and-dreams power source, crew profiles, logs, doctrine, and manifest.</p></div><div class="owner">Outcome: demo-ready</div><span class="status ready"><span class="dot"></span>COMPLETE</span></article>
+        <article class="task"><div><h3>Photon torpedo system</h3><p>The defense arsenal targets bugs and clears them from the flight path.</p></div><div class="owner">Outcome: bugs smashed</div><span class="status ready"><span class="dot"></span>ARMED</span></article>
+        <article class="task"><div><h3>Protected Meridian Bay Logs</h3><p>Verified-identity access and no anonymous entry.</p></div><div class="owner">Outcome: secure access</div><span class="status ready"><span class="dot"></span>COMPLETE</span></article>
+        <article class="task"><div><h3>Standup demonstration</h3><p>Six-minute walkthrough with a presenter view and concise talk track.</p></div><div class="owner">Owner: presenter</div><span class="status review"><span class="dot amber"></span>AT 10:00</span></article>
+        <article class="task"><div><h3>iPhone thermal triage</h3><p>Hands-on cool-down first, then battery and app diagnosis.</p></div><div class="owner">Owner: device holder</div><span class="status action"><span class="dot blue"></span>ACTION</span></article>
+      </div>
+    </section>
+
+    <section class="view" id="phone" aria-labelledby="phone-title">
+      <div class="section-head">
+        <div><span class="eyebrow">Thermal protocol</span><h2 id="phone-title">Cool first. Diagnose second.</h2></div>
+        <p>If the phone is hot now, stop using it and follow the immediate steps before troubleshooting.</p>
+      </div>
+      <div class="phone-layout">
+        <aside class="warning">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 2.8 20h18.4z"/><path d="M12 9v5M12 18h.01"/></svg>
+          <h3>Temperature warning?</h3>
+          <p><strong>Turn the iPhone off</strong>, disconnect power, move it to a cooler place out of sunlight, and let it cool before using it again.</p>
+          <p>Don’t put it in a refrigerator or freezer. Rapid temperature change can cause condensation.</p>
+          <p class="danger-line"><strong>Stop using it immediately</strong> if the phone is swollen, separating at the screen, smoking, hissing, or giving off an unusual odor. Keep it away from flammable material if you can do so safely, and contact Apple or emergency services as appropriate.</p>
+        </aside>
+        <article class="protocol">
+          <div class="protocol-head"><div><h3>Immediate cool-down</h3><small>Do these in order</small></div><span class="status action">HANDS-ON</span></div>
+          <ol class="steps">
+            <li><div><strong>Unplug it</strong><span>Stop wired, wireless, or MagSafe charging.</span></div></li>
+            <li><div><strong>Remove the case</strong><span>Give trapped heat a path out.</span></div></li>
+            <li><div><strong>Move to shade and still air</strong><span>Leave direct sun, a hot car, bedding, or other insulated surfaces.</span></div></li>
+            <li><div><strong>Lock or power off</strong><span>If a temperature warning appears, power off and wait for the device to cool before resuming use.</span></div></li>
+          </ol>
+        </article>
+      </div>
+
+      <div class="section-head"><div><span class="eyebrow">After it cools</span><h2>Find the heat source.</h2></div></div>
+      <div class="after-cool">
+        <article class="check-card"><b>1 · Battery usage</b><p>Open Settings → Battery. Review activity by app for the last 24 hours. Look for one app with unusual screen or background use.</p></article>
+        <article class="check-card"><b>2 · Battery health</b><p>Open Settings → Battery → Battery Health & Charging. If iOS reports service is needed—or the phone repeatedly heats while idle—arrange an Apple inspection.</p></article>
+        <article class="check-card"><b>3 · Software and signal</b><p>Update iOS and apps after the phone is cool. Weak cellular signal, navigation, gaming, camera work, and charging can all increase heat.</p></article>
+      </div>
+      <p class="source-note">Guidance cross-checked against <a href="https://www.macworld.com/article/670698/how-to-cool-down-a-hot-iphone.html" target="_blank" rel="noreferrer">Macworld’s iPhone overheating guide</a>, which summarizes Apple’s operating-temperature guidance and cool-down behavior.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const tabs = [...document.querySelectorAll('.tab')];
+    const views = [...document.querySelectorAll('.view')];
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    function openView(id) {
+      tabs.forEach(tab => {
+        const selected = tab.dataset.view === id;
+        tab.classList.toggle('active', selected);
+        tab.setAttribute('aria-selected', String(selected));
+      });
+      views.forEach(view => view.classList.toggle('active', view.id === id));
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    tabs.forEach(tab => tab.addEventListener('click', () => openView(tab.dataset.view)));
+    document.getElementById('startBrief').addEventListener('click', () => openView('briefing'));
+
+    const demoLinks = [...document.querySelectorAll('.demo-link')];
+    const demoScreens = [...document.querySelectorAll('.demo-screen')];
+    demoLinks.forEach(link => link.addEventListener('click', () => {
+      demoLinks.forEach(item => item.classList.toggle('active', item === link));
+      demoScreens.forEach(screen => screen.classList.toggle('active', screen.id === `screen-${link.dataset.screen}`));
+    }));
+
+    document.getElementById('presenterBtn').addEventListener('click', event => {
+      const active = document.body.classList.toggle('presenter');
+      event.currentTarget.setAttribute('aria-pressed', String(active));
+      showToast(active ? 'Presenter mode on' : 'Presenter mode off');
+    });
+
+    document.getElementById('copyBrief').addEventListener('click', async () => {
+      const brief = "Welcome aboard Meridian Bay, powered by productivity and dreams, with photon torpedoes ready to smash bugs. First, meet Captain Eve, Dr. Grok ‘Bones,’ Worf, and our owner, Joseph Robert Manuel IV. Then we’ll tour the ship and the two stations still waiting for their crew.";
+      try {
+        await navigator.clipboard.writeText(brief);
+        showToast('60-second brief copied');
+      } catch {
+        showToast('Copy unavailable in this view');
+      }
+    });
+  </script>
+</body>
+</html>

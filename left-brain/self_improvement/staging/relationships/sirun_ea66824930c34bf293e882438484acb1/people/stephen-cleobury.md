@@ -1,0 +1,34 @@
+---
+display_name: Stephen Cleobury
+first_name: Stephen
+last_name: Cleobury
+summary: King's College, Cambridge figure — showed Robert the organ there when he played it; his Gloria is dedicated to Cleobury's memory, and his Oct 27, 2026 Cambridge photos revisit that visit.
+---
+
+# Stephen Cleobury
+
+## Facts
+- Robert played the organ at King's College Chapel, Cambridge, and Sir Stephen Cleobury showed him the organ (Robert's own memory export, pasted 2026-10-01; message:27d38d21-8450-412c-bb80-f81aac67a92f).
+- Stephen Cleobury is tied to Robert's King's College Evensong experience — "his King's College Evensong w/ Stephen Cleobury" (memory/2026-09-19.md#L25).
+- The encounter was at King's College, Cambridge in 1990: Cleobury took a photo of Robert on the organ after showing him the instrument once the tourists had left — immediately after a one-hour Evensong with the a cappella Men and Boys choir (Robert's Timeline of Joy, his words Oct 15, 2026; message:05fc6216-3052-47c8-b3f2-c23312393d99).
+- The encounter appears in his "Concentric Circles — Timeline of Joy" life arc as "King's College/Cleobury" (memory/2026-09-18.md#L1107).
+- Robert's Gloria (SATB and organ), completed 2026-09-22, is dedicated to Cleobury's memory (MEMORY.md#L68).
+- On Oct 27, 2026, Robert shared two Cambridge photos — the fan vault and organ case, and himself at the console — and dated them 1991, linking them to his University of Miami Singers years 1991–1992 (message:cfc46c68-43c8-4acb-8b8b-03673e186419). He said the photos were taken with his own camera (message:fc9dc9e9-1267-40f3-8990-22fd3199b7a7), that no one else was in the cathedral (his word in that message; message:1e187445-41f4-4d15-8221-da6044035305), and named the King's College Cambridge men and boys choir (message:c7d47a20-caa1-4e85-b39a-ca334c3c9bae).
+- In the same Oct 27, 2026 exchange, Robert linked his Gloria composition and a submitted letter for a premiere there to the Cleobury dedication (message:b93920a1-6aa8-4556-8283-01ca7e3e3208). The date and recipient of that premiere letter are not established, and his phrase "posh omnibuses" in that message was left unclarified (assistant-msg-f4941c47-6597-4a16-9606-15d5cc01cb25).
+- Dating note: the 1991 dating Robert gave the Oct 27, 2026 photos sits alongside the earlier Timeline record dating the Cleobury encounter to 1990; this page does not resolve whether they are the same visit dated differently or separate visits.
+- Nothing further is recorded about the encounter or any contact between them.
+
+## History
+- 1990: the King's College Chapel organ and Evensong with Stephen Cleobury — the after-hours photo on the organ, right after the one-hour Evensong. A remembered moment Robert folded into his life story and used as raw material for the modern-day Diane Bish superstar letter. The photo set for the Gloria score (filed 2026-09-22) included the King's pipe case.
+- Oct 27, 2026: Robert revisited the Cambridge visit in conversation, sharing the 1991-dated photos above, confirming the organ and Sir Stephen Cleobury, the men and boys choir, and the Gloria dedication, and placing the photos with his University of Miami Singers tour set.
+
+## The relationship
+- Unnamed. A single remembered encounter Robert holds fondly as part of his own arc; there is no evidence of an ongoing tie. The Oct 27, 2026 revisit adds detail to that remembered encounter; it does not show a new or ongoing relationship.
+
+## In common
+- King's College and its choral tradition; the pipe organ.
+- The Gloria dedication to Cleobury's memory.
+
+## Open threads
+
+## Strengthening

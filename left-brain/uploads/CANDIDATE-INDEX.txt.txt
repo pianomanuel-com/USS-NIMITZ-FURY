@@ -1,0 +1,39 @@
+TTS Candidates — Fun Conversations Locked / 06-TTS-Candidates
+Updated: 2026-09-06 (ET) · unique copies from OneDrive-Personal
+
+SHA-256 unique set (duplicates collapsed):
+1. Save tts.zip
+   sha256: e11de371bdb8e2ec871b4f2d867cf8c078d8c9a020c5ac24759486a003f18f21
+   size: 799189355
+   source: OneDrive …/Documents/Archives/Save tts.zip
+           (= Save tts copy.zip = Save tts copy 3.zip)
+
+2. TTS.pdf
+   sha256: 88b7d44efd6142db4392d2f7cd1d43e0def7a498c986ca0a7bdccb0b2d7e30a7
+   size: 229651
+   source: OneDrive …/Documents/PDFs(1)/TTS.pdf
+           (= TTS 2.pdf = All from One DRive/TTS.pdf)
+
+3. TTS (1).pdf
+   sha256: 43df2bf86a250eced4c4acda9b4d1138a13768fe1cba54d577e0406a055e351d
+   size: 229651
+   source: OneDrive …/Documents/PDFs(1)/TTS (1).pdf
+   note: different content from TTS.pdf despite similar size
+
+4. TTS -1 copy.docx
+   sha256: 979498125a12fbf4b9f0c3ba4ef9fd44aa5aedce179e4983e41742751779ea52
+   size: ~23816
+   source: OneDrive …/Text/TTS -1 copy.docx
+           (= Documents/Text(1)/TTS -1 copy copy.docx = copy 2)
+
+5. TTS1.docx
+   sha256: e01e039a2ecbbe12f3256faf925eda99c1cc004e2e86b081a4cfc92283f11ec3
+   size: ~28869
+   source: OneDrive …/Text/TTS1.docx
+
+6. Ttssss.txt
+   sha256: dc5f62cb7307e94d8926c0347dcfb5901c7950b31b7d6a4cdc6b352b465695b0
+   size: 83
+   source: OneDrive …/Text/Ttssss.txt
+
+Vault policy: unique only; OneDrive remains source of truth for re-pull.

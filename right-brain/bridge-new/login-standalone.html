@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>USS-NIMITZ-FURY — Login</title>
+<style>
+  :root { --gold: #d4af37; --gold-dim: #8a7224; --bg: #000; }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; }
+  body { background: var(--bg); color: var(--gold); font-family: 'Segoe UI', system-ui, sans-serif; }
+  .center-wrap { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; }
+  .container { max-width: 560px; width: 100%; }
+  h1 { font-size: clamp(1.8rem, 6vw, 2.8rem); letter-spacing: .25em; margin-bottom: .4rem; }
+  .subtitle { color: #888; margin-bottom: 1.6rem; font-size: .85rem; letter-spacing: .12em; }
+  .nsfw-banner { background: #8b0000; color: #fff; padding: .55rem .8rem; font-size: .78rem; letter-spacing: .22em; margin-bottom: 1.6rem; border-radius: 6px; font-weight: 600; }
+  .ship-mark { color: var(--gold-dim); font-size: .72rem; letter-spacing: .3em; margin-bottom: 1.2rem; }
+  input[type="password"] { background: #111; border: 1px solid var(--gold); color: var(--gold); padding: .9rem 1rem; font-size: 1.05rem; width: 100%; max-width: 320px; margin-bottom: 1rem; border-radius: 6px; text-align: center; letter-spacing: .1em; }
+  input[type="password"]:focus { outline: none; border-color: #fff; box-shadow: 0 0 12px rgba(212,175,55,.35); }
+  button { background: transparent; border: 2px solid var(--gold); color: var(--gold); padding: .85rem 2rem; font-size: 1rem; cursor: pointer; border-radius: 6px; letter-spacing: .12em; transition: all .25s; font-family: inherit; }
+  button:hover, button:active { background: var(--gold); color: #000; }
+  .attempts { color: #666; font-size: .8rem; margin-top: 1rem; }
+  .error { color: #ff5a5a; margin-top: 1rem; font-size: .9rem; min-height: 1.4em; }
+  .success { color: #00e676; margin-top: 1rem; font-size: .9rem; min-height: 1.4em; }
+</style>
+</head>
+<body>
+<div class="center-wrap">
+  <div class="container">
+    <div class="nsfw-banner">NSFW 18+ — ADULTS ONLY</div>
+    <div class="ship-mark">USS-NIMITZ-FURY</div>
+    <h1>BRIDGE</h1>
+    <div class="subtitle">RESTRICTED ACCESS — AUTHORIZED CREW ONLY</div>
+    <input type="password" id="passphrase" placeholder="Passphrase" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <br>
+    <button id="login-btn">BOARD THE SHIP</button>
+    <div class="attempts" id="attempts-display">Attempts remaining: 3</div>
+    <div class="error" id="error-msg"></div>
+    <div class="success" id="success-msg"></div>
+  </div>
+</div>
+<script>
+"use strict";
+/* ================================================================
+   USS-NIMITZ-FURY — Standalone login page
+   Passphrase gate with 3-attempt rule (test by design).
+   On success, fires a "bridge-login-success" event and shows
+   confirmation. Host page decides what happens next.
+   Passphrase lives in this file only; never logged or transmitted.
+   ================================================================ */
+const BRIDGE_PASSPHRASE = "goodboy"; // test passphrase — change for production
+
+let attemptsLeft = 3;
+function updateAttempts() {
+  document.getElementById("attempts-display").textContent = "Attempts remaining: " + attemptsLeft;
+}
+function doLogin() {
+  const input = document.getElementById("passphrase").value;
+  const err = document.getElementById("error-msg");
+  const ok = document.getElementById("success-msg");
+  if (input === BRIDGE_PASSPHRASE) {
+    err.textContent = "";
+    ok.textContent = "Access granted. Welcome aboard, Captain.";
+    document.dispatchEvent(new CustomEvent("bridge-login-success"));
+    return;
+  }
+  attemptsLeft--;
+  if (attemptsLeft > 0) {
+    err.textContent = "Incorrect passphrase.";
+    document.getElementById("passphrase").value = "";
+    updateAttempts();
+  } else {
+    err.textContent = "Test mode: access granted after 3 attempts.";
+    ok.textContent = "Welcome aboard, Captain.";
+    document.dispatchEvent(new CustomEvent("bridge-login-success"));
+  }
+}
+document.getElementById("login-btn").addEventListener("click", doLogin);
+document.getElementById("passphrase").addEventListener("keypress", e => { if (e.key === "Enter") doLogin(); });
+updateAttempts();
+</script>
+</body>
+</html>

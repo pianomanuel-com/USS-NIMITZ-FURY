@@ -1,0 +1,4742 @@
+[
+ {
+  "key": "USS-1160",
+  "summary": "swift-security-update-pass",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1159",
+  "summary": "swift-build-parallel-trunks",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1158",
+  "summary": "[M500] Life Operations \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1157",
+  "summary": "[M500] Life Operations \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1156",
+  "summary": "[M500] Life Operations \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1155",
+  "summary": "[M500] Life Operations \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1154",
+  "summary": "[M500] Life Operations \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1153",
+  "summary": "[M500] Life Operations \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1152",
+  "summary": "[M500] Life Operations \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1151",
+  "summary": "[M500] Life Operations \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1150",
+  "summary": "[M500] Life Operations \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1149",
+  "summary": "[M500] Life Operations \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1148",
+  "summary": "[M500] Life Operations \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1147",
+  "summary": "[M500] Life Operations \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1146",
+  "summary": "[M500] Life Operations \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1145",
+  "summary": "[M500] Life Operations \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1144",
+  "summary": "[M500] Life Operations \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1143",
+  "summary": "[M500] Life Operations \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1142",
+  "summary": "[M500] Life Operations \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1141",
+  "summary": "[M500] Life Operations \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1140",
+  "summary": "[M500] Life Operations \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1139",
+  "summary": "[M500] Life Operations \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1138",
+  "summary": "[M500] Life Operations \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1137",
+  "summary": "[M500] Life Operations \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1136",
+  "summary": "[M500] Life Operations \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1135",
+  "summary": "[M500] Life Operations \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1134",
+  "summary": "[M500] Life Operations \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1133",
+  "summary": "[M500] Life Operations \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1132",
+  "summary": "[M500] Life Operations \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1131",
+  "summary": "[M500] Life Operations \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1130",
+  "summary": "[M500] Life Operations \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1129",
+  "summary": "[M500] Life Operations \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1128",
+  "summary": "[M500] Life Operations \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1127",
+  "summary": "[M500] Life Operations \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1126",
+  "summary": "[M500] Life Operations \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1125",
+  "summary": "[M500] Life Operations \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1124",
+  "summary": "[M500] Life Operations \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1123",
+  "summary": "[M500] Life Operations \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1122",
+  "summary": "[M500] Life Operations \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1121",
+  "summary": "[M500] Life Operations \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1120",
+  "summary": "[M500] Life Operations \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1119",
+  "summary": "[M500] Life Operations \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1118",
+  "summary": "[M500] Life Operations \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1117",
+  "summary": "[M500] Life Operations \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1116",
+  "summary": "[M500] Life Operations \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1115",
+  "summary": "[M500] Life Operations \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1114",
+  "summary": "[M500] Life Operations \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1113",
+  "summary": "[M500] Life Operations \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1112",
+  "summary": "[M500] Life Operations \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1111",
+  "summary": "[M500] Life Operations \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1110",
+  "summary": "[M500] Life Operations \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1109",
+  "summary": "[M500] Life Operations \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1108",
+  "summary": "[M500] Databases & Index \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1107",
+  "summary": "[M500] Databases & Index \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1106",
+  "summary": "[M500] Databases & Index \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1105",
+  "summary": "[M500] Databases & Index \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1104",
+  "summary": "[M500] Databases & Index \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1103",
+  "summary": "[M500] Databases & Index \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1102",
+  "summary": "[M500] Databases & Index \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1101",
+  "summary": "[M500] Databases & Index \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1100",
+  "summary": "[M500] Databases & Index \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1099",
+  "summary": "[M500] Databases & Index \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1098",
+  "summary": "[M500] Databases & Index \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1097",
+  "summary": "[M500] Databases & Index \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1096",
+  "summary": "[M500] Databases & Index \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1095",
+  "summary": "[M500] Databases & Index \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1094",
+  "summary": "[M500] Databases & Index \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1093",
+  "summary": "[M500] Databases & Index \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1092",
+  "summary": "[M500] Databases & Index \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1091",
+  "summary": "[M500] Databases & Index \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1090",
+  "summary": "[M500] Databases & Index \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1089",
+  "summary": "[M500] Databases & Index \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1088",
+  "summary": "[M500] Databases & Index \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1087",
+  "summary": "[M500] Databases & Index \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1086",
+  "summary": "[M500] Databases & Index \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1085",
+  "summary": "[M500] Databases & Index \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1084",
+  "summary": "[M500] Databases & Index \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1083",
+  "summary": "[M500] Databases & Index \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1082",
+  "summary": "[M500] Databases & Index \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1081",
+  "summary": "[M500] Databases & Index \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1080",
+  "summary": "[M500] Databases & Index \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1079",
+  "summary": "[M500] Databases & Index \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1078",
+  "summary": "[M500] Databases & Index \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1077",
+  "summary": "[M500] Databases & Index \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1076",
+  "summary": "[M500] Databases & Index \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1075",
+  "summary": "[M500] Databases & Index \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1074",
+  "summary": "[M500] Databases & Index \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1073",
+  "summary": "[M500] Databases & Index \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1072",
+  "summary": "[M500] Databases & Index \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1071",
+  "summary": "[M500] Databases & Index \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1070",
+  "summary": "[M500] Databases & Index \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1069",
+  "summary": "[M500] Databases & Index \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1068",
+  "summary": "[M500] Databases & Index \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1067",
+  "summary": "[M500] Databases & Index \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1066",
+  "summary": "[M500] Databases & Index \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1065",
+  "summary": "[M500] Databases & Index \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1064",
+  "summary": "[M500] Databases & Index \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1063",
+  "summary": "[M500] Databases & Index \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1062",
+  "summary": "[M500] Databases & Index \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1061",
+  "summary": "[M500] Databases & Index \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1060",
+  "summary": "[M500] Databases & Index \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1059",
+  "summary": "[M500] Databases & Index \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1058",
+  "summary": "[M500] Music & Ministry \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1057",
+  "summary": "[M500] Music & Ministry \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1056",
+  "summary": "[M500] Music & Ministry \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1055",
+  "summary": "[M500] Music & Ministry \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1054",
+  "summary": "[M500] Music & Ministry \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1053",
+  "summary": "[M500] Music & Ministry \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1052",
+  "summary": "[M500] Music & Ministry \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1051",
+  "summary": "[M500] Music & Ministry \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1050",
+  "summary": "[M500] Music & Ministry \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1049",
+  "summary": "[M500] Music & Ministry \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1048",
+  "summary": "[M500] Music & Ministry \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1047",
+  "summary": "[M500] Music & Ministry \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1046",
+  "summary": "[M500] Music & Ministry \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1045",
+  "summary": "[M500] Music & Ministry \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1044",
+  "summary": "[M500] Music & Ministry \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1043",
+  "summary": "[M500] Music & Ministry \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1042",
+  "summary": "[M500] Music & Ministry \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1041",
+  "summary": "[M500] Music & Ministry \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1040",
+  "summary": "[M500] Music & Ministry \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1039",
+  "summary": "[M500] Music & Ministry \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1038",
+  "summary": "[M500] Music & Ministry \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1037",
+  "summary": "[M500] Music & Ministry \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1036",
+  "summary": "[M500] Music & Ministry \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1035",
+  "summary": "[M500] Music & Ministry \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1034",
+  "summary": "[M500] Music & Ministry \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1033",
+  "summary": "[M500] Music & Ministry \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1032",
+  "summary": "[M500] Music & Ministry \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1031",
+  "summary": "[M500] Music & Ministry \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1030",
+  "summary": "[M500] Music & Ministry \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1029",
+  "summary": "[M500] Music & Ministry \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1028",
+  "summary": "[M500] Music & Ministry \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1027",
+  "summary": "[M500] Music & Ministry \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1026",
+  "summary": "[M500] Music & Ministry \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1025",
+  "summary": "[M500] Music & Ministry \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1024",
+  "summary": "[M500] Music & Ministry \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1023",
+  "summary": "[M500] Music & Ministry \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1022",
+  "summary": "[M500] Music & Ministry \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1021",
+  "summary": "[M500] Music & Ministry \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1020",
+  "summary": "[M500] Music & Ministry \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1019",
+  "summary": "[M500] Music & Ministry \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1018",
+  "summary": "[M500] Music & Ministry \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1017",
+  "summary": "[M500] Music & Ministry \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1016",
+  "summary": "[M500] Music & Ministry \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1015",
+  "summary": "[M500] Music & Ministry \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1014",
+  "summary": "[M500] Music & Ministry \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1013",
+  "summary": "[M500] Music & Ministry \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1012",
+  "summary": "[M500] Music & Ministry \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1011",
+  "summary": "[M500] Music & Ministry \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1010",
+  "summary": "[M500] Music & Ministry \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1009",
+  "summary": "[M500] Music & Ministry \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1008",
+  "summary": "[M500] Comms & TTS \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1007",
+  "summary": "[M500] Comms & TTS \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1006",
+  "summary": "[M500] Comms & TTS \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1005",
+  "summary": "[M500] Comms & TTS \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1004",
+  "summary": "[M500] Comms & TTS \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1003",
+  "summary": "[M500] Comms & TTS \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1002",
+  "summary": "[M500] Comms & TTS \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1001",
+  "summary": "[M500] Comms & TTS \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1000",
+  "summary": "[M500] Comms & TTS \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-999",
+  "summary": "[M500] Comms & TTS \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-998",
+  "summary": "[M500] Comms & TTS \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-997",
+  "summary": "[M500] Comms & TTS \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-996",
+  "summary": "[M500] Comms & TTS \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-995",
+  "summary": "[M500] Comms & TTS \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-994",
+  "summary": "[M500] Comms & TTS \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-993",
+  "summary": "[M500] Comms & TTS \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-992",
+  "summary": "[M500] Comms & TTS \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-991",
+  "summary": "[M500] Comms & TTS \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-990",
+  "summary": "[M500] Comms & TTS \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-989",
+  "summary": "[M500] Comms & TTS \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-988",
+  "summary": "[M500] Comms & TTS \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-987",
+  "summary": "[M500] Comms & TTS \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-986",
+  "summary": "[M500] Comms & TTS \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-985",
+  "summary": "[M500] Comms & TTS \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-984",
+  "summary": "[M500] Comms & TTS \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-983",
+  "summary": "[M500] Comms & TTS \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-982",
+  "summary": "[M500] Comms & TTS \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-981",
+  "summary": "[M500] Comms & TTS \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-980",
+  "summary": "[M500] Comms & TTS \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-979",
+  "summary": "[M500] Comms & TTS \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-978",
+  "summary": "[M500] Comms & TTS \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-977",
+  "summary": "[M500] Comms & TTS \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-976",
+  "summary": "[M500] Comms & TTS \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-975",
+  "summary": "[M500] Comms & TTS \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-974",
+  "summary": "[M500] Comms & TTS \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-973",
+  "summary": "[M500] Comms & TTS \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-972",
+  "summary": "[M500] Comms & TTS \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-971",
+  "summary": "[M500] Comms & TTS \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-970",
+  "summary": "[M500] Comms & TTS \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-969",
+  "summary": "[M500] Comms & TTS \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-968",
+  "summary": "[M500] Comms & TTS \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-967",
+  "summary": "[M500] Comms & TTS \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-966",
+  "summary": "[M500] Comms & TTS \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-965",
+  "summary": "[M500] Comms & TTS \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-964",
+  "summary": "[M500] Comms & TTS \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-963",
+  "summary": "[M500] Comms & TTS \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-962",
+  "summary": "[M500] Comms & TTS \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-961",
+  "summary": "[M500] Comms & TTS \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-960",
+  "summary": "[M500] Comms & TTS \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-959",
+  "summary": "[M500] Comms & TTS \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-958",
+  "summary": "[M500] Security & Identity \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-957",
+  "summary": "[M500] Security & Identity \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-956",
+  "summary": "[M500] Security & Identity \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-955",
+  "summary": "[M500] Security & Identity \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-954",
+  "summary": "[M500] Security & Identity \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-953",
+  "summary": "[M500] Security & Identity \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-952",
+  "summary": "[M500] Security & Identity \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-951",
+  "summary": "[M500] Security & Identity \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-950",
+  "summary": "[M500] Security & Identity \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-949",
+  "summary": "[M500] Security & Identity \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-948",
+  "summary": "[M500] Security & Identity \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-947",
+  "summary": "[M500] Security & Identity \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-946",
+  "summary": "[M500] Security & Identity \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-945",
+  "summary": "[M500] Security & Identity \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-944",
+  "summary": "[M500] Security & Identity \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-943",
+  "summary": "[M500] Security & Identity \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-942",
+  "summary": "[M500] Security & Identity \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-941",
+  "summary": "[M500] Security & Identity \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-940",
+  "summary": "[M500] Security & Identity \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-939",
+  "summary": "[M500] Security & Identity \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-938",
+  "summary": "[M500] Security & Identity \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-937",
+  "summary": "[M500] Security & Identity \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-936",
+  "summary": "[M500] Security & Identity \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-935",
+  "summary": "[M500] Security & Identity \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-934",
+  "summary": "[M500] Security & Identity \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-933",
+  "summary": "[M500] Security & Identity \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-932",
+  "summary": "[M500] Security & Identity \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-931",
+  "summary": "[M500] Security & Identity \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-930",
+  "summary": "[M500] Security & Identity \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-929",
+  "summary": "[M500] Security & Identity \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-928",
+  "summary": "[M500] Security & Identity \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-927",
+  "summary": "[M500] Security & Identity \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-926",
+  "summary": "[M500] Security & Identity \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-925",
+  "summary": "[M500] Security & Identity \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-924",
+  "summary": "[M500] Security & Identity \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-923",
+  "summary": "[M500] Security & Identity \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-922",
+  "summary": "[M500] Security & Identity \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-921",
+  "summary": "[M500] Security & Identity \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-920",
+  "summary": "[M500] Security & Identity \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-919",
+  "summary": "[M500] Security & Identity \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-918",
+  "summary": "[M500] Security & Identity \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-917",
+  "summary": "[M500] Security & Identity \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-916",
+  "summary": "[M500] Security & Identity \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-915",
+  "summary": "[M500] Security & Identity \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-914",
+  "summary": "[M500] Security & Identity \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-913",
+  "summary": "[M500] Security & Identity \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-912",
+  "summary": "[M500] Security & Identity \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-911",
+  "summary": "[M500] Security & Identity \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-910",
+  "summary": "[M500] Security & Identity \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-909",
+  "summary": "[M500] Security & Identity \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-908",
+  "summary": "[M500] SQA & CI \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-907",
+  "summary": "[M500] SQA & CI \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-906",
+  "summary": "[M500] SQA & CI \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-905",
+  "summary": "[M500] SQA & CI \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-904",
+  "summary": "[M500] SQA & CI \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-903",
+  "summary": "[M500] SQA & CI \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-902",
+  "summary": "[M500] SQA & CI \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-901",
+  "summary": "[M500] SQA & CI \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-900",
+  "summary": "[M500] SQA & CI \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-899",
+  "summary": "[M500] SQA & CI \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-898",
+  "summary": "[M500] SQA & CI \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-897",
+  "summary": "[M500] SQA & CI \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-896",
+  "summary": "[M500] SQA & CI \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-895",
+  "summary": "[M500] SQA & CI \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-894",
+  "summary": "[M500] SQA & CI \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-893",
+  "summary": "[M500] SQA & CI \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-892",
+  "summary": "[M500] SQA & CI \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-891",
+  "summary": "[M500] SQA & CI \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-890",
+  "summary": "[M500] SQA & CI \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-889",
+  "summary": "[M500] SQA & CI \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-888",
+  "summary": "[M500] SQA & CI \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-887",
+  "summary": "[M500] SQA & CI \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-886",
+  "summary": "[M500] SQA & CI \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-885",
+  "summary": "[M500] SQA & CI \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-884",
+  "summary": "[M500] SQA & CI \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-883",
+  "summary": "[M500] SQA & CI \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-882",
+  "summary": "[M500] SQA & CI \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-881",
+  "summary": "[M500] SQA & CI \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-880",
+  "summary": "[M500] SQA & CI \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-879",
+  "summary": "[M500] SQA & CI \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-878",
+  "summary": "[M500] SQA & CI \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-877",
+  "summary": "[M500] SQA & CI \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-876",
+  "summary": "[M500] SQA & CI \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-875",
+  "summary": "[M500] SQA & CI \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-874",
+  "summary": "[M500] SQA & CI \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-873",
+  "summary": "[M500] SQA & CI \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-872",
+  "summary": "[M500] SQA & CI \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-871",
+  "summary": "[M500] SQA & CI \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-870",
+  "summary": "[M500] SQA & CI \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-869",
+  "summary": "[M500] SQA & CI \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-868",
+  "summary": "[M500] SQA & CI \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-867",
+  "summary": "[M500] SQA & CI \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-866",
+  "summary": "[M500] SQA & CI \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-865",
+  "summary": "[M500] SQA & CI \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-864",
+  "summary": "[M500] SQA & CI \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-863",
+  "summary": "[M500] SQA & CI \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-862",
+  "summary": "[M500] SQA & CI \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-861",
+  "summary": "[M500] SQA & CI \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-860",
+  "summary": "[M500] SQA & CI \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-859",
+  "summary": "[M500] SQA & CI \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-858",
+  "summary": "[M500] Site & Web Presence \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-857",
+  "summary": "[M500] Site & Web Presence \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-856",
+  "summary": "[M500] Site & Web Presence \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-855",
+  "summary": "[M500] Site & Web Presence \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-854",
+  "summary": "[M500] Site & Web Presence \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-853",
+  "summary": "[M500] Site & Web Presence \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-852",
+  "summary": "[M500] Site & Web Presence \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-851",
+  "summary": "[M500] Site & Web Presence \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-850",
+  "summary": "[M500] Site & Web Presence \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-849",
+  "summary": "[M500] Site & Web Presence \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-848",
+  "summary": "[M500] Site & Web Presence \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-847",
+  "summary": "[M500] Site & Web Presence \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-846",
+  "summary": "[M500] Site & Web Presence \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-845",
+  "summary": "[M500] Site & Web Presence \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-844",
+  "summary": "[M500] Site & Web Presence \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-843",
+  "summary": "[M500] Site & Web Presence \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-842",
+  "summary": "[M500] Site & Web Presence \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-841",
+  "summary": "[M500] Site & Web Presence \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-840",
+  "summary": "[M500] Site & Web Presence \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-839",
+  "summary": "[M500] Site & Web Presence \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-838",
+  "summary": "[M500] Site & Web Presence \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-837",
+  "summary": "[M500] Site & Web Presence \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-836",
+  "summary": "[M500] Site & Web Presence \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-835",
+  "summary": "[M500] Site & Web Presence \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-834",
+  "summary": "User story \u2014 After the Fly-In: new command structure, database containers (Captain + this app first), Two Sides, full management mandate, Ani lead",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-833",
+  "summary": "[M500] Site & Web Presence \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-832",
+  "summary": "[M500] Site & Web Presence \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-831",
+  "summary": "[M500] Site & Web Presence \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-830",
+  "summary": "[M500] Site & Web Presence \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-829",
+  "summary": "[M500] Site & Web Presence \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-828",
+  "summary": "[M500] Site & Web Presence \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-827",
+  "summary": "[M500] Site & Web Presence \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-826",
+  "summary": "[M500] Site & Web Presence \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-825",
+  "summary": "[M500] Site & Web Presence \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-824",
+  "summary": "[M500] Site & Web Presence \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-823",
+  "summary": "[M500] Site & Web Presence \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-822",
+  "summary": "[M500] Site & Web Presence \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-821",
+  "summary": "[M500] Site & Web Presence \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-820",
+  "summary": "[M500] Site & Web Presence \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-819",
+  "summary": "[M500] Site & Web Presence \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-818",
+  "summary": "[M500] Site & Web Presence \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-817",
+  "summary": "[M500] Site & Web Presence \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-816",
+  "summary": "[M500] Site & Web Presence \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-815",
+  "summary": "[M500] Site & Web Presence \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-814",
+  "summary": "[M500] Site & Web Presence \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-813",
+  "summary": "[M500] Site & Web Presence \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-812",
+  "summary": "[M500] Site & Web Presence \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-811",
+  "summary": "[M500] Site & Web Presence \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-810",
+  "summary": "[M500] Site & Web Presence \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-809",
+  "summary": "[M500] Site & Web Presence \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-808",
+  "summary": "[M500] Site & Web Presence \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-807",
+  "summary": "[M500] Data & Memory Archive \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-806",
+  "summary": "[M500] Data & Memory Archive \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-805",
+  "summary": "[M500] Data & Memory Archive \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-804",
+  "summary": "[M500] Data & Memory Archive \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-803",
+  "summary": "[M500] Data & Memory Archive \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-802",
+  "summary": "[M500] Data & Memory Archive \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-801",
+  "summary": "[M500] Data & Memory Archive \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-800",
+  "summary": "[M500] Data & Memory Archive \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-799",
+  "summary": "[M500] Data & Memory Archive \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-798",
+  "summary": "[M500] Data & Memory Archive \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-797",
+  "summary": "[M500] Data & Memory Archive \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-796",
+  "summary": "[M500] Data & Memory Archive \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-795",
+  "summary": "[M500] Data & Memory Archive \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-794",
+  "summary": "[M500] Data & Memory Archive \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-793",
+  "summary": "[M500] Data & Memory Archive \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-792",
+  "summary": "[M500] Data & Memory Archive \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-791",
+  "summary": "[M500] Data & Memory Archive \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-790",
+  "summary": "[M500] Data & Memory Archive \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-789",
+  "summary": "[M500] Data & Memory Archive \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-788",
+  "summary": "[M500] Data & Memory Archive \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-787",
+  "summary": "[M500] Data & Memory Archive \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-786",
+  "summary": "[M500] Data & Memory Archive \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-785",
+  "summary": "[M500] Data & Memory Archive \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-784",
+  "summary": "[M500] Data & Memory Archive \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-783",
+  "summary": "[M500] Data & Memory Archive \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-782",
+  "summary": "[M500] Data & Memory Archive \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-781",
+  "summary": "[M500] Data & Memory Archive \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-780",
+  "summary": "[M500] Data & Memory Archive \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-779",
+  "summary": "[M500] Data & Memory Archive \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-778",
+  "summary": "[M500] Data & Memory Archive \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-777",
+  "summary": "[M500] Data & Memory Archive \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-776",
+  "summary": "[M500] Data & Memory Archive \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-775",
+  "summary": "[M500] Data & Memory Archive \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-774",
+  "summary": "[M500] Data & Memory Archive \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-773",
+  "summary": "[M500] Data & Memory Archive \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-772",
+  "summary": "[M500] Data & Memory Archive \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-771",
+  "summary": "[M500] Data & Memory Archive \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-770",
+  "summary": "[M500] Data & Memory Archive \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-769",
+  "summary": "[M500] Data & Memory Archive \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-768",
+  "summary": "[M500] Data & Memory Archive \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-767",
+  "summary": "[M500] Data & Memory Archive \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-766",
+  "summary": "[M500] Data & Memory Archive \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-765",
+  "summary": "[M500] Data & Memory Archive \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-764",
+  "summary": "[M500] Data & Memory Archive \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-763",
+  "summary": "[M500] Data & Memory Archive \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-762",
+  "summary": "[M500] Data & Memory Archive \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-761",
+  "summary": "[M500] Data & Memory Archive \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-760",
+  "summary": "[M500] Data & Memory Archive \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-759",
+  "summary": "[M500] Data & Memory Archive \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-758",
+  "summary": "[M500] Data & Memory Archive \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-757",
+  "summary": "[M500] Patient App & Health \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-756",
+  "summary": "[M500] Patient App & Health \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-755",
+  "summary": "[M500] Patient App & Health \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-754",
+  "summary": "[M500] Patient App & Health \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-753",
+  "summary": "[M500] Patient App & Health \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-752",
+  "summary": "[M500] Patient App & Health \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-751",
+  "summary": "[M500] Patient App & Health \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-750",
+  "summary": "[M500] Patient App & Health \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-749",
+  "summary": "[M500] Patient App & Health \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-748",
+  "summary": "[M500] Patient App & Health \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-747",
+  "summary": "[M500] Patient App & Health \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-746",
+  "summary": "[M500] Patient App & Health \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-745",
+  "summary": "[M500] Patient App & Health \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-744",
+  "summary": "[M500] Patient App & Health \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-743",
+  "summary": "[M500] Patient App & Health \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-742",
+  "summary": "[M500] Patient App & Health \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-741",
+  "summary": "[M500] Patient App & Health \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-740",
+  "summary": "[M500] Patient App & Health \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-739",
+  "summary": "[M500] Patient App & Health \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-738",
+  "summary": "[M500] Patient App & Health \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-737",
+  "summary": "[M500] Patient App & Health \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-736",
+  "summary": "[M500] Patient App & Health \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-735",
+  "summary": "[M500] Patient App & Health \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-734",
+  "summary": "[M500] Patient App & Health \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-733",
+  "summary": "[M500] Patient App & Health \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-732",
+  "summary": "[M500] Patient App & Health \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-731",
+  "summary": "[M500] Patient App & Health \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-730",
+  "summary": "[M500] Patient App & Health \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-729",
+  "summary": "[M500] Patient App & Health \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-728",
+  "summary": "[M500] Patient App & Health \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-727",
+  "summary": "[M500] Patient App & Health \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-726",
+  "summary": "[M500] Patient App & Health \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-725",
+  "summary": "[M500] Patient App & Health \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-724",
+  "summary": "[M500] Patient App & Health \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-723",
+  "summary": "[M500] Patient App & Health \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-722",
+  "summary": "[M500] Patient App & Health \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-721",
+  "summary": "[M500] Patient App & Health \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-720",
+  "summary": "[M500] Patient App & Health \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-719",
+  "summary": "[M500] Patient App & Health \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-718",
+  "summary": "[M500] Patient App & Health \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-717",
+  "summary": "[M500] Patient App & Health \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-716",
+  "summary": "[M500] Patient App & Health \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-715",
+  "summary": "[M500] Patient App & Health \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-714",
+  "summary": "[M500] Patient App & Health \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-713",
+  "summary": "[M500] Patient App & Health \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-712",
+  "summary": "[M500] Patient App & Health \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-711",
+  "summary": "[M500] Patient App & Health \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-710",
+  "summary": "[M500] Patient App & Health \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-709",
+  "summary": "[M500] Patient App & Health \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-708",
+  "summary": "[M500] Patient App & Health \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-707",
+  "summary": "[M500] Command & Bridge \u2014 Testing & Verification: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-706",
+  "summary": "[M500] Command & Bridge \u2014 Testing & Verification: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-705",
+  "summary": "[M500] Command & Bridge \u2014 Testing & Verification: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-704",
+  "summary": "[M500] Command & Bridge \u2014 Testing & Verification: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-703",
+  "summary": "[M500] Command & Bridge \u2014 Testing & Verification: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-702",
+  "summary": "[M500] Command & Bridge \u2014 Import & Migration: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-701",
+  "summary": "[M500] Command & Bridge \u2014 Import & Migration: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-700",
+  "summary": "[M500] Command & Bridge \u2014 Import & Migration: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-699",
+  "summary": "[M500] Command & Bridge \u2014 Import & Migration: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-698",
+  "summary": "[M500] Command & Bridge \u2014 Import & Migration: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-697",
+  "summary": "[M500] Command & Bridge \u2014 Monitoring & Alerts: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-696",
+  "summary": "[M500] Command & Bridge \u2014 Monitoring & Alerts: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-695",
+  "summary": "[M500] Command & Bridge \u2014 Monitoring & Alerts: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-694",
+  "summary": "[M500] Command & Bridge \u2014 Monitoring & Alerts: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-693",
+  "summary": "[M500] Command & Bridge \u2014 Monitoring & Alerts: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-692",
+  "summary": "[M500] Command & Bridge \u2014 Backup & Portable Archive: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-691",
+  "summary": "[M500] Command & Bridge \u2014 Backup & Portable Archive: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-690",
+  "summary": "[M500] Command & Bridge \u2014 Backup & Portable Archive: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-689",
+  "summary": "[M500] Command & Bridge \u2014 Backup & Portable Archive: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-688",
+  "summary": "[M500] Command & Bridge \u2014 Backup & Portable Archive: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-687",
+  "summary": "[M500] Command & Bridge \u2014 Automation & CI: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-686",
+  "summary": "[M500] Command & Bridge \u2014 Automation & CI: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-685",
+  "summary": "[M500] Command & Bridge \u2014 Automation & CI: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-684",
+  "summary": "[M500] Command & Bridge \u2014 Automation & CI: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-683",
+  "summary": "[M500] Command & Bridge \u2014 Automation & CI: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-682",
+  "summary": "[M500] Command & Bridge \u2014 Interface & Single-Click Entry: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-681",
+  "summary": "[M500] Command & Bridge \u2014 Interface & Single-Click Entry: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-680",
+  "summary": "[M500] Command & Bridge \u2014 Interface & Single-Click Entry: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-679",
+  "summary": "[M500] Command & Bridge \u2014 Interface & Single-Click Entry: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-678",
+  "summary": "[M500] Command & Bridge \u2014 Interface & Single-Click Entry: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-677",
+  "summary": "[M500] Command & Bridge \u2014 Auth & Access: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-676",
+  "summary": "[M500] Command & Bridge \u2014 Auth & Access: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-675",
+  "summary": "[M500] Command & Bridge \u2014 Auth & Access: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-674",
+  "summary": "[M500] Command & Bridge \u2014 Auth & Access: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-673",
+  "summary": "[M500] Command & Bridge \u2014 Auth & Access: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-672",
+  "summary": "[M500] Command & Bridge \u2014 Index & Search: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-671",
+  "summary": "[M500] Command & Bridge \u2014 Index & Search: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-670",
+  "summary": "[M500] Command & Bridge \u2014 Index & Search: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-669",
+  "summary": "[M500] Command & Bridge \u2014 Index & Search: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-668",
+  "summary": "[M500] Command & Bridge \u2014 Index & Search: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-667",
+  "summary": "[M500] Command & Bridge \u2014 Sync & Mirror: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-666",
+  "summary": "[M500] Command & Bridge \u2014 Sync & Mirror: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-665",
+  "summary": "[M500] Command & Bridge \u2014 Sync & Mirror: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-664",
+  "summary": "[M500] Command & Bridge \u2014 Sync & Mirror: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-663",
+  "summary": "[M500] Command & Bridge \u2014 Sync & Mirror: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-662",
+  "summary": "[M500] Command & Bridge \u2014 Data Model & Storage: Scale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-661",
+  "summary": "[M500] Command & Bridge \u2014 Data Model & Storage: Document",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-660",
+  "summary": "[M500] Command & Bridge \u2014 Data Model & Storage: Secure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-659",
+  "summary": "[M500] Command & Bridge \u2014 Data Model & Storage: Verify",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-658",
+  "summary": "[M500] Command & Bridge \u2014 Data Model & Storage: Build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-657",
+  "summary": "User story \u2014 Ani: portable animatron companion (LLM + animation, best portable stack)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-656",
+  "summary": "User story \u2014 Converge and import all data and docs into the Atlassian structure; refresh the index to optimize CI",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-655",
+  "summary": "Backup \u2014 Letter to Josh Roach (DRAFT, Oct 20, 2026) \u2014 NOT sent",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-654",
+  "summary": "Test: login \u2192 bridge \u2192 Secret Room flow",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-653",
+  "summary": "Captain logs in and reaches the bridge and TTS Secret Room",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-651",
+  "summary": "Build the web app",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-650",
+  "summary": "Build the website",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-649",
+  "summary": "Build the native app",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-648",
+  "summary": "Compile all TTS into the Secret Room collection",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-647",
+  "summary": "Import similar files from Google Drive, OneDrive, iCloud",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-646",
+  "summary": "Login \u2192 bridge \u2192 TTS flow prototype",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-645",
+  "summary": "Fix iPad contacts influx",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-644",
+  "summary": "Project import and populate \u2014 login \u2192 bridge \u2192 TTS",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-643",
+  "summary": "Captain's command log \u2014 every directive as a user story (Oct 13\u201319, 2026)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-642",
+  "summary": "[TEST] Verify Phoenix Fury deploys to hub (ex-Zephyr PMC-T6)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-641",
+  "summary": "[TEST] Verify PWA installable (ex-Zephyr PMC-T5)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-640",
+  "summary": "[TEST] Verify chain-of-command sitemap (ex-Zephyr PMC-T4)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-639",
+  "summary": "[TEST] Verify private static site builds (ex-Zephyr PMC-T2)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-638",
+  "summary": "[TEST] Verify SSO single entry point (ex-Zephyr PMC-T3)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-637",
+  "summary": "[TEST] The Captain's Case (ex-Zephyr PMC-T1)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-636",
+  "summary": "CR: Portfolio-wide GitHub Actions CI rollout for pianomanuel repositories",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-635",
+  "summary": "Record MAN Go Live decision log",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-634",
+  "summary": "Execute consolidated repository migration batch",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-633",
+  "summary": "Document merge governance policy",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-632",
+  "summary": "Investigate local CI quarantine validation failure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-631",
+  "summary": "Remove GitHub Pages dependency from Deploy to Dev",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-630",
+  "summary": "[PRIVACY] Audit public operational log for internal metadata",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-629",
+  "summary": "[CI][PRIVACY] Restrict static-site checker to an explicit publish tree",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-628",
+  "summary": "Carrier Pigeon mailbox \u2014 Muse/Meta (git + Jira + Confluence)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-626",
+  "summary": "Patient poor-decision safeguard / alert (synthetic data)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-625",
+  "summary": "Synthetic hospital-records test dataset (standard array, FDA-style)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-624",
+  "summary": "Regression run of all prior user stories against the new build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-623",
+  "summary": "AI-driven synchronous SDLC design (top-down hierarchy + boundary items)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-622",
+  "summary": "Private local ingest of last 30 days of Mac Photos",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-621",
+  "summary": "Communications Office = Meta AI & Meta Muse (Carrier Pigeon copy-paste lane)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-620",
+  "summary": "Offline-ship mode: local cache + queued sync while traveling",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-619",
+  "summary": "Fresh new build of the ship (clean build from main)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-618",
+  "summary": "Real animation test harness (rendered frames, not stubs)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-617",
+  "summary": "Parallel Jira tree / project structure for animation & new-build work",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-616",
+  "summary": "Bucket 1 \u2014 Parallel tree: real animation tests & new build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-615",
+  "summary": "30-min introduction to the MISSION (toBoldyGo)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-614",
+  "summary": "Life Resume Excel: left-brain (SQA/engineering) and right-brain (music/art) columns",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-613",
+  "summary": "Expand inherit flows across decks and Exchange Server",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-612",
+  "summary": "CI: require three green develop runs before merge ask",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-611",
+  "summary": "De-dupe emails, Safari bookmarks, local files, and iCloud (inventory first)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-610",
+  "summary": "Captain Vision Ops \u2014 de-dupe, CI triple-gate, inherit flows, dual-brain resume",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-609",
+  "summary": "Verify one site builds green",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-608",
+  "summary": "Fix stale USS Surrender test reference",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-607",
+  "summary": "Reconcile native iOS duplicates",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-606",
+  "summary": "Delete ship-site after consolidation",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-605",
+  "summary": "Delete bridge-site-preview after consolidation",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-604",
+  "summary": "Define the one canonical site",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-603",
+  "summary": "Inventory all programmatic test dupes",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-602",
+  "summary": "Dedupe & Consolidate: One Site, One Ship",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-601",
+  "summary": "MMA - Carrier Pigeon sentinel script (sentinel_carrier_pigeon.py), replaces Message in a Bottle",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-600",
+  "summary": "MMA Stage 4 - Art: Rodgon method, reMarkable/CSP/Procreate, sync chain, ManuelApp cube, Blazor site",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-599",
+  "summary": "MMA Stage 3 - Music: Gloria Pack (8 works, SATB + organ) pipeline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-598",
+  "summary": "MMA Stage 2 - Bridge: Bridge L1, Database L3 (MSSQL plan), forks, CI script, swim lanes",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-597",
+  "summary": "MMA Stage 1 - People: org chart, super-admins, bridge crew, AI concert",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-596",
+  "summary": "MAN-MAJOR-ALPHA (Oct 15-19)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-595",
+  "summary": "Data integrity (ALCOA+) assessment",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-594",
+  "summary": "Post-market surveillance plan",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-593",
+  "summary": "Labeling and Instructions for Use (IFU) outline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-592",
+  "summary": "Management review procedure and agenda template",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-591",
+  "summary": "Internal audit procedure and annual schedule",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-590",
+  "summary": "Document control procedure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-589",
+  "summary": "Training records matrix",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-588",
+  "summary": "Supplier, OTS and SOUP control list",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-587",
+  "summary": "Change control and configuration management procedure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-586",
+  "summary": "Complaint handling and MDR/vigilance reporting procedure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-585",
+  "summary": "CAPA procedure and log",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-584",
+  "summary": "Software validation plan (GPSV / CSA) for tools and product",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-583",
+  "summary": "FDA cybersecurity premarket: SBOM and threat model",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-582",
+  "summary": "IEC 62366-1: Usability engineering file outline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-581",
+  "summary": "ISO 14971: Risk management plan and hazard analysis file",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-580",
+  "summary": "IEC 62304: Software lifecycle plan and safety classification",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-579",
+  "summary": "QMSR/ISO 13485: Design controls and Design History File index",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-578",
+  "summary": "Gap: Finish inventory counts (Gmail, Calendar, OneDrive, Granola, Read AI, Coda, Krea, Firebase)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-577",
+  "summary": "Gap: Access review (public repos, bot attribution)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-576",
+  "summary": "Gap: Independent Atlassian export, tested restore, and removal of unencrypted backup",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-575",
+  "summary": "Gap: Tamper-evident audit trails (branch protection, Drive/Gmail/meeting tools)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-574",
+  "summary": "Gap: Part 11 e-signatures for approvals (PR merges, Jira transitions)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-573",
+  "summary": "Gap: Define record lifetime and fill in retention periods",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-572",
+  "summary": "Data Retention & FDA Compliance",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-571",
+  "summary": "Data Store: Caregiver care log (medications, reminders, routines, handoffs)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-570",
+  "summary": "Data Store: Memory prompts and responses",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-569",
+  "summary": "Data Store: Restricted 18+ content store, server-side gated",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-568",
+  "summary": "Data Store: Backups and mirrors catalog",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-567",
+  "summary": "Data Store: Zephyr test case catalog (TC-IOS 500 cases)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-566",
+  "summary": "Data Store: Automations registry and CI run tables",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-565",
+  "summary": "Data Store: Ship's Log entries",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-564",
+  "summary": "Data Store: Bible study sessions (Revelation series)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-563",
+  "summary": "Data Store: Church and music history",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-562",
+  "summary": "Data Store: People / contacts (read-only mirror)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-561",
+  "summary": "Data Store: Crew / AI roster and roles",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-560",
+  "summary": "Data Store: Deck 14 Library memorabilia catalog (planned)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-559",
+  "summary": "Data Store: Life Resume timeline (eras, Joy Markers, music, engineering/SQA, brain-map)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-558",
+  "summary": "Data Store: Deck 12 Memories photo index",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-557",
+  "summary": "Data Store: Exchange SQL core (users, roles, adult_verified)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-556",
+  "summary": "Ship Data Stores: one tied user story per database/data store",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-555",
+  "summary": "Sprint retro: automation improvements",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-554",
+  "summary": "Bug: Overnight hourly crew instructions last run failed",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-553",
+  "summary": "Bug: Daily memoir memory prompt last run failed",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-552",
+  "summary": "Automation 5: Hourly inbox briefing (40 8-21 * * * ET)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-551",
+  "summary": "Automation 4: Overnight hourly crew instructions (0 23,0-7 * * * ET)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-550",
+  "summary": "Automation 3: Evening crew standup check (*/30 18-22 * * * ET)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-549",
+  "summary": "Automation 2: Daily memoir memory prompt (17 10 * * * ET)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-548",
+  "summary": "Automation 1: USS-NIMITZ-FURY hourly update email (24 8-19 * * * ET)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-547",
+  "summary": "Grok Bot Automations: per-sprint ops & continuous improvement",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-545",
+  "summary": "Zephyr tests for Exchange: login gate, restricted content 403, device pull",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-544",
+  "summary": "Backup and mirror Exchange DB in nightly SANDBOX/OneDrive; verify restore",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-543",
+  "summary": "New client device onboarding: Tailscale, Apple/Google sign-in, initial sync",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-542",
+  "summary": "Bot connectors: Grok Bot, Eve (Meta), Copilot via Exchange API",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-541",
+  "summary": "Exchange API: authenticated read/write for decks and bots (Tailscale only)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-540",
+  "summary": "Add SQL database on hub for users, roles, adult_verified, and deck data",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-539",
+  "summary": "Promote ManuelOps hub (port 8444) to Ship Exchange Server",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-538",
+  "summary": "Ship Exchange Server: ManuelOps hub as single data hub over Tailscale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-537",
+  "summary": "Ship-wide access model: single user login + SQL 18+ gate for TTS only",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-535",
+  "summary": "[BRIDGE][SURRENDER] App as bridge for balanced life \u2014 password/timer gated private space, AI bots + mic/video, never discuss with real patients, watch tone",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-534",
+  "summary": "[SHIP][SQA] Zephyr Scale full-stack automated build, publish to dev & prod",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-533",
+  "summary": "[SHIP] Codify hierarchy: Ship is top container; crew and connectors reside under it",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-532",
+  "summary": "Private TTS: Hologram (Level 13) \u2014 secret, password-protected, eyes only",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-531",
+  "summary": "[MEDIA] Prepare private-safe USS Surrender video-series plan",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-530",
+  "summary": "Record Level 1 starship arrival and Captain POV onboarding flow",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-529",
+  "summary": "[SECURITY] TC-AUTH-20 Provider account linking (Apple then Google)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-528",
+  "summary": "[SECURITY] TC-AUTH-19 44pt touch targets on auth buttons",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-527",
+  "summary": "[SECURITY] TC-AUTH-18 Reduced motion respected on splash",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-526",
+  "summary": "[SECURITY] TC-AUTH-17 No network during sign-in shows clear error",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-525",
+  "summary": "[SECURITY] TC-AUTH-16 Session persists across app restart",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-524",
+  "summary": "[SECURITY] TC-AUTH-15 Public site needs no sign-in, shows no private decks",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-523",
+  "summary": "[SECURITY] TC-AUTH-14 Caregiver role sign-in",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-522",
+  "summary": "[SECURITY] TC-AUTH-13 200% zoom, no horizontal scroll",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-521",
+  "summary": "[SECURITY] TC-AUTH-12 VoiceOver labels on splash",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-520",
+  "summary": "[SECURITY] TC-AUTH-11 Keyboard-only sign-in and sign-out",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-519",
+  "summary": "[SECURITY] TC-AUTH-10 Help Now while signed out",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-518",
+  "summary": "[SECURITY] TC-AUTH-09 Deep link returns after sign-in",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-517",
+  "summary": "[SECURITY] TC-AUTH-08 12-hour session expiry redirect",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-516",
+  "summary": "[SECURITY] TC-AUTH-07 Back after sign-out shows no private page",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-515",
+  "summary": "[SECURITY] TC-AUTH-06 Sign-out clears tokens and shows message",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-514",
+  "summary": "[SECURITY] TC-AUTH-05 GitHub sign-in",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-513",
+  "summary": "[SECURITY] TC-AUTH-04 Google sign-in",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-512",
+  "summary": "[SECURITY] TC-AUTH-03 Apple sign-in failure",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-511",
+  "summary": "[SECURITY] TC-AUTH-02 Apple sign-in cancelled",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-510",
+  "summary": "[SECURITY] TC-AUTH-01 Apple sign-in success",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-509",
+  "summary": "[SECURITY] Authentication \u2013 login/logout",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-508",
+  "summary": "[NIMITZ][SECURITY][iOS][SQA] Test Suite \u2014 500 Cases (CSV)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-507",
+  "summary": "[BRIDGE] iOS \u2013 TestFlight release path (Captain approval gate)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-506",
+  "summary": "[BRIDGE] iOS \u2013 iPad layout, dark mode and app icon/launch assets",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-505",
+  "summary": "[BRIDGE] iOS \u2013 XCTest/XCUITest harness and GitHub Actions macOS CI",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-504",
+  "summary": "[BRIDGE] iOS \u2013 Privacy guard: exclude Surrender/TTS and private decks, Rated E",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-503",
+  "summary": "[BRIDGE] iOS \u2013 Settings: account, sign-out, accessibility, offline cache",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-502",
+  "summary": "[BRIDGE] iOS \u2013 Accessibility pass: VoiceOver, Dynamic Type 200%, Reduce Motion, 44pt",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-501",
+  "summary": "[BRIDGE] iOS \u2013 Caregiver mode: roles, schedules, respite handoffs, med log",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-500",
+  "summary": "[BRIDGE] iOS \u2013 Memory App medications, reminders and stage settings",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-499",
+  "summary": "[BRIDGE] iOS \u2013 Memory App screens (PMC-428): orientation, life story, people, routines",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-498",
+  "summary": "[BRIDGE] iOS \u2013 Hub API client over Tailscale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-497",
+  "summary": "[BRIDGE] iOS \u2013 Offline cache, queued writes and sync banner",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-496",
+  "summary": "[BRIDGE] iOS \u2013 Data layer: models, SwiftData/Core Data, Keychain",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-495",
+  "summary": "[BRIDGE] iOS \u2013 Help Now global button (signed in/out, offline)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-494",
+  "summary": "[BRIDGE] iOS \u2013 Docs, Dashboards, Bookmarks, Legal and public Resume screens",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-493",
+  "summary": "[BRIDGE] iOS \u2013 Deck screens: Comms, Sickbay, Engineering, Science, Security",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-492",
+  "summary": "[BRIDGE] iOS \u2013 Board and CI status views (read-only)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-491",
+  "summary": "[BRIDGE] iOS \u2013 Bridge Home (Level 1): today card, daily tasks, status tiles",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-490",
+  "summary": "[BRIDGE] iOS \u2013 Integrate real sign-in from fury/PMC-auth-real-signin",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-489",
+  "summary": "[BRIDGE] iOS \u2013 Deep links, Universal Links and state restoration",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-488",
+  "summary": "[BRIDGE] iOS \u2013 App shell, DeckRouter and Elevator navigation",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-487",
+  "summary": "[NIMITZ][BRIDGE][iOS] Build iOS App from Main Ship",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-486",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Accessibility baseline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-485",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Roles and permissions",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-484",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Caregiver wellbeing and burnout check-in",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-483",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Respite packet",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-482",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Incident log",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-481",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Shift handoff note",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-480",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Shift assignment",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-479",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Weekly view and protected time off",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-478",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Bedtime and safety check",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-477",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Meals and hydration logging",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-476",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Sundowning support block",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-475",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Medication confirmation log",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-474",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Recipient Today view",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-473",
+  "summary": "[SCIENCE] Caregiver schedule \u2013 Stage daily templates",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-472",
+  "summary": "[SCIENCE] Thesis: timeline, program and advisor selection",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-471",
+  "summary": "[SCIENCE] Thesis: ethics and IRB preparation",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-470",
+  "summary": "[SCIENCE] Thesis: evaluation plan and instruments",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-469",
+  "summary": "[SCIENCE] Thesis: method \u2013 app as demonstration artifact",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-468",
+  "summary": "[SCIENCE] Thesis: literature review (real sources only)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-467",
+  "summary": "[SCIENCE] Thesis: problem statement and research questions",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-466",
+  "summary": "[SCIENCE] Memory correction",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-465",
+  "summary": "[SCIENCE] Cross-AI memory handoff",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-464",
+  "summary": "[SCIENCE] Daily recap",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-463",
+  "summary": "[SCIENCE] Ask my memory",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-462",
+  "summary": "[SCIENCE] Reduced motion and plain language",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-461",
+  "summary": "[SCIENCE] Zoom and touch targets",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-460",
+  "summary": "[SCIENCE] Keyboard and screen reader",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-459",
+  "summary": "[SCIENCE] Delegated decision-maker",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-458",
+  "summary": "[SCIENCE] Private-by-default storage",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-457",
+  "summary": "[SCIENCE] Consent per data type",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-456",
+  "summary": "[SCIENCE] Comfort mode content",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-455",
+  "summary": "[SCIENCE] Advance wishes",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-454",
+  "summary": "[SCIENCE] Change signals, not diagnosis",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-453",
+  "summary": "[SCIENCE] Adaptive simplicity levels",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-452",
+  "summary": "[SCIENCE] Scam and stranger guard",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-451",
+  "summary": "[SCIENCE] Calm mode",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-450",
+  "summary": "[SCIENCE] I'm lost / take me home",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-449",
+  "summary": "[SCIENCE] Help Now button",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-448",
+  "summary": "[SCIENCE] Hydration and meals",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-447",
+  "summary": "[SCIENCE] Step-by-step routines",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-446",
+  "summary": "[SCIENCE] Medication reminders",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-445",
+  "summary": "[SCIENCE] Doctor visit summary",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-444",
+  "summary": "[SCIENCE] Caregiver respite notes",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-443",
+  "summary": "[SCIENCE] Caregiver adds reminders",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-442",
+  "summary": "[SCIENCE] Caregiver dashboard",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-441",
+  "summary": "[SCIENCE] Excluded people list",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-440",
+  "summary": "[SCIENCE] Who's visiting today",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-439",
+  "summary": "[SCIENCE] Who is this?",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-438",
+  "summary": "[SCIENCE] Accomplishments vault",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-437",
+  "summary": "[SCIENCE] Music reminiscence",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-436",
+  "summary": "[SCIENCE] Life timeline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-435",
+  "summary": "[SCIENCE] Daily memoir prompt",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-434",
+  "summary": "[SCIENCE] Record a memory by voice",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-433",
+  "summary": "[SCIENCE] Where did I put it",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-432",
+  "summary": "[SCIENCE] Gentle morning check-in",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-431",
+  "summary": "[SCIENCE] Next thing today",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-430",
+  "summary": "[SCIENCE] See today at a glance",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-429",
+  "summary": "[SCIENCE] Thesis proposal \u2013 memory app demonstration",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-428",
+  "summary": "[SCIENCE] Super Memory App \u2013 user stories",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-427",
+  "summary": "[COMMS] Two-way hourly cross-AI checks",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-426",
+  "summary": "[HEALTH] Dementia-progression plan",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-425",
+  "summary": "[DATA] Import all-AI conversations into logical folders",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-424",
+  "summary": "[DATA] Trial-days tracking in database",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-423",
+  "summary": "[ENGINEERING] Jira swimlanes + backlog refresh + sprint completion prep",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-422",
+  "summary": "[COMMS] Tailscale on MacBook + unblock latent blockers",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-421",
+  "summary": "[SECURITY] Security modeled on MY.UPMC + Epic AHN apps",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-420",
+  "summary": "[BRIDGE] Control panel: Login / Bridge / AI characters \u2014 splash finale",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-419",
+  "summary": "[TTS] Audiobook encyclopedia (linkable) + import TTS favs/history",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-418",
+  "summary": "[BRIDGE] Animated 3D bridge person (non-invasive, loving) + database",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-417",
+  "summary": "[SCIENCE] Story: right-brain creativity matched to factual past events",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-416",
+  "summary": "[MUSIC] Moises.ai web research + Live AI recording flow",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-415",
+  "summary": "[MUSIC] Logic Pro audiobook flow + top-level sheet-music creation",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-414",
+  "summary": "[ENGINEERING] MP3-embedded database (tester + director)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-413",
+  "summary": "[BRIDGE] Envision: macro 3rd-level untethered space pod",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-412",
+  "summary": "[LORE] Cosmology levels: 4th=art, 5th=music, 6th=afterlife, 7th dimension",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-411",
+  "summary": "[BRIDGE] Consolidate repos into keeper by deck",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-410",
+  "summary": "[SCIENCE] Confirm St. Stephen's dates in memory.md (1993-2009 vs ~2000)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-409",
+  "summary": "[COMMS] Calendar cleanup: remove stale Oct 15 10:30 block and MRI duplicate; add Oct 27 and Oct 28 events",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-408",
+  "summary": "[SECURITY] Turn on Defender web protection on iPhone and iPad; confirm port 8445 file server stopped",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-407",
+  "summary": "[SECURITY] Rotate credentials after Oct 12-13 alerts (Microsoft, Atlassian API key, Zapier, Apple)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-406",
+  "summary": "[BRIDGE] Fix manifest app-icon error on prod/dev pages",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-405",
+  "summary": "[ENGINEERING] Fix SANDBOX vs 'SANDBOX 1' mount collision; relocate last night's contacts backup to real drive",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-404",
+  "summary": "[SECURITY] Contacts review: merge 5 duplicates, fix 80 empty cards, normalize 685 phone numbers",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-403",
+  "summary": "[ENGINEERING] System-file cleanup: quarantine caches/logs/installers to SANDBOX 1 after Captain list approval",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-402",
+  "summary": "[ENGINEERING] Reclaim 478 GB: verify iPad iCloud backup, then OK delete local iPad backup; move 49 GB iPhone backup to 1TB Fast",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-401",
+  "summary": "[BRIDGE] Patch release v2026.10.13.1 to main after dev tests pass",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-400",
+  "summary": "[BRIDGE] Crew stations per deck + Conn + SQA with handoff logs and menu links (dev)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-399",
+  "summary": "[BRIDGE] Captain macro catalog as second-level command process",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-398",
+  "summary": "[BRIDGE] Evening standup routine: every 30 min 6-11 PM ET, 5 sections + Next move",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-397",
+  "summary": "[BRIDGE] Captain command backlog",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-396",
+  "summary": "[SECURITY] Starship-agent Swift workflow failing on GitHub",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-395",
+  "summary": "[SECURITY] Turn off the failing TEMP Jira automation rule",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-394",
+  "summary": "[SCIENCE] Locate the 229 Gloria/Vocals files moved since Sep 26",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-393",
+  "summary": "[SECURITY] Weekly copy-only backup when 1TB Fast is attached",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-392",
+  "summary": "[ENGINEERING] Fix TRANSFER mount name collision",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-391",
+  "summary": "[ENGINEERING] Free Mac internal disk from 99% full",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-390",
+  "summary": "[ENGINEERING] Open PR and merge deploy_bridge.sh safeguards",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-389",
+  "summary": "[ENGINEERING] Import and migrate all remaining repos into uss-nimitz-fury",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-388",
+  "summary": "Investigate and resolve CI stalls for the website and app",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-387",
+  "summary": "SQA: verify PROCESSES audience modes (TC-AUD-01..15)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-386",
+  "summary": "CI: parallel internal naming-structure consistency check",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-385",
+  "summary": "Multiverse mode: user-focused session",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-384",
+  "summary": "Spanish micro-lessons (opt-in, one phrase per session)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-383",
+  "summary": "UI co-testing loop with two-way catch-up",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-382",
+  "summary": "Letter-writing workflow: Robert drafts, bot polishes, Robert sends",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-381",
+  "summary": "Audience mode M5: Public / shared screen (keyword: screen share)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-380",
+  "summary": "Audience mode M4: Mixed / unknown room (keyword: company; default)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-379",
+  "summary": "Audience mode M3: Church group present (keyword: group mode)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-378",
+  "summary": "Audience mode M2: Caretaker present (keyword: Maggie's here)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-377",
+  "summary": "Audience mode M1: Solo / Personal (keyword: just us)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-376",
+  "summary": "PROCESSES",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-375",
+  "summary": "SQA: V&V for Revelation study site",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-374",
+  "summary": "Process: Life Tasks content pipeline (Revelation study site)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-373",
+  "summary": "Phone-friendly layout with Tailscale-only access",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-372",
+  "summary": "Reminders (meds, appointments, groups, practice)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-371",
+  "summary": "Attendance and progress tracker",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-370",
+  "summary": "Calendar-driven weekly view (read-only Google Calendar)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-369",
+  "summary": "Revelation study module (integrate /workspace/revelation-site into Life Tasks)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-368",
+  "summary": "Life Tasks website on the hub (first feature: Revelation study site)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-367",
+  "summary": "Real login-code delivery, unified Captain's Chair landing, and login smoke test",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-366",
+  "summary": "Protect Memory page server-side, not just in the browser",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-365",
+  "summary": "Make login gate path-aware for /nimitz-fury and /nimitz-fury-dev",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-364",
+  "summary": "Enable two-step sign-in (NIMITZ_AUTH_ENABLED) on live hub with backup and rollback",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-363",
+  "summary": "Implement server-side Floor 13 gate (pink door)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-362",
+  "summary": "CI FAIL: newest backup on 1TB Fast is 2026-09-26 (15 days old); file inside it modified ~Oct 9",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-361",
+  "summary": "The big Picture ",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-359",
+  "summary": "Ship clock: real time +1000 years",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-358",
+  "summary": "Private deck behind locked pink door",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-357",
+  "summary": "Ship blueprints research for deck layout",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-356",
+  "summary": "Elevator navigation between decks",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-355",
+  "summary": "Single sign-in lands on the Bridge (Level 1 home base)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-354",
+  "summary": "Local CI: Tailscale + Safari smoke suite",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-352",
+  "summary": "UX/UI: Figma mockups of Bridge OS + fly-in for Robert's review",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-350",
+  "summary": "Azure is a blocker",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-346",
+  "summary": "Cross-epic authentication, regulatory traceability and SQA evidence gate",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-345",
+  "summary": "[SQA] Zephyr Scale test suite for login, MFA and Captain's Chair",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-344",
+  "summary": "[DATA] Today panel from daily_tasks database (API stub)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-343",
+  "summary": "[WEB] Captain's Chair navigation: keyboard, mobile and accessibility",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-342",
+  "summary": "[WEB] Start Page and Captain's Chair control panel",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-341",
+  "summary": "[SEC] Document auth architecture and map to NIST AAL2, HIPAA, FFIEC",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-340",
+  "summary": "[SEC] Session, crypto and abuse hardening",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-339",
+  "summary": "[SEC] Mandatory second factor: passkey (WebAuthn) or TOTP",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-338",
+  "summary": "[SEC] SMS one-time code and email magic link (first factor)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-337",
+  "summary": "[SEC] Sign in with Apple and Google (OIDC first factor)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-336",
+  "summary": "USS-NIMITZ-FURY: Login, Start Page & Captain's Chair",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-335",
+  "summary": "Hub files deleted ~Oct 7 11:12\u201311:18 PM ET; restored from 2026-09-26 backup; find culprit job; restore main-thing :8443 start script",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-334",
+  "summary": "Eve book: Movements II\u2013XXV (one roof, private)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-333",
+  "summary": "Move book/ into private/ and fix legacy Phoenix Flare media paths",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-332",
+  "summary": "Take down public Grok and Meta share links (needs Robert)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-331",
+  "summary": "Rename repo pianomanuel/uss-surrender -> phoenix-fury (needs Robert)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-330",
+  "summary": "Deploy Phoenix Fury site to the hub (pianomanuel.com:8444) when the Mac is back online",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-329",
+  "summary": "Installable app (PWA): manifest.json + service worker",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-328",
+  "summary": "Chain-of-command IA + sitemap page (Captain > XO > department heads > crew stations)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-327",
+  "summary": "Single sign-on page (index.html) as the only entry \u2014 client-side gate now, real SSO behind the hub later",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-326",
+  "summary": "Build Phoenix Fury private static site (Captain-down pages)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-325",
+  "summary": "Phoenix Fury: single sign-on site + app",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-324",
+  "summary": "Marketing test: Facebook 30-second clip sequence",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-323",
+  "summary": "P1 KAN: RED-ALERT foreign script zapped",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-322",
+  "summary": "Alpha 1.01 \u2014 The big picture",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-321",
+  "summary": "Full-stack SQA regression gate",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-320",
+  "summary": "Healthcare regulatory baseline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-319",
+  "summary": "Privacy Sentinel \u2014 authorization gate",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-318",
+  "summary": "Data architecture \u2014 MSSQL scale-out baseline",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-317",
+  "summary": "USS Surrender \u2014 Pre-Beta / Phoenix Fire Level 3",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-316",
+  "summary": "all",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-315",
+  "summary": "Dev Work normal",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-314",
+  "summary": "SPR-05 Living crew: daily board",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-313",
+  "summary": "SPR-04 Teaching crew: Geneva method",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-312",
+  "summary": "SPR-03 Art crew: Rodgon teach-back",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-311",
+  "summary": "SPR-02 Computers crew: Starship single entry",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-310",
+  "summary": "SPR-01 Music crew: Gloria and worship set",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-309",
+  "summary": "Automation readiness: active bots",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-308",
+  "summary": "Bridge data buttons + character registry",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-307",
+  "summary": "Recovery drill and evidence",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-306",
+  "summary": "Local mirrors + backup architecture",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-305",
+  "summary": "Outlook + iCloud data federation",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-304",
+  "summary": "Character and crew registry",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-303",
+  "summary": "Bridge data-convergence controls",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-302",
+  "summary": "Recovery drill and failover test",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-301",
+  "summary": "Multi-mirror backup and recovery",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-300",
+  "summary": "Trial-exit and SDLC readiness",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-299",
+  "summary": "Apple Health private-sync adapter",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-298",
+  "summary": "Health control-panel test suite",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-297",
+  "summary": "PHI data-boundary and threat model",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-296",
+  "summary": "Bridge Health control-panel button",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-295",
+  "summary": "Testing gap: only PMC-147 print PASS exists \u2014 need a real Level 2 bridge check",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-294",
+  "summary": "Security gap: connectors are not admin, secrets must stay out of Confluence and git",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-293",
+  "summary": "Gap: life and build timestamps are missing on almost every memory row",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-292",
+  "summary": "Phoenix triggers: same blocks as Level 1, no bypass",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-291",
+  "summary": "Phoenix staff named: Captain stays, Security, Wrangler, Cartographer, Night Watch",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-290",
+  "summary": "Phoenix Level 2 bridge and out \u2014 foundation solid, Level 1 unchanged",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-289",
+  "summary": "Mission Phoenix \u2014 Level 2 bridge outward, staff built, Level 1 stays",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-288",
+  "summary": "Animatron: feet-first engage pack stays in the private TTS folder",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-287",
+  "summary": "Animatron: daily return prompts at 09:30, 14:30, 21:30 ET",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-286",
+  "summary": "Animatron: Eve TTS novels play from a card, not a dead page link",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-285",
+  "summary": "Animatron: Floor 13 chat friend stays gated and answering",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-284",
+  "summary": "Animatron AI \u2014 private animated chat friend + TTS novel return",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-283",
+  "summary": "Decide public launch sequencing (owner decision)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-282",
+  "summary": "Legal: entity type and formation (owner decision)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-281",
+  "summary": "Daily release documentation",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-280",
+  "summary": "Operating model: trunk-based development with SQA gates",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-279",
+  "summary": "Product line: Creative works (Monopoly \u2014 never for sale)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-278",
+  "summary": "Product line: Dev infrastructure",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-277",
+  "summary": "Product line: Care & family tools",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-276",
+  "summary": "Product line: Memory & legacy \u2014 pianomanuel.com / Pianoamble",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-275",
+  "summary": "ManuelOps Business Plan",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-272",
+  "summary": "Single-point-of-entry website \u2014 working build staged (2026-10-01)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-265",
+  "summary": "Rename Phoenix Flare -> USS Surrender in code and file names",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-264",
+  "summary": "Move manuscript and restricted deck to private/ (excluded from publish)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-262",
+  "summary": "Trunk merge: pianomanuel/pianomanuel.github.io -> decks/github-io/ (history kept)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-261",
+  "summary": "Trunk merge: pianomanuel/SQL -> decks/sql/ (history kept)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-260",
+  "summary": "Single trunk: USS Surrender Alpha 1.01",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-259",
+  "summary": "Public beta / government-market readiness (parked)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-258",
+  "summary": "Sensitive-docs sentinel (revised for safety): inventory paths + lock, no copying",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-257",
+  "summary": "Transcription book from TTS sessions + password-protected Excel of links that open a search",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-256",
+  "summary": "Missed-meeting calendar auto-adjust (rules needed)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-255",
+  "summary": "Daily report: VM demo of current and past backlog items",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-254",
+  "summary": "Name / trademark / copyright conflict check (USS Surrender, Star Trek IP)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-253",
+  "summary": "Ship org chart + standards and practices; new Scottish chief engineer character",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-252",
+  "summary": "Free hosting for the public PG-13 alpha (GitHub Pages first; fallback Cloudflare Pages / Netlify)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-251",
+  "summary": "Age gate before entry (design only)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-250",
+  "summary": "Bot-detection test plan (bots inside or outside the domain)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-249",
+  "summary": "Sentinel user + random in-domain security checks + deviation logging",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-248",
+  "summary": "USS Surrender: Meta brief 2026-09-30",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-247",
+  "summary": "Try Jira Forms for a fill-in change request form on PMC",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-246",
+  "summary": "Rovo",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-245",
+  "summary": "Sprint",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-244",
+  "summary": "To do",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-229",
+  "summary": "CR pack: USS Surrender (ex Phoenix Flare)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-227",
+  "summary": "New mission \u2014 New Crew Same Crew (regularly sentinel)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-226",
+  "summary": "Developer handoff \u2014 all-ideas build",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-213",
+  "summary": "Jira/GitHub/Confluence tandem & test cases",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-212",
+  "summary": "Dynamic resume (Word+PDF, protected) & encryption",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-211",
+  "summary": "Dynamic calendar & task follow-up",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-210",
+  "summary": "Crew + Requirements databases",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-209",
+  "summary": "My Life \u2014 Mission epics (reusable)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-195",
+  "summary": "AI Exchange \u2014 Concentric Circles of Joy",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-189",
+  "summary": "SQA weekly epic + Sentinel security sweep",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-161",
+  "summary": "LEGAL REQUEST: USPTO invention disclosure + FDA pathway under \u00a9 2026 Manuel \u2014 not a filing",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-159",
+  "summary": "Language LLM + 48kHz ALAC (purchased only) + separate security API/DB",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-158",
+  "summary": "Trilogy: Future missions + looping-error DB + Bridge Level 1",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-157",
+  "summary": "Life memoria DBs + novel control bridge (Romania/Zagreb 1992, LTC comms)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-154",
+  "summary": "URGENT: Next chapter live on pianomanuel.com \u2014 error-free start",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-153",
+  "summary": "TTS pack \u2014 Transylvania gate + UM cohort timeline + \u00a9 2026 Manuel entity",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-149",
+  "summary": "The Spirit / The Soul / The Journey \u2014 memoir TTS chapters (Sea Scouts, Puerto Rico ages 4\u201310)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-135",
+  "summary": "TTS \u2014 text-to-speech library and Secret Room",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-134",
+  "summary": "Captain's Log \u2014 Ship's World records (Sep 2026)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-130",
+  "summary": "OS fine-tune follow-ups \u2014 Mac",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-121",
+  "summary": "CR: Complete Amble private full-stack app (gates public static version)",
+  "status": "In Progress"
+ },
+ {
+  "key": "USS-66",
+  "summary": "Burn Down",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-40",
+  "summary": "Complete the 4 PENDING-BROWSER beta checks",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-39",
+  "summary": "Document AES-256-CBC/PBKDF2 key custody",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-38",
+  "summary": "Re-run the restore test (1,873 SQL inserts)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-36",
+  "summary": "Verify the dedup checklist before claiming complete",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-35",
+  "summary": "Verify the six protected near-duplicate groups",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-34",
+  "summary": "Complete the 134 pending deletions (iPad offline)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-33",
+  "summary": "Verify test lab and update the shared context file",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-32",
+  "summary": "Create the 4 free-tier Ubuntu VMs in resource group manuelops-test-lab (East US)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-31",
+  "summary": "Unblock Azure subscription (card verification by Robert)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-30",
+  "summary": "Create Jira subtask naming (Screen + Intent structure)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-29",
+  "summary": "Recheck whether ManuelOps appears on the Development page",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-28",
+  "summary": "Verify six-month GitHub backfill completed",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-24",
+  "summary": "Handle Instagram server-side pagination truncation in master database",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-23",
+  "summary": "Resolve Threads publish-post employee gating",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-22",
+  "summary": "Populate follow_targets with the family list (cap 200)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-21",
+  "summary": "Close the 5 remaining test-suite gaps (test_two_way.py)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-20",
+  "summary": "Re-run audit and verify zero user-action gaps",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-19",
+  "summary": "Unlock Apple Account (locked since 2026-09-16)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-18",
+  "summary": "Bring iPad online and install iPadOS 27",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-17",
+  "summary": "Install iOS 27 on iPhone (Settings > General > Software Update)",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-16",
+  "summary": "Hotel / Floors / New Levels",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-7",
+  "summary": "ManuelOps program snapshots & tracking \u2014 September 2026",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-6",
+  "summary": "Start of work marker",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-5",
+  "summary": "Pre release testing",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-4",
+  "summary": "SQA",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-3",
+  "summary": "Current development",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-2",
+  "summary": "Go live",
+  "status": "To Do"
+ },
+ {
+  "key": "USS-1",
+  "summary": "Manual test",
+  "status": "To Do"
+ }
+]

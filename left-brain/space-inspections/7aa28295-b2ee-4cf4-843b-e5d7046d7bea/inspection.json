@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "inspection_id": "7aa28295-b2ee-4cf4-843b-e5d7046d7bea",
+  "slug": "dashboard",
+  "verbatim_request": "indexes should be searchable and clean",
+  "diagnosis_outcome": "repair",
+  "state": "evidence_collected",
+  "created_at_ms": 1790009995575,
+  "inspector_agent_id": "38070c3e-21ec-4028-8905-30f586e5e5b3",
+  "inspector_message_id": "e87acdf8-060e-4a7a-a5f2-a62bf73e56d0",
+  "snapshot": {
+    "slug": "dashboard",
+    "current_build_id": "97176f79-723f-482d-bf91-e7903251401e",
+    "source_tree_fingerprint": "d67b65ada085c776c4ec28388ca2988d90c017139857514dc9aaa96bbdecc14c",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/KnowledgeDetail.tsx",
+      "client/src/Navigation.tsx",
+      "client/src/ProjectDetail.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_replace_entries_with_dashboard_snapshot.sql",
+      "drizzle/0003_add_option_decision_log.sql",
+      "drizzle/0004_add_database_inventory.sql",
+      "drizzle/0005_add_search_index_maintenance.sql",
+      "drizzle/0006_add_refreshed_tts_catalog.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "2c66398d50c9c878bd40783f0d2b6f6e6903daff2262430128618183b255ecb6",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "313bca962416829fd285dceceb28e53cda557a9fa36ce3e4024775d00feff876",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/7aa28295-b2ee-4cf4-843b-e5d7046d7bea/evidence.json"
+}

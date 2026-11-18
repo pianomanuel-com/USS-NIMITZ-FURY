@@ -1,0 +1,10 @@
+id,name,kind,format,body_path,version,created_date,notes
+1,User Story Template,user-story,md,user-story-template.md,1.0,2026-09-29,"Reusable story with As a/I want/So that, acceptance criteria, Given/When/Then scenarios."
+2,User Story Template,user-story,docx,user-story-template.docx,1.0,2026-09-29,Word version of the user story template.
+3,Epic Template,epic,md,epic-template.md,1.0,2026-09-29,"Reusable epic with vision, scope, child stories, timeline."
+4,Test Case Template,test-case,md,test-case-template.md,1.0,2026-09-29,"Atomic test case with steps, test data, pass criteria. Synthetic data only."
+5,Test Case Template,test-case,docx,test-case-template.docx,1.0,2026-09-29,Word version of the test case template.
+6,Acceptance Criteria Template,acceptance-criteria,md,acceptance-criteria-template.md,1.0,2026-09-29,"Observable, testable criteria plus Definition of Done and sign-off."
+7,Acceptance Criteria Template,acceptance-criteria,docx,acceptance-criteria-template.docx,1.0,2026-09-29,Word version of the acceptance criteria template.
+8,Requirements Register Template,requirements-register,md,requirements-register-template.md,1.0,2026-09-29,Living register with 3 priority levels and the soft-delete/follow-up rule.
+9,Investor Document Template,investor-doc,md,investor-doc-template.md,1.0,2026-09-29,Private DRAFT investor doc. No invented financials — 'Captain to confirm' slots.

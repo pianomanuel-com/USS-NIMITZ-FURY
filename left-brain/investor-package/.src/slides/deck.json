@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "main_title": "USS Phoenix Ascendant — investor package",
+  "canvas": {
+    "width": 1280,
+    "height": 720
+  },
+  "deck_css": "deck.css",
+  "theme": {
+    "id": "cause_warmstone",
+    "css_variables": {
+      "--slide-accent": "#2F6B43",
+      "--slide-bg": "#FFF4ED",
+      "--slide-fg": "#241E18",
+      "--slide-font-body": "\"Bitter\"",
+      "--slide-font-display": "\"Playfair Display\"",
+      "--slide-muted": "color-mix(in srgb, var(--slide-fg) 80%, var(--slide-bg))",
+      "--slide-primary": "#BA5632"
+    }
+  },
+  "slides": [
+    {
+      "index": 0,
+      "id": "cover",
+      "page_title": "USS Phoenix Ascendant",
+      "path": "cover.html",
+      "layout": "cover"
+    },
+    {
+      "index": 1,
+      "id": "mission",
+      "page_title": "“My mission is to help others.”",
+      "path": "mission.html",
+      "layout": "gallery"
+    },
+    {
+      "index": 2,
+      "id": "problem",
+      "page_title": "“Helping people that are suffering at 55 like me.”",
+      "path": "problem.html",
+      "layout": "statement"
+    },
+    {
+      "index": 3,
+      "id": "product",
+      "page_title": "A UI that walks with you as a patient",
+      "path": "product.html",
+      "layout": "statement"
+    },
+    {
+      "index": 4,
+      "id": "scale-vision",
+      "page_title": "What this looks like at scale",
+      "path": "scale-vision.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 5,
+      "id": "platform",
+      "page_title": "Built to launch, built to last",
+      "path": "platform.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 6,
+      "id": "team",
+      "page_title": "The crew",
+      "path": "team.html",
+      "layout": "steps"
+    },
+    {
+      "index": 7,
+      "id": "roadmap",
+      "page_title": "The voyage ahead",
+      "path": "roadmap.html",
+      "layout": "bento"
+    },
+    {
+      "index": 8,
+      "id": "ask",
+      "page_title": "The ask",
+      "path": "ask.html",
+      "layout": "steps"
+    },
+    {
+      "index": 9,
+      "id": "closing",
+      "page_title": "Rise again, one memory at a time.",
+      "path": "closing.html",
+      "layout": "closing"
+    }
+  ]
+}

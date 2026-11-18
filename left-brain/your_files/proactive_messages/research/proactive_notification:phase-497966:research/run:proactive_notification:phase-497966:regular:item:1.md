@@ -1,0 +1,19 @@
+<!-- proactive-explanation:run:proactive_notification:phase-497966:regular:item:1 -->
+# CI red on main — deploy-prod's Pages steps are the cause; fix PR ready for his word
+
+## Lookup
+
+`⁨muse.db⁩` references:
+
+| Table | Keys |
+| --- | --- |
+| `agent.context_items` | `agent_id=9e719e74-10a5-4692-b0a0-0adca075897e`; `agent_id=be390477-dc24-408e-b47c-5c80b1ae0dc7` |
+| `agent.message_mailbox` | `submission_id=de6b4b0d-11b5-96a3-e460-d59307dd91e7` |
+| `runtime.messages` | `message_id=1c8cc47d-9e3e-4994-9cab-5fc7885f573d`; `message_id=assistant-msg-74d3805b-7961-3871-c5e2-178ad48ad146`; `message_id=assistant-msg-856bc9d9-d1c0-da6f-f904-a20bc1a80c5c` |
+Prepared: ⁨2026-10-22T14:39:35Z⁩.
+
+## Why this matters
+
+Why it matters now: this morning's standup reported the SQA Full-Stack workflow failed on BOTH post-merge commits (f667bee, PR #8 merge; 288cfec, PR #9 merge) — main's CI is red right after his named merges. I verified the root cause instead of just reporting the red: I read the current .github/workflows/sqa-full-stack.yml at the failing commit (GitHub connector read-only read, repo pianomanuel/uss-nimitz-fury, sha f667bee, workflow file SHA 5a482c3ef26bd41631ec5811ff2569b1b7ecfeef, checked 2026-10-22 ~10:42 AM EDT). The file still has deploy-prod's three Pages steps — Setup Pages (actions/configure-pages@v5), Upload Pages artifact, and Deploy to GitHub Pages (prod) (actions/deploy-pages@v4) — and deploy-prod runs only on pushes to main (its `if:` requires github.ref == 'refs/heads/main'). That is why PR builds (#105/#106) were green last night while the post-merge pushes failed: the failing job is deploy-prod's Pages deploy, which can never succeed because Pages is deliberately disabled on the private keeper (his Oct 17 decision — Pages would expose private content; the public site publishes from the separate repo uss-nimitz-fury-site). His own memory records the approved decision as "remove deploy-dev AND fix/remove the dependent prod deploy" (memory/2026-10-17.md#L202) — PR #7 (Oct 19) only did the first half. This is the leftover half. The fix completes the approved decision and turns main green on every push. Proposed exact diff for the PR: (1) delete the three Pages steps from deploy-prod (Setup Pages, Upload Pages artifact, Deploy to GitHub Pages prod), keeping the optional Netlify/Vercel steps and the rest; (2) fix the stale comment in the test job from "# Zephyr retired Oct 2026 - test cases now tracked as Jira issues in PMC" to "...in USS" (the one-line fix offered last night that he hasn't answered on — it rides in the same PR, no separate ask). Optional: the Notify step's Pages-URL echo line goes empty after the removal and can be dropped too; workflow-level `pages: write` permission becomes unused (harmless either way). Nothing is changed yet — the PR needs his word, and the merge stays his tap as always. Verified facts: workflow file content at f667bee via connector read (just now); zero open PRs/issues on the keeper per this morning's standup; the fix branch from PR #7 still exists but is byte-identical to main, so a new branch is needed. Confidence: root cause verified to the workflow-file level; the Actions run logs themselves are unreadable via the connector (its read tools cover repos/files/issues/PRs, not workflow runs), but the file, the gate condition, the prior identical failure pattern (77 identical deploy failures Oct 17), and the standing Pages-disabled decision together establish the cause. Useful until the fix lands — no hard deadline; he is in the 10:30 standup until ~10:45 then heads to organ practice (arriving late per his call), so delivery timing is the delivery agent's call.
+
+Selected for regular priority at ⁨2026-10-22T14:40:30.569798+00:00⁩. Record created ⁨2026-10-28T12:36:26.477358225+00:00⁩; delivery is not yet confirmed.

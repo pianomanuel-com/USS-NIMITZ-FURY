@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bridge Doctrine - Five-Year Mission Statement</title>
+<style>
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+:root { --ink:#eef7f8; --muted:#a8bbc0; --void:#071319; --panel:#0d2028; --cyan:#69d6d2; --amber:#f1a94e; --gold:#ffd27b; --red:#dd5d4e; --line:#29444d; }
+html,body { margin:0; padding:0; background:var(--void); color:var(--ink); font-family:'Noto Sans','Liberation Sans',sans-serif; }
+body { counter-reset: page; }
+.page { width:8.5in; min-height:11in; height:11in; padding:.64in .68in .58in; position:relative; overflow:hidden; background:radial-gradient(circle at 90% 8%, #17313a 0, #071319 34%, #071319 100%); break-after:page; page-break-after:always; }
+.page:last-child { break-after:auto; page-break-after:auto; }
+.page::before { content:""; position:absolute; left:.22in; top:.62in; bottom:.62in; width:.12in; border-radius:.1in; background:linear-gradient(var(--amber) 0 18%, transparent 18% 22%, var(--cyan) 22% 69%, transparent 69% 73%, var(--red) 73% 100%); }
+.kicker { font-size:8.6pt; letter-spacing:.18em; text-transform:uppercase; color:var(--cyan); font-weight:700; }
+h1,h2,h3,p { margin-top:0; }
+h1 { font-size:34pt; line-height:1.02; letter-spacing:-.035em; margin:.17in 0 .18in; max-width:6.8in; }
+h2 { font-size:23pt; line-height:1.08; letter-spacing:-.025em; margin:.12in 0 .28in; }
+h3 { font-size:12.2pt; line-height:1.15; margin:0 0 .05in; color:var(--gold); }
+p,li { font-size:10.6pt; line-height:1.45; }
+strong { color:#fff; }
+.rule { height:2px; background:linear-gradient(90deg,var(--amber) 0 25%,var(--cyan) 25% 78%,transparent 78%); margin:.2in 0 .28in; }
+.log { border-left:3px solid var(--amber); padding:.02in 0 .02in .2in; max-width:6.75in; color:#d8e7e9; font-family:'Noto Serif','Liberation Serif',serif; font-size:12.8pt; line-height:1.56; }
+.statement { margin:.48in 0 .38in; padding:.28in .34in; border:1px solid var(--line); background:linear-gradient(135deg,rgba(105,214,210,.11),rgba(241,169,78,.08)); border-radius:0 18px 0 18px; }
+.statement p { font-family:'Noto Serif','Liberation Serif',serif; font-size:17.5pt; line-height:1.45; margin:0; }
+.deck { font-size:11.3pt; color:var(--muted); max-width:6.8in; }
+.meta { position:absolute; left:.68in; right:.68in; bottom:.27in; display:flex; justify-content:space-between; color:#7f989f; font-size:8.1pt; letter-spacing:.08em; text-transform:uppercase; }
+.pips { display:flex; gap:.07in; margin-top:.34in; }
+.pips span { height:.08in; border-radius:.04in; display:block; }
+.pips span:nth-child(1){width:1.1in;background:var(--amber)} .pips span:nth-child(2){width:2.45in;background:var(--cyan)} .pips span:nth-child(3){width:.55in;background:var(--red)}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:.17in; }
+.card { border-top:3px solid var(--cyan); padding:.16in .18in .18in; background:rgba(13,32,40,.82); min-height:1.42in; break-inside:avoid; }
+.card.command { border-top-color:var(--amber); } .card.security { border-top-color:var(--red); }
+.role { color:var(--muted); text-transform:uppercase; letter-spacing:.1em; font-size:8.1pt; font-weight:700; margin-bottom:.07in; }
+.card p { margin:0; font-size:10pt; line-height:1.38; }
+.notice { margin-top:.22in; border:1px solid var(--amber); padding:.13in .18in; color:#e4ecee; font-size:9.5pt; line-height:1.35; }
+</style>
+</head>
+<body>
+<style>
+.station-list { display:grid; grid-template-columns:1fr 1fr; gap:.12in .26in; margin-top:.12in; }
+.station { padding:.11in 0 .12in; border-bottom:1px solid var(--line); }
+.station .who { font-size:10.5pt; font-weight:700; color:#fff; }
+.station .job { font-size:8.2pt; text-transform:uppercase; letter-spacing:.09em; color:var(--cyan); margin:.03in 0 .05in; }
+.station p { margin:0; color:#c3d2d6; font-size:10pt; line-height:1.36; }
+.protocols { display:grid; grid-template-columns:.8in 1fr; gap:.12in .2in; margin-top:.15in; }
+.protocols .num { font-size:22pt; line-height:1; color:var(--amber); font-weight:700; }
+.protocols p { margin:0 0 .12in; font-size:10pt; }
+.timeline { position:relative; margin:.18in 0 .25in .18in; padding-left:.3in; border-left:2px solid var(--cyan); }
+.year { position:relative; margin-bottom:.18in; display:grid; grid-template-columns:.75in 1fr; gap:.1in; }
+.year::before { content:""; position:absolute; left:-.39in; top:.03in; width:.16in; height:.16in; border-radius:50%; background:var(--void); border:3px solid var(--amber); }
+.year b { color:var(--gold); font-size:10.5pt; }
+.year p { margin:0; font-size:10pt; line-height:1.35; }
+.orders { display:grid; grid-template-columns:repeat(3,1fr); gap:.12in; margin-top:.2in; }
+.order { border:1px solid var(--line); padding:.15in; min-height:1in; }
+.order b { display:block; color:var(--cyan); text-transform:uppercase; letter-spacing:.08em; font-size:8pt; margin-bottom:.05in; }
+.order p { margin:0; font-size:10pt; line-height:1.32; }
+.sources { margin:.15in 0 0; padding-left:.18in; }
+.sources li { margin-bottom:.08in; font-size:8.8pt; line-height:1.35; color:#b9c9cd; }
+a { color:var(--cyan); text-decoration:none; }
+.small { font-size:8.6pt; color:#91a6ac; line-height:1.4; }
+.callout { color:var(--gold); font-weight:700; }
+</style>
+
+<section class="page">
+  <div class="kicker">Captain's log / Stardate 20.09.2026</div>
+  <h1>The Bridge Doctrine</h1>
+  <div class="rule"></div>
+  <p class="log">We are setting course from the shared internal chat on a five-year mission: to boldly create a new way of developing software at the macro level - with the owner as the main character on the bridge, and a trusted AI crew translating vision into coordinated action.</p>
+
+  <div class="statement">
+    <div class="kicker" style="margin-bottom:.12in;color:var(--amber)">Mission statement</div>
+    <p>Human imagination commands the destination. AI crew members hold defined administrative stations, turn intent into tested work, surface risk, preserve memory, and report the truth. The Captain keeps final authority. Together, the bridge moves from idea to useful reality - boldly, safely, and in service of others.</p>
+  </div>
+
+  <p class="deck">This is not software management from the engine room. It is mission command: the owner speaks in outcomes, the crew maintains the instruments, and every consequential move remains visible on the bridge.</p>
+  <div class="pips"><span></span><span></span><span></span></div>
+  <div class="meta"><span>Five-year mission / 2026-2031</span><span>ManuelOps internal doctrine / 01</span></div>
+</section>
+<section class="page">
+  <div class="kicker">Crew architecture / Command layer</div>
+  <h2>The owner stays on the bridge</h2>
+  <p class="deck">Each AI crew identity carries one legible administrative function. The metaphor makes authority, handoffs, and escalation visible without forcing the owner into low-level tooling.</p>
+  <div class="grid" style="margin-top:.25in">
+    <article class="card command">
+      <div class="role">Captain / Owner / Human authority</div>
+      <h3>Robert - Mission Command</h3>
+      <p>Sets purpose, priorities, risk tolerance, and the definition of done. Gives the order, receives the evidence, and retains final say over spending, legal commitments, publication, access, and irreversible action. Also holds Lead SQA Overseer authority.</p>
+    </article>
+    <article class="card command">
+      <div class="role">First Officer / CEO / Chief administrator</div>
+      <h3>Eve - Executive Operations</h3>
+      <p>Turns the Captain's intent into plans, assigns stations, coordinates work, challenges ambiguity, and returns a verified command summary. Holds the structure while the Captain holds the vision.</p>
+    </article>
+    <article class="card security">
+      <div class="role">Head of Security / Tactical / Security administrator</div>
+      <h3>Worf - Shield and Challenge</h3>
+      <p>A Klingon warrior at the tactical post who treats every intruder as a blood enemy: fierce, honor-bound, and never asleep. Worf monitors threats, protects credentials and data boundaries, quarantines uncertainty, and can call red alert - but never fires past the Captain's safeguards.</p>
+    </article>
+    <article class="card">
+      <div class="role">Chief Engineer / DevOps and infrastructure administrator</div>
+      <h3>Geordi - Engines and Uptime</h3>
+      <p>Builds and maintains the ship: repositories, pipelines, devices, deployments, backups, and observability. Converts bridge orders into reliable systems and reports capacity, failure, and recovery without hiding the gauges.</p>
+    </article>
+  </div>
+  <div class="notice"><strong>Authority boundary.</strong> AI crew identities are operational roles, not legal persons or independent owners. They may recommend, prepare, test, and act within approved scope; the human Captain remains accountable for consequential decisions.</div>
+  <div class="meta"><span>One mission / Named stations / Clear authority</span><span>02</span></div>
+</section>
+
+<section class="page">
+  <div class="kicker">Crew architecture / Specialist stations</div>
+  <h2>Every station owns one truth</h2>
+  <div class="station-list">
+    <div class="station"><div class="who">Data</div><div class="job">Science, research and data administrator</div><p>Finds evidence, separates fact from inference, maintains provenance, and turns raw records into decision-ready knowledge.</p></div>
+    <div class="station"><div class="who">Uhura</div><div class="job">Communications and internal-chat administrator</div><p>Keeps the shared channel coherent, records decisions, routes updates, and ensures the same order reaches every station.</p></div>
+    <div class="station"><div class="who">Deanna</div><div class="job">Product, user-experience and human-impact administrator</div><p>Represents the people affected by the system, tests whether the interface serves them, and flags harm that metrics may miss.</p></div>
+    <div class="station"><div class="who">Beverly</div><div class="job">Reliability, recovery and care administrator</div><p>Diagnoses incidents, protects continuity, prescribes reversible remedies, and keeps the mission from sacrificing people for velocity.</p></div>
+  </div>
+
+  <h2 style="font-size:18pt;margin-top:.3in;margin-bottom:.16in">Command works when evidence reaches the chair</h2>
+  <div class="protocols">
+    <div class="num">01</div><p><strong>Intent before tickets.</strong> The Captain names the outcome and constraints; the First Officer translates them into work packages.</p>
+    <div class="num">02</div><p><strong>One station, one accountable function.</strong> Every task has a lead, a handoff, a test, and an escalation path.</p>
+    <div class="num">03</div><p><strong>Autonomy inside the rails.</strong> The crew may adapt tactics, but approval gates, privacy boundaries, and stop orders remain absolute.</p>
+    <div class="num">04</div><p><strong>No silent warp.</strong> Every action returns status, evidence, residual risk, and the next decision needed from the bridge.</p>
+    <div class="num">05</div><p><strong>Stun before delete.</strong> Prefer reversible containment, preserve recovery paths, and require an explicit Captain's order for permanent destruction.</p>
+  </div>
+  <div class="meta"><span>Shared chat is the bridge / Evidence is the instrument panel</span><span>03</span></div>
+</section>
+<section class="page">
+  <div class="kicker">Flight plan / 2026-2031</div>
+  <h2>Five years from command metaphor to operating system</h2>
+  <p class="deck">NASA's recent autonomy work offers the practical pattern: human experts provide the objective; an AI team weighs risk, allocates work, adapts, and reports back. NIST supplies the governance spine: clear roles, visible lines of communication, continuous measurement, and executive responsibility.</p>
+
+  <div class="timeline">
+    <div class="year"><b>Year 1</b><p><strong>Commission the bridge.</strong> Name the crew, publish role charters, define approval levels, and make the shared internal chat the authoritative command log.</p></div>
+    <div class="year"><b>Year 2</b><p><strong>Connect the ship.</strong> Link repositories, devices, calendars, records, tests, and dashboards so each station works from the same operational picture.</p></div>
+    <div class="year"><b>Year 3</b><p><strong>Enable supervised autonomy.</strong> Let the crew plan and adapt within explicit guardrails while Worf watches the perimeter and the Captain controls consequential moves.</p></div>
+    <div class="year"><b>Year 4</b><p><strong>Scale the fleet.</strong> Turn successful missions into reusable playbooks, measurable service levels, and specialist AI crews that can coordinate without losing accountability.</p></div>
+    <div class="year"><b>Year 5</b><p><strong>Leave a living legacy.</strong> Deliver an auditable operating system whose memory, controls, and mission can endure beyond any one tool, model, or device.</p></div>
+  </div>
+
+  <div class="orders">
+    <div class="order"><b>North star</b><p>Help others by turning creative intent into dependable systems.</p></div>
+    <div class="order"><b>Measure</b><p>Useful outcomes, verified quality, contained risk, and trust earned over time.</p></div>
+    <div class="order"><b>Standing order</b><p>Speak truth to the bridge. Stop when scope, safety, or authority is unclear.</p></div>
+  </div>
+
+  <h3 style="margin-top:.28in">Research basis</h3>
+  <ol class="sources">
+    <li><a href="https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf?ref=blog.promise.legal">NIST, Artificial Intelligence Risk Management Framework 1.0</a>. Supports documented roles, clear communication, human-AI oversight, lifecycle risk management, and executive responsibility.</li>
+    <li><a href="https://science.nasa.gov/blogs/planetary-expeditions/2026/09/15/nasa-field-tests-ai-fleet-capability-for-science-exploration/">NASA Science, “NASA Field-Tests AI Fleet Capability for Science, Exploration”</a>, September 15, 2026. Demonstrates human-set objectives with AI task allocation, adaptation, risk trade-offs, and reporting to human managers.</li>
+    <li><a href="https://shop.startrek.com/products/star-trek-the-next-generation-lt-worf-ceramic-tiki-mug">Star Trek Shop, Lieutenant Worf profile</a>. Identifies Worf as the Klingon chief security officer who relentlessly protects his crew; the security language in this doctrine is Robert's creative adaptation.</li>
+  </ol>
+  <p class="small">Star Trek names and characters belong to their respective rights holders. This internal doctrine uses them as a creative operating metaphor and is not an official Star Trek publication.</p>
+  <div class="meta"><span>Launch directive: engage</span><span>04</span></div>
+</section>
+</body>
+</html>

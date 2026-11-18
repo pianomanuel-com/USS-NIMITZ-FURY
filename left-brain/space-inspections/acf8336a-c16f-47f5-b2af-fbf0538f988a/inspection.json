@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "inspection_id": "acf8336a-c16f-47f5-b2af-fbf0538f988a",
+  "slug": "ship-s-world-demo",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead. In ship-s-world-demo, fix this confirmed defect only: the 'Start the brief' hero button is wired to openView('world'), which is already the default active view, so clicking it changes nothing and looks dead — rewire it to openView('briefing') so the label matches the destination view. Do not change any other content, tabs, demo-rail behavior, presenter mode, or styling. Do not hand-edit .space-build/ — use the builder flow and re-audit.",
+  "diagnosis_outcome": "repair",
+  "state": "evidence_collected",
+  "created_at_ms": 1791513613517,
+  "inspector_agent_id": "a9d97725-15f5-4158-a3e6-ab419ce1b6a9",
+  "inspector_message_id": "7740cdb2-abe4-4df7-b245-312a4ff3a93d",
+  "snapshot": {
+    "slug": "ship-s-world-demo",
+    "current_build_id": "5f22ff88-ccfe-4178-a852-155bc946db91",
+    "source_tree_fingerprint": "2fbd7e5acba6958b1a9b4541893677c9e83cfaa24db05163c495168d0bdad238",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "e40265bbaf88d7931e800570d59bb24eea1cae71ed9e5b30d029029e471dbd03",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "dac27c1e421a23ecf0a0d680081ffa74e6bca2191141aca61f6cf99c2382e88e",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/acf8336a-c16f-47f5-b2af-fbf0538f988a/evidence.json"
+}

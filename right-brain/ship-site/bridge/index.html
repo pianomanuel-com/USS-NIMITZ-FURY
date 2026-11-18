@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge — USS-NIMITZ-FURY</title>
+<style>
+:root{--gold:#e8c566;--gold-dim:#8a7648;--bg:#000;--panel:#0d0d0d;--red:#e74c3c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--gold);font-family:Georgia,serif;padding:30px 20px;max-width:1200px;margin:0 auto}
+h1{letter-spacing:10px;text-align:center;margin-bottom:8px;font-weight:normal}
+.sub{text-align:center;color:var(--gold-dim);letter-spacing:4px;font-size:13px;margin-bottom:30px}
+.panels{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.panel{background:var(--panel);border:1px solid #221c0e;padding:20px;min-height:180px}
+.panel h2{font-size:15px;letter-spacing:4px;margin-bottom:12px;font-weight:normal;border-bottom:1px solid #221c0e;padding-bottom:8px}
+.panel p{font-size:13px;color:var(--gold-dim);line-height:1.7;margin-bottom:8px}
+.panel .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.panel a.btn,.panel button{border:1px solid var(--gold-dim);background:transparent;color:var(--gold);padding:8px 14px;font-size:12px;letter-spacing:2px;cursor:pointer;text-decoration:none;font-family:Georgia,serif}
+.panel a.btn:hover,.panel button:hover{border-color:var(--gold)}
+.panel.emergency{border-color:var(--red)}
+.panel.emergency h2{color:var(--red);border-color:var(--red)}
+.panel.emergency a.big{background:var(--red);color:#fff;border:none;font-size:16px;padding:14px 24px;display:inline-block;margin-top:8px}
+.back{display:block;text-align:center;margin-top:40px;font-size:13px;letter-spacing:3px;color:var(--gold-dim);text-decoration:none}
+input,select{width:100%;background:#000;border:1px solid #221c0e;color:var(--gold);padding:8px;margin:4px 0;font-family:Georgia,serif;font-size:13px}
+</style></head><body>
+<h1>BRIDGE</h1>
+<p class="sub">USS-NIMITZ-FURY · ALL SYSTEMS</p>
+<div class="panels">
+
+<div class="panel emergency">
+<h2>FLOOR 911</h2>
+<p>Get me to a doctor NOW.</p>
+<a class="big" href="tel:911">CALL FOR HELP NOW</a>
+<div class="row"><a class="btn" href="../health/floor911.html">URGENT TIER</a></div>
+</div>
+
+<div class="panel">
+<h2>SHIP HAIL</h2>
+<p>All-hands announcements.</p>
+<input id="hailTitle" placeholder="Hail title">
+<input id="hailBody" placeholder="Message">
+<div class="row"><button onclick="sendHail()">SEND HAIL</button></div>
+<p id="hailLog" style="margin-top:8px"></p>
+</div>
+
+<div class="panel">
+<h2>DECKS</h2>
+<p>Bridge · Comms · Sickbay · Engineering · Science · Security</p>
+<div class="row"><a class="btn" href="../decks/index.html">OPEN DECKS</a></div>
+</div>
+
+<div class="panel">
+<h2>COMMS</h2>
+<p>Outside calls log. Safety triggers armed:</p>
+<p>· No answer × 3 → alert contact<br>· SOS keyword → dispatch + location<br>· Fall detected → auto-call</p>
+<div class="row"><a class="btn" href="../comms/index.html">OPEN COMMS</a></div>
+</div>
+
+<div class="panel">
+<h2>HEALTH</h2>
+<p>iPhone real-time data. Hospital & insurance.<br>Highmark PPO · Optical · Dental.</p>
+<div class="row"><a class="btn" href="../health/index.html">OPEN HEALTH</a></div>
+</div>
+
+<div class="panel">
+<h2>WEATHERMAN</h2>
+<p id="wx">Fair skies over Moon Township.<br>Rain or snow: none expected.</p>
+</div>
+
+<div class="panel">
+<h2>FINANCE</h2>
+<p>Financial plan · Carpool fund · Advisor (real only).</p>
+<div class="row"><a class="btn" href="../finance/index.html">OPEN FINANCE</a></div>
+</div>
+
+<div class="panel">
+<h2>POST OFFICE</h2>
+<p>Mail, packages, every digital asset — managed.</p>
+<div class="row"><a class="btn" href="../post-office/index.html">OPEN POST OFFICE</a></div>
+</div>
+
+<div class="panel">
+<h2>MAPS</h2>
+<p>Geotags open in Apple Maps.</p>
+<div class="row"><a class="btn" href="../maps/index.html">OPEN MAPS</a></div>
+</div>
+
+<div class="panel">
+<h2>GOVERNANCE</h2>
+<p><strong>Three to agree.</strong> All major decisions need three approvals.</p>
+<div class="row"><a class="btn" href="../governance/index.html">OPEN GOVERNANCE</a></div>
+</div>
+
+</div>
+<a class="back" href="../index.html">← SHIP</a>
+<script>
+function sendHail(){
+  var t=document.getElementById('hailTitle').value||'(no title)';
+  var b=document.getElementById('hailBody').value||'';
+  var log=document.getElementById('hailLog');
+  var d=new Date().toLocaleTimeString();
+  log.innerHTML='✓ Hail sent '+d+': <strong>'+t+'</strong> — '+b+log.innerHTML;
+  document.getElementById('hailTitle').value='';
+  document.getElementById('hailBody').value='';
+}
+</script>
+</body></html>

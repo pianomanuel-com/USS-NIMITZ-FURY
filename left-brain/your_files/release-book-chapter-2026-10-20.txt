@@ -1,0 +1,49 @@
+Edition 46 — Tuesday, October 20, 2026
+Release status
+Changes since the previous chapter
+git — social-two-way
+No new commits since the last chapter.
+files — monopoly-level-2
+No file changes since the last chapter.
+files — dev-lifecycle-files
+No file changes since the last chapter.
+files — game-data
++ balance/balance.sqlite3-shm
++ balance/balance.sqlite3-wal
++ big-picture-time/big_picture_time.sqlite3-shm
++ big-picture-time/big_picture_time.sqlite3-wal
++ logs/logs.sqlite3-shm
++ logs/logs.sqlite3-wal
++ memories/memories.sqlite3-shm
++ memories/memories.sqlite3-wal
++ time/time.sqlite3-shm
++ time/time.sqlite3-wal
+~ cards/cards.sqlite3-shm
+SQA / test results
+Outstanding backlog
+Open Jira issues (PMC) — read-only browser pass
+Jira staging file was refreshed since the last chapter.
+Known open items (session record, 2026-09-18)
+Azure subscription identity unresolved. Azure CLI 2.90.0 installed; pianomanuel@gmail.com reaches the Default Directory but exposes no accessible subscription. Determine which Microsoft identity owns the subscription. Never create nonzero-cost resources without explicit spending approval.
+Populate follow_targets (rank 1-200). Target list capped at 200 (bulk-following ~2,000 would trip platform spam detection). Table exists in the social master DB; population awaits Robert's family list — only Maggie is confirmed as family.
+Decide 17 held contact records. Ten non-exact groups (17 records) held from cleanup need Robert's decision: lakshman@iic.com, Dawn Bates, gregory255@comcast.net, Stephanie Meisenhelder, Navjot Singh, Deb Martz, kcurrie@ccgf.org Varma, Luke M. Wehner, William Smith, CVS. Do not guess.
+Verify Maggie Manuel + Bill Balbach keepers. Maggie's expected different-fingerprint keeper had not synchronized; Bill Balbach's expected two-email keeper was absent.
+Remove junk contact; apply verified business numbers. Delete malformed 'Duquense Light' (phone 352669). Verified but unapplied: Duquesne Light 888-393-7100, Xfinity 1-800-934-6489.
+Fresh encrypted contacts backup. No post-social-import encrypted backup exists. Create, round-trip verify, and shred plaintexts. Key copies live only on Google Drive, OneDrive, iCloud.
+Empty Gmail Trash (verify). Earlier 'empty trash' remains incomplete/unverified. Then diagnose the ~25 duplicate 'ManuelOps daily AI sync' emails found in Trash before enabling overlapping automation.
+OneDrive inventory + restore deadline. Mass-deletion warning dated 2026-09-12; likely restore deadline ~2026-10-12. Inventory and PDF catalog incomplete; unattended access still unprovisioned.
+Dr. Patira letter + UPMC records. Letter needs the clinic email and a decision about copying Maggie. UPMC records request on hold (authorization unsigned); MyUPMC portal message dated 2026-08-27 unread.
+Jeff Jaworowski thank-you email. Draft ready but unsent — his email address is unknown. Lisa Jaworowski is a different person.
+Clarify 'family following folder' + username prefix. 'Family following folder' meaning unresolved (local list vs Instagram saved collection vs Facebook collection). 'Use pianomanuel as username prefix for all' unresolved — do not rename accounts without exact desired usernames/platforms.
+Jira PMC-7 missing GitHub backfill. PMC-7 showed no linked repository or commits on 2026-09-18. Diagnose without destructive reconnection.
+Standup-briefing import destination. Should the MWF standup briefing also be imported into Jira, and if so where (project/issue)? Unresolved.
+Apple Account status recheck. Account appeared locked for security reasons on 2026-09-16; recheck before treating as current. Check-only login rules apply.
+Microsoft/OneDrive unattended access. Still unprovisioned; blocks unattended OneDrive checks.
+Muse Code first use + vault entries. First use needs Robert's one-time Meta device sign-in. Anthropic and Meta vault completion unverified; rotate the exposed Anthropic key before production.
+Monopoly Levels 2-5 open questions. Theme/name questions for Levels 2-5 unresolved. Beta 1.01 is CLOSED (2026-09-18) — no public push, no testers; SQA lane pick is moot.
+Trial expirations. Confluence Premium trial ends 2026-10-13; Jira Premium trial expired 2026-09-16.
+Minor open items. John Dzierski dinner RSVP; Outlook 'ZZZ DELETE THIS COPY' duplicates (never delete without authorization); Plaid empty state.
+Verification notes
+ManuelOps repo state comes from the 2026-09-18 session record; no local clone exists on this VM, so it was not independently verified this run.
+Jira-derived facts appear only via the read-only browser staging file; nothing here was written through the Jira API.
+Contact counts reflect the iPhone (authoritative); iPad is ignored per Robert's instruction.

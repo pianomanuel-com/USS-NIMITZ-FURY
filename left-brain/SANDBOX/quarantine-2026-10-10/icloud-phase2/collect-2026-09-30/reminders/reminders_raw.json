@@ -1,0 +1,4889 @@
+{
+ "ok": true,
+ "reminder_count": 480,
+ "reminders": [
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AF48CC38-E437-4FB4-887C-F3D9361793DC",
+   "title": "Practice the RC"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "32D2206D-757D-4733-B48D-B6D666D111CE",
+   "title": "Call Mark Woodard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4BC30D3F-9685-4F88-95F3-AD7FE6136604",
+   "title": "Buy better hangers for the closet"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "186A99AA-018B-44B1-AF05-C4ABBBAFBC25",
+   "title": "Go to karaoke version"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9985190A-29BF-468F-82B9-74C41CC5640B",
+   "title": "Work with Moyses app"
+  },
+  {
+   "due_date": "2026-09-14T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "recurrence": {
+    "days_of_week": [
+     "MO"
+    ],
+    "frequency": "weekly",
+    "interval": 1
+   },
+   "reminder_id": "CB1E19CA-187E-4F96-9D22-2A04CD78FCE7",
+   "title": "Go to men's group"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "41CF45ED-6443-44AC-BE6D-2EC9A303A355",
+   "title": "Make a phone plane"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B0D07711-2CF3-42AE-B02D-161D929CF821",
+   "title": "Hook up the outdoor speakers"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CBEC2B0B-051E-40B2-B379-567120FAE7F7",
+   "title": "Call Kelli Nan"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5AF1B719-D601-4168-ABAB-A98BB7D66F2E",
+   "title": "Play Barry Manilow"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E87BF6EA-ECDA-4268-9756-3F2BF2215BFD",
+   "title": "Get the stuff from the garage and put it in the third-floor blackout"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "771A06F1-75BF-470A-A128-5A50F9F8A897",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6B30618D-A92C-47B9-84D4-7D748B69844A",
+   "title": " Take a look! \ud83d\udccc"
+  },
+  {
+   "due_date": "2026-09-28T19:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "recurrence": {
+    "days_of_week": [
+     "MO"
+    ],
+    "frequency": "weekly",
+    "interval": 1
+   },
+   "reminder_id": "6F613900-A077-47C0-B2A6-5928F66AA6E4",
+   "title": "Get a ready for men's Bible study"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B07AAECB-CE92-4042-A7FE-3706FED2EE88",
+   "title": " Take a look! \ud83d\udccc"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E0B775A4-8FE7-453E-B22C-8C3042E9DA33",
+   "title": "PennDOT Driver and Vehicle Services - Online Vehicle Services Login Page"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4A554F06-6649-4188-8F95-F7D50C804D9C",
+   "title": " Take a look! \ud83d\udccc"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "406C0195-D697-4FD3-BDC3-4706D7A49FD0",
+   "title": "Loop in stings track"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BF6948D8-D019-4E0B-AD69-6967ED7261B3",
+   "title": "Do the floors"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "426EF8B1-8579-4CBF-BD76-88344B179D30",
+   "title": "Backward engineer the drawings of Pfeil the line art"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "00348B4F-7F53-4906-A423-71AA3E930CEA",
+   "title": "Play the saxophone"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "6947F159-5A7A-4BAB-AADD-CE9D03C31270",
+   "list_name": "Skills-Robert",
+   "notes": "Play accordion #Accordion #Skills #Robert",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "693E6364-4286-47C0-B235-BA7D727BA559",
+   "title": "Play accordion #Accordion #Skills #Robert"
+  },
+  {
+   "due_date": "2026-08-28T16:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "40E59E76-6422-4CC9-BE55-6EFBD7B2BA8D",
+   "title": "Call Kelli Nan"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "75188FBE-96DB-4249-889D-3ACC30223126",
+   "title": "Play Supertramp"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A4B5B73D-2963-40B3-87F9-33DA3FC7966A",
+   "title": "Write a standard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6E0AA661-1BE9-4970-8F13-33C06E2E6F0B",
+   "title": "Robert\u2019s Reminders"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E9247764-C4E0-42DF-ABB6-B314CC737EDD",
+   "title": "New Reminder"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C4EF888A-F9DF-4646-A77C-8E66CE04AA2D",
+   "title": "Ask Meta about micron advanced auto parts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "745B6300-72E0-4675-82F7-45F3730316D5",
+   "title": "Go to Walmart and get micron"
+  },
+  {
+   "due_date": "2026-08-19T04:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C934A6FD-2A7B-4B34-B1E3-CA36EF9EAB9A",
+   "title": "Get a new hose nozzle at Walmart"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7C9A8761-F601-4C8D-8004-0E78A1054FB2",
+   "title": "Get an oil change at Valvoline"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4591B186-2DA4-4BCC-9190-8E892A11FA41",
+   "title": "Get a fuse kit from AutoZone and the additive I think it's called gas strong for the vehicle"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E062D9B8-56F0-40D9-8259-CA97540B5902",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3E90836B-F392-48D5-9617-15E3B3F83448",
+   "title": "Drum knee"
+  },
+  {
+   "due_date": "2026-09-01T17:30:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "575710F1-FDA1-4553-B6D1-81EF75D70713",
+   "title": "Bring Maggie's pee"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "79CB0DEC-A353-45B7-B74D-CCCD462ED5F0",
+   "title": "Review Patira NEJM letter (draft only \u2014 do not send)"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C06E2924-646B-4E7C-B010-80A25B257953",
+   "title": "Verify Chrome password import finished"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EEAFBE33-AC68-480E-BC63-9499E90114C5",
+   "title": "Triage Manuel-Organized Inbox-Review"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B938C702-CA07-4B41-94E7-ACF9F6201FB9",
+   "title": "iPad/iPhone USB Trust + backup"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D6BFF5D0-2F9D-4DAC-B49B-F73CAE893777",
+   "title": "Confirm OneDrive dedupe/consolidate report"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "84CFA17E-CAB4-404A-9386-845361446F2E",
+   "title": "Drop FB/IG/TikTok zips in TRANSFER/_INBOX/social if ready"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "61421B82-8301-4712-B350-DAB63269374A",
+   "title": "Open forScore and check ManuelOps PDF folder synced"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "13FF4CAE-ECA3-4EA6-9903-504060604294",
+   "title": "Rodgon draw practice if not done"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9B226FD5-756A-494E-98FC-A2CD3E593FBE",
+   "title": "Main Thing hub check :8443 health"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "716C8381-3B8C-49F4-95E7-D9FE7E520B2C",
+   "title": "Go to Walmart and get some Freon"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2CA29AF1-E0FF-4A5D-B44E-2402CC984590",
+   "title": "Install Audiio score in forScore on the Mac"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DEE209BD-F064-4B0C-BBBC-9FA30CCAB6DE",
+   "title": "Fix the treadmill and get on it"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "06B70B98-E34A-4F1D-9BB7-B2D4E3B3C2E7",
+   "title": "Fix the shingles on the top of the porch roof"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5E4FC1ED-FCCA-438F-B01D-D3972822B157",
+   "title": "Sing the oceans song from YouTube"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C3A65287-6E98-464D-A331-174386F67F66",
+   "title": "Get a Cunningham cap for the Mercedes ML 350"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AC495B21-F649-4FD0-9C71-C1FE6C761F7E",
+   "title": "Record Messiah on Spitfire Audio"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0E8BEB77-ABF2-4F42-A6D8-DB23358676B6",
+   "title": "Fix the wiring in the kitchen and the porch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "26E3FF23-EF81-4D5E-827C-7253B66E44C6",
+   "title": "Set up third-floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0B347F63-AB63-49E0-BDA6-614F75F212AB",
+   "title": "Play the very first part of Willy Wonka and the chocolate factory that song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D87F5808-4BC2-43DC-A2BA-31119162F417",
+   "title": "Check the dehumidifier"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C5ED6E8C-B73E-4CFC-AA2B-6582B2F7E01B",
+   "title": "Lock the back shed with the new lock"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AA43B5FA-7377-4A49-86BF-CA5C8916D5AC",
+   "title": "Accordion practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ADC1E0C3-6A6E-458A-807E-A900BE594362",
+   "title": "Set up the Allen and heath with the bows"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7604C81F-32BC-4979-8EB6-F6D968880F4A",
+   "title": "Ask Maggie about flying with Marc Woodard MARK"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7B407638-29B6-4D85-B0BA-CFEF58DEFB5D",
+   "title": "Put up the second American flag if possible"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "29D0BE11-F616-492E-B1C6-FB8B59435C07",
+   "title": "Fix the interior of the fireplace"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4F7040A9-D17D-418F-BE7F-55BDEED3D590",
+   "title": "Play the accordion"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A5D6D94E-A30A-40F4-946D-5FE1BFEA0BC8",
+   "title": "Get some cologne blue nation up"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F91A28EF-D08A-413E-935A-771CB653130F",
+   "title": "Go flying with Marc Woodard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B8B19479-16F3-41B3-9146-DBE8F8BA787D",
+   "title": "Hook up the guitar rig"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "022276A0-314E-42BA-B512-EE25CAB1D62C",
+   "title": "Ask Rocket about my QA work"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AE1AC0DE-2F0C-490A-8B35-F6A5D3DF97A4",
+   "title": "Fix the fuses in the lights on the Mercedes"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DB61DA75-D4CC-450F-BF77-DB7892A36597",
+   "title": "Finish the Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4EDAA9E2-5999-413C-80E4-F8B0906F91C3",
+   "title": "Recording"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F958B850-DC61-482F-AF1E-49844F60561B",
+   "title": "Look for my pencil in the rear of the Mercedes"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7F13E03A-6719-4569-95A0-3718EB56D82D",
+   "title": "Order a new moleskin"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "133279E4-50DE-4A43-86F5-56AE9ACEDA78",
+   "title": "Make a pocket watch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "78B9CD3F-8D32-4846-97DC-0E64EDCB16AD",
+   "title": "Look at GhostTube"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EA1BD55D-64C3-4ED0-A839-B2409C7DEC4F",
+   "title": "Finish putting away my laundry"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F26C33FB-603A-4011-B57F-ED8867B0DEFB",
+   "title": "Record the third tone him Thomas Tallis"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CDC2FADB-8275-4833-956B-99D1A0675835",
+   "title": "Record oceans"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "37D6D1E8-9371-4899-B92A-D495949D9DB6",
+   "title": "Use the electronic drums with lap drummer app"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DFD81ECB-6BDC-46E9-A571-8F114BBB26C6",
+   "title": "Solder the lighting for outdoors"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "004296C5-13B9-4476-8B08-A2A792F372D0",
+   "title": "Get a grease gun and do the tractor with oil"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "786C8E6D-22D6-4480-8524-361F12E9124C",
+   "title": "Hook up the iCloud"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9F5731CB-272D-48C5-96E8-A0E2CF527B16",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7C22DDBE-D0E3-4CE9-8818-82FD68199983",
+   "title": "Sing oceans"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "74E464DF-53E1-418B-A86E-445765FF93BB",
+   "title": "Cool Change with Moises and tracks site."
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9D2FE247-EB9D-4FD5-8700-BF883B0DAD30",
+   "title": "Orchestrated Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0135E414-8C70-4701-B314-31E00F89EDF5",
+   "title": "Get a shingles vaccine"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9ADB1905-BDBE-45AE-B5AD-86D93A8AC8C5",
+   "title": "Put together a showtunes Setlist including Kander and ebb"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "400DA927-779A-4B41-986F-7DC74325B65F",
+   "title": "Hook up the midi keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "00B75A3A-17A5-4CA8-A713-DB186FCEA95F",
+   "title": "Get refills for the brother printer mini one for labels"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3B43C505-7F5E-4610-8C95-ACF411A07D08",
+   "title": "Medium"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4F74ABD8-7972-4272-9811-97967DD75702",
+   "title": "Look into Nashville"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "6947F159-5A7A-4BAB-AADD-CE9D03C31270",
+   "list_name": "Skills-Robert",
+   "notes": "Xbox flight practice #Flight #Xbox #Skills #Robert",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E437124B-E7D1-48E0-9D4D-63647075E393",
+   "title": "Xbox flight practice #Flight #Xbox #Skills #Robert"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6A014D47-CAA8-414E-B7CB-79162ADE42BC",
+   "title": "Put the light bulbs in the corner of the house"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1478C692-7063-46C6-ACBB-889AB6849E07",
+   "title": "Finish the Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "59B6D34B-BDBB-4B74-AA06-6D41D28EE43E",
+   "title": "Import art into reMarkable two"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4652E39D-230F-44BA-ABBF-8D26362D5584",
+   "title": "Hook up the two mini keyboards"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C706E2C2-F6B9-4355-8793-EB8B7E54963B",
+   "title": "Use the DJI Simulator or DJI Virtual Flight app"
+  },
+  {
+   "due_date": "2026-09-14T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "recurrence": {
+    "days_of_week": [
+     "MO"
+    ],
+    "frequency": "weekly",
+    "interval": 1
+   },
+   "reminder_id": "4F9E53EE-706A-4948-B8BF-92FA5B46E3BB",
+   "title": "Go to men's group"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5A99E333-A74B-4A59-A5DC-141F11253DA4",
+   "title": "Play she's only a woman to me and"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "98501CEA-88D5-4545-BBDB-A4819B2E5ACC",
+   "title": "Load EZ drummer three and use it with the drum apps"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3285C2B6-9E85-4F54-8536-3D113ECC3153",
+   "title": "Record Charlie song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8555AC7D-0D70-4EF2-A48C-1E72220C89F0",
+   "title": "Use the Oreck vacuum cleaner to vacuum the second floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "86CE824F-A6E2-4CC3-8E99-9C3343C83DED",
+   "title": "Close the idea to Maggie of an open mic night/fun"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "791090BE-AC9E-4D78-BB88-01E7DD690820",
+   "title": "Put the solution into the glass"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6DEE0DE9-F92F-4674-AE46-16A4225D8C2F",
+   "title": "Put Barry Manilow's album into Moyses and send let me down to Barry"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D77C3015-5096-4890-A089-79EEE2643757",
+   "title": "Play something good from sound of music Rodgers and Hammerstein"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "08B20ECB-4291-460C-B793-878173BF9DD2",
+   "title": "Water the tree in the front"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AF0664B5-8C1A-4E43-9D5F-7ED94B1BA2D8",
+   "title": "Put the drums together"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "442A8597-0714-497E-8CF6-CEFB1EA5BC29",
+   "title": "Fix the headlights on the Mercedes"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "81A0B426-D427-4908-8065-21A1AC9F406D",
+   "title": "Look at pedagogy for theory"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F50B0FC0-B0D6-42F2-BBE3-BDA103DDF76E",
+   "title": "Make an Apple Watch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "00751240-1F3C-489B-8C81-0EE42FBECAC9",
+   "title": "Research copyright"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "775DD543-A053-4822-B15B-2517DF19F6AC",
+   "title": "Use a C clamp vise on the door in the living room in the closet"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4F147077-BB40-4BBF-BF55-853633F114F6",
+   "title": "Look on sketch wallet for Rodgon moleskin"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F09A7611-FE7B-4EC6-9BDC-8B5DA4296BC0",
+   "title": "Fix the LG microwave"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9821342E-27C0-4310-AE23-A4F2472D9624",
+   "title": "Ask Rocket to teach me how to pass the part 1:07 drone test"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8398B739-0F47-43B7-A745-80FDE1A3FE91",
+   "title": "Tighten the furniture on the porches with the hex tool"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E09BB274-F5BA-4780-AD8A-0813785D57EC",
+   "title": "Switch out the light on the corner of the second floor deck"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "22BE02FC-1062-4370-BC06-A438B84573BB",
+   "title": "Draw Ron gone the artist"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CFB48C76-7BA1-44FB-93E1-04D4209DFF0F",
+   "title": "Watch the Alan Mankin YouTube again"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C1131B80-3A15-4832-BFFF-055CE9AB1B0A",
+   "title": "Get more chicken tenders circle"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9576C56B-C617-4023-BAD2-15F978EF87D5",
+   "title": "Research the Baldwin keys I need 88"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A4E5FF02-F8BD-445F-BB5F-05C92622636E",
+   "title": "Learn how to play the accordion"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CE73D7F4-204B-4910-86D8-42EB6242DB8C",
+   "title": "Draw artwork for the girls"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "01184831-7E97-4DD0-B2FF-F88DFA41BBC5",
+   "title": "Cool Change with Moises and tracks site."
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "83ECABAF-F025-490C-819F-65C330C374B3",
+   "title": "Record my new Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FF9644EB-B9B4-4D5B-A9DE-0AB2EE1510E2",
+   "title": "Go to Staples"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B8AA2E9A-BB36-4BCE-8C1E-5D5F4352ED38",
+   "title": "Weed whack"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6DC9228A-AA2D-43BB-B79C-9313D4FF3A09",
+   "title": "Put touch up paint on the top of the windows in the Bedroom"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "97559BD6-59FF-426E-99E5-9BCBE0216D70",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "23E303AA-ABD1-4AD0-9C37-CEB2458C5339",
+   "title": "To"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D6B0EF48-E286-4760-A324-B8ADA586BD3B",
+   "title": "Get my soldering iron to fix the lights"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "66D8A07A-65FB-4429-8EA9-65D52ABBD2AF",
+   "title": "Set up open mic"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5635605E-58E2-4489-A4D1-217B10783F4A",
+   "title": "Build a plane out of foam"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7334ACD6-D98C-4690-A078-CFC3804551B7",
+   "title": "Learn how to restore the parent of hardwood finish in the ground"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FDF24AF6-BB0D-4740-8CC2-1D9676BA1ED1",
+   "title": "Schedule time for the Edgeworth club so I can play"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "43F9ED63-B3B4-4DA3-BBA7-BD4CC2B95DB9",
+   "title": "Lock the car"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EF2C2BF9-352C-4488-AAC1-92ABD323B826",
+   "title": "Call Mark Woodard but make sure that Maggie understands beforehand so"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2E31BB64-5879-4C54-A616-B0E735480EED",
+   "title": "Play the keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0F14C8F7-E083-4C47-AF54-18F38B020EE0",
+   "title": "Clean an iron my clothing"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EEEE4CE1-A98E-447F-B760-5C6EEC61B775",
+   "title": "Play Finnlandia and the third tone and Rogers and Hammerstein"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5450602D-259E-4C9A-8841-84F5CAC20735",
+   "title": "Hook up the pedals and the Apollo board"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B6AF0053-A322-4D93-9D59-F408F4ED3B9B",
+   "title": "Sing and play Piano Man with the harmonica"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A96AD5A4-3566-436E-B403-2F942FFE2072",
+   "title": "Look for my pencil"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B69F1A64-C3E3-47FC-BBF8-CF6DC903A008",
+   "title": "Get some silicone"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "86FD97CC-CD4A-4D8A-B7A2-52BC36C634CD",
+   "title": "Text Maggie"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C53EE0C5-E75B-4A8A-AA5E-8C0EBA5B291E",
+   "title": "Paint the third floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "418AFC79-C1BA-491B-A561-DC7AEAD2D1C7",
+   "title": "Get plunger"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "99376473-2110-430C-9543-BECE4417C221",
+   "title": "Buy Christmas presents for the girls"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E1AF0074-2A32-4807-89BA-C99E5BFC133B",
+   "title": "Tell Maggie that we need"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0736E72E-F10A-4ACB-BA30-C56A47D5E238",
+   "title": "Reset buttons on my shorts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6EBFF514-F20D-4AAA-9B03-EE52401DBF68",
+   "title": "Get crest white strips"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0B469E21-D57A-450D-B068-251ABAF8DFEC",
+   "title": "Get fuel for the tractor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "18EA4B10-C539-46AF-B515-111180E84AE5",
+   "title": "Look for the pencil"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "891716D8-A114-44B7-84EA-7804DFDEE4DB",
+   "title": "Go to Reddit"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3D8EC7D7-3705-4927-92F5-FADB9EC11B8B",
+   "title": "The ED pills"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5F3FAE12-9630-4E2A-839B-FF94BEBA7CF1",
+   "title": "Send the prescription sunglasses to Oakley or talk to them"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F90A373C-ABE2-4E5F-A949-3B75AED71B50",
+   "title": "Get some crack"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F1151806-F9AB-46B6-85D0-07CA8C55F6BB",
+   "title": "Weed whack the lawn and get gas for the lawnmower's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "288A9E38-C2AD-41F9-A08A-4DDF929B7841",
+   "title": "Play cool change"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C034F995-9AC3-4C07-8E84-1A3908DDCC9A",
+   "title": "Furnace warranty"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E278D648-871F-4A57-AB70-37AB6600E4D8",
+   "title": "Go to Sheetz get the money back and get some gummy bears"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "43340B57-D28A-4210-8CF1-F8A3E5730781",
+   "title": "Fix the closet door"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F16FB6CC-F859-4D24-B152-42543704D875",
+   "title": "Charge the small flashlight"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2CF50D35-63BB-4120-A950-55348EBCB294",
+   "title": "Record oceans"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FC63381C-B976-42B4-8F82-8C9D2FA02139",
+   "title": "Finish the backsplash to the oven range"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "08390A64-A5AE-4468-8956-01A959914946",
+   "title": "Weed whack and record Barry Manilow"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7C650BDC-FF01-405F-9C1C-691D958C40B0",
+   "title": "Put Moises together with the sound system"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ADC9A0F7-C842-4104-9D8D-A0C914A3FDA2",
+   "title": "Cut the lawn"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C59484D4-D603-46ED-BB8D-9DF14BC83883",
+   "title": "To"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2CB10564-E9B0-4EC5-B79D-18F4C5F71124",
+   "title": "Find Joe Kosmalski"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "434DE52D-6FAB-499C-B8E5-2A75F66A3023",
+   "title": "Mini"
+  },
+  {
+   "due_date": "2026-08-28T16:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ABB7DFB5-BF79-48B1-8033-E5F890E41044",
+   "title": "Call Kelli Nan"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "12F99063-104E-4A1D-999C-BC5226BCE881",
+   "title": "Cool Change with Moises and tracks site."
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "6947F159-5A7A-4BAB-AADD-CE9D03C31270",
+   "list_name": "Skills-Robert",
+   "notes": "DJI Avata + Google glasses #DJIAvata #GoogleGlasses #Flight #Skills #Robert",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D817C01E-93BF-40B3-9C81-5F5CE59963DF",
+   "title": "DJI Avata + Google glasses #DJIAvata #GoogleGlasses #Flight #Skills #Robert"
+  },
+  {
+   "due_date": "2026-09-28T19:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "recurrence": {
+    "days_of_week": [
+     "MO"
+    ],
+    "frequency": "weekly",
+    "interval": 1
+   },
+   "reminder_id": "FBCF8AC7-132C-4E63-8918-E3FC9F535B7A",
+   "title": "Get a ready for men's Bible study"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0D185A9F-3AA9-4B2D-9659-9B6503E1A9B7",
+   "title": "Install Audiio score in forScore on the Mac"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "6947F159-5A7A-4BAB-AADD-CE9D03C31270",
+   "list_name": "Skills-Robert",
+   "notes": "Magnificat \u2192 Moises stems \u2192 score #Magnificat #Vocalis #Music #Robert",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E60EEE4D-3F9A-43D1-82BA-66C23EE59699",
+   "title": "Magnificat \u2192 Moises stems \u2192 score #Magnificat #Vocalis #Music #Robert"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BFB24DA9-46CF-4F9C-A32F-621603E27AB8",
+   "title": "Play the saxophone"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E26E81DE-1987-43A1-87C2-763517B09F06",
+   "title": "Sing and play Piano Man with the harmonica"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "6947F159-5A7A-4BAB-AADD-CE9D03C31270",
+   "list_name": "Skills-Robert",
+   "notes": "Gloria polish / Newzik #Gloria #Organ #Robert",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CB74CC42-D278-407B-B2D3-7FE6098CB679",
+   "title": "Gloria polish / Newzik #Gloria #Organ #Robert"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "49185CF5-9EE4-4A4A-89FD-256124F09138",
+   "title": "Go to the dermatologist"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5F0B340B-AB20-46DA-8E59-2A2754E8DC82",
+   "title": "Robert\u2019s Reminders"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "617EFCE4-F42D-4761-80E5-5DF35F385F83",
+   "title": "Record Charlie song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "6947F159-5A7A-4BAB-AADD-CE9D03C31270",
+   "list_name": "Skills-Robert",
+   "notes": "Teach Rodgon 2 pages #Rodgon #Teach #Robert",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8976CDEF-ED90-4350-AF2C-287F38255A10",
+   "title": "Teach Rodgon 2 pages #Rodgon #Teach #Robert"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A958FAFB-15E9-43F6-B93E-4C7368A6793D",
+   "title": "Pull the keyboard off the Baldwin grand piano"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E1971954-B049-4F04-BEBE-F4869D8284D8",
+   "title": "New Reminder"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B989AD9E-731B-47CC-AB8E-6AD946EED8F9",
+   "title": "Compose music"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BDD86C5C-85A8-44DA-A411-601EA1F628C5",
+   "title": "Get gas for the tractor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "34C6E4DA-F98D-4C2C-8831-462930FF25D4",
+   "title": "Ask Meta about micron advanced auto parts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6D379C4B-471D-4A21-86C8-85FDD875EECE",
+   "title": "Pull the keyboard out of the grand piano"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8CD369BD-9505-4CD5-855B-50AAAACE1B8E",
+   "title": "Pull the keyboard out of the grand piano"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "821A9194-2AD2-4B3C-A668-DBD5D3EA016D",
+   "title": "Go to Walmart and get micron"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C91E6D28-3AB9-45AF-9ADD-35FDB5D25AAA",
+   "title": "Put Moises together with the sound system"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D933EF39-393F-4A3F-A744-4F80FC0D4EC6",
+   "title": "Connect the paddleboard live local three"
+  },
+  {
+   "due_date": "2026-08-19T04:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "22368CEC-E1ED-495C-AAEA-A12F0E4CA356",
+   "title": "Get a new hose nozzle at Walmart"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "808DE373-296B-4F06-8F30-1F9B5D7E1051",
+   "title": "Play something good from sound of music Rodgers and Hammerstein"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "493CE9B6-242D-4C62-91F5-D4D366B4E246",
+   "title": "Order a new coil for the Mercedes from Amazon"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FCB4225C-DD26-4568-AC62-F7CF2FEFFAF9",
+   "title": "Get an oil change at Valvoline"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E269B817-E6C4-47B4-885E-74CCFAE2A581",
+   "title": "Pull the keyboard off the Baldwin grand piano"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "55525015-AE7F-4C3D-AEFE-60E7D2C01B77",
+   "title": "Check the dehumidifier"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F333AF86-C2BB-4CD0-9045-EE264B0E083E",
+   "title": "Get a fuse kit from AutoZone and the additive I think it's called gas strong for the vehicle"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CB3E5A5A-A296-4FDC-B971-9F1E46661EE9",
+   "title": "Orchestrated Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A7949B91-D128-46A2-9A1E-663D7A542C58",
+   "title": "Bake a cake"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D7A3DA33-19B4-441F-9404-AE5A28562FD0",
+   "title": "Hook up the midi keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DCE6CBD5-6384-4588-BB2B-2A057139B4BF",
+   "title": "Install new lightbulbs"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AE2CAD3E-2404-4C0B-AD19-3E2500D0D0F9",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9BA36078-5D62-4066-B811-3A56DBBAF239",
+   "title": "Play the very first part of Willy Wonka and the chocolate factory that song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F760FD7A-C65F-42DE-B158-A86726BB670C",
+   "title": "Ask Josh for the court charts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "54B3BC2A-0BA1-4EF1-9171-30729F7C9F7F",
+   "title": "Drum knee"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "722906BA-E3FE-4C55-98F4-25D696127937",
+   "title": "Record my new Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BBD3E51B-5526-4D77-9FFA-B81AAAAB485F",
+   "title": "Call Buffy Canon at Saint Stephen's Church"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "51FD951D-7C02-488B-9A41-B0105A163CAF",
+   "title": "Play the keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4EBD703E-4F54-4F52-B68C-B7E957C1CF09",
+   "title": "Research Grok and the quotas"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C384BAD7-ED11-4E12-A916-E343761C3244",
+   "title": "Play the keyboard Donner"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5C5BC226-3FED-459F-BD84-9706CA7110B3",
+   "title": "Study for the test coming up for my brain"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A3EA51F7-D072-47DB-A940-56FC105F614B",
+   "title": "Chat gpt has the Moises to prod flow"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AB2DE0B0-BB43-4F66-932E-45D29A33ACF3",
+   "title": "Chat gpt has the Moises to prod flow"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E84F10DC-1F78-48EF-AC7D-69E09A35E6F2",
+   "title": "Get the soldering iron and fix the lights"
+  },
+  {
+   "due_date": "2026-09-01T23:00:00Z",
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "331F7894-B4AB-4F0B-864D-4225AB5A4ACB",
+   "title": "Rehearse for music"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4164A05A-53E5-4114-AD84-0FE58E5EA546",
+   "title": "Pick up Maggie who is arriving on Delta from LaGuardia"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A702888B-6228-44C1-8F94-39EA3FC0518B",
+   "title": "Play the accordion"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2FC7F227-003E-486A-9FA8-21ED22ACC4D4",
+   "title": "Dated / Priority\n\u2022  Take my meds \u2014 Tomorrow (Fri 8/14) 1:30 PM, Daily\n\u2022  Go to men\u2019s group \u2014 Mon 8/17, 5:00 PM, Weekly\nMusic & Performance\n\u2022  Accordion practice\n\u2022  Play / Record Oceans\n\u2022  Play Cool Ch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1C1F754A-33AC-4D6D-BE75-FB1FD0B071E2",
+   "title": "Go pick Maggie up"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2BAC46D6-6268-41A4-A1A1-0DC2E33C9890",
+   "title": "Get a new plug for the toilet"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "98382F15-7ECA-4208-92EA-414E897DEA2B",
+   "title": "Write a song about now I lay me down to sleep"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F83864C5-7AEF-44B9-9985-EB0F50910A3E",
+   "title": "Compose music"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "97B24976-28B6-45F4-A59E-304A675B0460",
+   "title": "Upload music library to garage and upload"
+  },
+  {
+   "due_date": "2026-09-08T19:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6D8F7C41-0BA6-42E5-A9A5-B95F0EB01837",
+   "title": "Take out the garbage"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B80623AC-3717-4F83-AE23-1C63D56C9CB5",
+   "title": "Check on the warranty"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "969DA300-7170-4777-9C58-3A79E03943D6",
+   "title": "Use midi find the app to convert John Williams"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ABE4CC0E-F926-48F5-B927-470A4B3D7576",
+   "title": "Practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EF7C6AF8-76CA-43AD-AB22-A13636B358C4",
+   "title": "Import Gloria FGTeeV into noises try to get it"
+  },
+  {
+   "due_date": "2026-09-07T21:42:26Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1946F793-5C19-42F6-B91A-83AE36C2CBF1",
+   "title": "Mop the floors"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A55AB474-7727-4E89-9E1F-2C3723FBFB78",
+   "title": "Get the name of the organist at Saint Stephen's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ABEEF8C5-9C52-4F6C-9381-AA5ED4C1C0F5",
+   "title": "Rehearse Impact using Contacts"
+  },
+  {
+   "due_date": "2026-09-07T20:30:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "89F98D85-72F4-4D7A-ABEA-973A95C01893",
+   "title": "Fly my airplane"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ADD6C1B4-81FE-440F-BB9A-074CF83086E0",
+   "title": "Hook up the midi keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9005917C-4038-49F3-B505-BDB5C73CF7E5",
+   "title": "Write a Christian song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8CE7B750-C523-4792-8E47-F7501FC2A7AF",
+   "title": "Hook up the XBOX and learn how to fly"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7BA772ED-E535-47CA-8303-DE71AEBC8F6E",
+   "title": "Go get cherries"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8F6A9B92-DB4B-4977-AD76-E8EFFDDE928A",
+   "title": "Go to Saint Stephen's and play the organ"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "57E51EBF-1FDF-4F1D-8A98-EC277C27600D",
+   "title": "Moises App: The Musician's App | Vocal Remover & much more"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D4651130-54BE-4ECE-99CC-3F958BC605F3",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "Review photo Organize folder Photos-Intelligent"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A7342D8D-71CA-4894-B015-952DFBCD1FB1",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#007AFF",
+   "list_id": "DEBD8C8D-5638-4E73-AF84-E9C74277FAC3",
+   "list_name": "Music-Scores",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "283BD20E-C2AE-4B3E-907D-136ED0318328",
+   "title": "Mental Canvas Player"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0BBC0151-7ACE-48BE-B531-480F986DC55F",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "iPad USB Trust when ready"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3E4B5A45-4AE0-4301-8A4F-72B16B6B9F5E",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "OneDrive dedupe report check"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F0670274-03D5-4318-9D8A-601EC664029A",
+   "title": "New Reminder"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "60ED0D1B-2E62-4445-A53A-AD4C14F9AEB7",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "Chrome password CSV import (if still pending)"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E3B7EB6D-AD39-472A-BDD5-E39846411AE1",
+   "title": "New Reminder"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "AD39FE2F-A8DF-44C1-8B76-93C5E5A5A859",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "Confirm photos_main.db ingest counts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8968CC26-D9D9-49FA-B148-12AB0B14C6A5",
+   "title": "1 Image"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E002A5F2-93A2-4EA4-88AE-C6F3FB83D18A",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "Patira letter draft review (do not send)"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8994784A-C2A8-487D-9039-CB47C8AA1AB7",
+   "title": "Gary Friday Chicago"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E6BCD474-8688-486B-8AF2-638AEACD2CB6",
+   "title": "Practice keyboard and sound"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "57959971-A9F7-43D2-9632-C0818E46B032",
+   "title": "Call Kelli Nan"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "77C59CF8-9CA8-44D2-B7D4-8ED310708BDF",
+   "title": "Write a book about the concentric circles of life and synchronicity's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "02D16B4A-DFBB-410D-8E7A-1B9B4A90E770",
+   "title": "Write a book about music theory"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "074DFBDC-EC73-4138-8ACB-5A2F5ED12E89",
+   "title": "Suddenly Seymour"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CE730D82-292F-4107-BD64-685CB5C392C2",
+   "title": "Set up the third-floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2B8A2305-B7AD-45F4-A5A0-B96426567AE9",
+   "title": "Go to Saint Stephen's and play the organ"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "43DE9D00-CDD8-4F68-B4A1-0C845A3B599E",
+   "title": "Write a Christian song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5BB048E9-DB88-4AF4-8425-F91D7837A5EE",
+   "title": "Import Gloria FGTeeV into noises try to get it"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C7727736-6923-4133-AAE5-97A9D934AC16",
+   "title": "Go get gasoline for the lawnmower in the car"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "32741B9A-C747-4030-9B29-1DAC00AA5045",
+   "title": "Upload music library to garage and upload"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A3554CEB-3FEB-482C-84E2-A51EF10381EA",
+   "title": "Scan"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5C525D17-3D3C-4423-9989-2BD2CE3384B1",
+   "title": "Download the Loft app"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C0CA01A4-2B48-40F1-9AD1-559754D80330",
+   "title": "Dated / Priority\n\u2022  Take my meds \u2014 Tomorrow (Fri 8/14) 1:30 PM, Daily\n\u2022  Go to men\u2019s group \u2014 Mon 8/17, 5:00 PM, Weekly\nMusic & Performance\n\u2022  Accordion practice\n\u2022  Play / Record Oceans\n\u2022  Play Cool Ch"
+  },
+  {
+   "due_date": "2026-08-29T01:26:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E2AED666-79D8-4197-9867-77FE868A7B14",
+   "title": "Hook up the XBOX"
+  },
+  {
+   "due_date": "2026-08-22T00:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "827E1C1E-8645-4682-B070-383ABFF8ADD2",
+   "title": "Call Kelli now and around 2 o'clock on Tuesday reminder"
+  },
+  {
+   "due_date": "2026-09-14T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "309FDDA5-5F3D-45FD-8D57-2E2301103942",
+   "title": "Go to men's group"
+  },
+  {
+   "due_date": "2026-08-28T16:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "00D45954-F97F-46CA-8A52-AB841D089E32",
+   "title": "Call Kelli Nan"
+  },
+  {
+   "due_date": "2026-08-19T00:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "785BC095-142C-45E6-B327-31D1E33EA05B",
+   "title": "Get a new hose nozzle at Walmart"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CCC8054F-F84B-4137-A85E-12F4601D0652",
+   "title": "Xbox and drone flying practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "37394927-A623-4130-B633-89F764EE11BB",
+   "title": "Ask Rocket to teach me how to pass the part 1:07 drone test"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "08BB93D7-B0B0-4294-885A-41951B3614CA",
+   "title": "Get refills for the brother printer mini one for labels"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A0A66E48-5CDC-4FB1-82E0-1F0365818AFB",
+   "title": "Set up third-floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8CCC14C2-9265-4DC6-BA1A-C8003A167624",
+   "title": "Set up the Allen and heath with the bows"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "780FDA68-4267-4D13-A856-0FB93B3ECE5D",
+   "title": "Import art into reMarkable two"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7769348E-009D-42FB-AB09-E5016DE861C9",
+   "title": "Get the name of the organist at Saint Stephen's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C32A3520-396B-451A-A96F-5B0480A81AB9",
+   "title": "Call Buffy Canon at Saint Stephen's Church"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F4997818-1CB9-40CD-BF08-A9502FD93B29",
+   "title": "Weed whack the lawn and get gas for the lawnmower's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FF4E0D54-7358-4DC3-81CA-7CAD4035B9CF",
+   "title": "Set up open mic"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B7755787-5267-45D7-A3C2-190B66026A39",
+   "title": "Cut the lawn"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A2855B24-9EE8-49EE-A44C-F160A5A43BC0",
+   "title": "Xbox and drone flying practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B8AE2527-0102-40A6-AFE4-A496946F87BF",
+   "title": "Play the keyboard Donner"
+  },
+  {
+   "due_date": "2026-09-01T23:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3251AEBA-CC50-4796-8D45-0C052E5281E9",
+   "title": "Rehearse for music"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "00355567-858D-4063-AFC1-7758CB7AB8F5",
+   "title": "Send Kelli Kurt"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "830A7871-273F-40C1-9C16-EC6CD70084C9",
+   "title": "Set up the third-floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "24BD89D1-8A90-4382-B8D8-9505FAA5657C",
+   "title": "Go to Saint Stephen's and play the organ"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EF7EDC16-710C-47F1-A5D9-B76967815D7D",
+   "title": "Write a Christian song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7B7D037E-7522-42E2-BB5D-438FBBFB4CA9",
+   "title": "Rehearse Impact using Contacts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4AFCECBD-CA9A-4705-A529-E86A1853DBF3",
+   "title": "Import Gloria FGTeeV into noises try to get it"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A56E405B-28F3-4BFA-86F0-703A97D0DE07",
+   "title": "Use midi find the app to convert John Williams"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3E5E7C45-CF26-4B87-9B43-9CE83BB84AC7",
+   "title": "Upload music library to garage and upload"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6BA89DFA-3F68-4639-A94A-503E534FA1B9",
+   "title": "Scan"
+  },
+  {
+   "due_date": "2026-08-29T01:26:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E85EF3E6-BA5B-4EDB-9B45-E05C7238E462",
+   "title": "Hook up the XBOX"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "38BA88FA-67DB-472E-97CF-233766A5CC0E",
+   "title": "Download the Loft app"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0AF686F7-04D2-477E-8681-D0911F8AAE3C",
+   "title": "Write a song about now I lay me down to sleep"
+  },
+  {
+   "due_date": "2026-08-22T04:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7E9609C8-8CB8-4C4B-B9A7-0C9642C7DA7A",
+   "title": "Call Kelli now and around 2 o'clock on Tuesday reminder"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "ECFB152D-0FFD-4C61-9396-2D5F5A8A0073",
+   "title": "Call Mark Woodard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B291E0A7-82D3-49CB-AB92-152F35BFB586",
+   "title": "Play the saxophone"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8CDBB176-0077-4C53-98F1-9AACCB5EC7E3",
+   "title": "Write a standard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7AA29799-B8B9-42D4-822D-91092C00A85D",
+   "title": " Take a look! \ud83d\udccc"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "64B98BD1-1632-4251-866C-080ADBE7FCB0",
+   "title": " Take a look! \ud83d\udccc"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2AC6B7FB-9C58-473B-BBC3-639FC8BE56CD",
+   "title": "Call Kelli Nan"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "08AC4A84-68DC-4AA4-919C-0BCDCAD6D3BB",
+   "title": "Work with Moyses app"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8ECE4CCA-7FF2-48F9-A00A-7A66C214781A",
+   "title": "PennDOT Driver and Vehicle Services - Online Vehicle Services Login Page"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "65A04197-1E60-402E-B666-AB547138ED9A",
+   "title": "Robert\u2019s Reminders"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "39B3217F-F283-4E45-A815-5ED1F5631355",
+   "title": "Play Supertramp"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8F55127B-1639-46E6-9770-FD89DB2AD0F4",
+   "title": "Loop in stings track"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CDC5D9EA-6251-4499-895D-59D7CBA320C8",
+   "title": "Practice the RC"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C60C8F50-324A-4A86-9C2F-97ED46E4C2AC",
+   "title": " Take a look! \ud83d\udccc"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "06B1D15B-8D8F-46DD-910F-2E44F386E530",
+   "title": "Hook up the midi keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2FA45DC9-667E-40F7-A565-84F682CA057A",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "789527E9-67C3-4550-9EB4-59FD80892BE4",
+   "title": "Make a phone plane"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "392AEF4C-A835-4778-8904-FEEE237B939F",
+   "title": "Hook up the outdoor speakers"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BC293DDE-0B2F-4650-B5F1-54F7177B8697",
+   "title": "Get the stuff from the garage and put it in the third-floor blackout"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E24AE192-8885-40CD-A226-E8AFA4AA5017",
+   "title": "Research the Baldwin keys I need 88"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D1C22EB7-69B4-47EE-B752-7C3892541C42",
+   "title": "Play Barry Manilow"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DA7AA3C2-3883-4F4F-BFD1-CDE9E9BA2BDF",
+   "title": "Backward engineer the drawings of Pfeil the line art"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D8FCFD1D-C3AB-43EC-A791-C61271BA0419",
+   "title": "Buy better hangers for the closet"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B2E2D206-3420-415B-BD7C-FB54CEBB1595",
+   "title": "Go to karaoke version"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "74EE9FDD-51AA-41C0-80B5-27E6A291EA56",
+   "title": "Get a Cunningham cap for the Mercedes ML 350"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D3E74610-4E41-4CB7-89B1-6F41FB7580BD",
+   "title": "Research copyright"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C4866234-F166-493B-9BB4-40DF65A4D1D2",
+   "title": "Hook up the iCloud"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4FFD0ED5-DDC6-4D3B-B171-568EAAEB5D76",
+   "title": "Finish the backsplash to the oven range"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "271066CA-794A-4B41-9F95-41A49E94F3F0",
+   "title": "Tighten the furniture on the porches with the hex tool"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "042923B5-A4C3-490D-AF53-96B37195447A",
+   "title": "Accordion practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7E9294C1-563B-422D-AF83-A876CD584E98",
+   "title": "Look into Nashville"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B16CB734-34C4-4052-8968-6546CB56E09F",
+   "title": "Fix the shingles on the top of the porch roof"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8DB3B1A0-0574-4CB7-B844-A94FEF07B8A9",
+   "title": "Get fuel for the tractor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "49DBF2D7-0B41-482F-B4DE-BF0E29D1D5B1",
+   "title": "Go flying with Marc Woodard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E1D91024-0485-423E-BAAD-B26E8FF6D61C",
+   "title": "Get a grease gun and do the tractor with oil"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4D010D7D-0A22-46FA-A2DD-DE7664ED39B8",
+   "title": "Sing and play Piano Man with the harmonica"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CB6C045F-7C35-45A9-90C3-D378499B02F7",
+   "title": "Fix the LG microwave"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "395E1647-199D-4A8E-A012-F9BD9D46F3B3",
+   "title": "Record oceans"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "93C889CA-7971-45AD-ABE5-65E4DB449871",
+   "title": "Lock the back shed with the new lock"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E8F7E549-916D-45DD-9908-E35883F42258",
+   "title": "Play cool change"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D06634C2-6AB8-4C0E-8CCD-866275B64FFE",
+   "title": "Ask Maggie about flying with Marc Woodard MARK"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "45CF52C6-531D-4799-84B3-36A4B8645E55",
+   "title": "Hook up the pedals and the Apollo board"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B28FD736-DF0A-426C-9F8E-3387EB2F93C1",
+   "title": "Play the saxophone"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7BD408A9-CF21-45F3-B386-3B857D3168C1",
+   "title": "Hook up the midi keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2D3F9468-83C0-4EA7-9059-A247FB718D54",
+   "title": "Call Mark Woodard but make sure that Maggie understands beforehand so"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F5B9B540-2756-4F7C-91CD-1B757E2B9C1D",
+   "title": "Call Buffy Canon at Saint Stephen's Church"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C4023E2E-15FB-40A9-BDC7-CE376D3B31C9",
+   "title": "Go to the dermatologist"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E22E6D26-CBFD-4608-803A-199BF8773262",
+   "title": "Get crest white strips"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "100C9B7B-B124-4383-BBF2-69B06358901C",
+   "title": "Fix the wiring in the kitchen and the porch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BE817BB4-5CE2-4507-8C30-9D9A144CACB0",
+   "title": "Recording"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0F2B6C34-8E33-4F77-A8D3-DB53CD933A81",
+   "title": "Record my new Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "089BC5A9-3162-4B3D-B8CC-F7D803EAB327",
+   "title": "Get the soldering iron and fix the lights"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C1F71A6D-86A5-41C4-8490-99D4D1AE3A22",
+   "title": "Cool Change with Moises and tracks site."
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D79F8115-CE06-411B-B257-6BC492C566DF",
+   "title": "Finish putting away my laundry"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "204A1D35-19FF-4DD7-84AA-FA13CED6928E",
+   "title": "Import art into reMarkable two"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5AB59CCC-5D3B-494D-AFA9-C02731BDAB3B",
+   "title": "Look for the pencil"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "0FED2CE8-8C28-4180-9CDC-EDFC24CD3720",
+   "title": "Fix the interior of the fireplace"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1B1F0B56-1239-4629-BF04-46E6E828602E",
+   "title": "Water the tree in the front"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "80F526C6-B603-4C2C-9AEB-79E347D11C49",
+   "title": "Fix the closet door"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1C8A1D35-B37F-4F83-AA70-0DD86780B5AA",
+   "title": "Hook up the two mini keyboards"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DB24A5F1-C432-4747-9C44-71C352E3F75D",
+   "title": "Draw Ron gone the artist"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "75B335C2-96E9-4216-8F0C-BCA7847476BB",
+   "title": "Play she's only a woman to me and"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "878A7420-B71C-46B5-BB1A-1E7B11433D31",
+   "title": "Put Moises together with the sound system"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1AF837F6-4059-44DC-AEBC-2EA55C94A898",
+   "title": "Get gas for the tractor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E930801C-CF3B-46B7-9396-F7D65753D4CC",
+   "title": "Practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "07E8896A-73BA-439D-B526-4543B065197A",
+   "title": "Fix the headlights on the Mercedes"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EC76D9C3-F8AA-4072-B1B5-DF6C526152B6",
+   "title": "Put the solution into the glass"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EE151CB1-8902-430D-B11D-FEE6D780F30F",
+   "title": "Text Maggie"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8EFDA632-DC53-4168-B794-98FB759B3527",
+   "title": "Use the DJI Simulator or DJI Virtual Flight app"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "77349F50-F07B-467F-9113-53BE321CF2EA",
+   "title": "Record Messiah on Spitfire Audio"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BBFCB909-2D29-4B4A-810F-CFB0CB2BEDFA",
+   "title": "Play the keyboard"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "37F61990-B835-47AD-B7E0-E37AC7BA8A1B",
+   "title": "Install Audiio score in forScore on the Mac"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "71E319BA-9CF2-4CAF-A27F-EEAC590C722E",
+   "title": "Get the name of the organist at Saint Stephen's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "98EF32E8-108D-485B-B7B8-9BC60C1E52D7",
+   "title": "Orchestrated Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2528FFD8-AF9C-491D-90B2-A285DD65C443",
+   "title": "Paint the third floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "931C4059-67E4-476A-B1D0-77DAE3DD4DE4",
+   "title": "Look at GhostTube"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3A5C04B3-6895-47A7-BA45-895DBF7AE068",
+   "title": "Fix the treadmill and get on it"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E5B0A6C3-D9A2-4B11-866A-048B230B37EC",
+   "title": "Reset buttons on my shorts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "71949D97-49FC-4B72-8719-AD7B2C5DF0B3",
+   "title": "Compose music"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8E969D34-D93E-4FCC-8D45-3735A1F5C88D",
+   "title": "Fix the fuses in the lights on the Mercedes"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5024D3E6-72A7-45FA-B567-5F121E145385",
+   "title": "Put the light bulbs in the corner of the house"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A2556B46-6CA7-4147-B9A5-8FD4B06C63BE",
+   "title": "Cut the lawn"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FAEF2702-0CD3-4191-A98C-1CBCE2DA97DB",
+   "title": "Finish the Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "035C1543-FDA9-4024-83B5-6121537BE839",
+   "title": "Get more chicken tenders circle"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6DF4A7FD-EA09-41E6-A373-3D9F89E23E08",
+   "title": "Schedule time for the Edgeworth club so I can play"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "15FEC22D-5C2F-482C-948B-4859B7CA1120",
+   "title": "Tell Maggie that we need"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2993C7CE-C879-4897-98B9-5A2AEE20DB31",
+   "title": "Learn how to play the accordion"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DFC1948E-FB6C-466D-ABB7-F0320E9288B8",
+   "title": "Close the idea to Maggie of an open mic night/fun"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "83E455CB-6892-4657-8CE8-BC749766F5DA",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E7BAA9F8-288E-4B8E-AEF8-3B352D50AF25",
+   "title": "Look at pedagogy for theory"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7A476A83-82AA-4C82-999E-4AD764104359",
+   "title": "Get my soldering iron to fix the lights"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CFAC49FF-D199-4769-ABD8-452E32AFDAB3",
+   "title": "Look for my pencil"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "39A77542-F4D8-4A0F-AB34-ACC9C5C0CE5D",
+   "title": "Get a shingles vaccine"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B0A9DA95-6CE0-4DC2-B758-3CF010582282",
+   "title": "Lock the car"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E3298BBE-36AB-40BC-BED0-E51ED2A65370",
+   "title": "Put together a showtunes Setlist including Kander and ebb"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E4C928D2-2AC3-4E17-ABD2-A102442145EF",
+   "title": "Bake a cake"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "781288BE-D2E1-4BC8-BB10-736D21407D55",
+   "title": "Clean an iron my clothing"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "95DE44DF-DD4B-47D1-A419-6899BE459F9D",
+   "title": "Make an Apple Watch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8EF65F19-7A57-4C20-8C08-4188F5F00527",
+   "title": "To"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2447DB5C-F03A-469A-8109-26601C0D5962",
+   "title": "Get refills for the brother printer mini one for labels"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "CED4375D-5286-45A5-AB8B-90B2ADE505C0",
+   "title": "Get a new plug for the toilet"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "59622B0A-F9B2-41E1-9AB3-CB39742625C1",
+   "title": "Get some silicone"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "43A9DED3-3DBC-4064-961E-536DA156A9AE",
+   "title": "Charge the small flashlight"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "305B5963-A4DB-4B24-A144-D315716F0E33",
+   "title": "Play something good from sound of music Rodgers and Hammerstein"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BD9DF30B-D2AF-4025-BC3C-7CC14E27BC81",
+   "title": "Check the dehumidifier"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FE857433-A723-4BA2-A717-F7DF3BF95F2E",
+   "title": "Go to Walmart and get some Freon"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4AE4F9E6-68AF-41A3-AFDD-8F97062ABDCA",
+   "title": "Ask Josh for the court charts"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3CC7D586-6F3D-4E7B-B305-C36676F39593",
+   "title": "Record oceans"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2E661C0B-1E69-423B-AF28-C9D4EA04BED5",
+   "title": "Watch the Alan Mankin YouTube again"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "215BB651-762B-4C05-AE66-518E6EC81DAB",
+   "title": "Record the third tone him Thomas Tallis"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DAF09168-B47D-4841-A38C-A3C190828E4B",
+   "title": "1 Image"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7F4BC20E-1B1D-4092-8EC6-6C46276B94C0",
+   "title": "Go to Reddit"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7AAF910B-5B8D-40CE-84CB-23B87E0E67A2",
+   "title": "Research Grok and the quotas"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A3318AC5-24B1-4931-B40A-D1BF7B7ADF10",
+   "title": "Use the Oreck vacuum cleaner to vacuum the second floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E076CE96-98F9-43B2-9C54-5B0EB0209C4F",
+   "title": "Build a plane out of foam"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "98034AAB-A573-4626-8026-9D4BC88C059D",
+   "title": "Set up third-floor"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F443755C-0BF9-4879-B83D-B8925C620A2F",
+   "title": "Play the accordion"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "BC77850F-1B58-4625-89E7-BB431662B7CF",
+   "title": "Install new lightbulbs"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7F845E58-9EE6-429C-AB7B-E3199EF193F1",
+   "title": "Finish the Gloria"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "81C91C69-B355-4686-9121-A0B78F2BAC37",
+   "title": "Make a pocket watch"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4019116B-35A9-4DF7-A3EA-AE5B08983943",
+   "title": "Set up the Allen and heath with the bows"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6E2C8595-4A5D-41A8-BEA2-7D0E2CDFB585",
+   "title": "The ED pills"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "24DFEF06-BB1D-4F57-B3F3-5EC71813C8A5",
+   "title": "Check the dehumidifier"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "EF21CF9A-370D-4D47-998E-BD523B0B7383",
+   "title": "Buy Christmas presents for the girls"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "1B58FAEC-91B3-4FC4-BAAB-661CEF62E8CF",
+   "title": "Learn how to restore the parent of hardwood finish in the ground"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "084F5940-1AA8-42BB-80D4-7B256338EAC7",
+   "title": "Weed whack and record Barry Manilow"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "21B1063A-0353-42C7-90EE-8B20AE403FFA",
+   "title": "Check on the warranty"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "608CDCBE-1A55-4D35-B6F6-CDDB46647426",
+   "title": "Play Finnlandia and the third tone and Rogers and Hammerstein"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DBCA9536-314C-4C1B-9490-0697AFD8AE1E",
+   "title": "Put Barry Manilow's album into Moyses and send let me down to Barry"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8FC77516-2D1B-4C62-847A-1FA8F0FE6983",
+   "title": "Ask Rocket to teach me how to pass the part 1:07 drone test"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "29B9B2E8-49F3-4362-B384-1A7A5DBB64B7",
+   "title": "Medium"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "4778EC41-335B-4507-8CAF-ACBC135705CD",
+   "title": "Record Charlie song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "41A5ECA9-4E23-4679-BE6C-C178D6B22E2B",
+   "title": "Cool Change with Moises and tracks site."
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D65A50B6-6178-4C05-B040-CC86857CECA8",
+   "title": "Pull the keyboard off the Baldwin grand piano"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E6B88FAC-249E-45FC-AF8C-72A4249D027D",
+   "title": "To"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "FB270E27-DF5D-4382-AB01-0E4C21FB96AD",
+   "title": "Look on sketch wallet for Rodgon moleskin"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7417DB2E-D64F-4DD6-ACE8-540BD7B6F14A",
+   "title": "Connect the paddleboard live local three"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "674266CC-71E7-4D85-8567-DF8170FA28FD",
+   "title": "Find Joe Kosmalski"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A171C715-3C6A-4EF4-9D33-2D343B94CD1C",
+   "title": "Ask Rocket about my QA work"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "84E162AB-048A-4CA2-88DE-6E3024899C54",
+   "title": "Put touch up paint on the top of the windows in the Bedroom"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DD00629B-5956-4A40-82A5-D2CF2EA6B558",
+   "title": "Go to Sheetz get the money back and get some gummy bears"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "470F2C10-AA8A-4E26-8776-D6514A77B513",
+   "title": "Sing oceans"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "295C4848-F86D-4460-826B-4CA659BA6557",
+   "title": "Use a C clamp vise on the door in the living room in the closet"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C801620A-A26A-43A2-95F6-D7E83E4B4742",
+   "title": "Order a new coil for the Mercedes from Amazon"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D1F70216-70E7-423B-879B-73B35693144A",
+   "title": "Furnace warranty"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2B0FF6DD-C8DB-4EF5-94F0-A2F01AC7102D",
+   "title": "Weed whack the lawn and get gas for the lawnmower's"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "6D1F1326-3BA1-4906-AB50-7DB6AFC11B06",
+   "title": "Sing the oceans song from YouTube"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DA16B38F-EA7D-4044-84ED-D624D9B531EE",
+   "title": "Mini"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B76451FC-1F5C-446B-8FDB-561D3C3CCF1C",
+   "title": "Pull the keyboard out of the grand piano"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "292188F0-5435-42DF-AAB4-677EEC4465F9",
+   "title": "Draw artwork for the girls"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2D6EA02C-B695-4056-A046-6BDFF6AE2162",
+   "title": "Play the very first part of Willy Wonka and the chocolate factory that song"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A096A6F4-8600-4FD1-9A44-CEA10DFCC23E",
+   "title": "Go get cherries"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E18AF9A4-93DD-4BA0-B439-C42927EE5D24",
+   "title": "Get some crack"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "8DD5E022-D02D-4722-9D42-3DF508A64E5A",
+   "title": "Get plunger"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "E1980E09-AA29-4C4A-AED4-2869E0919BD7",
+   "title": "Put up the second American flag if possible"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "92794720-6359-4E08-8BDC-D3F9C507C427",
+   "title": "Put the drums together"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "08EC78CE-86D2-4C39-AC16-B8D7305C6DB6",
+   "title": "Load EZ drummer three and use it with the drum apps"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3774DCDF-5D2E-4A3E-8FFB-5FF3C64978E4",
+   "title": "Weed whack"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A7B98F8F-0CAC-438D-A5A9-8C35D527862E",
+   "title": "Get some cologne blue nation up"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3E73E03C-E35B-4F25-8F20-8F72E8FCE0C7",
+   "title": "Study for the test coming up for my brain"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "DC234428-48D9-468A-8BE8-97D86EECB9F6",
+   "title": "Look for my pencil in the rear of the Mercedes"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F545816E-D1DB-4040-802B-F64064D67D16",
+   "title": "Use the electronic drums with lap drummer app"
+  },
+  {
+   "due_date": "2026-09-12T21:00:00Z",
+   "is_completed": false,
+   "list_color": "#FFCC00",
+   "list_id": "FD0E7303-C3E9-4A67-A1C3-8F00DEB6DF80",
+   "list_name": "To Do",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "C0346CD2-66D2-4E84-9593-BEB2AD7B6073",
+   "start_date": "2026-09-12T21:00:00Z",
+   "title": "Rodgon draw practice"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9CBBD613-17AB-4B46-8E53-B81E59CDB2D9",
+   "title": "Go to Staples"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5EEE90EF-DE63-4009-B732-80E66779A74F",
+   "title": "Solder the lighting for outdoors"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5A5D6B22-6B27-45DC-AA6F-BEA116985FC4",
+   "title": "Switch out the light on the corner of the second floor deck"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "D95B36BF-F468-461B-8302-8AE1427FDAE6",
+   "title": "Send the prescription sunglasses to Oakley or talk to them"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "B05F3BF5-867C-4AE7-82D0-C03D52D18917",
+   "title": "Order a new moleskin"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "9E778032-6A04-41AC-8034-A6B8BD108FE9",
+   "title": "Hook up the guitar rig"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "10D0F486-DB02-4917-8352-F76B0FF9F423",
+   "title": "Set up open mic"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "826D36B4-6773-4CF0-BCD3-E6FF3D4D91C7",
+   "title": "Play the accordion"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2E1143F3-8253-45BD-9EF7-FF25996B151C",
+   "title": "Dated / Priority\n\u2022  Take my meds \u2014 Tomorrow (Fri 8/14) 1:30 PM, Daily\n\u2022  Go to men\u2019s group \u2014 Mon 8/17, 5:00 PM, Weekly\nMusic & Performance\n\u2022  Accordion practice\n\u2022  Play / Record Oceans\n\u2022  Play Cool Change (Moises)\n\u2022  Finish / Record / Orchestrate Gloria\n\u2022  Play Finlandia + third tone + Rodgers & Hammerstein\n\u2022  Play Willy Wonka (first part)\n\u2022  Play Barry Manilow / load album into Moises\n\u2022  Play Supertramp\n\u2022  Play Piano Man with harmonica\n\u2022  Play \u201cShe\u2019s Only a Woman to Me\u201d\n\u2022  Record Charlie song\n\u2022  Record Messiah (Spitfire Audio)\n\u2022  Record third-tone hymn (Thomas Tallis)\n\u2022  Put together showtunes setlist (Kander & Ebb)\n\u2022  Write a standard / Compose music\n\u2022  Practice the RC\n\u2022  Schedule time at Edgeworth Club\n\u2022  Set up open mic / talk to Maggie about open-mic night\n\u2022  Hook up MIDI keyboards, Apollo board, pedals, Allen & Heath, drums, guitar rig, outdoor speakers, Moises + sound system\n\u2022  Install Audio Score in forScore\n\u2022  Research Baldwin 88 keys\nHome / Yard / Repairs\n\u2022  Get plunger + new toilet plug\n\u2022  Fix closet door (C-clamp)\n\u2022  Switch out 2nd-floor deck light / put light bulbs in corners / solder outdoor lighting\n\u2022  Touch-up paint bedroom windows / paint 3rd floor\n\u2022  Weed-whack + cut lawn + gas for lawnmower / tractor\n\u2022  Fix kitchen + porch wiring / porch shingles / tighten porch furniture\n\u2022  Finish oven-range backsplash / fix LG microwave\n\u2022  Check dehumidifier\n\u2022  Vacuum 2nd floor (Oreck) / do the floors\n\u2022  Fix fireplace interior\n\u2022  Lock back shed + lock car\n\u2022  Water front tree\n\u2022  Put up second American flag\n\u2022  Get silicone\n\u2022  Clean & iron clothes / finish laundry / better hangers\n\u2022  Move garage stuff to 3rd-floor blackout\nMercedes / Tractor\n\u2022  Look for pencil (rear of Mercedes)\n\u2022  Order new coil (Amazon)\n\u2022  Fix light fuses + headlights\n\u2022  Get Cunningham cap (ML 350)\n\u2022  Grease tractor (get grease gun)\n\u2022  Get Freon (Walmart)\nErrands / Shopping\n\u2022  Sheetz \u2014 money back + gummy bears\n\u2022  Staples\n\u2022  Cherries + more chicken tenders\n\u2022  Blue Nation cologne\n\u2022  Crest white strips\n\u2022  Brother printer mini label refills\n\u2022  New moleskine + find Rodgon moleskine in sketch wallet\n\u2022  Send prescription sunglasses to Oakley\n\u2022  Christmas presents for the girls\n\u2022  Shingles vaccine\n\u2022  ED pills\n\u2022  Dermatologist\nArt\n\u2022  Draw (daily)\n\u2022  Draw artwork for the girls\n\u2022  Draw Rodgon\n\u2022  Import art into reMarkable 2\n\u2022  Backward-engineer Pfeil line art\nPeople / Calls\n\u2022  Call Mark Woodard (confirm with Maggie first about flying)\n\u2022  Call Kelli Nan\n\u2022  Call Buffy Canon / get organist name at Saint Stephen\u2019s\n\u2022  Ask Josh for court charts / talk about switching\n\u2022  Find Joe Kosmalski\n\u2022  Text / talk to Maggie about several items\n\u2022  Ask Rocket about QA work + drone test (part 1:07)\nOther / Admin\n\u2022  Hook up iCloud (you\u2019re working on this)\n\u2022  Study for brain test\n\u2022  Use DJI Simulator / Virtual Flight\n\u2022  Research Grok quotas, copyright, Nashville, pedagogy, GhostTube\n\u2022  Check furnace warranty\n\u2022  Build foam plane / phone plane\n\u2022  Connect paddleboard\n\u2022  Get stuff from garage to 3rd floor\n\nWould you like me to:\n1.  Make this even shorter / only the high-priority items?\n2.  Format it as a plain text file you can download?\n3.  Create a clean PDF version?\n4.  Or put the dated items into your Google Calendar right now?"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "3C4B4D58-8C23-4EFD-84C0-20BED8AF4FAE",
+   "title": "Call Bill and make an appointment at Church"
+  },
+  {
+   "due_date": "2026-10-01T04:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "514CC49F-C276-40ED-95F9-F4F731E8FACA",
+   "title": "Check for the results"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "456EF7ED-E9B2-4FCE-8CD3-757B21746A0C",
+   "title": "New Reminder"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "2F8E07AA-6897-4CCF-A724-C8D017DFB8D0",
+   "title": "Call the website memory box"
+  },
+  {
+   "due_date": "2026-09-21T00:00:00Z",
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "F6DB931F-DA83-4A3E-9711-A1760DF1BDD8",
+   "title": "Check trickle charge on car"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "57650787-CCA7-44CA-B980-7A185F86C2D4",
+   "title": "Create a midi file from logic"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "notes": "I lick your toes",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "5369F44D-06A7-4B8A-9D62-2963B0ED21DC",
+   "title": "File Upload for Chat Export | Shared Grok Conversation"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "notes": "I lick your toes",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "A1156F35-5819-4FC9-B970-40CE3EABFF24",
+   "title": "File Upload for Chat Export | Shared Grok Conversation"
+  },
+  {
+   "is_completed": false,
+   "list_color": "#83D754",
+   "list_id": "20567269-B53F-45AB-8933-16DAB8251021",
+   "list_name": "Grocery List Sharing",
+   "notes": "Here's a chat someone thought you'd want to see.",
+   "priority": 0,
+   "priority_name": "none",
+   "reminder_id": "7C9CA275-DFD7-4B87-9E02-4A9DD705C671",
+   "title": "Check out this chat"
+  }
+ ]
+}

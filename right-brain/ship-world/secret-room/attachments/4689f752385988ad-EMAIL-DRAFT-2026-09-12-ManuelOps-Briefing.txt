@@ -1,0 +1,30 @@
+DRAFT ONLY — DO NOT SEND AUTOMATICALLY
+=====================================
+From: pianomanuel@gmail.com
+To: pianomanuel@gmail.com
+Cc: pianomanuel@icloud.com
+Subject: [ManuelOps] Briefing pack + Patira letter + TM wipe — 2026-09-12
+
+Body:
+-----
+ManuelOps briefing pack for 2026-09-12.
+
+Attach (all under size; unlocked preferred):
+- Documents/Manuel-Organized/Reports-Excel/ManuelOps-Blockers-Forward-Look-2026-09-12.xlsx
+- Documents/Manuel-Organized/Reports-Excel/Manuel-Main-Thing-Thesis-2026-09-12.docx
+- Documents/Manuel-Organized/Letters/Letter-Dr-Patira-NEJM-Sponsor-2026-09-12.txt
+- Documents/Manuel-Organized/Letters/Letter-Dr-Patira-NEJM-Sponsor-2026-09-12.docx
+- Documents/Manuel-Organized/Reports-Excel/TM-Thin-Under1TB-2026-09-12.md
+- Documents/Manuel-Organized/Reports-Excel/ManuelOps-Blockers-Briefing-2026-09-12.md
+
+NOT attached:
+- Encrypted-Jesus zips → Documents/Manuel-Organized/Secure/Encrypted-Jesus/
+  (ManuelOps-Normal-Encrypted-20260911-225931.zip ~1.7MB; …225949.zip ~0.9MB — under 20MB but keep in Secure; user send if desired)
+- Passwords.csv → Secure/ (NEVER email)
+
+Notes:
+- Organize tree populated 2026-09-12; Desktop left with Logic/Dorico masters + SAVE/ only.
+- health_main.db seeded in MainDB; Main Thing API https://127.0.0.1:8443/health
+- Staged copies also at Reports-Excel/_email_stage_2026-09-12/attachments/
+
+STATUS: DRAFT ONLY per user override. Parent/user sends manually if wanted.

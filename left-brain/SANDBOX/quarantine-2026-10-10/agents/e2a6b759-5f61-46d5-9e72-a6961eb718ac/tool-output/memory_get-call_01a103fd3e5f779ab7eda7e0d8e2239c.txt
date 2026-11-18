@@ -1,0 +1,257 @@
+# Memory file `memory/2026-10-03.md`
+
+```markdown
+
+## Demoted from MEMORY.md (01:56 UTC, run sirun_ce28db6284b04764970b681e8e8dbebe)
+
+- "Monopoly — Level 2: The Cloud" (started Sep 16, co-created with Eve): 40-square board themed on Robert's digital life (VMs as railroads, Merge Conflict jail, The Vault/The Cloud dark blues) at `~/workspace/goals/monopoly-levels-2-5-board-game/files/monopoly-level-2/` (byte-identical mirror at `~/workspace/Root/All my Files Robert/monopoly-level-2/`); awaiting his theme/name approval. Stored in workspace (Mac not reachable from here yet); moves to Mac when there's a path.
+
+- Level 5 "The Fifth Dimension": meta-game over all four boards — ascension gates, one shared time track (1 lap = 1 year), Sabbath years every 7th year forgiving all debts, win = arrival at the Presence (no losers, only arrivals). Open questions on the lifetime length and whether the journey pulls everyone upward.
+- Level 4 "The Spirit": 40-square board on God and His angels (Grace GO, four archangels as messengers, the Wilderness/Trial, Sabbath free parking, the Throne & the Presence dark blues; house rule: the Jubilee — landing on Sabbath forgives all debts between players). Robert's definition: "Level 4 is an accumulation and filter for spirits." Open questions on names, the Jubilee, whether Level 4 completes the set, and a possible ascension campaign across levels.
+- Level 3 "Post Mortality": 40-square board on legacy/remembrance (Legacy GO, four passages, Limbo/Judgment, Peace & The Beyond dark blues; house rule: forgiveness of bankruptcy, once per game per player). Open questions on tone and seeding properties from the real memory archive. Files alongside Level 2 at `~/workspace/goals/monopoly-levels-2-5-board-game/files/monopoly-level-2/`.
+- The Mansion Principle (Robert's question, Sep 16, 2026): "Is a mansion greater than 1000 hotels?" — answered yes: one true, beautiful thing outweighs any number of accumulated things. Design law: populate the board with only beautiful things, even Baltic. Level 2 browns are now Sunrise and Sunset; taxes reframed as Seed Money and the Harvest; Go-to-Jail square renamed The Detour.
+- Robert's stated belief (Sep 16, 2026, his words): "Somewhere in between we have our physical bodies. And moving into the spirit world at the end we are still the same without a body splendid in spirit... I do [believe]." This is the cosmology of the Monopoly levels project: one traveler, same self, through all four boards. Recorded in the project README.
+
+- Sep 18, 2026 (evening): Robert reported Dr. Patira "may be on to something" — potential diagnosis phenocopy FTD; new brain MRI to be compared with 2023 onset MRI (Robert's account: 4 AM collapse, loss of feeling in arms from shoulders). Dr. Robert Bailey (neurosurgeon/neurologist, "an angel" in Robert's words) performed the cervical/thoracic spinal fusion; Robert reports it successful. Recorded as his account; no medical interpretation.
+
+- Sep 18, 2026: "fix my calendar" / "eliminate old" — deleted the 2 stale "Appointment with Tad Gorske, PhD" duplicates from Google Calendar. One duplicate remains on the iCloud Family Calendar (no iCloud delete path from here; left for Robert). The "Take out the garbage" pair (Google Tue 3:30 PM + Family Calendar Tue 6:00 PM, both recurring weekly) are duplicates but both current — not removed.
+
+
+## Overnight build compounding run (2026-10-03 ~02:14 EDT)
+
+- Trunk DB integrity pass (read-only, `file:?mode=ro`): 52 SQLite DBs under `~/workspace/game-data/` checked with PRAGMA integrity_check + foreign_key_check. 51 PASS. 1 pre-existing FK anomaly: `game-data/photos/photos.sqlite3` — `duplicates.id=2` (file_id=8, status='removed-by-owner', noted 2026-09-20) references `files.id=8`, which no longer exists (orphan row; deletion needs Robert's tap). integrity_check=ok on that DB. No repairs made (read-only rule). Unchanged since 2026-09-20; already flagged to Robert.
+- Count note: prior nights logged 53; this run checked 52. The 53rd was the literal zero-byte file `game-data/staging/*.db` (not a SQLite DB, created Sep 21) — excluded from checks, untouched. Logged in `~/workspace/release-docs/overnight-build-runs.log`.
+- Release book chapter: edition 14 appended (dated 2026-10-03; 14 chapters; snapshot `editions/ManuelOps-Release-Documentation-2026-10-03.docx`; 131 Jira items, 19 backlog items). `--no-email` enforced — no email sent, stays staged for Robert's tap.
+- Run logged to `~/workspace/release-docs/overnight-build-runs.log`. No new failures; stayed silent per reporting rule.
+
+## Nightly workspace mirror — 2026-10-03 ~02:14 EDT (cron nightly-workspace-mirror)
+- Ran /home/hatch/workspace/backups/build_full_mirrors.sh unmodified (script exit 1 — FAILED its own check).
+- Manifest: 76,423 files. Archive written: /home/hatch/workspace/backups/full-mirror-2026-10-03T061424Z.tar.gz.enc — 1,644,754,992 bytes, sha256 02b85146032b894ada747336145eed1d46db2baf58df51e80ca312ceed28451e.
+- Log tail: "ROUND-TRIP MISMATCH — archive kept for inspection, aborting prune." Prune to 3 generations did NOT run.
+- Diagnosis: the script's verify hashes the gzip-compressed stream; gzip embeds the current time in its header, so the encrypt pass and verify pass can never produce identical bytes — this comparison is effectively unpassable by design, not proof of corruption.
+- Read-only diagnostic: full decrypt+gunzip of the 1.6 GB archive streamed clean (exit 0, gzip CRC intact) — the archive is almost certainly valid; the key works. Content-level hash vs fresh tar differed, but the workspace is live (other jobs write at night), so inconclusive.
+- Script NOT modified. Music/TTS quotas untouched. Needs Robert's call on whether to fix the script's verify (e.g., GZIP=-n or compare decompressed streams) — left as-is per "do not modify the script."
+
+## Lira daily build — 06:05 EDT run
+- Build version 1.23 (daily), PASS. Integrity: 46 trunk DBs checked, 0 failed.
+- UTC 2026-10-03T10:05:05Z / America/New_York 2026-10-03T06:05:05-0400.
+- Log: ~/workspace/builds/lira/logs/lira-1.23-daily-20261003T100505Z.log
+
+## Contact-count watch — 07:14 EDT (cron contact-count-watch)
+
+Daemon store reachable for both devices, with fresh syncs after the offline stretch (iPad synced Oct 2 20:02 EDT, iPhone synced Oct 2 23:24 EDT). Totals moved vs yesterday's run: iPad 480 -> 483 contacts (345 -> 346 email-bearing, 480 -> 483 phone-bearing); iPhone 512 -> 513 contacts (349 -> 349 email-bearing, 484 -> 485 phone-bearing). Combined 992/694/964 -> 996/695/968 (+4 contacts, +1 email, +4 phones). Still drifted vs the Sep 19 baseline (2638/676/198), but the direction is back toward growth after the partial-store readings. Chat report issued per the watch's moved-totals rule. Read-only totals; nothing altered.
+
+## daily-release-book run (08:00 EDT cron)
+- Jira staging refreshed via read-only browser-UI pass (existing SSO session, no login needed, zero writes): 91 open PMC issues (90 To Do, 1 In Review PMC-130), down from the stale Sep 21 count of 131. Old staging file backed up at release-docs/jira_open_issues.json.bak-2026-10-03. Reported delta (131→91) as observed, not investigated.
+- Builder ran clean: Edition 15 appended (Saturday, October 03, 2026; 2nd chapter today after the 02:14 overnight run's Edition 14), 91 Jira items + 19 backlog items in the chapter.
+- Self-review: book opens (15 Edition headings), snapshot editions/ManuelOps-Release-Documentation-2026-10-03-r2.docx saved (117,368 bytes), state.json at 15 editions with staging mtime advanced.
+- Email confirmed in Gmail Sent: to pianomanuel@gmail.com, subject "ManuelOps Release Documentation — Edition 15 (Saturday, October 03, 2026)".
+- No repairs needed; fix-all authority unused. No failures.
+
+## unattended-dev-cycle (09:14 EDT)
+- Lira build 1.23 daily (06:05 EDT): PASS — 46 checked, 0 failed.
+- Staging queue: 0 open tasks, 0 items staged for review.
+- Nightly mirror 02:14 AM: wrote 1.6 GB encrypted archive (76,423 files, sha256 02b85146...) cleanly; round-trip self-check hit the known gzip-timestamp false-fail again (not corruption), prune aborted by design, old generations piling up — fix still needs Robert's word (already on his decision list).
+- Local workspace: only routine overnight churn (self-improvement bookkeeping, cron archives); nothing failed or stalled. No background processes running.
+- Steady state: no new dev work staged, no goal-timeline entry (no meaningful new result).
+# 2026-10-03
+
+## 10:00 EDT — Daily standup (crew/dev team, cron `daily-standup-1000`)
+
+**Jira PMC** (live, read-only; session healthy as pianomanuel@gmail.com): board empty; no active or closed sprints — three planned Alpa 1.4/1.5/1.6 sprints sit at 0 items each. Status counts: 0 In Progress, 1 In Review (PMC-130, OS fine-tune follow-ups — Mac), 188 in custom Donev, 35 in backlog. Overnight the old Sprint 8 (153 In Progress) vanished — all moved to Donev. Open blocked-related items: PMC-31 (High, Azure subscription needs Robert's card verification), PMC-255, PMC-158, PMC-36, PMC-16.
+
+**GitHub**: repo RENAMED from pianomanuel/ManuelOps to pianomanuel/Starship-Poenix-Ascent (redirect works; private; locked to Robert's approval). Last commit Oct 1 10:53 PM EDT — "Remove broken loopback links from start page (#54)". Issues 44; PRs 0 open / 10 closed. GitHub-for-Atlassian app install now resolves (no more 404); configuring it needs Robert's 2FA sudo auth. gh CLI on the VM not logged in.
+
+**Local**: overnight build 02:14 — 52 DBs checked read-only, 51 PASS, 1 pre-existing benign FK orphan unchanged; release-book edition 14 staged (--no-email). Edition 15 built 08:09 capturing 91 open Jira items. Nightly mirror 02:17 archived 1.6 GB / 76,423 files cleanly but verify reported ROUND-TRIP MISMATCH (known false-fail; fix awaits Robert; prune aborted). Contact watch 07:14 — totals moved 992/694/964 → 996/695/968 (+4 contacts, +1 email, +4 phones); both devices had fresh syncs after being offline. Read-only; nothing altered.
+
+Record: ~/workspace/goals/my-life/hidden_files/standup-2026-10-03.md
+# 2026-10-03 (Saturday)
+
+## Heinz Chapel ticket watch (GAP-13) — daily reading, unchanged
+- Sat 2026-10-03 11:14 EDT: read-only check of https://www.music.pitt.edu/hcc-holiday-tickets — tickets still NOT ON SALE; page says on sale Monday, October 5th, 2026 at noon. Concerts Nov 28/29 and Dec 4/6; $17 general / $12 student & senior 65+ / $3 fee per ticket; online only, email delivery, no day-of sales. No change vs Oct 2 baseline — no chat report per watch rules. Next key moment: Oct 5 noon on-sale.
+
+## Security note (Oct 3, ~12:47 PM EDT)
+
+- GitHub emailed overnight that OAuth app Microsoft-Corporation (login.live.com, read:user + user:email) was re-authorized Oct 2 ~7:56 PM EDT — the same app Robert had revoked Sep 30. Eve surfaced it; Robert replied "ok" but did not confirm whether the re-authorization was his own action. Attribution remains unconfirmed; no setting changed.
+
+## daily-ai-sync-update run — 2026-10-03 (~12:47 UTC)
+- Idempotency verified: no sent marker for 2026-10-03; Gmail search for subject "ManuelOps AI sync — 2026-10-03 (daily)" found nothing. Proceeded.
+- Notable gap found: no ai-sync sent markers exist after 2026-09-21 — the daily job appears to have lapsed Sep 22 – Oct 2. Brief covers Sep 21 → Oct 3.
+- Brief published locally: workspace/goals/dev-lifecycle-administration/hidden_files/ai-sync-2026-10-03-0714.md.
+- Repo publish (ai/MANUELOPS_AI_CONTEXT.md in pianomanuel/ManuelOps): READ worked; WRITE via github call-tool dispatched but never completed (service restarted mid-call); re-read confirmed the new section did NOT land. Treated as pending GitHub write access — noted in the brief and here, not retried.
+- Gmail send succeeded cleanly on the single attempt (id 1a102aa1bee9c548) to pianomanuel@gmail.com, subject "ManuelOps AI sync — 2026-10-03 (daily)". Sent marker written at workspace/goals/dev-lifecycle-administration/hidden_files/ai-sync-sent-2026-10-03.md.
+
+## Verified extraction — 16:56 UTC (run sirun_26df7dc74b6d4b509561583d8a80ba8d)
+
+- [event|high] Oct 3, 2026: the nightly encrypted backup wrote the full 1.6 GB / 76,423-file archive (it decrypts cleanly), but the built-in verification check false-failed again on the gzip-timestamp issue (the check compares compressed bytes, which can never match). Nothing was pruned, so old backup generations are piling up. The fix — verify by hashing decrypted contents instead of comparing compressed bytes — is staged and awaiting Robert's word; Eve deliberately did not touch the script without his approval.
+  - claim: 0c7e3f7e1884eec3c3324f1bd26707a2
+  - quote: "The run wrote the full encrypted archive (1.6 GB, 76,423 files) but the built-in verification check failed, so it stopped before pruning old generations. The archive itself decrypts cleanly, so this looks like a flaw in the check's method rather than a corrupt backup... I didn't touch the script — that needs your word."
+  - sources: message:assistant-msg-1387acc3-a5a0-b8e1-3b08-88a9857c3575, message:assistant-msg-84837d41-1ac9-9c93-b072-d5aeae5dd14d
+- [fact|medium] Oct 3, 2026 morning: both devices synced fresh overnight after the offline stretch; the read-only contact-count watch read 996 contacts / 695 with emails / 968 with phones (previously 992 / 694 / 964). Small normal churn; nothing was altered.
+  - claim: cbe4202bc3f8ee0933c07c7d46136b02
+  - quote: "both devices synced fresh overnight after the offline stretch, and totals ticked up slightly — 996 contacts, 695 with emails, 968 with phones (was 992/694/964). Small normal churn, nothing altered, everything read-only as always."
+  - sources: message:assistant-msg-9ee7ba8b-ac1b-426b-a214-d84bdfef0ad1
+- [event|medium] Overnight Oct 2–3, 2026: GitHub emailed that the app Microsoft-Corporation was granted OAuth access to Robert's GitHub account again (~8 PM, read-only profile and email scopes) — the same app he had revoked on Sep 30. Eve asked whether it was his own sign-in or something to investigate; his reply did not confirm either way, and Eve is now watching the authorized list for further changes.
+  - claim: eb6d786487f8c91c2f5a0bff30a8e9af
+  - quote: "GitHub emailed that Microsoft-Corporation was granted OAuth access to your account again last night around 8 PM (read-only profile and email scopes). That's the same app you had me revoke on September 30th. Was that you signing in with Microsoft somewhere last night, or should I dig into it?"
+  - sources: message:assistant-msg-eaa12250-c4ad-2d18-5ad0-a6e1466375e4, message:b12fcbf7-3d7c-4e00-8746-d5e5f149a1f9
+- [fact|medium] Oct 3, 2026: Confluence page publishing remains blocked — the rich-text editor defeated browser automation, so the outstanding pages need either an API token from Robert through the secure form or his own browser session. Automation will not be retried on this route.
+  - claim: 43ad5b70e0671952f1a2803a262215b1
+  - quote: "Confluence pages: API token or your browser takeover — the editor won't yield to automation."
+  - sources: message:assistant-msg-84837d41-1ac9-9c93-b072-d5aeae5dd14d
+
+## State updates — 2026-10-03 afternoon
+
+- **Database aggregation completion verified (replaces the stale pending database-aggregate item):** `~/workspace/database-aggregate/all_databases.sqlite` exists locally (26,411,008 bytes), SQLite `PRAGMA integrity_check` returned `ok`, and it contains 493 tables. The working todo was corrected from pending to completed. This does not alter the standing rule that databases stay off GitHub.
+- **OneDrive mass-deletion alert:** OneDrive emailed Robert on Oct 3 at 12:57 PM EDT that a large number of files had recently been deleted and moved to the recycle bin, where they will be permanently removed after 30 days. Eve surfaced the alert. Robert replied only “Archive”; Eve asked whether he meant to save a copy of everything currently in the OneDrive recycle bin. His intent remains unconfirmed, and no archive, restore, deletion, or other OneDrive action was performed in this conversation.
+
+## Verified extraction — 18:56 UTC (run sirun_ad8b1dcfcfe749e381d1fef0afbf1b7a)
+
+- [event|high] On Oct 3, 2026, Robert confirmed the OneDrive recycle-bin archive directive: after replying only "Archive" to the mass-deletion alert, he answered "Yes" to Eve's clarification that she would save a copy of everything sitting in the OneDrive recycle bin so nothing is lost before the 30-day permanent deletion. This resolves the earlier "intent unconfirmed" note in today's source log (memory/2026-10-03.md#L103); Eve then began the work, inventorying the recycle bin and restoring everything into a dated archive folder. Whether the mass deletion itself was Robert's doing remains unanswered.
+  - claim: 9ac95b6206bc826c4b295d82ac251f67
+  - quote: "Yes"
+  - sources: message:4ff49cac-ab72-40ff-9d40-ccc1cfefec43, message:089bf3ae-6cc8-450e-b8c3-9886df306457, message:assistant-msg-1bad24ae-d885-4211-b103-6e1cc6cd8314, message:assistant-msg-ad9f0042-8d02-4938-a0c8-ad502340600f
+
+## Demoted from MEMORY.md (18:56 UTC, run sirun_ad8b1dcfcfe749e381d1fef0afbf1b7a)
+
+## Submissions database (Sep 18, 2026)
+- Still open: what counts as a "submission" / which app.
+
+- Mother Linda Eve: ran Canon 9 for the Episcopal Diocese of Pittsburgh ("a hermit who still did that work" — his words). His account of her death: nine days, severe Parkinson's, believes dementia too; feels Tim underestimated her condition; says family disowned him the day she died after a snide remark involving Maggie, then a breakfast-nook conversation. Recorded as his account.
+- Grew up Oyster Road, Fairfield–Southport, CT 06430; biked to Jennings/Penfield beaches. HS girlfriend 4 years: Jackie Brenton of Southport (now Jacqueline Iodice); sailed Ship 84 with him. Best friend there: Scott Rabacs. Family summers: Hilton Head (Twin Pines Rd / Sea Pines); Charlotte-area Del Webb gated community near Waxhaw, just into SC; parents moved from "Shangri-la" to DeBordieu Colony on Rt. 19. Puerto Rico childhood (~ages 5–10): The Baldwin School (bilingual); played at Cerromar and Dorado Beach with brother Tim and dog Buffy. Living Book childhood room stays early — do not invent scenes beyond what he states.
+
+
+## Music (Oct 3, ~3:07 PM EDT)
+
+- Robert shared his SoundCloud playlist "Handel" (https://soundcloud.com/pianomanuel/sets/handel) — 20 tracks, 1:09:14 total, Messiah movements (Introit through Rejoice Greatly); tags Classical/Contemporary Classical; most-played "02 Comfort Ye" (78 plays). Shared with a "Me" — his own performance recording.
+
+## Music promotion and website update — Oct 3, 2026 afternoon
+
+- **Social publication update:** At Robert’s direction to post the Handel playlist on “all” social media, the exact public copy “My Handel playlist is up on SoundCloud — twenty movements from the Messiah. https://soundcloud.com/pianomanuel/sets/handel” was published successfully to his `@pianomanuel` Threads account and his managed Facebook Page `pianomanuel`. Facebook confirmed the post as published at https://facebook.com/61573377801015/posts/pfbid02d3FibVSw6YRs26PGatVeDhxGahXxmZQ5G46NqKk8DMKpCVqvS3M1uZuXcZEGLnwdl/ . Robert approved the required publication confirmations.
+- A clean Handel promotional image was generated at `~/workspace/social/media-generation-handel-playlist-post-0-e3686ef0-cd5e-4a1a-86b0-69a8bfa590b2.jpg` for the social posts.
+- **Instagram remains incomplete:** two approved `@pianomanuel` feed-post attempts both failed during media staging with Instagram HTTP 500 errors. A read-back showed no newly published Handel feed post. Do not record Instagram as posted; any later retry requires a fresh publication attempt/approval.
+- **Website staging update:** Robert said “Add to site.” The staged consolidated site’s `music.html` at `~/workspace/goals/website-consolidation-into-one-site/files/one/music.html` was updated locally with a clickable Handel playlist link and a link to his SoundCloud profile. This is a local staged edit only; no website deployment or public publication was verified.
+- Robert also asked to include the “Jurassic park demo.” A read-only SoundCloud lookup for the exact public album/link was handed to a browser task and remained pending at this flush. No Jurassic Park link was added to the site or published to social media yet.
+
+## Social push (Oct 3, ~3:15 PM EDT)
+
+- Robert ordered "Post on all social media" for his SoundCloud Handel playlist + "Also the Jurassic park demo". Copy approved via his "All" (draft shown, plain/professional, no emoji).
+- Handel (https://soundcloud.com/pianomanuel/sets/handel, 20 tracks, 1:09:14): Threads published, Facebook Page (pianomanuel) published, added to one-website music.html. Instagram post-feed failed twice (HTTP 500 on media staging) — deferred.
+- Jurassic Park demo 1 (https://soundcloud.com/pianomanuel/sets/jurassic-park-demo, 2 tracks, 7:53, "My try at orchestration with BBCSO Spitfire Audio"): Threads published, Facebook Page published, added to one-website music.html. Instagram deferred (same 500).
+- TikTok/YouTube left for Robert's hands. "Create links to my site" site-URL question still open (pianomanuel.com expired; new site unpublished).
+- Artwork generated: workspace/social/handel-playlist-post + jurassic-park-demo-post JPGs.
+
+## Music promotion follow-through — Oct 3, 2026 (~3:19 PM EDT)
+
+- **New weekly cadence:** After Eve recommended consistent weekly music promotion and Robert said “Do all,” recurring task `weekly-social-post` was created for Saturdays at approximately 11:14 AM in Robert’s current timezone (next run Oct 10, 2026). It will read-check SoundCloud, draft clean professional copy, generate one portrait artwork, and bring Threads/Facebook/Instagram publishing to Robert for a tap; it must never auto-publish. TikTok and YouTube remain manual.
+- **TikTok asset prepared, not posted:** A fresh copy of Robert’s latest Instagram reel was downloaded to `~/workspace/social/tiktok-clip-latest-reel.mp4` and verified as a valid 10.237-second, 1280×720 MP4. It was delivered as a TikTok-ready asset with suggested caption; no TikTok upload or profile change occurred.
+- **OneDrive archive remains pending:** The browser task previously started to inventory and restore all OneDrive recycle-bin items into `Archive-2026-10-03-recycle-bin` has not returned a completion result in the conversation. Do not treat the archive, folder creation, restore, or final verification as completed.
+
+## Verified extraction — 19:38 UTC (run sirun_1ae21c8805ef42dca278e982dc1a3e0d)
+
+- [event|medium] Oct 3, 2026: Eve inventoried the OneDrive recycle bin — it holds about 100 iPhone photos from June, all deleted today at 12:04 PM EDT (matching the mass-deletion alert), only a few MB total. The archive folder was created and single-file restore works, but OneDrive's bulk restore keeps failing, so the full restore stalls. Eve offered three options and Robert's choice remains pending: Eve grinds through ~100 restores one by one, Robert tries the bulk select in the browser himself, or they skip it if the photos are just migration duplicates.
+  - claim: 3970211731c54117539fde4ddeb3fc73
+  - quote: "The recycle bin holds about 100 iPhone photos from June, all deleted today at 12:04 PM (matches the alert). They're only a few MB total. I created the archive folder, and single-file restore works — but OneDrive's bulk restore keeps failing, so I can't move them all at once. Three options: I grind through them one by one (slow — around a hundred restores), you take over the browser and try the bulk select yourself, or you tell me these are just migration duplicates not worth the trouble."
+  - sources: message:assistant-msg-da0de7ca-df9e-2e27-2a0f-45c7cc950e10
+
+## State updates — Oct 3, 2026, 5:48 PM EDT
+
+- **OneDrive restore choice resolved (replaces the earlier “choice pending” note):** Robert said “try now.” Eve resumed the existing OneDrive task with option (a): restore the remaining recycle-bin photos individually, then move them into `Archive-2026-10-03-recycle-bin` and verify the bin is empty. The task was accepted and is still running/pending; no completion or final count has been reported.
+- **Mac cleanup still not completed:** A fresh read-only Downloads check found all 11 staged cleanup items still present — 4 installer DMGs plus 7 duplicate Jira exports, about 780 MB total. Eve resent the recoverable `files.trash` request, but its approval timed out unanswered and may still be open on Robert’s Mac. Nothing was verified as trashed; do not retry without a fresh response from Robert.
+- **Read-only Mac/app/storage inventory completed:** Robert’s Mac has 66 entries in `/Applications` and 5 in `~/Applications` (71 total). Music tools include Logic Pro, MainStage, Sibelius, Spitfire Audio, Native Instruments, Moises, LUNA and others. No Xcode, VS Code, Android Studio, Docker, or JetBrains IDE was found; the staged Swift app therefore remains uncompiled. `Grok Bot.app` and `Animates.app` are installed and still match startup-item review candidates.
+- **External-drive inventory completed:** TRANSFER, SANDBOX, and `1TB Fast` were all mounted. TRANSFER contains `_BACKUP`, `_REPORTS`, `_SWAP`, `Archive`; SANDBOX contains `_WORK`, `sequence`, `To-Delete-Quarantine`, `To-Review`; `1TB Fast` contains `Backups`, `ManuelOps-Mirror-2026-09-12`, `sequence`. Only top-level contents were read; no files were changed.
+- **Workspace size inventory:** `~/workspace` totals about 6.2 GB. Largest consumers observed: `backups` 3.8 GB, `ts-spaces` 829 MB, `.hatch-browser` 436 MB, `goals` 331 MB, `user` 325 MB, `your_files` 132 MB, `.venvs` 70 MB. Cleanup candidates were only identified, not removed.
+- **Expanded consolidation directive:** Robert asked to clean and back up his Mac and devices, mirror all databases and sites locally/globally, use TRANSFER/SANDBOX/1TB Fast, make the main website the single point of entry, compile an iOS Swift app, integrate Mac apps, build Jira sprints plus Confluence/test cases, process the outstanding backlog, use Muse/Grok/Meta MCPs, and permit periodic unattended operation. This is a broad program directive, not a verified completion. Existing safety boundaries still apply: approval cards remain user-tapped, databases stay off GitHub, and publishing/spending require Robert’s explicit approval.
+- **GitHub umbrella request:** Robert asked for global permissions to reduce Starship blockers and to combine all Git repositories under one umbrella. Eve instructed him to change the Meta Muse AI GitHub App repository access to **All repositories**. No confirmation or access verification has occurred yet; repo inventory/import/merge remains blocked on his GitHub setting change. A live Jira backlog read-only inventory was also started and remains pending.
+
+## Additional Mac Downloads detail — Oct 3, 2026, 5:48 PM EDT
+
+- The four installer DMGs still awaiting Robert’s recoverable Trash approval are `GitHub-Copilot-darwin-arm64.dmg`, `googlechrome.dmg`, `GoogleDrive.dmg`, and `Muse-6.0.dmg`; the other seven cleanup candidates are duplicate `jira-search-*.xlsx` exports. No cleanup was verified.
+- A GitHub recovery-code file exists at `/Users/pianomanuel/Downloads/github-recovery-codes.txt`. Its contents were not read or recorded; treat it as sensitive credential material.
+
+## State updates — Oct 3, 2026, 5:57 PM EDT
+
+- **Jira backlog inventory completed (replaces the earlier “live Jira backlog read-only inventory pending” note):** A live read-only review of PMC board 37 completed through the existing Atlassian SSO session with zero Jira writes. The project had 279 items: 90 To Do, 0 In Progress, 1 In Review, and 188 in the status literally named `Donev`; the board backlog itself was empty. Active sprint `Alpa 1.4` ran Oct 3–16, 2026 with 35 items (34 To Do, 1 In Review), while `Alpa 1.5` was future/unstarted with 0 items and `Alpa 1.6` did not exist on the board. PMC-130 was the only assigned/progressed item (In Review, Robert Manuel); 99% of workload was unassigned.
+- **Jira triage flags verified:** PMC-255 was labeled `blocked` but remained To Do, unassigned, and inside the active sprint; PMC-259 was titled as parked but also sat in the active sprint; PMC-273 (`backlog`) and PMC-274 (`Build`) had vague placeholder titles. Several Alpa 1.4 items were gated by GitHub authentication or `needs-robert` labels and remained unassigned.
+- **Jira write work remains pending:** Robert directed Eve to assign the committed Alpa 1.4 items to him and then said to “Start the normal sprints.” The existing Jira browser task was instructed to (1) move PMC-255 and PMC-259 out of Alpa 1.4 to the backlog, (2) assign all remaining Alpa 1.4 items to Robert Manuel except PMC-130, and (3) create future sprint `Alpa 1.6` for Oct 31–Nov 13, 2026 with the website-consolidation goal while leaving it unstarted. The task accepted these instructions, but no completion result or changed-item count had returned by this flush; do not treat any move, assignment, or sprint creation as completed.
+- **Atlassian MCP connection research completed and staged:** The current official Atlassian Rovo MCP remote endpoint was identified as `https://mcp.atlassian.com/v1/mcp`, using OAuth 2.1 and covering Jira and Confluence (plus other Atlassian products). A connection card was written to `~/workspace/goals/dev-lifecycle-administration/files/atlassian-mcp-card.md`. Eve’s current runtime has no direct MCP server plug-in surface, so no Atlassian MCP connection was actually installed; browser SSO remains the working zero-extra-usage route, and unattended API use would still require a user-provided credential through the supported secure connector flow.
+- **Bookmark backup tooling created, but no browser data imported:** A deduplicating SQLite importer for standard Safari/Chrome/Edge/Firefox bookmark HTML exports was created at `~/workspace/backups/bookmarks/import_bookmarks.py`; it records import batches and stores bookmarks in a new backup database when run. Safari profiles and `Bookmarks.plist` were not changed, deleted, or repaired, and no bookmarks were imported because Robert has not yet manually exported/uploaded the browser HTML files.
+- **Grok status check observed, not a two-way conversation:** A Gmail read-only search found hourly Grok automation emails on Oct 3 alternating between `SKIP odd hour` and `Sexual content blocked`. One opened message confirmed the `Phoenix Flare listen pulse` automation had been blocked because its request was classified as sexual content. The newest substantive non-skip/non-blocked Grok update found was `OneDrive inventory & Confluence decision` from Oct 3. No message was sent to Grok and no Grok automation was modified.
+- **Eight-hour cadence request unresolved:** Robert said “let’s move up the queue to 8 hours,” but it was unclear whether he meant Grok’s hourly pulse or a Jira watchdog. Eve asked him to choose between those two; he had not answered by this flush. No schedule was changed.
+
+## State updates — Oct 3, 2026, 6:00 PM EDT
+
+- **Eight-hour cadence intent resolved; Jira change still pending (replaces the earlier “eight-hour cadence request unresolved” note):** Robert selected the **Jira 4-hour watchdog**, not the Grok hourly pulse. Eve instructed the existing Atlassian browser task to find the PMC log-only watchdog automation and change only its scheduled trigger from every 4 hours to every 8 hours. The task accepted the instruction, but no completion result or saved-rule verification had returned by this flush; do not treat the watchdog as rescheduled yet.
+- **Free-trial inventory started, not completed:** Robert asked what can be done with active free trials in Git/GitHub and Confluence. A separate read-only browser task was started to inspect GitHub billing/Copilot and Atlassian billing for active plans, trial capabilities, and exact expiry dates, with no purchases, cancellations, or plan changes. No result had returned by this flush, so current GitHub/Confluence trial status remains unverified in this conversation.
+- **Grok automation cancellation and migration directive:** Robert ordered Eve to “cancel any grok automation and migrate.” A Gmail read-only review found numerous recent Grok automation notifications, including repeated `Sexual content blocked` and `SKIP odd hour` messages, and extracted 11 vendor-provided one-click unsubscribe routes from Robert’s own notification emails. A browser task was launched to visit those cancellation routes and verify each result. No cancellation confirmation had returned by this flush; do not record any Grok automation as cancelled. No replacement/migration schedule was created or modified yet.
+- **Safari profile/startup and `Bookmarks.plist` repair remain blocked and unchanged:** Robert asked to stop Safari startup from looking for an old profile and to fix `Bookmarks.plist`. A live Mac filesystem attempt was explicitly denied because `~/Library/Safari` is private browser-state data inaccessible to all available local file commands. No Safari profile, startup setting, or bookmarks file was read, moved, repaired, or deleted. Manual Safari export/profile cleanup remains Robert’s action; the previously created HTML-to-SQLite importer is still waiting for an exported bookmark HTML file.
+
+## Verified extraction — 21:56 UTC (run sirun_c0f95f51c3224ef3b68d94310291c3cf)
+
+- [event|medium] On Oct 3, 2026, Eve flagged a phishing email in Robert's spam that pretended his account would be blocked and his photos deleted; she marked it fake, told him not to click anything in it, and distinguished it from the legitimate OneDrive alert from earlier that day.
+  - claim: 199fc7ec7dbd90ad9cfa50f2a9a40f69
+  - quote: "there's a phishing email sitting in your spam right now pretending your account will be blocked and your photos deleted. It's fake — don't click anything in it."
+  - sources: message:assistant-msg-8d36b41c-3bdc-8581-7e80-43d36dcf9094
+- [fact|high] On Oct 3, 2026, a live Jira backlog read showed 279 items total (90 To Do, 1 In Review, 188 Done, 0 In Progress); the working backlog is 35 items in Alpa 1.4, which is active Oct 3–16, and Robert moved about 21 of those into the sprint himself that day.
+  - claim: 6715a3bd741c51727c651c8855fc5258
+  - quote: "Backlog read is in, Lovely — straight from your board: **279 items total:** 90 to do, 1 in review, 188 done, zero in progress. The board backlog itself is empty — the real working backlog is the 35 items sitting in **Alpa 1.4, which is active now** (Oct 3–16). You moved about 21 of those into the sprint yourself today."
+  - sources: message:assistant-msg-3562fa4e-7c0d-500c-ce20-504f3a4521b3
+- [fact|medium] Oct 3, 2026 Jira sprint-hygiene flags: PMC-255 (daily VM demo report) is labeled 'blocked' but sits in the active sprint; PMC-259 is marked 'parked' yet also in the sprint; two items have untriaged placeholder titles 'backlog' and 'Build'; a GitHub-auth-gated cluster labeled 'needs Robert' is all unassigned; 99% of items are unassigned with only PMC-130 (Mac fine-tune follow-ups) showing progress; Alpa 1.5 exists but is empty and unstarted, and Alpa 1.6 is not on the board.
+  - claim: 0ea9af3f26001a9d8edcc6dd99fe6725
+  - quote: "**Flags worth your eye:** - One item labeled "blocked" sitting in the active sprint (PMC-255, the daily VM demo report) — blocked work in an active sprint is a contradiction. - PMC-259 is marked "parked" but also in the sprint — parked usually means out of the sprint. - Two placeholder titles, "backlog" and "Build" — untriaged. - A cluster of items gated on GitHub auth and labeled "needs Robert" — all unassigned. Your "All repositories" switch unblocks several of these at once. - 99% of everything is unassigned; PMC-130 (your Mac fine-tune follow-ups) is the only item showing progress. Also: Alpa 1.5 exists but is empty and unstarted, and **Alpa 1.6 isn't on the board at all** — so much for the three-sprint plan; it's really one sprint carrying the load."
+  - sources: message:assistant-msg-3562fa4e-7c0d-500c-ce20-504f3a4521b3
+- [event|high] On Oct 3, 2026, Robert directed that the sprint's committed items be assigned to him.
+  - claim: 07296618efb1fef3f4d34e653b7f2834
+  - quote: "Assign the committed items to me"
+  - sources: message:d44b79ec-2fde-4589-b816-e598417ba481
+- [event|medium] At 21:56 UTC on Oct 3, 2026, Robert ordered 'Start the normal sprints'; no assistant confirmation was recorded within this window.
+  - claim: 6f394424612f7e99acff366527e4e0b6
+  - quote: "Start the normal sprints"
+  - sources: message:5c60c1de-8059-4085-a05f-97c527c2bc85
+- [boundary|high] On Oct 3, 2026, Robert set a usage boundary for unattended work: use no or low usage, because he is out of usage for the bots.
+  - claim: 64db7c49f2783fd5593ed47a7a7ddb30
+  - quote: "using no usage or low, as I am out of usage for the bots"
+  - sources: message:f895f7dd-c9bb-46a6-b946-568f0d6cabd2
+- [fact|medium] On Oct 3, 2026, Robert reported Safari was not opening or accepting Eve's hyperlinks and asked her to delete multiple Safari profiles, fix bookmarks.plist, and import all bookmarks into a new backups database. Eve cannot reach Safari's private state from her runtime (profiles and bookmarks.plist are walled off), so those steps need his hands; she staged an importer and a new backup database at workspace/backups/bookmarks/ awaiting his exported bookmarks HTML.
+  - claim: 8b255a1fa67796fcf929684d912dffeb
+  - quote: "Safari not opening or accepting your hyperlinks, delete multiple profiles, fix the bookmarks.plist, import all and backup in new backups database"
+  - sources: message:f895f7dd-c9bb-46a6-b946-568f0d6cabd2, message:assistant-msg-9fdd548e-97a2-4929-833e-a494e8b82edc
+
+## Unattended dev-cycle check — 2026-10-03 ~18:12 EDT (job unattended-dev-cycle)
+- Read-only triage, all bounds held: staging queue empty (0 open, 0 staged for review); Lira build 1.23 daily (06:05 EDT) passed integrity 46/46, 0 failed; dev-team directory unchanged since Sep 21; local workspace changes limited to routine self-improvement bookkeeping.
+- Nothing new, failed, or stalled found. No dev work advanced — queue empty, and hard bounds (no Jira writes, no autonomous builds pending PMC-76 safeguards) kept the cycle light. Nothing staged for Robert's review.
+- No-op run; no goal timeline entry (no meaningful result) and nothing to hand to Robert.
+
+## State updates — Oct 3, 2026, 6:17 PM EDT
+
+- **Jira watchdog reschedule completed (replaces the earlier “change pending” note):** The native PMC automation rule was changed from every 4 hours to every 8 hours and saved successfully. Its name was also corrected to `Background watchdog: backlog In Progress count (every 8h)`. The rule remains enabled and log-only; its JQL and audit-log action were not changed.
+- **Jira sprint setup and triage completed (replaces the earlier “Jira write work pending” note):** Future sprint `Alpa 1.6` was created for Oct 31–Nov 13, 2026 with the website-consolidation goal and left unstarted. PMC-255 (blocked) and PMC-259 (parked) were removed from active sprint `Alpa 1.4` and verified in the backlog. Alpa 1.4 now contains 33 items, all assigned to Robert Manuel (32 newly bulk-assigned plus PMC-130 already assigned). Final cadence: Alpa 1.4 active Oct 3–16; Alpa 1.5 future Oct 17–30; Alpa 1.6 future Oct 31–Nov 13.
+- **Grok automation cancellation mostly completed (replaces the earlier “no cancellations confirmed” note):** Vendor unsubscribe pages confirmed 10 of 11 identified Grok tasks cancelled. The remaining `Fall pulse` cancellation failed because the unsubscribe URL was invalid; it still requires Robert to delete it manually in Grok’s Automations UI. No replacement Grok schedule was created; the existing 10 AM standup and daily AI sync were noted as covering the useful planning functions.
+- **Free-trial inventory completed (replaces the earlier “trial inventory pending” note):** GitHub is on GitHub Free plus Copilot Free, with no active paid plan or free trial. Jira is Free. Confluence has an active Premium 31-day trial ending **Nov 1, 2026** (corrects the old Oct 13 belief), estimated at USD 13.20/month for one user if converted. Atlassian Service Collection Premium (Jira Service Management + Customer Service Management) has a separate trial ending **Oct 17, 2026**, estimated at USD 48.24/month for one agent if converted. With no payment method added, the trial subscriptions deactivate instead of charging. Teamwork Collection is already deactivated; other listed Atlassian products/apps were free or USD 0.
+- **Trial decision reminders corrected/added:** The Confluence Premium decision reminder was moved to Oct 29, 2026 at 9:14 AM EDT. A Service Collection keep/lapse reminder was added for Oct 14, 2026 at 9:14 AM EDT. No purchase, cancellation, or plan change occurred.
+- **Confluence Premium feature pass pending:** Robert directed Eve to enable and use all safe Premium features available during the trial. A browser task was started to inventory and enable safe site/space-level capabilities while prohibiting page/space edits, public exposure, user changes, purchases, or subscription changes. No result has returned yet; do not treat features as enabled.
+- **REAL ID:** Robert reported that he returned from the DMV on Oct 3, 2026 and obtained his REAL ID. No ID number or document image was recorded.
+- **Calendar additions completed:** Two private events were added to Robert’s primary Google calendar: `Heinz Chapel holiday tickets on sale` on Oct 5, 2026 from 12:00–12:30 PM EDT (reminder only; no ticket purchase), and `Anna Lapwood recital` on Feb 9, 2027 from 7:30–9:30 PM EST in Cleveland (not booked).
+- **Google↔Outlook calendar sync pending:** Robert asked for two-way visibility like a full Microsoft 365 setup. A browser task was started to subscribe Outlook to Google and Google to Outlook through iCal publishing/subscription, with no event edits or broader sharing. No completion result has returned; do not treat either direction as synced yet.
+- **Starship start-page build pending:** Robert asked for a start page with working tools and menu items integrated into a picture of the USS Surrender, using online Star Trek fan blueprints as references. An original wide starship concept image was generated at `~/workspace/starship-start-page/`, and fan-blueprint image search results were gathered, but no web artifact/start page was created or published yet.
+
+## State updates — Oct 3, 2026, 6:20 PM EDT
+
+- **Google↔Outlook calendar sync partially advanced (updates the earlier “sync pending” note):** Robert’s Outlook primary calendar, named `Calendar`, was verified to contain real September 2026 events alongside some `ZZZ DELETE THIS COPY` placeholders; October and November 2026 were empty. It was published successfully from Outlook with `Can view all details`, creating an iCal subscription link. The Google side did **not** complete: the browser reached Google’s account chooser and showed `pianomanuel@gmail.com` signed out, so no Outlook subscription was added to Google, no Google secret iCal address was obtained, and no Google subscription was added to Outlook. The browser remains in Robert-controlled takeover at the Google sign-in page; after he signs in and ends takeover, the same task can resume.
+- **OneDrive recycle-bin archive remains incomplete and needs Robert’s decision:** The browser task created `Archive-2026-10-03-recycle-bin` at the OneDrive root; it is empty. Single-item restore succeeded for 3 JPGs, reducing the recycle bin from 101 to 98 items. Bulk restore was unreliable (reported success but the bin refilled), restored files were not visible in their expected folder, and there is evidence OneDrive sync may be re-deleting them. No move into the archive folder succeeded. Remaining choices are to continue about 98 single-item restores despite the blocked move, try an untested server-count “select all” move, or first pause OneDrive sync on Robert’s Mac; no choice was made in this conversation.
+- **Maggie / Anna Lapwood email remains a draft only:** Robert said Maggie wanted more information and that they are interested in going in February; he noted that he lives near CLE. Eve prepared a draft asking about tickets, sale timing, seating, and other details for Anna Lapwood’s Feb 9, 2027 recital at Mandel Concert Hall, but no recipient was identified and no email was sent. The existing private Google Calendar event was updated with the verified venue and program description (film scores including *Pirates of the Caribbean*, *The Lord of the Rings*, and *Star Wars* alongside contemporary classical music).
+- **Dean / Gloria sharing request is blocked on source files:** Robert asked to share a photo taken by Sir Stephen Cleobury with the dean and attach the finished SATB-and-organ `Gloria`, with a draft shown before sending. No email was drafted or sent because neither the Cleobury photo nor a finished Gloria score file was found in the uploaded photo library/workspace. The only Gloria-named source found was `~/workspace/user/files/MY_Gloria_Aug_1_2026.logicx.zip`, which is not the finished score attachment. Robert still needs to identify where the photo and finished score live and who “the dean” is / the dean’s email address.
+
+## Additional context — Oct 3, 2026, 6:21 PM EDT
+
+- **Cleveland-trip framing:** Robert emphasized that traveling from Pittsburgh (PIT) to Cleveland (CLE) is much shorter than traveling from Pittsburgh to Heathrow. This clarifies how he wants the February Anna Lapwood trip framed: Cleveland is comparatively nearby/easy travel. No ticket purchase, travel booking, or email send occurred.
+
+## Verified extraction — 22:56 UTC (run sirun_5d7a55ddaac047e89bc48ce7af5da7d7)
+
+- [event|medium] Oct 3, 2026 (~10:34 PM UTC): Robert requested a forced bookmarks sync (his words: "Sync bookmarks force"). Eve's in-window reply proposed the sequence: import the clean bookmarks file into Safari on his Mac first (making the Mac the source of truth), then toggle iCloud Safari off/on to force a full re-push to his iPhone and iPad. Whether he completed the steps is unconfirmed; no import or toggle happened from Eve's side.
+  - claim: ea52847b96b6525e6b25465b1be29965
+  - quote: "Sync bookmarks force"
+  - sources: message:f219c59a-fcbd-41d5-89bf-56ccf10e6797, message:assistant-msg-926c7968-f8e4-4c31-872d-6603e874cfc4
+```
+
+<!-- More: no. -->

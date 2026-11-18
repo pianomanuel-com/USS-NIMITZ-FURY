@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "observations": [],
+  "knowledge": [
+    {
+      "kind": "sentinel-def",
+      "sentinel_class": "new",
+      "name": "demo-tide-watch",
+      "text": "New sentinel 'demo-tide-watch': DEMO: watch for tide changes at Greyharbor (flags={'cadence': 'hourly'})",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.6106703
+    }
+  ],
+  "meta": {
+    "created": 1790749475.6057415,
+    "learn_runs": 1,
+    "last_learn": 1790749475.6106796
+  },
+  "sentinel_defs": [
+    {
+      "class": "old",
+      "name": "demo-harbor-count",
+      "trigger": "DEMO: harbor vessel count changes",
+      "flags": {
+        "cadence": "daily",
+        "silent_on_unchanged": true
+      }
+    },
+    {
+      "class": "saved",
+      "name": "demo-morning-nudge",
+      "trigger": "DEMO: user-kept morning story reminder",
+      "flags": {
+        "time": "09:00",
+        "channel": "chat"
+      }
+    },
+    {
+      "class": "new",
+      "name": "demo-tide-watch",
+      "trigger": "DEMO: watch for tide changes at Greyharbor",
+      "flags": {
+        "cadence": "hourly"
+      }
+    }
+  ]
+}

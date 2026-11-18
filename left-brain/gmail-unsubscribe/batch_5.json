@@ -1,0 +1,144 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "19c90bd2a8f72f2b",
+      "sender": "Samsung <samsung@innovations.samsungusa.com>",
+      "endpoint_host": "t.info.samsungusa.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c90b6dec4a4538",
+      "sender": "NI Community <newsletter@news.native-instruments.com>",
+      "endpoint_host": "01.emailinboundprocessing.eu",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c90a1233e340f9",
+      "sender": "McDonald's <McDonalds@m.mcdonalds.com>",
+      "endpoint_host": "06.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c90869a8fcc6f7",
+      "sender": "CLIP STUDIO PAINT <info@clipstudio.net>",
+      "endpoint_host": "mail.clipstudio.net",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c9082d15af92c7",
+      "sender": "Herman Miller <HermanMiller@n.hermanmiller.com>",
+      "endpoint_host": "view.n.hermanmiller.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 404
+    },
+    {
+      "message_id": "19c9072718f76d3e",
+      "sender": "Tower Hobbies <towerhobbies@email.towerhobbies.com>",
+      "endpoint_host": "click.email.towerhobbies.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19c90527f76a6550",
+      "sender": "Fox News <email@inbox2.foxnews.com>",
+      "endpoint_host": "05.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c90448c4636cac",
+      "sender": "MakeMusic <team@makemusic.com>",
+      "endpoint_host": "marketing.makemusic.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19c8ff58569fc6c5",
+      "sender": "Parallels <announce@m.parallels.com>",
+      "endpoint_host": "links.iterable.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c8d75ce8c9bb49",
+      "sender": "Blue365 Deals <deals@blue365deals.com>",
+      "endpoint_host": "mail.blue365deals.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c8c9a86fd87eab",
+      "sender": "The Neighbors Team <no-reply@neighborhoods.ring.com>",
+      "endpoint_host": "03.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c8c7adb449f4fe",
+      "sender": "Stitch3D <hello@stitch3d.io>",
+      "endpoint_host": "stitch3d.us8.list-manage.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c8c5f9b6632d73",
+      "sender": "LELO <comments@lelo.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c8c128de4c6704",
+      "sender": "LELO <newsletter@lelo.com>",
+      "endpoint_host": "ndw.soundestlink.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 307
+    },
+    {
+      "message_id": "19c8bb39a34e6269",
+      "sender": "Hims <hello@news.hims.com>",
+      "endpoint_host": "02.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c8bab856be1c74",
+      "sender": "Rocket Loans <support@e.rocketloans.com>",
+      "endpoint_host": "click.e.rocketloans.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "19c8b8bcde8ad7e0",
+      "sender": "HOKA® <info@emails.hoka.com>",
+      "endpoint_host": "mg.emails.hoka.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19c560d407100921",
+      "sender": "America's Cup Media <noreply@americascup.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19c4fa191913fba6",
+      "sender": "Mercedes-Benz Forum <noreply@mail.benzworld.org>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19c2d9ba58b2cc71",
+      "sender": "DeviantArt <noreply@deviantart.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    }
+  ]
+}

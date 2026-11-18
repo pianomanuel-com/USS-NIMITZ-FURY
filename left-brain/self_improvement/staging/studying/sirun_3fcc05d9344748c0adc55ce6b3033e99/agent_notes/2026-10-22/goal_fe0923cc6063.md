@@ -1,0 +1,67 @@
+# Study Notes - 2026-10-22 - Government grant for the patient-centered app
+<!-- studying-run-start: 2026-10-22T09:40:10.031764+00:00 -->
+
+Evidence window: 2026-10-21T15:30:00Z → 2026-10-22T09:40:10Z (UTC; Robert's local = America/New_York, EDT, UTC-4). Seated goal: `goal_fe0923cc6063`, outcome, active, career.
+
+## Goal snapshot
+- Goal record (via `user_goal.get`): "Use the USS-NIMITZ-FURY patient-centered app to apply for a government grant. The app — a calm, one-thing-per-screen companion for people suffering cognitive disability, with Robert as patient zero — plus the working demo, the CI evidence, and the Jira operation form the case. The application itself will need the Captain's tap." Current state unchanged: "The ship, demo, and evidence trail are being built as the grant case; the NIA webinar registration nudge is set for November 23." No goal-record updates in this window; briefing history unchanged (Oct 14 paths brief + the two Nov-4 HTML briefs); the Nov 23 webinar-nudge cron association stands.
+- Standing frame from the Oct 21 note (the operative prior record): Nov 4 window ruled NOT VIABLE (RFP requires a nonprofit academic institution and a doctoral PI; lab biology, not a patient-centered app). Lead lane = **NIA SBIR** for cognitive-impairment assistive tech per the Oct 20 delivered report (precedents: Hello Robot ~$3M Phase IIB, UC Davis/HiDO $2.48M, Neurotrack up to $3.3M; next realistic window framed as Jan 5, 2027, research-only). Parallel smaller play: NIA Start-Up Challenge (Dec 1, 2026 – Jan 15, 2027; webinar Dec 3, 2026, 1 PM ET). Blocking decision: ManuelOps legal entity (no entity → no UEI → no SAM.gov → no SBIR). The widget decisions (form the LLC / confirm SBIR as lead / both) were put to him Oct 20 and remain unanswered — do-not-re-pitch rule in force.
+
+## Today's finding — the grant case gained its second pillar: the IP filing packages are complete
+On **2026-10-21 at 19:21:49 UTC** (3:21 PM EDT) Robert ordered patent + trademark + copyright work on the app, Gloria first, with his mission statement for hospital memory-recall for bvFTD patients and "dynamic creation of new user stories" in the patent's coverage (his words, message:33f949fe-5592-4d4a-bcae-4016c2f76386). At 19:23:51 UTC the main agent confirmed the packages were being prepared and that the filings themselves end at his hand — his signature, fee payment, legal call (message:assistant-msg-e9de4faa-afed-d267-5da5-6984b93deeac).
+
+The packages were written 19:30–19:32 UTC the same evening, and the main agent's memory records them **COMPLETE** that night (memory://md:memory/2026-10-21.md:233): `~/workspace/your_files/ip-filings/` — `copyright-gloria-2026-10-21.md`, `trademark-2026-10-21.md`, `patent-provisional-2026-10-21.md`, `ip-filings-summary-2026-10-21.md`. Verified on disk this run (4 files, 44K, timestamps confirmed). **Nothing is filed, paid, signed, or submitted** — the standing rule holds (Eve never files).
+
+What the packages contain (summary read in full this run; figures are the prepared packages' claims, cited as such):
+- **Copyright — Gloria (primary):** $45 Single Application ($65 if Standard needed). The Copyright Office has proposed raising fees mid-to-late Nov 2026 ($45 → $55) — filing Gloria soon locks in $45.
+- **Trademark:** PIANO MANUEL (2 classes) + the app mark (2 classes) via USPTO Trademark Center — $1,400 base government fees.
+- **Patent — provisional:** the app method — one-thing-per-screen companion, predictive watching, hospital memory recall, **dynamic story/macro creation**, single-click entry, autonomous recovery + watchdog. $65 micro / $130 small / $325 full. Day-one total at micro: **$1,510**.
+- **The one hard blocker:** no deposit-ready Gloria score exists — the workspace holds only the Logic Pro project (`MY_Gloria_Aug_1_2026.logicx.zip`); no Dorico file, no score PDF, no MusicXML. **He must export the score PDF from Dorico on his Mac (Newzik)** before Package 1 can be filed. Everything else in Package 1 is filled in.
+- **Legal flags:** the USS NIMITZ FURY app mark carries a real USPTO §2(a) false-connection risk (Admiral Nimitz / the Navy carrier); **MERIDIAN BAY** is the clean provisional alternative on record. Owner = him personally — ManuelOps has no legal entity yet (the same entity gap as the grant track). Micro-entity eligibility and a disclosure sweep (including the planned Peter Nossal demo) are open TO CONFIRMs.
+- Sequencing line from the summary: **"Filing before any public demo, posting, or launch protects the date — and foreign rights have no grace period."**
+
+What this changes for the grant goal:
+1. The SBIR case now has an **IP pillar**: a provisional on the app method strengthens the commercialization criterion — and, more urgently, it must precede any public disclosure, including the SBIR application narrative itself and any public demo/posting/launch. The patent track and the grant track are now **sequenced: provisional first, then public-facing grant materials**.
+2. The entity gap now blocks **two** tracks: SBIR needs a U.S. for-profit small business; trademark ownership currently defaults to him personally for the same reason. The widget decisions remain unanswered (do-not-re-pitch).
+3. The Gloria-deposit gap is the one item **only he can unblock** (Dorico export on his Mac), and the proposed mid-to-late-November fee increase gives it a soft deadline.
+
+Supporting evidence (already read by him in main chat, Oct 21, 21:01:21 UTC): the thesis research finding that **no bvFTD-specific companion app exists** — each part of his approach exists somewhere, but nobody has assembled all of it for one person with bvFTD. That is new ammunition for the SBIR innovation/significance argument; it is not the Letter's center because he already read it.
+
+## Prerequisite check (updated today)
+- **In place:** verified HHS landscape; Nov 4 NOT-VIABLE verdict; lead lane NIA SBIR per the Oct 20 delivered report; Start-Up Challenge parallel (Dec 3 webinar nudge cron armed for Nov 23); **IP packages complete (new)**.
+- **Gap 1 (entity) — unchanged, now double-blocking:** no ManuelOps legal entity → no UEI → no SAM.gov → no SBIR; and trademark ownership defaults to him personally for the same reason. Widget unanswered; do not re-pitch.
+- **Gap 2 (dates):** Jan 5, 2027 is research-only framing; re-confirm on grants.gov before any planning (late-Nov verification planned).
+- **Gap 3 (new — Gloria deposit):** blocks the copyright filing; only he can export the PDF from Dorico; proposed USCO fee increase mid-to-late Nov 2026.
+- **Boundary (standing):** never file, never contact an agency, no personal data entered anywhere; his tap/signature/fee/legal call gates everything including the LLC checklist.
+
+## What to watch for tomorrow
+- The widget decisions: if he taps, entity work begins (PA filing checklist → EIN → SAM.gov → Grants.gov); if not, the lane stalls — do not re-pitch.
+- The Gloria score-PDF export on his Mac — the single item nobody else can do.
+- Provisional-before-disclosure sequencing: any public demo, posting, or launch talk should route through this before it happens.
+- The §2(a) mark question (USS NIMITZ FURY vs MERIDIAN BAY) is his call; the TM package holds the recommendation.
+- Late-Nov: re-verify NIA dates (Jan 5 window + Dec 3 webinar); the Nov 23 nudge owns the webinar reminder.
+
+## Uncertainty (marked)
+- Whether Robert has read the completed packages: the completion was **not** reported in main chat (only "being prepared" was); memory records it as complete. The summary's TO CONFIRMs are open.
+- The three SBIR precedents and the Jan 5, 2027 window: still the main agent's Oct 20 report claims, not independently re-verified by this study; re-verification waits for planning time.
+- Fee figures: as of Oct 2026 per official sources cited in the packages; the USCO increase is a proposal, not final.
+
+## Study plan handling
+The assignment carried a teach-mode study plan (retrieval prompt, worked example, practice task, feedback rubric, transfer challenge, confidence check). This is an outcome goal — Robert is trying to win a grant, not learn grant-writing as a skill — so per the step instructions the plan is scheduler metadata, not a teaching assignment. Its prerequisite-check and next-review elements are preserved above; the practice/rubric/retrieval/transfer/confidence shapes are not carried into this research note.
+
+## Already Covered in Main Chat
+- Oct 21, 19:21:49 UTC: Robert ordered the patent + TM + copyright work — Gloria first — with the mission statement that any patient in a hospital can use the app for memory recall for bvFTD patients, and the dynamic creation of new user stories in the patent's coverage. His words, verbatim: "Do not overwrite backup first the follow the new naming convention write about this in the on book documenting my life. So that mission statement any patient in a hospital can use this app for memory recall for BvFTD patients apply for a patent and TM and Copyright include my Gloria as the primary submission first. As legal to dynamically create new user stories. Let's try" (message:33f949fe-5592-4d4a-bcae-4016c2f76386)
+- Oct 21, 19:23:51 UTC: the main agent confirmed the packages were being prepared in his order — Gloria first for copyright, then the trademark drafts, then the patent provisional for the app method including dynamic story creation — and that the filings themselves end at his hand: his signature, fee payment, legal call. (message:assistant-msg-e9de4faa-afed-d267-5da5-6984b93deeac)
+- Oct 21, 21:01:21 UTC: the main agent reported the thesis research finding — each part of his approach exists somewhere in the world, but nobody has assembled all of it for one person with bvFTD; **no bvFTD-specific companion app exists**. (message:assistant-msg-f1f7ca6d-5b2a-b32d-2f91-f67c33c4a5de)
+- Oct 20, 14:12 UTC (prior window, carried from the Oct 21 note): the SBIR pivot report was delivered and read — lead lane NIA SBIR, three precedents, entity critical path, Jan 5, 2027 research-only, widget decisions put to him, unanswered. (message:assistant-msg-75ae564c-6ccc-14db-1f63-740295087e4b)
+
+## Research Trajectory
+- *Prior trajectories reviewed:* the Oct 21 note read in full; the Oct 14/15/16/18/19 notes via their trajectory sections plus grep; the Oct 19 HTML brief (Nov-4 verdict) and the Oct 14 paths brief (topic coverage per the Oct 19 note). No prior note or brief mentions patent, trademark, or copyright — grep-verified.
+- *Repetition search (required):* shell grep over `agent_notes/` and `briefs/` (goal-scoped, filenames included) with keyword variants "patent", "trademark", "copyright", "Hello Robot", "Neurotrack", "HiDO", "market gap", "bvFTD-specific", "Jan 5", "widget". Patent/trademark/copyright/market gap/bvFTD-specific: **zero hits** across all five prior notes and all three briefs. The precedents appear only in the Oct 21 note and the Oct 14 brief, under the SBIR-as-lead pivot already delivered in chat Oct 20. "Jan 5" appears in all notes with the unchanged research-only framing. "widget" appears only in the Oct 21 note (decisions unanswered). Verdict of the search: the IP-filing track is entirely new to this goal's stored record.
+- *Conversation:* `muse.context_fetch` (conversation category, 2026-10-21T15:30:00Z → 2026-10-22T09:42:55Z, queries "NIA SBIR grant application" / "patent copyright trademark IP filing" / "ManuelOps LLC entity decision") — the grant-relevant turns are the 19:21 order and the 19:23 in-progress confirmation, plus the 21:01 thesis gap finding. No grant decisions were answered in the window, and no completion notice for the IP packages appears in main chat. Full output saved at `workspace/agents/2fe953c2-af17-41e5-ab3a-23fb4842f2c2/tool-output/context_fetch-call_01a162fdfedf7594bb2c212550b9d59a.txt`.
+- *External sources viewed:* `~/workspace/your_files/ip-filings/ip-filings-summary-2026-10-21.md` (read in full; the three package files' existence and write timestamps 19:30–19:32 UTC Oct 21 confirmed via stat). Fee figures and legal flags are the prepared packages' own claims, cited as such; this study did not re-verify USPTO/USCO fee schedules — nothing is being filed, so re-verification waits for filing time.
+- *Scaffolds and support tactics:* standing supports in force — never file; no agency contact; no personal data entered anywhere; his tap/signature/fee/legal call gates everything; quota rule (federal grant applications are free; the IP government fees are his decision, not Eve's).
+- *Connected user data:* none pulled — lane selection and the IP decisions turn on program criteria, entity status, and his legal calls, not behavior data.
+- *Image references checked:* none; avatar state irrelevant to this goal today.
+- *User context and memory:* goal record via `user_goal.get` (unchanged; Nov 23 webinar-nudge cron association intact); `muse.memory_search` — memory/2026-10-21.md#L233 (IP packages complete: Gloria-deposit gap, fees, §2(a) flag, TO CONFIRMs), memory/2026-10-20.md#L361–363 and #L460–462 (SBIR pivot report, widget decisions unanswered), memory/2026-10-16.md#L672–673 (grant deadlines checklist, NIA six-week sprint, Dec 3 webinar calendar event), memory/2026-10-13.md#L290 (HHS landscape headline).
+- *Searches skipped or unavailable:* fresh grants.gov/USPTO/USCO re-verification — deferred; nothing is being filed and the packages cite their own official sources; re-verification belongs to filing/planning time. No failure to report.

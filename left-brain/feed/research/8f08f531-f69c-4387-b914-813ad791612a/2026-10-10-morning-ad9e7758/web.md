@@ -1,0 +1,8 @@
+Beat: web
+Angle: Web fits "my interests" with fresh SQA, dev-tools, security and music stories and holds the strongest story value this hour, while mail, calendar and health are logistics rather than interests.
+
+## Tricentis named a Leader in Gartner's agentic-SQA Magic Quadrant
+Gartner's new [Magic Quadrant for Agentic Software Quality Assurance Platforms](https://www.morningstar.com/news/business-wire/20261008322497/tricentis-named-a-leader-in-the-2026-gartner-magic-quadrant-for-agentic-software-quality-assurance-platforms) names Tricentis, [TestMu AI](https://www.morningstar.com/news/pr-newswire/20261009io67904/testmu-ai-positioned-as-a-leader-in-the-2026-gartner-magic-quadrant-for-agentic-software-quality-assurance-platforms), and [UiPath](https://ktiv.marketminute.com/article/bizwire-2026-10-9-uipath-recognized-as-a-leader-in-the-2026-gartner-magic-quadrant-for-agentic-software-quality-assurance-platforms) as its Leaders. Gartner defines the category, formerly AI-augmented testing tools, as autonomous or semiautonomous solutions that enable continuous, self-optimizing testing across the software development life cycle.
+- https://www.morningstar.com/news/business-wire/20261008322497/tricentis-named-a-leader-in-the-2026-gartner-magic-quadrant-for-agentic-software-quality-assurance-platforms (undated)
+- https://www.morningstar.com/news/pr-newswire/20261009io67904/testmu-ai-positioned-as-a-leader-in-the-2026-gartner-magic-quadrant-for-agentic-software-quality-assurance-platforms (published 2026-10-09)
+- https://ktiv.marketminute.com/article/bizwire-2026-10-9-uipath-recognized-as-a-leader-in-the-2026-gartner-magic-quadrant-for-agentic-software-quality-assurance-platforms (published 2026-10-09)

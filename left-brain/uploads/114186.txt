@@ -1,0 +1,142 @@
+---
+pid: 11357
+cwd: "/Users/pianomanuel"
+command: "BUNDLE=\"$HOME/Desktop/Fun-Conversations-Locked.sparsebundle\"\nVOL=\"/Volumes/Fun Conversations Locked\"\nPASS=$(security find-generic-password -a \"$USER\" -s \"Fun-Conversations-Locked\" -w 2>/dev/null || echo 'Jesus')\nprintf '%s' \"$PASS\" | hdiutil attach \"$BUNDLE\" -stdinpass 2>&1\n\nmkdir -p \"$VOL/06-TTS-Candidates\"\n\n# Unique content candidates (prefer All from One Drive set + zips)\nCANDS=(\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts.zip\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts copy.zip\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts copy 3.zip\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/TTS.pdf\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS.pdf\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS 2.pdf\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS (1).pdf\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/TTS1.docx\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/TTS -1 copy.docx\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/Ttssss.txt\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Text(1)/TTS -1 copy copy.docx\"\n\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Text(1)/TTS -1 copy copy 2.docx\"\n)\n\nINDEX=\"$VOL/06-TTS-Candidates/CANDIDATE-INDEX.txt\"\necho \"TTS candidates copied $(date)\" > \"$INDEX\"\necho \"Skipped false positives: Pittsburgh photos, Rascal Flatts, Chrome WasmTtsEngine, SiriTTS system, Toontrack TTSI\" >> \"$INDEX\"\necho \"\" >> \"$INDEX\"\n\ndeclare -A seen\nfor f in \"${CANDS[@]}\"; do\n  [ -f \"$f\" ] || { echo \"MISSING $f\" >> \"$INDEX\"; continue; }\n  sum=$(shasum -a 256 \"$f\" | awk '{print $1}')\n  base=$(basename \"$f\")\n  if [ -n \"${seen[$sum]}\" ]; then\n    echo \"DEDUPED (same as ${seen[$sum]}): $f\" >> \"$INDEX\"\n    continue\n  fi\n  seen[$sum]=\"$base\"\n  # avoid name collision\n  dest=\"$VOL/06-TTS-Candidates/$base\"\n  if [ -e \"$dest\" ]; then\n    dest=\"$VOL/06-TTS-Candidates/${sum:0:8}-$base\"\n  fi\n  cp -f \"$f\" \"$dest\"\n  sz=$(du -h \"$f\" | awk '{print $1}')\n  echo \"COPIED $sz  $base  sha256:${sum:0:12}…  ← $f\" >> \"$INDEX\"\ndone\n\n# Also peek zip listings\nfor z in \"$VOL/06-TTS-Candidates/\"*.zip; do\n  [ -f \"$z\" ] || continue\n  echo \"\" >> \"$INDEX\"\n  echo \"ZIP LIST: $(basename \"$z\")\" >> \"$INDEX\"\n  unzip -l \"$z\" 2>/dev/null | head -40 >> \"$INDEX\"\ndone\n\nls -la \"$VOL/06-TTS-Candidates\"\ncat \"$INDEX\"\nsync\nhdiutil detach \"$VOL\" 2>&1\n"
+title: "Copy unique TTS candidates into locked vault"
+status: succeeded
+started_at: 2026-09-06T04:48:40.615Z
+running_for_ms: 271030   
+---
+/dev/disk4          	GUID_partition_scheme          	
+/dev/disk4s1        	EFI                            	
+/dev/disk4s2        	Apple_APFS                     	
+/dev/disk5          	EF57347C-0000-11AA-AA11-0030654	
+/dev/disk5s1        	41504653-0000-11AA-AA11-0030654	/Volumes/Fun Conversations Locked
+total 3122904
+drwxr-xr-x@ 10 pianomanuel  staff        320 Sep  6 00:53 .
+drwxr-xr-x@ 10 pianomanuel  staff        320 Sep  6 00:48 ..
+-rwx------@  1 pianomanuel  staff  799189355 Sep  6 00:50 1-Save tts.zip
+-rw-r--r--@  1 pianomanuel  staff      13944 Sep  6 00:53 CANDIDATE-INDEX.txt
+-rwx------@  1 pianomanuel  staff  799189355 Sep  6 00:50 Save tts.zip
+-rwx------@  1 pianomanuel  staff     229651 Sep  6 00:53 TTS (1).pdf
+-rwx------@  1 pianomanuel  staff      23816 Sep  6 00:53 TTS -1 copy.docx
+-rwx------@  1 pianomanuel  staff     229651 Sep  6 00:53 TTS.pdf
+-rwx------@  1 pianomanuel  staff      28869 Sep  6 00:53 TTS1.docx
+-rwx------@  1 pianomanuel  staff         83 Sep  6 00:53 Ttssss.txt
+TTS candidates Sun Sep  6 00:50:18 EDT 2026
+Skipped: Pittsburgh, Rascal Flatts, system TTS, Toontrack
+
+COPIED 762M Save tts.zip e11de371bdb8e2ec871b4f2d867cf8c078d8c9a020c5ac24759486a003f18f21
+DEDUPED (same as Save tts.zip): /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts copy.zip
+DEDUP Save tts copy.zip
+DEDUPED (same as Save tts.zip): /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Archives/Save tts copy 3.zip
+DEDUP Save tts copy 3.zip
+COPIED 228K  TTS.pdf  sha256:88b7d44efd61…  ← /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/TTS.pdf
+COPIED 228K TTS.pdf 88b7d44efd6142db4392d2f7cd1d43e0def7a498c986ca0a7bdccb0b2d7e30a7
+DEDUPED (same as TTS.pdf): /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS.pdf
+DEDUP TTS.pdf
+DEDUPED (same as TTS.pdf): /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS 2.pdf
+DEDUP TTS 2.pdf
+COPIED 228K  TTS (1).pdf  sha256:43df2bf86a25…  ← /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/PDFs(1)/TTS (1).pdf
+COPIED 228K TTS (1).pdf 43df2bf86a250eced4c4acda9b4d1138a13768fe1cba54d577e0406a055e351d
+COPIED 32K TTS1.docx e01e039a2ecbbe12f3256faf925eda99c1cc004e2e86b081a4cfc92283f11ec3
+COPIED 32K  TTS1.docx  sha256:e01e039a2ecb…  ← /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/TTS1.docx
+COPIED 24K TTS -1 copy.docx 979498125a12fbf4b9f0c3ba4ef9fd44aa5aedce179e4983e41742751779ea52
+COPIED 24K  TTS -1 copy.docx  sha256:979498125a12…  ← /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/TTS -1 copy.docx
+COPIED 4.0K  Ttssss.txt  sha256:dc5f62cb7307…  ← /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Text/Ttssss.txt
+COPIED 4.0K Ttssss.txt dc5f62cb7307e94d8926c0347dcfb5901c7950b31b7d6a4cdc6b352b465695b0
+DEDUP TTS -1 copy copy.docx
+DEDUPED (same as TTS -1 copy.docx): /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Text(1)/TTS -1 copy copy.docx
+DEDUPED (same as TTS -1 copy.docx): /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Documents/Text(1)/TTS -1 copy copy 2.docx
+DEDUP TTS -1 copy copy 2.docx
+
+ZIP LIST: 1-Save tts.zip
+Archive:  /Volumes/Fun Conversations Locked/06-TTS-Candidates/1-Save tts.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     3028  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-auth-mgmt-api.json
+       99  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-billing.json
+   460690  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0023ebd2-3b46-432b-81a5-06d89b6ded70/content
+   738711  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//00629403-b5eb-48f1-9067-d1b54661ffc1/content
+   726864  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//00f6bc5a-c8ed-47a5-9ae7-744dfe951ae6/content
+   421108  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//010abd0d-ff23-437e-8f2a-e4d4c2f83bee/content
+   787042  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//01729c39-5b1a-453d-9c01-703bcfadfe93/content
+   528747  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//02538a2a-99c2-471d-bb56-e13d1559b364/content
+   389309  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0356427a-6e85-4899-8a2a-6a82b914a49d/content
+   969149  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//03ecceb0-d726-4406-8ae7-cef740eeb9de/content
+   277092  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//03f73553-f215-4e7a-bd36-f85da563cf0e/content
+   737516  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//042715c1-b059-45b6-980e-fa1399de2394/content
+   577627  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//045d01e0-a1ff-4e6b-ae5c-0495db684b93/content
+   603765  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//046aaf62-48f0-4916-a11d-a4135afbfac2/content
+   332408  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//04a22018-b83d-4d35-8576-3ec4906665f3/content
+ 19921570  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0528f75c-3715-4c21-a97f-eca5d36ddde2/content
+   308025  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//05bd58cc-af37-4400-b21d-9928311f96a5/content
+   306737  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//05cf210f-6476-47a9-8a4b-569c3800d8bd/content
+   545233  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0692bc57-d961-4f01-803c-a1fdef865a02/content
+   356151  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//084bc83b-8bb6-4fa1-bf3d-cf8759fe3d8c/content
+   128573  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0859b3b2-89f2-48d8-9eff-dd7b1d7ac589/content
+   523725  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//08d4d80b-403b-4010-ab41-7882ffc45a3b/content
+   731462  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//092e1fc4-dfc9-44b8-ac81-8ea2c7dda8ea/content
+   291420  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//093e29a3-03af-4d7a-a7c8-5fb7e9ec2578/content
+    20148  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//09ff6a6d-4ccb-49bc-8667-c69b76320be0/content
+   229651  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0aa6bf07-146a-4fe9-a9f9-b61d1858beff/content
+   219886  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0b5db14d-8736-4d01-88f8-4484d5d43eea/content
+ 40350782  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0be6aad8-8ce7-4e39-84f8-a50a037e42e2/content
+   659877  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0c6e910d-5dd5-4dc3-b6d0-bb11bdf9ef4f/content
+    45429  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0c762bfa-e461-4386-8d79-8e0e259f8f1d/content
+   543831  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0d38f30b-528d-4ff9-8677-77c7d3d1de21/content
+   549224  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0d92bed3-ea9c-4b7d-9864-dc06e16aa095/content
+   958901  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0dbf6474-ebfe-498c-8cd8-23a81b4a01c2/content
+   301653  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e22953b-629d-4602-a0f7-68e75734c381/content
+   507824  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e2cc2fc-9008-4968-ab42-8385951ecfd1/content
+   196902  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e380f4b-059d-4c43-bc18-7b071a5d926f/content
+   159355  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e70f936-6d26-4561-abff-86628a023904/content
+
+ZIP LIST: Save tts.zip
+Archive:  /Volumes/Fun Conversations Locked/06-TTS-Candidates/Save tts.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     3028  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-auth-mgmt-api.json
+       99  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-billing.json
+   460690  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0023ebd2-3b46-432b-81a5-06d89b6ded70/content
+   738711  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//00629403-b5eb-48f1-9067-d1b54661ffc1/content
+   726864  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//00f6bc5a-c8ed-47a5-9ae7-744dfe951ae6/content
+   421108  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//010abd0d-ff23-437e-8f2a-e4d4c2f83bee/content
+   787042  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//01729c39-5b1a-453d-9c01-703bcfadfe93/content
+   528747  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//02538a2a-99c2-471d-bb56-e13d1559b364/content
+   389309  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0356427a-6e85-4899-8a2a-6a82b914a49d/content
+   969149  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//03ecceb0-d726-4406-8ae7-cef740eeb9de/content
+   277092  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//03f73553-f215-4e7a-bd36-f85da563cf0e/content
+   737516  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//042715c1-b059-45b6-980e-fa1399de2394/content
+   577627  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//045d01e0-a1ff-4e6b-ae5c-0495db684b93/content
+   603765  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//046aaf62-48f0-4916-a11d-a4135afbfac2/content
+   332408  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//04a22018-b83d-4d35-8576-3ec4906665f3/content
+ 19921570  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0528f75c-3715-4c21-a97f-eca5d36ddde2/content
+   308025  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//05bd58cc-af37-4400-b21d-9928311f96a5/content
+   306737  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//05cf210f-6476-47a9-8a4b-569c3800d8bd/content
+   545233  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0692bc57-d961-4f01-803c-a1fdef865a02/content
+   356151  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//084bc83b-8bb6-4fa1-bf3d-cf8759fe3d8c/content
+   128573  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0859b3b2-89f2-48d8-9eff-dd7b1d7ac589/content
+   523725  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//08d4d80b-403b-4010-ab41-7882ffc45a3b/content
+   731462  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//092e1fc4-dfc9-44b8-ac81-8ea2c7dda8ea/content
+   291420  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//093e29a3-03af-4d7a-a7c8-5fb7e9ec2578/content
+    20148  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//09ff6a6d-4ccb-49bc-8667-c69b76320be0/content
+   229651  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0aa6bf07-146a-4fe9-a9f9-b61d1858beff/content
+   219886  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0b5db14d-8736-4d01-88f8-4484d5d43eea/content
+ 40350782  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0be6aad8-8ce7-4e39-84f8-a50a037e42e2/content
+   659877  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0c6e910d-5dd5-4dc3-b6d0-bb11bdf9ef4f/content
+    45429  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0c762bfa-e461-4386-8d79-8e0e259f8f1d/content
+   543831  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0d38f30b-528d-4ff9-8677-77c7d3d1de21/content
+   549224  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0d92bed3-ea9c-4b7d-9864-dc06e16aa095/content
+   958901  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0dbf6474-ebfe-498c-8cd8-23a81b4a01c2/content
+   301653  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e22953b-629d-4602-a0f7-68e75734c381/content
+   507824  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e2cc2fc-9008-4968-ab42-8385951ecfd1/content
+   196902  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e380f4b-059d-4c43-bc18-7b071a5d926f/content
+   159355  08-14-2026 23:36   ttl/30d/export_data/d4371f42-1663-48ba-8559-ba31022cbb06/prod-mc-asset-server//0e70f936-6d26-4561-abff-86628a023904/content
+"disk4" ejected.
+
+---
+exit_code: 0
+elapsed_ms: 271030
+ended_at: 2026-09-06T04:53:11.645Z
+---

@@ -1,0 +1,8 @@
+# Cloudflare Pages — optional neat URLs (static multipage; keep as-is)
+# /meta /meta.html 200
+
+# PRIVATE memory recall: never served from a public static host (hub serves it behind login)
+/memory.html /login.html 302
+/memory.js /login.html 302
+/data/memory.json /login.html 302
+/data/ci_status.json /login.html 302

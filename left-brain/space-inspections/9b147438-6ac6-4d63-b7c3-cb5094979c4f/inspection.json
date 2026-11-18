@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "inspection_id": "9b147438-6ac6-4d63-b7c3-cb5094979c4f",
+  "slug": "doctor-portal-private-demo",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512000995,
+  "inspector_agent_id": "f941aba7-4115-4155-a140-129399d4df94",
+  "inspector_message_id": "4bb5afb7-f870-4f54-a195-03ac3aac0ee7",
+  "snapshot": {
+    "slug": "doctor-portal-private-demo",
+    "current_build_id": "fc3d1c52-472f-4817-9012-05a0e6379284",
+    "source_tree_fingerprint": "b07fc123fdc5c681858c0daa074eeb571bb2d9ad7e86614ac4e71cfa83e83f65",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "1690d1b372be35dee07ca44449180768a596ee4a881760f702ca0bc24194febf",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "44196fb17a9bcd66823a08c4b9a88a22982c94cf603d43fda61f1356b0eced4e",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/9b147438-6ac6-4d63-b7c3-cb5094979c4f/evidence.json",
+  "diagnosis": {
+    "summary": "Doctor Portal (Private Demo) is healthy: it renders with HTTP 200, zero console errors, no broken assets, and all five views switch correctly. Critically, the page contains zero hyperlinks — navigation is button-and-JS based — so the 'hyperlinks are dead' complaint has no target inside this artifact. Cause is confirmed as 'nothing to fix'; the actionable gap is the absence of deep-linkable URLs, for which hash routing is recommended.",
+    "direct_observations": [
+      "The page's navigation (Overview / Patient records / Working dataset / Synthetic research / Database map) is implemented as <button data-view> elements with inline JS class toggles — no hrefs, so right-click-open, bookmarking, or linking to a specific view is impossible.",
+      "Snapshot stamp on the page reads '19 Sep 2026 · 02:17 UTC'; counts are static: 0 real patients, 25 bogus patients, 3 synthetic patients, 60 bogus encounters, 25 bogus consents, database map (patients 28, encounters 60, consents 25, focus_group_roster 0, audit_log 5).",
+      "Footer contains only plain text ('Private demonstration · Read only · No clinical use') — no outbound links.",
+      "Isolated data layer is empty (data: null; no app.db) — expected for a static artifact; the Database map is a build-time snapshot, not live data.",
+      "Two published builds exist (.space-build 42,609 bytes matching source; .space-build-cvm 91,916 bytes harness wrapper) — both manifest entrypoint index.html and report ok."
+    ],
+    "source_derived_hypotheses": [
+      "Hypothesis A (probable): Robert's 'hyperlinks are dead' refers to other artifacts in his fleet that genuinely contain outbound/deep links; this artifact was swept up in the blanket 'update all artifacts' request but has no fault.",
+      "Hypothesis B (possible): He tried to share or bookmark a link straight into one of the five views (e.g., the Database map) and found none — there is no URL-addressable state in this page, which reads as 'dead hyperlinks' from a user's perspective. The hash-routing recommendation covers this.",
+      "Hypothesis C (unlikely): The sidebar buttons felt like links but did nothing in his session. Counter-evidence: no console errors and the audit harness successfully activated all views; no user-environment repro is available to confirm or rule out a client-side script blocker."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "No dead hyperlinks exist in this artifact because the artifact contains no hyperlinks at all. It is a healthy, fully working single-page static snapshot: renders 200, no console errors, no broken assets, all five views switch correctly. The user's 'hyperlinks are dead' complaint cannot be attributed to anything inside doctor-portal-private-demo; it most likely describes a different artifact in the fleet, or the fact that this page offers no deep links into its views.",
+      "evidence": [
+        "Full source read of index.html (721 lines, 42,609 bytes): the document contains zero <a href> anchor elements. The only href present is <link rel=\"icon\" href=\"data:,\"> (a data-URL favicon placeholder), and the only external URL is the Google Fonts CSS @import — neither is a user-facing hyperlink.",
+        "Render capture: nav_status 200, console_errors [], broken_assets [], images verdict pass, mobile_layout verdict pass, audit ok:true on both Sep 19 audit runs and the inspection capture.",
+        "Interactive audit (audits/2026-09-19T02-19-03Z-338056564/) exercised the 5 view-switch buttons (act-001..act-009 screenshots); unreachable_controls desktop/mobile both empty, so the JS view-switching navigation works.",
+        "Catalog: runtime static, has_server_actions false, construction_status succeeded; artifact.list_actions confirms client-only, no server actions.",
+        "The only external fetch (Google Fonts) succeeded in the live render capture (transport ledger shows font bytes received); it was policy-denied only inside the egress-locked audit sandbox, and the page carries full system-font fallbacks, so no visual breakage."
+      ]
+    },
+    "unavailable_evidence": [
+      "Could not test in Robert's own browser session to rule out a client-side script-blocker making the view buttons unresponsive for him specifically.",
+      "Could not determine which other artifact(s) in the fleet have the actual dead hyperlinks — cross-artifact link inventories were outside this inspection's scope.",
+      "Isolated data DB has no app.db (static artifact by design); nothing to verify row-level beyond the static snapshot in the HTML."
+    ],
+    "preservation_requirements": [
+      "Keep the honest empty states and the 0-real-patient boundary: no edit, export, fetch, or clinical-decision controls may be added (standing health-data rule: no real PHI, synthetic/bogus demo rows only, never publicly shared).",
+      "Keep the BOGUS/SYNTHETIC labeling on every record and the demonstration-boundary notice; the page must continue to make no network connections for record data.",
+      "Keep the artifact private (shared_publicly: false) and read-only; do not add any link that could transmit record data to a third party."
+    ],
+    "recommended_modification": "[\"Add hash-based deep linking to the existing view router (e.g., #overview, #patients, #working, #research, #database) with history.replaceState on button clicks and an on-load read of location.hash. This gives each of the five views a real, shareable hyperlink — the closest faithful interpretation of 'hyperlinks are dead' for this artifact, since today no link into any view can exist. No anchors need to be added to the markup beyond optional hash sync; the visual design and all privacy constraints stay unchanged.\"]"
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Full source read of index.html (721 lines, 42,609 bytes): the document contains zero <a href> anchor elements. The only href present is <link rel=\"icon\" href=\"data:,\"> (a data-URL favicon placeholder), and the only external URL is the Google Fonts CSS @import — neither is a user-facing hyperlink.",
+          "Render capture: nav_status 200, console_errors [], broken_assets [], images verdict pass, mobile_layout verdict pass, audit ok:true on both Sep 19 audit runs and the inspection capture.",
+          "Interactive audit (audits/2026-09-19T02-19-03Z-338056564/) exercised the 5 view-switch buttons (act-001..act-009 screenshots); unreachable_controls desktop/mobile both empty, so the JS view-switching navigation works.",
+          "Catalog: runtime static, has_server_actions false, construction_status succeeded; artifact.list_actions confirms client-only, no server actions.",
+          "The only external fetch (Google Fonts) succeeded in the live render capture (transport ledger shows font bytes received); it was policy-denied only inside the egress-locked audit sandbox, and the page carries full system-font fallbacks, so no visual breakage."
+        ],
+        "summary": "No dead hyperlinks exist in this artifact because the artifact contains no hyperlinks at all. It is a healthy, fully working single-page static snapshot: renders 200, no console errors, no broken assets, all five views switch correctly. The user's 'hyperlinks are dead' complaint cannot be attributed to anything inside doctor-portal-private-demo; it most likely describes a different artifact in the fleet, or the fact that this page offers no deep links into its views."
+      },
+      "direct_observations": [
+        "The page's navigation (Overview / Patient records / Working dataset / Synthetic research / Database map) is implemented as <button data-view> elements with inline JS class toggles — no hrefs, so right-click-open, bookmarking, or linking to a specific view is impossible.",
+        "Snapshot stamp on the page reads '19 Sep 2026 · 02:17 UTC'; counts are static: 0 real patients, 25 bogus patients, 3 synthetic patients, 60 bogus encounters, 25 bogus consents, database map (patients 28, encounters 60, consents 25, focus_group_roster 0, audit_log 5).",
+        "Footer contains only plain text ('Private demonstration · Read only · No clinical use') — no outbound links.",
+        "Isolated data layer is empty (data: null; no app.db) — expected for a static artifact; the Database map is a build-time snapshot, not live data.",
+        "Two published builds exist (.space-build 42,609 bytes matching source; .space-build-cvm 91,916 bytes harness wrapper) — both manifest entrypoint index.html and report ok."
+      ],
+      "preservation_requirements": [
+        "Keep the honest empty states and the 0-real-patient boundary: no edit, export, fetch, or clinical-decision controls may be added (standing health-data rule: no real PHI, synthetic/bogus demo rows only, never publicly shared).",
+        "Keep the BOGUS/SYNTHETIC labeling on every record and the demonstration-boundary notice; the page must continue to make no network connections for record data.",
+        "Keep the artifact private (shared_publicly: false) and read-only; do not add any link that could transmit record data to a third party."
+      ],
+      "recommended_modification": "[\"Add hash-based deep linking to the existing view router (e.g., #overview, #patients, #working, #research, #database) with history.replaceState on button clicks and an on-load read of location.hash. This gives each of the five views a real, shareable hyperlink — the closest faithful interpretation of 'hyperlinks are dead' for this artifact, since today no link into any view can exist. No anchors need to be added to the markup beyond optional hash sync; the visual design and all privacy constraints stay unchanged.\"]",
+      "source_derived_hypotheses": [
+        "Hypothesis A (probable): Robert's 'hyperlinks are dead' refers to other artifacts in his fleet that genuinely contain outbound/deep links; this artifact was swept up in the blanket 'update all artifacts' request but has no fault.",
+        "Hypothesis B (possible): He tried to share or bookmark a link straight into one of the five views (e.g., the Database map) and found none — there is no URL-addressable state in this page, which reads as 'dead hyperlinks' from a user's perspective. The hash-routing recommendation covers this.",
+        "Hypothesis C (unlikely): The sidebar buttons felt like links but did nothing in his session. Counter-evidence: no console errors and the audit harness successfully activated all views; no user-environment repro is available to confirm or rule out a client-side script blocker."
+      ],
+      "summary": "Doctor Portal (Private Demo) is healthy: it renders with HTTP 200, zero console errors, no broken assets, and all five views switch correctly. Critically, the page contains zero hyperlinks — navigation is button-and-JS based — so the 'hyperlinks are dead' complaint has no target inside this artifact. Cause is confirmed as 'nothing to fix'; the actionable gap is the absence of deep-linkable URLs, for which hash routing is recommended.",
+      "unavailable_evidence": [
+        "Could not test in Robert's own browser session to rule out a client-side script-blocker making the view buttons unresponsive for him specifically.",
+        "Could not determine which other artifact(s) in the fleet have the actual dead hyperlinks — cross-artifact link inventories were outside this inspection's scope.",
+        "Isolated data DB has no app.db (static artifact by design); nothing to verify row-level beyond the static snapshot in the HTML."
+      ]
+    },
+    "inspection_id": "9b147438-6ac6-4d63-b7c3-cb5094979c4f",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "fc3d1c52-472f-4817-9012-05a0e6379284",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "1690d1b372be35dee07ca44449180768a596ee4a881760f702ca0bc24194febf"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "44196fb17a9bcd66823a08c4b9a88a22982c94cf603d43fda61f1356b0eced4e"
+        }
+      ],
+      "slug": "doctor-portal-private-demo",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "b07fc123fdc5c681858c0daa074eeb571bb2d9ad7e86614ac4e71cfa83e83f65"
+    },
+    "space_slug": "doctor-portal-private-demo",
+    "status": "success",
+    "summary": "Doctor Portal (Private Demo) is healthy: it renders with HTTP 200, zero console errors, no broken assets, and all five views switch correctly. Critically, the page contains zero hyperlinks — navigation is button-and-JS based — so the 'hyperlinks are dead' complaint has no target inside this artifact. Cause is confirmed as 'nothing to fix'; the actionable gap is the absence of deep-linkable URLs, for which hash routing is recommended."
+  }
+}

@@ -1,0 +1,16 @@
+---
+pid: 40950
+cwd: "/Users/pianomanuel"
+command: "# Kill stuck finish script if still running\nkill 40829 2>/dev/null || true\nsleep 1\n# Restore Logic project (music essential)\nif [ -d \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/Project.logicx 2\" ]; then\n  rsync -a \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/Project.logicx 2\" \"/Users/pianomanuel/Documents/\" && rm -rf \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/Project.logicx 2\" && echo RESTORED_LOGIC\nfi\n# Offload remaining Documents PDFs\nmkdir -p \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs\"\ncount=0\nfind /Users/pianomanuel/Documents -maxdepth 1 -type f \\( -iname '*.pdf' \\) -print0 | while IFS= read -r -d '' f; do\n  rsync -a \"$f\" \"/Volumes/1TB EXT USB/Mac-Offload/Documents-misc/LoosePDFs/\" && rm -f \"$f\"\n  count=$((count+1))\n  echo \"pdf $count\"\ndone\n# Offload more Desktop non-music clutter\nfor item in \"Save tts copy 2.zip\" \"_users_d4371f42-1663-48ba-8559-ba31022cbb06_generated_49aed5fc-3e8f-4bc1-b9ca-4b8330ca28eb_generated_video.MP4\" \"iiphone\" \"iphone\" \"ttl\" \"ttl 3\" \"Pictures(1)\" \"Extensions.json\" \"History.json\"; do\n  if [ -e \"/Users/pianomanuel/Desktop/$item\" ]; then\n    echo \"OFFLOAD Desktop/$item\"\n    rsync -a \"/Volumes/1TB EXT USB/Mac-Offload/Desktop/\" >/dev/null\n    rsync -a \"/Users/pianomanuel/Desktop/$item\" \"/Volumes/1TB EXT USB/Mac-Offload/Desktop/\" && rm -rf \"/Users/pianomanuel/Desktop/$item\"\n  fi\ndone\n# Real import process?\npgrep -lf 'photos-icloud-import|osascript.*Photos' | head -5 || echo NO_IMPORT\ntail -3 /tmp/photos-icloud-import.log\necho '=== final ==='\ndu -sh /Users/pianomanuel/Desktop /Users/pianomanuel/Documents /Users/pianomanuel/Music 2>/dev/null\ndu -sh \"/Volumes/1TB EXT USB/Mac-Offload\"/* 2>/dev/null | sort -hr\ndf -h /System/Volumes/Data | tail -1\necho 'Desktop:'\nls /Users/pianomanuel/Desktop\necho 'Documents:'\nls /Users/pianomanuel/Documents\ntest -d \"/Users/pianomanuel/Documents/Project.logicx 2\" && echo LOGIC_OK\n"
+title: "Restore Logic; finish PDF/Desktop offload"
+status: failed   
+started_at: 2026-09-04T03:58:01.630Z
+running_for_ms: 63929    
+---
+RESTORED_LOGIC
+
+---
+exit_code: unknown
+elapsed_ms: 63929
+ended_at: 2026-09-04T03:59:05.559Z
+---

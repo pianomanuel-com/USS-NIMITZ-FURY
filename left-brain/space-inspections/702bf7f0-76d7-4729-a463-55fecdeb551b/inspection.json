@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "inspection_id": "702bf7f0-76d7-4729-a463-55fecdeb551b",
+  "slug": "bridge-login-flow",
+  "verbatim_request": "test the audio links",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1792463690424,
+  "inspector_agent_id": "d5bb8d3f-61b0-412a-87b0-a50fdf757ea9",
+  "inspector_message_id": "78aa291c-f396-4c4e-a2b6-f49cccf8181c",
+  "snapshot": {
+    "slug": "bridge-login-flow",
+    "current_build_id": "61e4d98f-2c3e-40fb-be93-270beada6d57",
+    "source_tree_fingerprint": "529f0e706ad94a383c96e26d14ce50743bf19afe5a79a8b48e7237f46b2b8f07",
+    "source_files": [
+      "assets/01-midnight-echoes.mp3",
+      "assets/08-the-green-room.mp3",
+      "assets/09-the-practice-room.mp3",
+      "assets/10-the-encore.mp3",
+      "assets/11-the-anniversary.mp3",
+      "assets/12-rain-on-the-windows.mp3",
+      "assets/13-pinned.mp3",
+      "assets/14-nylons-alert.mp3",
+      "assets/15-surrender-hours-chapter-one.mp3",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "15ebbe137eab63aa7c36ad62e5cff9b92e9e26206813c5aa98f709c62b788995",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "e95dfca9859827f0e1a57afe82c4f6ca777cdaaf7ad3e8216e8618c7795c7351",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/702bf7f0-76d7-4729-a463-55fecdeb551b/evidence.json",
+  "diagnosis": {
+    "summary": "Audio-link test on the Bridge Login Flow artifact: all 9 audio links are correctly wired, every referenced MP3 exists in all three artifact locations with matching sizes, and captured browser evidence shows real playback working ('Midnight Echoes' playing with a live timer) plus the silent-placeholder path working for unfilled tracks. No console errors or broken assets in any audit. Verdict: audio links pass; only the other 8 real files lack individual playback captures.",
+    "direct_observations": [
+      "index.html TRACKS array: 9 entries carry src fields (assets/01-midnight-echoes.mp3, assets/08-the-green-room.mp3, assets/09-the-practice-room.mp3, assets/10-the-encore.mp3, assets/11-the-anniversary.mp3, assets/12-rain-on-the-windows.mp3, assets/13-pinned.mp3, assets/14-nylons-alert.mp3, assets/15-surrender-hours-chapter-one.mp3); 9 entries have no src and use the silent-placeholder timer path",
+      "All 9 MP3 filenames exist in all three locations (assets/, .space-build/assets/, .space-build-cvm/assets/) with identical byte sizes per location",
+      "Artifact is client-only static HTML; web_artifacts actions are unavailable (no server actions); inspection data DB is absent (evidence.json data:null, sqlite open failed as expected)",
+      "Audit screenshot 2026-10-19T19-46-38Z observe-010.png: Collection view, 'Midnight Echoes' card live with pause button, progress bar, now-bar 'Now playing', elapsed '0:12 / 8:51'",
+      "Audit screenshot 2026-10-19T19-46-38Z observe-012.png: 'Stellar Voyage' card live as silent placeholder, now-bar 'Now playing · silent placeholder', elapsed '0:09 / 5:03'",
+      "The most recent (20:00Z) audit probe summary: 6 acts OK, findings empty; all audits report ok=true, nav 200, console_errors empty, broken_assets empty",
+      "MP3 filenames do not match card titles (e.g. card 'Lunar Drift' plays assets/08-the-green-room.mp3; card 'Phantom Melody' plays assets/14-nylons-alert.mp3) — filenames preserved from the TTS compile, titles are the Secret Room track names"
+    ],
+    "source_derived_hypotheses": [
+      "The remaining 8 real recordings (slots 08–15) very likely play correctly too: they are packaged byte-identical to the proven slot 01, referenced by the same code path, and their sizes match their displayed durations — but this is not proven by captured evidence (rated probable, not confirmed)",
+      "The filename-vs-title mismatches are an intentional artifact of the PMC-648 TTS compile (original recording filenames preserved, Secret Room titles assigned to slots), not a wiring bug"
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "All 9 audio links resolve to present, consistently sized MP3 files packaged into both published builds, and browser playback was directly observed working for at least one real recording ('Midnight Echoes', assets/01-midnight-echoes.mp3, elapsed timer advancing in a captured screenshot) plus the silent-placeholder path for unfilled tracks. No console errors or broken assets in any captured audit.",
+      "evidence": [
+        "Collection wiring in index.html: 9 TRACKS entries set tr.src='assets/NN-name.mp3'; a shared new Audio() element loads the file, timeupdate drives the progress bar and elapsed time, and play() promise rejection falls back to stopPlayback()",
+        "Evidence bundle lists all 9 referenced filenames present in assets/ and byte-identical in .space-build/assets/ and .space-build-cvm/assets/; .space-build/manifest.json records asset_count=9",
+        "Audit screenshot 2026-10-19T19-46-38Z observe-010.png shows the Collection view with 'Midnight Echoes' card live: pause icon, progress bar, now-bar reading 'Now playing' and elapsed '0:12 / 8:51' — the elapsed counter is fed by audioEl.currentTime, which only advances for a decoded, playing audio file",
+        "All four audit report.json runs: ok=true, nav_status=200, console_errors=[], broken_assets=[]; the only external fetch failures are the Google Fonts CSS in the offline audit sandbox (ERR_SOCKS_CONNECTION_FAILED), unrelated to audio",
+        "File sizes are consistent with displayed durations (e.g. 14-nylons-alert.mp3 9,161,133 bytes at ~64 kbps ~= 1145 s shown as 19:05; all 9 land within a few KB of 64 kbps x declared seconds)",
+        "The remaining 9 tracks have no src and play via the silent-placeholder timer path; screenshot 2026-10-19T19-46-38Z observe-012.png shows 'Stellar Voyage' live with now-bar 'Now playing · silent placeholder' and elapsed '0:09 / 5:03', confirming that path works"
+      ]
+    },
+    "unavailable_evidence": [
+      "Individual browser playback captures for the other 8 real recordings (08–15); only slot 01 ('Midnight Echoes') was captured playing",
+      "Binary integrity/ID3 inspection of the MP3 files (no shell access in this session to run ffprobe/decoder checks); decodability inferred from successful in-browser playback of slot 01 and size-vs-duration consistency",
+      "No network-level capture of audio file requests (audio fetches are same-origin and do not appear in the external-request ledgers of the audit captures)"
+    ],
+    "preservation_requirements": [
+      "Keep all 9 MP3 files in assets/ and both build copies (.space-build/assets/, .space-build-cvm/assets/) byte-identical and in place — the player addresses them only via the relative 'assets/' path",
+      "Do not change the relative src path scheme in the TRACKS array; the player has no fallback for a moved or renamed file beyond stopping playback",
+      "Keep the 9 unfilled slots on the silent-placeholder path until real recordings exist — they currently render and play correctly without audio files"
+    ],
+    "recommended_modification": "No code or build modification is required to fix the audio links — they are wired and working. Optional improvement only if Robert wants it: label each card with the source recording it plays (e.g. 'Lunar Drift · from the-green-room.mp3') since filenames don't match card titles; this would need a builder edit to index.html, so it should wait for his tap."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "Collection wiring in index.html: 9 TRACKS entries set tr.src='assets/NN-name.mp3'; a shared new Audio() element loads the file, timeupdate drives the progress bar and elapsed time, and play() promise rejection falls back to stopPlayback()",
+          "Evidence bundle lists all 9 referenced filenames present in assets/ and byte-identical in .space-build/assets/ and .space-build-cvm/assets/; .space-build/manifest.json records asset_count=9",
+          "Audit screenshot 2026-10-19T19-46-38Z observe-010.png shows the Collection view with 'Midnight Echoes' card live: pause icon, progress bar, now-bar reading 'Now playing' and elapsed '0:12 / 8:51' — the elapsed counter is fed by audioEl.currentTime, which only advances for a decoded, playing audio file",
+          "All four audit report.json runs: ok=true, nav_status=200, console_errors=[], broken_assets=[]; the only external fetch failures are the Google Fonts CSS in the offline audit sandbox (ERR_SOCKS_CONNECTION_FAILED), unrelated to audio",
+          "File sizes are consistent with displayed durations (e.g. 14-nylons-alert.mp3 9,161,133 bytes at ~64 kbps ~= 1145 s shown as 19:05; all 9 land within a few KB of 64 kbps x declared seconds)",
+          "The remaining 9 tracks have no src and play via the silent-placeholder timer path; screenshot 2026-10-19T19-46-38Z observe-012.png shows 'Stellar Voyage' live with now-bar 'Now playing · silent placeholder' and elapsed '0:09 / 5:03', confirming that path works"
+        ],
+        "summary": "All 9 audio links resolve to present, consistently sized MP3 files packaged into both published builds, and browser playback was directly observed working for at least one real recording ('Midnight Echoes', assets/01-midnight-echoes.mp3, elapsed timer advancing in a captured screenshot) plus the silent-placeholder path for unfilled tracks. No console errors or broken assets in any captured audit."
+      },
+      "direct_observations": [
+        "index.html TRACKS array: 9 entries carry src fields (assets/01-midnight-echoes.mp3, assets/08-the-green-room.mp3, assets/09-the-practice-room.mp3, assets/10-the-encore.mp3, assets/11-the-anniversary.mp3, assets/12-rain-on-the-windows.mp3, assets/13-pinned.mp3, assets/14-nylons-alert.mp3, assets/15-surrender-hours-chapter-one.mp3); 9 entries have no src and use the silent-placeholder timer path",
+        "All 9 MP3 filenames exist in all three locations (assets/, .space-build/assets/, .space-build-cvm/assets/) with identical byte sizes per location",
+        "Artifact is client-only static HTML; web_artifacts actions are unavailable (no server actions); inspection data DB is absent (evidence.json data:null, sqlite open failed as expected)",
+        "Audit screenshot 2026-10-19T19-46-38Z observe-010.png: Collection view, 'Midnight Echoes' card live with pause button, progress bar, now-bar 'Now playing', elapsed '0:12 / 8:51'",
+        "Audit screenshot 2026-10-19T19-46-38Z observe-012.png: 'Stellar Voyage' card live as silent placeholder, now-bar 'Now playing · silent placeholder', elapsed '0:09 / 5:03'",
+        "The most recent (20:00Z) audit probe summary: 6 acts OK, findings empty; all audits report ok=true, nav 200, console_errors empty, broken_assets empty",
+        "MP3 filenames do not match card titles (e.g. card 'Lunar Drift' plays assets/08-the-green-room.mp3; card 'Phantom Melody' plays assets/14-nylons-alert.mp3) — filenames preserved from the TTS compile, titles are the Secret Room track names"
+      ],
+      "preservation_requirements": [
+        "Keep all 9 MP3 files in assets/ and both build copies (.space-build/assets/, .space-build-cvm/assets/) byte-identical and in place — the player addresses them only via the relative 'assets/' path",
+        "Do not change the relative src path scheme in the TRACKS array; the player has no fallback for a moved or renamed file beyond stopping playback",
+        "Keep the 9 unfilled slots on the silent-placeholder path until real recordings exist — they currently render and play correctly without audio files"
+      ],
+      "recommended_modification": "No code or build modification is required to fix the audio links — they are wired and working. Optional improvement only if Robert wants it: label each card with the source recording it plays (e.g. 'Lunar Drift · from the-green-room.mp3') since filenames don't match card titles; this would need a builder edit to index.html, so it should wait for his tap.",
+      "source_derived_hypotheses": [
+        "The remaining 8 real recordings (slots 08–15) very likely play correctly too: they are packaged byte-identical to the proven slot 01, referenced by the same code path, and their sizes match their displayed durations — but this is not proven by captured evidence (rated probable, not confirmed)",
+        "The filename-vs-title mismatches are an intentional artifact of the PMC-648 TTS compile (original recording filenames preserved, Secret Room titles assigned to slots), not a wiring bug"
+      ],
+      "summary": "Audio-link test on the Bridge Login Flow artifact: all 9 audio links are correctly wired, every referenced MP3 exists in all three artifact locations with matching sizes, and captured browser evidence shows real playback working ('Midnight Echoes' playing with a live timer) plus the silent-placeholder path working for unfilled tracks. No console errors or broken assets in any audit. Verdict: audio links pass; only the other 8 real files lack individual playback captures.",
+      "unavailable_evidence": [
+        "Individual browser playback captures for the other 8 real recordings (08–15); only slot 01 ('Midnight Echoes') was captured playing",
+        "Binary integrity/ID3 inspection of the MP3 files (no shell access in this session to run ffprobe/decoder checks); decodability inferred from successful in-browser playback of slot 01 and size-vs-duration consistency",
+        "No network-level capture of audio file requests (audio fetches are same-origin and do not appear in the external-request ledgers of the audit captures)"
+      ]
+    },
+    "inspection_id": "702bf7f0-76d7-4729-a463-55fecdeb551b",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "61e4d98f-2c3e-40fb-be93-270beada6d57",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "15ebbe137eab63aa7c36ad62e5cff9b92e9e26206813c5aa98f709c62b788995"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "e95dfca9859827f0e1a57afe82c4f6ca777cdaaf7ad3e8216e8618c7795c7351"
+        }
+      ],
+      "slug": "bridge-login-flow",
+      "source_files": [
+        "assets/01-midnight-echoes.mp3",
+        "assets/08-the-green-room.mp3",
+        "assets/09-the-practice-room.mp3",
+        "assets/10-the-encore.mp3",
+        "assets/11-the-anniversary.mp3",
+        "assets/12-rain-on-the-windows.mp3",
+        "assets/13-pinned.mp3",
+        "assets/14-nylons-alert.mp3",
+        "assets/15-surrender-hours-chapter-one.mp3",
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "529f0e706ad94a383c96e26d14ce50743bf19afe5a79a8b48e7237f46b2b8f07"
+    },
+    "space_slug": "bridge-login-flow",
+    "status": "success",
+    "summary": "Audio-link test on the Bridge Login Flow artifact: all 9 audio links are correctly wired, every referenced MP3 exists in all three artifact locations with matching sizes, and captured browser evidence shows real playback working ('Midnight Echoes' playing with a live timer) plus the silent-placeholder path working for unfilled tracks. No console errors or broken assets in any audit. Verdict: audio links pass; only the other 8 real files lack individual playback captures."
+  }
+}

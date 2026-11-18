@@ -1,0 +1,25 @@
+name: pigeon_reply_check
+title: Pigeon reply check
+description: Check a scheduled pigeon update thread for the user reply before asserting no reply, and answer any reply found.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-1de0022f
+  - assistant-msg-54b3141c
+  - assistant-msg-d82d8ceb
+  - assistant-msg-dff2bc53
+  - message:401dc603
+  - assistant-msg-4b7ff84b
+  - scheduler_job:hourly-pigeon-and-update
+  measurement:
+    proxy_metric_id: pigeon_reply_miss_rate
+    success_criterion: Zero pigeon updates in the window assert no reply when a user reply arrived in the update thread or main conversation since the previous run, and each reply found is surfaced and answered in the next run.
+    window_days: 14
+  needs_review: false
+  rationale: 'On Nov 5 Robert replied by email twice and the pigeon runs missed both. His 3:17 PM Suggest reply to the 3:02 PM update went unanswered for about six hours because the afternoon pigeon checks missed it, his 8:14 PM message asked Did you get this Eve, and the 8:00 PM roundup line saying still no word was already out of date when sent. The correction recorded in the evidence was that pigeon runs must surface user replies in-thread, not just new mail, but no skill codified that rule. The system email-management skill says to read the whole thread before drafting a reply, which did not trigger here because the pigeon run was composing a new status update asserting absence, not drafting a reply. This new skill adds that missing trigger: search the update thread and the main conversation for the window since the last run before asserting no reply, and surface and answer any reply found. Other signals were rejected as not skill-fixable: the memory recurring failures and repeated handoff suppressions are counts with no named instruction defect, the hourly-github-usage-check failures say the Atlassian account is not connected and need a user action, the Eve Jira invite is blocked on the user password step, and the SQA nested workflow path is already ticketed as USS-1738 and USS-1739.'
+  review_after: 2026-11-20T13:30:13.240343+00:00
+  reviewed_at: 2026-11-06T13:30:13.240343+00:00
+  run_id: sirun_67fbce95a0d74efaa6b2453c2ee8e5a0

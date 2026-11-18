@@ -1,0 +1,31 @@
+{
+ "date": "2026-09-26",
+ "updated_at": "2026-09-26T22:10:34-04:00",
+ "backup": {
+  "path": "/Volumes/1TB Fast/Backups/2026-09-26",
+  "files": 33089,
+  "size": "~226 GB",
+  "verified": true
+ },
+ "sprint": "79",
+ "PMC-146": "Bridge UI restyle + Favorites/Links DB + Bookmark Manager merged (PR #41)",
+ "favorites_db": "/Users/pianomanuel/Documents/MainDB/favorites.db",
+ "ops_logs": {
+  "db": "hub/mainthing/data/ops_logs.db",
+  "rows": 26751,
+  "attached_as": "ops_logs"
+ },
+ "quarantine": {
+  "dbs": 45,
+  "db_quarantine": "/Volumes/SANDBOX 1/_WORK/GrokBot-Sandbox/db-quarantine-2026-09-26",
+  "night_clean_items": 6,
+  "night_clean": "/Volumes/SANDBOX 1/_WORK/GrokBot-Sandbox/clean-2026-09-26-night"
+ },
+ "tagged": {
+  "site": 28,
+  "db": 2,
+  "report": 10,
+  "backup": 1,
+  "folder": 3
+ }
+}

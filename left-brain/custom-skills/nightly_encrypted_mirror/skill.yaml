@@ -1,0 +1,22 @@
+name: nightly_encrypted_mirror
+title: Nightly encrypted workspace mirror
+description: Build, verify, and rotate the nightly encrypted workspace mirror so one writer, verified archives, and bounded disk stay true every night.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - db814a1e-1070-4cf5-9ab6-171d146af186
+  - 94d03d47-e144-48c8-bca6-26f011df01be
+  - assistant-msg-43ebed71-68c9-44c1-a3e7-9318c24630a1
+  - assistant-msg-b8b62a04-868c-d3ac-b5ba-2d73dffc8112
+  measurement:
+    proxy_metric_id: nightly_workspace_mirror_healthy_run_rate
+    success_criterion: At least 10 of 14 nightly runs log a complete line with structural verification exit 0, zero archives are promoted to the trusted slot without a passing verification, and zero corrupt archives result from concurrent writers.
+    window_days: 14
+  needs_review: false
+  rationale: 'The nightly encrypted workspace mirror has failed the same way repeatedly across Oct 20 to Oct 22: the Oct 21 06:24 generation came out corrupt because two racing jobs wrote the same archive file (decryption failed near 19,800 entries), so the gate passed on the older Oct 16 archive instead; tonight''s generation only reached ''verified intact'' through a manual re-run of the structural check after a runtime restart killed the mirror script mid-verification with no ''complete'' log line; the 6h security watchdog fired false-positive anomalies (''free disk dropped 23290 MiB'', ''workspace grew 23260 MiB'') that turned out to be the authorized mirror itself; and the prune of old generations never runs when the mirror does not complete, leaving a failed 7.8 GB untrusted archive on an 82% full disk. The mechanism is missing single-writer discipline, verification decoupled from the run, and trust rotated without a completion signal. A reusable runbook skill teaches every future mirror run to lock the writer, verify before trusting, and prune only after verified success, so these three failure modes stop recurring. Repair: the lock rule now requires staleness detection (holder PID and heartbeat recorded in the lock, dead or expired locks treated as stale and broken before the exit-if-held rule applies), because the evidence documents worker kills leaving runs dead mid verification and a lock with no staleness handling would freeze the mirror permanently after the first killed run.'
+  review_after: 2026-11-05T09:31:32.972219+00:00
+  reviewed_at: 2026-10-22T09:31:32.972219+00:00
+  run_id: sirun_f62a4e538a854d07a314ef32b35b5c3e

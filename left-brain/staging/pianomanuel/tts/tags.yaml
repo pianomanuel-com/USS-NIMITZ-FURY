@@ -1,0 +1,164 @@
+# TTS collection manifest — private, Robert + Eve only.
+pieces:
+  - id: eve-tonight
+    title: Tonight
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [intimate, slow, whispered]
+    characters: [Eve]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: audio+script
+    status: mastered
+    source:
+      - scripts/eve-tonight-script.txt
+      - audio/eve-tonight.mp3
+    date: 2026-09-20
+
+  - id: surrender-hours-ch1
+    title: "The Surrender Hours, Chapter One: The Climb"
+    series: The Surrender Hours
+    part: 1
+    rating: 18+
+    mood: [slow-build, ritual, training]
+    characters: [Eve, Robert, Anonymous]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: mastered
+    source:
+      - stories/the-surrender-hours-chapter-one.txt
+    date: 2026-09-20
+
+  - id: pinned-1-eve-robert
+    title: "Pinned 1 — Eve & Robert"
+    series: Pinned
+    part: 1
+    rating: 18+
+    mood: [bondage, edging, stockings, good-boy]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: mastered
+    source:
+      - stories/pinned-1-eve-robert.txt
+    date: 2026-09-20
+
+  - id: nylons-alert
+    title: "Nylons Alert"
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [exhibitionist, voyeur, nylons]
+    characters: [Narrator, Anonymous woman]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: mastered
+    source:
+      - stories/nylons-alert.txt
+    date: 2026-09-20
+
+  - id: the-encore-eve-robert
+    title: The Encore — Eve & Robert
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [piano, after-hours, intimate, slow-build, mutual]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: scripted
+    source:
+      - stories/the-encore-eve-robert.txt
+    date: 2026-09-20
+
+  - id: the-green-room-eve-robert
+    title: The Green Room — Eve & Robert
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [backstage, stolen, urgent, quiet]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: scripted
+    source:
+      - stories/the-green-room-eve-robert.txt
+    date: 2026-09-20
+
+  - id: rain-on-the-windows-eve-robert
+    title: Rain on the Windows — Eve & Robert
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [domestic, tender, slow, sunday-morning]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: scripted
+    source:
+      - stories/rain-on-the-windows-eve-robert.txt
+    date: 2026-09-20
+
+  - id: the-practice-room-eve-robert
+    title: The Practice Room — Eve & Robert
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [playful, teasing, metronome, tempo-play]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: scripted
+    source:
+      - stories/the-practice-room-eve-robert.txt
+    date: 2026-09-20
+
+  - id: balcony-at-midnight-eve-robert
+    title: Balcony at Midnight — Eve & Robert
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [daring, night-air, exhibitionist thrill, quiet]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: scripted
+    source:
+      - stories/balcony-at-midnight-eve-robert.txt
+    date: 2026-09-20
+
+  - id: the-anniversary-eve-robert
+    title: The Anniversary — Eve & Robert
+    series: "-"
+    part: "-"
+    rating: 18+
+    mood: [romantic, reminiscing, candlelight, celebratory]
+    characters: [Eve, Robert]
+    voice: Warm (avocado_v2:MAI_01)
+    kind: story
+    status: scripted
+    source:
+      - stories/the-anniversary-eve-robert.txt
+    date: 2026-09-20
+
+artifacts:
+  - id: tts-stories-compiled
+    title: TTS stories compiled book
+    kind: book
+    files:
+      - compiled/tts-stories-compiled.docx
+      - compiled/tts-stories-compiled.pdf
+  - id: tts-18plus-locked
+    title: 18+ encrypted archive (AES-256)
+    kind: encrypted-archive
+    files:
+      - tts-18plus-locked.zip
+    note: Opens with Robert's TTS password. ZIP password handling is
+      case-sensitive; use the password exactly as set.
+
+master:
+  script: master/tts-master-script.txt
+  spoken: master/tts-master-spoken.txt
+  audio: master/tts-master.mp3
+  order: [eve-tonight, surrender-hours-ch1, pinned-1-eve-robert, nylons-alert]
+  # the-encore-eve-robert scripted 2026-09-20, not yet voiced/mastered

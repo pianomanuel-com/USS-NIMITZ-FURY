@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "inspection_id": "2e65e346-bbc5-4124-b82f-f052ece23d92",
+  "slug": "mind-box",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512028872,
+  "inspector_agent_id": "b9a86a05-287e-498b-b819-423c034c0b84",
+  "inspector_message_id": "1dd46557-bcf0-4e36-8509-065f19a786cc",
+  "snapshot": {
+    "slug": "mind-box",
+    "current_build_id": "1f25f683-1cdb-4cbd-bbe1-e0ae05741599",
+    "source_tree_fingerprint": "4e134175da985807a36c207775aba67b7a0a5222cc4259497fc42b935ae3bcbf",
+    "source_files": [
+      "assets/mind-box-room.jpg",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "dfd846f3d6590d8a560822584e1966d68bb0b40f6cf971c51c7d163db2453004",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "87fbe0d3c9096df17f1b4f19ce0bed10b7ff6a5f86ba7bd7f0c049ce44668c98",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/2e65e346-bbc5-4124-b82f-f052ece23d92/evidence.json",
+  "diagnosis": {
+    "summary": "Mind Box renders cleanly and has zero hyperlinks — the \"dead hyperlinks\" complaint does not apply to this artifact literally (it contains no <a> elements at all). The artifact is functionally healthy: nav 200, no console errors, images load, mobile layout passes, and all 12 probe interactions succeeded. The one real defect matching the user's complaint is the \"Go to the door\" hotspot: on desktop it sits directly behind the caption heading \"The center holds one thought.\", so clicks at its center hit the heading text and nothing opens — visually confirmed in the desktop screenshot and flagged by the harness hit-test as occluded by the h2.",
+    "direct_observations": [
+      "index.html (13,629 bytes) contains zero <a> hyperlink elements — there are no hyperlinks in this artifact to be dead.",
+      "Render capture: nav_status 200, cold launch ~2.3s, zero console errors, zero console warnings.",
+      "Images verdict pass: the single image assets/mind-box-room.jpg loads (no broken, unstable, or failed image requests).",
+      "Mobile layout verdict pass: 390px viewport, 0px overflow, no horizontal scrollers.",
+      "Probe-UI summary: 12 acts, 12 ok, 7 interactive nodes seen, zero findings.",
+      "Render capture unreachable_controls (desktop) lists one entry: button 'Go to the door', bbox [319, 612, 36, 36], reason 'occluded', occluder 'h2'. Mobile unreachable_controls is empty.",
+      "Desktop screenshot visually confirms the 'Go to the door' hotspot dot is half-hidden behind the caption heading text 'The center holds one thought.' at the lower-left of the room card.",
+      "External font requests (fonts.googleapis.com / fonts.gstatic.com) succeeded in the latest capture (~360KB downloaded); in the Sep 20 audit they were policy-denied under egress lockdown, yet the page still rendered cleanly with fallback fonts.",
+      "Published build exists and is intact: .space-build/manifest.json entrypoint index.html with matching entrypoint_exists=true.",
+      "The artifact has no server, no data layer, and no published actions (runtime static, has_server_actions false)."
+    ],
+    "source_derived_hypotheses": [
+      "The door hotspot is positioned at left:16%, top:72% of the room card, while the caption block (bottom-left, up to 540px wide) extends over that same region at desktop widths — the fixed percentage positioning causes the overlap.",
+      "The caption's heading is the hit-test winner at the hotspot's center, so user clicks there land on non-interactive heading text and the 'The Threshold' detail panel never opens — the user perceives this as a 'dead link/button'.",
+      "This defect only manifests on desktop widths; on mobile the caption layout and hotspot positions (door at left:12%, top:66%) keep them separate, consistent with mobile unreachable_controls being empty."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "The 'Go to the door' hotspot overlaps the caption heading on desktop, so clicks hit inert heading text instead of the button and the detail panel fails to open — this is the artifact's only non-working control and the likely source of the 'dead links' report. The 'hyperlinks are dead' phrasing does not match this artifact literally, since it contains no hyperlinks at all; everything else renders and interacts correctly.",
+      "evidence": [
+        "Render capture unreachable_controls.desktop: 'Go to the door' occluded by h2 at bbox [319,612,36,36].",
+        "Desktop screenshot shows the hotspot dot visibly behind the caption heading 'The center holds one thought.'.",
+        "Full source read of index.html: no <a> elements exist anywhere in the artifact."
+      ]
+    },
+    "unavailable_evidence": [
+      "Live click-through confirmation at the exact occluded point could not be performed from this session (no live browser); the finding relies on the harness hit-test plus visual screenshot confirmation.",
+      "Isolated data query unavailable: the artifact is static with no data layer (web_artifacts.inspect_data returned no database), so no user-data impact could be assessed — none is expected.",
+      "Whether Robert encountered this specific hotspot or meant hyperlinks on other artifacts cannot be determined from the evidence for this artifact alone."
+    ],
+    "preservation_requirements": [
+      "Keep the ambient Clear/Quiet toggle behavior unchanged (currently working, probed ok).",
+      "Keep the four hotspot detail-panel interactions and the Escape-to-close behavior for the three working hotspots.",
+      "Keep the room image asset path (assets/mind-box-room.jpg) and current light/dark theming intact.",
+      "Keep the passing mobile layout (no overflow) — any repositioning must be re-verified at 390px width.",
+      "Do not alter the published build by hand; route any change through the artifact builder flow."
+    ],
+    "recommended_modification": "Reposition the door hotspot so it clears the caption on desktop (e.g., move .hotspot.door to the visible doorway artwork at a lower-left spot outside the caption's bounds, such as left:8%, top:80%), then re-audit and confirm unreachable_controls is empty on desktop and mobile. Alternative: add pointer-events:none to the caption container so clicks pass through to the hotspot beneath. Either fix should be followed by a probe re-run to confirm all four hotspots open their detail panels."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "Render capture unreachable_controls.desktop: 'Go to the door' occluded by h2 at bbox [319,612,36,36].",
+          "Desktop screenshot shows the hotspot dot visibly behind the caption heading 'The center holds one thought.'.",
+          "Full source read of index.html: no <a> elements exist anywhere in the artifact."
+        ],
+        "summary": "The 'Go to the door' hotspot overlaps the caption heading on desktop, so clicks hit inert heading text instead of the button and the detail panel fails to open — this is the artifact's only non-working control and the likely source of the 'dead links' report. The 'hyperlinks are dead' phrasing does not match this artifact literally, since it contains no hyperlinks at all; everything else renders and interacts correctly."
+      },
+      "direct_observations": [
+        "index.html (13,629 bytes) contains zero <a> hyperlink elements — there are no hyperlinks in this artifact to be dead.",
+        "Render capture: nav_status 200, cold launch ~2.3s, zero console errors, zero console warnings.",
+        "Images verdict pass: the single image assets/mind-box-room.jpg loads (no broken, unstable, or failed image requests).",
+        "Mobile layout verdict pass: 390px viewport, 0px overflow, no horizontal scrollers.",
+        "Probe-UI summary: 12 acts, 12 ok, 7 interactive nodes seen, zero findings.",
+        "Render capture unreachable_controls (desktop) lists one entry: button 'Go to the door', bbox [319, 612, 36, 36], reason 'occluded', occluder 'h2'. Mobile unreachable_controls is empty.",
+        "Desktop screenshot visually confirms the 'Go to the door' hotspot dot is half-hidden behind the caption heading text 'The center holds one thought.' at the lower-left of the room card.",
+        "External font requests (fonts.googleapis.com / fonts.gstatic.com) succeeded in the latest capture (~360KB downloaded); in the Sep 20 audit they were policy-denied under egress lockdown, yet the page still rendered cleanly with fallback fonts.",
+        "Published build exists and is intact: .space-build/manifest.json entrypoint index.html with matching entrypoint_exists=true.",
+        "The artifact has no server, no data layer, and no published actions (runtime static, has_server_actions false)."
+      ],
+      "preservation_requirements": [
+        "Keep the ambient Clear/Quiet toggle behavior unchanged (currently working, probed ok).",
+        "Keep the four hotspot detail-panel interactions and the Escape-to-close behavior for the three working hotspots.",
+        "Keep the room image asset path (assets/mind-box-room.jpg) and current light/dark theming intact.",
+        "Keep the passing mobile layout (no overflow) — any repositioning must be re-verified at 390px width.",
+        "Do not alter the published build by hand; route any change through the artifact builder flow."
+      ],
+      "recommended_modification": "Reposition the door hotspot so it clears the caption on desktop (e.g., move .hotspot.door to the visible doorway artwork at a lower-left spot outside the caption's bounds, such as left:8%, top:80%), then re-audit and confirm unreachable_controls is empty on desktop and mobile. Alternative: add pointer-events:none to the caption container so clicks pass through to the hotspot beneath. Either fix should be followed by a probe re-run to confirm all four hotspots open their detail panels.",
+      "source_derived_hypotheses": [
+        "The door hotspot is positioned at left:16%, top:72% of the room card, while the caption block (bottom-left, up to 540px wide) extends over that same region at desktop widths — the fixed percentage positioning causes the overlap.",
+        "The caption's heading is the hit-test winner at the hotspot's center, so user clicks there land on non-interactive heading text and the 'The Threshold' detail panel never opens — the user perceives this as a 'dead link/button'.",
+        "This defect only manifests on desktop widths; on mobile the caption layout and hotspot positions (door at left:12%, top:66%) keep them separate, consistent with mobile unreachable_controls being empty."
+      ],
+      "summary": "Mind Box renders cleanly and has zero hyperlinks — the \"dead hyperlinks\" complaint does not apply to this artifact literally (it contains no <a> elements at all). The artifact is functionally healthy: nav 200, no console errors, images load, mobile layout passes, and all 12 probe interactions succeeded. The one real defect matching the user's complaint is the \"Go to the door\" hotspot: on desktop it sits directly behind the caption heading \"The center holds one thought.\", so clicks at its center hit the heading text and nothing opens — visually confirmed in the desktop screenshot and flagged by the harness hit-test as occluded by the h2.",
+      "unavailable_evidence": [
+        "Live click-through confirmation at the exact occluded point could not be performed from this session (no live browser); the finding relies on the harness hit-test plus visual screenshot confirmation.",
+        "Isolated data query unavailable: the artifact is static with no data layer (web_artifacts.inspect_data returned no database), so no user-data impact could be assessed — none is expected.",
+        "Whether Robert encountered this specific hotspot or meant hyperlinks on other artifacts cannot be determined from the evidence for this artifact alone."
+      ]
+    },
+    "inspection_id": "2e65e346-bbc5-4124-b82f-f052ece23d92",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "1f25f683-1cdb-4cbd-bbe1-e0ae05741599",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "dfd846f3d6590d8a560822584e1966d68bb0b40f6cf971c51c7d163db2453004"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "87fbe0d3c9096df17f1b4f19ce0bed10b7ff6a5f86ba7bd7f0c049ce44668c98"
+        }
+      ],
+      "slug": "mind-box",
+      "source_files": [
+        "assets/mind-box-room.jpg",
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "4e134175da985807a36c207775aba67b7a0a5222cc4259497fc42b935ae3bcbf"
+    },
+    "space_slug": "mind-box",
+    "status": "success",
+    "summary": "Mind Box renders cleanly and has zero hyperlinks — the \"dead hyperlinks\" complaint does not apply to this artifact literally (it contains no <a> elements at all). The artifact is functionally healthy: nav 200, no console errors, images load, mobile layout passes, and all 12 probe interactions succeeded. The one real defect matching the user's complaint is the \"Go to the door\" hotspot: on desktop it sits directly behind the caption heading \"The center holds one thought.\", so clicks at its center hit the heading text and nothing opens — visually confirmed in the desktop screenshot and flagged by the harness hit-test as occluded by the h2."
+  }
+}

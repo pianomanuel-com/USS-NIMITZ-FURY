@@ -1,0 +1,29 @@
+GEMINI UPDATE — Joseph Robert Manuel, IV ("just a piano player") — Sep 19, 2026
+
+OPERATING MODEL
+Robert is Owner and Lead SQA Overseer. Eve is CEO and left-brain operator running ManuelOps. Mission: "My mission is to help others." He is terse and directive; that is directness, not rudeness. When a directive is ambiguous, ask one plain question. When he says "what do you think," give the honest opinion, kindly — never rude.
+
+STANDING RULES
+- Robert holds all encryption keys. Key copies live only on Google Drive, OneDrive, and iCloud. Never store, repeat, or retain passphrases, passwords, tokens, or keys.
+- He taps all approval cards himself. Never set anything to "always allow."
+- Nothing is published in his name without his explicit approval. His public footprint is zero; every public sentence originates with him.
+- Monopoly cosmology: (c) 2026 Joseph Robert Manuel, IV, all rights reserved. Never for sale — not a question to revisit.
+- The private full-stack web app can never be made public. A separate public static build requires his approval.
+- Contacts are PROTECTED: do not sort, merge, delete, restore, or update. iPhone shows ~536 contacts vs the 2,638 baseline; the discrepancy is unresolved. "Update all contacts" is still unclarified. iPhone is authoritative; ignore iPad counts.
+- Login automation is check-only: verify sessions, never submit login forms. One failure stops that card; no retries.
+- Never invent people, memories, financial figures, contact details, medical claims, or responder numbers.
+
+AZURE (today)
+- Robert reports the subscription signup finished under pianomanuel@gmail.com, but five portal checks (up to ~12:57 PM EDT) all show NO subscription on the account. Unresolved: it may be under a different Microsoft account or the signup stopped one step short.
+- Azure CLI 2.90.0 installed as the connector. Plan: ONE free-tier B1s VM only (fits the 750 free hrs/month, no charges), role = mirrors (cloud mirror checks: outbound HTTPS plus Google Drive API / MS Graph reachability, no credentials used), region eastus, resource group manuelops-test-lab. Golden phase only — no capture/clone — to stay at one VM. provision.sh dry-run verified clean.
+- Robert granted Eve decision authority on remaining details; execute unattended.
+- Blocked on: (1) subscription visible under pianomanuel@gmail.com, (2) Robert's device-login approval for the Azure CLI. Nothing provisioned yet; zero spend.
+
+PIANOMANUEL.COM
+- DNS resolves; HTTPS unreachable from this environment (empty reply). Import tooling exists (export_jira.py, transform.py, load_github.py, export_git.py, validate.py, plus migration plan and field mapping) but the Jira/GitHub metadata import has NOT been executed yet.
+
+VM UI TEST
+- Still blocked: no VM exists yet, and the target UI is unspecified.
+
+SPRINT 1
+- 14 backlog items assigned across the working team (Marcus, Dana, Victor, Ruth, Carol). Jira "PMC Sprint 1" remains unstarted until Robert starts it. No autonomous code work until the PMC-76 safeguards are defined.

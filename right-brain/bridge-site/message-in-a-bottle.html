@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message in a Bottle — Bottle Log — Piano Manuel</title>
+<meta name="description" content="Message in a Bottle — the USS-NIMITZ-FURY protected-mail feature and its Bottle Log. A protected email is a message in a bottle: sealed, addressed to one named recipient, cast to them alone.">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --panel: #121828;
+    --accent: #4d9fff;
+    --accent-dim: #2a5f9e;
+    --text: #e8ecf4;
+    --text-dim: #8a94a8;
+    --gold: #d4a843;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7;
+  }
+  header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+  }
+  header h1 {
+    font-size: 1.9rem; font-weight: 300; letter-spacing: 0.35em;
+    text-transform: uppercase;
+  }
+  header h1 span { color: var(--gold); }
+  header p { color: var(--text-dim); margin-top: 0.5rem; font-size: 0.95rem; letter-spacing: 0.05em; }
+  main {
+    max-width: 800px; margin: 1rem auto; padding: 0 1rem 2rem;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid rgba(212,168,67,0.45);
+    border-radius: 14px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  .card h2 {
+    letter-spacing: 0.2em; text-transform: uppercase;
+    font-size: 1.05rem; color: var(--gold); font-weight: 400;
+    margin-bottom: 1rem;
+  }
+  .card p { margin-bottom: 0.9rem; }
+  .card a { color: var(--accent); }
+  table.log { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+  table.log th, table.log td {
+    text-align: left; padding: 0.55rem 0.6rem;
+    border-bottom: 1px solid rgba(212,168,67,0.25);
+    font-size: 0.92rem; vertical-align: top;
+  }
+  table.log th {
+    color: var(--gold); letter-spacing: 0.15em; text-transform: uppercase;
+    font-size: 0.75rem; font-weight: 400;
+  }
+  .back { text-align: center; margin-top: 1rem; }
+  .back a {
+    color: var(--gold); text-decoration: none;
+    border: 1px solid rgba(212,168,67,0.45); border-radius: 8px;
+    padding: 0.6rem 1.4rem; display: inline-block; letter-spacing: 0.15em;
+    text-transform: uppercase; font-size: 0.8rem;
+  }
+  .back a:hover { border-color: var(--gold); box-shadow: 0 0 16px rgba(212,168,67,0.3); }
+  footer {
+    text-align: center; padding: 2rem 1rem;
+    color: var(--text-dim); font-size: 0.8rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Message in a <span>Bottle</span></h1>
+  <p>Protected mail of the USS-NIMITZ-FURY — sealed, addressed, cast to one recipient alone.</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>The Feature</h2>
+    <p><strong>A protected email is a message in a bottle.</strong></p>
+    <p>Some letters are not postcards. A bottle is sealed — the documents inside are
+    password-protected and watermarked DRAFT — addressed to one named recipient, and cast
+    to them alone by shared link and email. Only the person it was written for holds the
+    password, and it is given separately — never inside the bottle, never in the log.</p>
+    <p>The Bottle Log below records that a bottle sailed: the date, the recipient, and the
+    class of contents. It never records what the letter says, and never the password.</p>
+  </div>
+
+  <div class="card">
+    <h2>Bottle Log</h2>
+    <table class="log">
+      <tr><th>Date</th><th>Recipient</th><th>Contents (class)</th><th>Seal &amp; route</th></tr>
+      <tr>
+        <td>October 20, 2026</td>
+        <td>Maggie Manuel</td>
+        <td>Personal letter package — draft letter (Word + PDF) with full r&eacute;sum&eacute;</td>
+        <td>Password-protected, DRAFT watermark; shared Drive links + email</td>
+      </tr>
+    </table>
+  </div>
+
+  <p class="back"><a href="index.html">Return to the Bridge</a></p>
+</main>
+
+<footer>
+  &copy; 2026 Joseph Robert Manuel, IV. All rights reserved.<br>
+  <span style="font-size:0.75rem">A starship bridge, rendered in 2D. No 3D. No greeters. Just the music.</span>
+</footer>
+
+</body>
+</html>

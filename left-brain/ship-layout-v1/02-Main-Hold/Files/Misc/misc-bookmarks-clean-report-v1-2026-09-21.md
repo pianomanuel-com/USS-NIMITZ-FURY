@@ -1,0 +1,193 @@
+# Bookmarks clean — 2026-09-21 (corrected run)
+- Sources: Safari HTML (1778) + Chrome JSON (5459) = 7237 in
+- Duplicates removed: 5257 (kept first occurrence; final kept from Safari: 1770, from Chrome: 210)
+- Junk removed (file://, chrome://, chrome-extension://, empty, localhost): 17
+- Age-based removal: NONE (Robert's clarified order: delete dead links only, never by date or folder name)
+- Dead links removed (DNS fail / connection refused / HTTP 404/410 only; timeouts, 401/403, 429, login pages kept): 160
+- Protected Gloria/Spitfire/Vocals kept regardless of check results: 40 (of which tested dead but kept: 1)
+- **Final: 1803 bookmarks in one root folder 'Bookmarks', 9 subfolders**
+- Reconciliation: 7237 in − 5257 dupes − 17 junk − 160 dead = 1803 (final 1803)
+
+## Dead links removed
+- NYC Weather: Winter storm warning for the Tri-State area | abc7ny.com — http://abc7ny.com/weather/accuweather-alert-winter-storm-warning/3228265
+- Sibelius (2) — http://avid.force.com/pkb/articles/faq/Avid-Webstore-Product-Download-Help
+- Brentwood Benson (2) — http://brentwoodbenson.com/Choral/Easter/The-Day-He-Wore-My-Crown/001AE051A0AF
+- Find Dell Service Tag with command line locally or remotely - Spiceworks — http://community.spiceworks.com/how_to/show/2490-find-dell-service-tag-with-command-line-locally-or-remotely
+- How do I configure my email - POP3 or IMAP Configuration (2) — http://help.register.com/app/answers/detail/a_id/3493/related/1
+- Buy band backing tracks Pre-Made for ableton | Jetset Sound — http://jetsetsound.com/las-vegas-mobile-recording-studio/buy-band-backing-tracks-pre-made-for-ableton-live-9-le-intro-and-suite
+- VMware KB Troubleshooting an MSI error during a VMware product or Tools installation (2) (3) — http://kb.vmware.com/selfservice/microsites/search.do?cmd=displayKC&docType=kc&docTypeID=DT_KB_1_1&externalId=1031302
+- KORG Software Bundle — http://korg-license-center.com/products/list.php
+- Log base 2- log calculator — http://logbase2.blogspot.com/2008/08/log-calculator.html
+- 923_obituaries.triblive.com_929_OBITUARIES_TRIBLIVE_COM_TribLIVE_Mobile_-_Obituaries — http://obituaries.triblive.com/m
+- Clever Devices Controller Work Assignments — http://sbliss.design/work-assignments
+- 1254_SHOP_IBANEZ_COM_Parts & Accessories, Acoustic Guitar Parts, Machine Heads | Hoshino U.S.A. - Ibanez — http://shop.ibanez.com/c/parts-accessories_acoustic-guitar-parts_machine-heads
+- 5ABB08F- 9V Battery Holder For EQ505/AEQ303 | Hoshino U.S.A. - Ibanez — http://shop.ibanez.com/p/5abb08f-9v-battery-holder-for-eq505-aeq303
+- SQL Server 2008 Installation Failure — http://social.msdn.microsoft.com/Forums/sqlserver/en-US/fdb33ba1-a67a-4cd7-bccb-90ac07a43e1c/sql-server-2008-installation-failure?forum=sqlsetupandupgrade
+- SQL Server 2008 Express SP 1 installation failed Process exited with code -2067922433 — http://social.technet.microsoft.com/Forums/en-US/f46cf008-f09c-47d7-9cd9-51d937d4ce44/sql-server-2008-express-sp-1-installation-failed-process-exited-with-code-2067922433?forum=sqlexpress
+- Deals and Offers — http://start.new.toshiba.com/offers/index.php
+- Line 6 Mobile Keys 49 Controller - Apple Store (U.S.) (2) — http://store.apple.com/us/product/H9326LL/A/line-6-mobile-keys-49-controller
+- EZXS55W Support EtherFast® 10 100 5-port Auto Sensing Switch (2) (3) — http://support.linksys.com/en-us/support/switches/EZXS55W
+- Aint No Grave Can Hold My Body Down Chords by Johnny Cash @ Ultimate-Guitar.Com — http://tabs.ultimate-guitar.com/j/johnny_cash/aint_no_grave_can_hold_my_body_down_crd.htm
+- product US-1641 TASCAM (2) — http://tascam.com/product/us-1641/downloads
+- 1466_THEBIZ_VARIETY_COM_Resume Management - VarietyMediaCareers… — http://thebiz.variety.com/c/resumes/index.cfm?site_id=7307
+- 1465_THEBIZ_VARIETY_COM_Jobs - director of music - VarietyMedia… (2) — http://thebiz.variety.com/c/search_results.cfm?t730=director+of+music&t731=&t732=&t735=&max=25&site_id=7307&search=Find+Jobs
+- 1569_USERS_ISR_IST_UTL_PT_users.isr.ist.utl.pt-~jmrs-teaching-orientations-2007_8-PedroPires-paper.pdf — http://users.isr.ist.utl.pt/~jmrs/teaching/orientations/2007_8/PedroPires/paper.pdf
+- Locations – Van Buren Community Mental Health — http://vbcmh.com/?page_id=6
+- American Guild of Organists (6) — http://www.agohq.org/profession/indexjobs.html
+- The Half Hour - Season 2, Ep. 3 - Erik Griffin - Full Episode | Comedy Central — http://www.cc.com/episodes/x1cf26/the-half-hour-erik-griffin-season-2-ep-203
+- Ministry Jobs, Church Jobs and Christian Employment Opportunities, Church Positions and Pastor Jobs – ChurchJobFinder.com — http://www.churchjobfinder.com/default.asp?msg=You%20are%20now%20logged%20in.
+- 184_CHURCHJOBFINDER_COM_Ministry Jobs, Church Jobs and Christian Employment Opportunities, Church Positions and Pastor J — http://www.churchjobfinder.com/default.asp?msg=You+are+now+logged+in.
+- Church Jobs & Pastor Jobs ChurchJobs.net - The #1 Christian Ministry Employment, Church Job Openings Search — http://www.churchjobs.net/index.html
+- Church Jobs & Pastor Jobs ChurchJobs.net - The #1 Christian Ministry Employment, Church Job Openings Search — http://www.churchjobs.net/index.html?
+- Church Jobs, Pastor Jobs, Listings, Min… (2) — http://www.churchstaffing.com/JobSeeker/WebMail.aspx
+- Grace Church Planning — http://www.communicatejesus.com/2011/04/10-reasons-my-church-uses-planning-center-online
+- No Title — http://www.delldisplaymanager.com/ddmsetup1903.exe
+- Sigelei 50W v2 Box Mod - Eciggity — http://www.eciggity.com/sigelei-50w-v2-box-mod
+- FDA 21 CFR 820 - Basic (2) — http://www.fda.gov/medicaldevices/resourcesforyou/industry/ucm126252.htm
+- Finale Music Composing & Notation Software (11) — http://www.finalemusic.com/default.aspx
+- TC Helicon VoiceLive 3 Extreme | GuitarCenter — http://www.guitarcenter.com/TC-Helicon-VoiceLive-3-Extreme-111267399-i4300300.gc
+- Guitar God Club - 10 Jammin' Learning Sites in One Club - Your Home For Guitar Mastery (2) — http://www.guitargodclub.com/login.php
+- Nobra Twincharger - Twin Motor Penis-Pulsator — http://www.happystim-usa.com/catalog/i553.html
+- Nobra ProToy Pulsator Vibrator — http://www.happystim-usa.com/catalog/i691.html
+- Higher Praise — http://www.higherpraise.com/index.htm
+- Watch Fringe John Noble in the Press Room online Hulu Plus (2) — http://www.hulu.com/watch/389060
+- Husqvarna Lawn Mowers HU725AWD BBC (2) — http://www.husqvarna.com/us/products/lawn-mowers/hu725awd-bbc/961450018
+- IK multimedia — http://www.ikmultimedia.com/mobile/userarea/index.php
+- iRig MIDI (2) — http://www.ikmultimedia.com/products/irigmidi/index.php?pp=irig-midi-aow
+- KORG Software Bundle (From Chrome) (4) — http://www.korg-license-center.com/products/list.php
+- 647_LG_COM_LG Help Library  Getting to Know your Air Purifier - AS401VGA1   LG U.S.A — http://www.lg.com/us/support/product-help/CT32001601-20150171166431-others
+- MoonPizzaBella - pizza bella coupons (2) — http://www.moonpizzabella.com/index.php/moon-pizza-bella-our-menu/moon-pizza-bella-coupons.html
+- 790_MUSIC_NORTHWESTERN_EDU_Emeriti Faculty Bienen School of Music - Northwestern University — http://www.music.northwestern.edu/faculty/emeriti-faculty
+- 789_MUSIC_NORTHWESTERN_EDU_Bernard J. Dobroski Bienen School of Music - Northwestern University — http://www.music.northwestern.edu/faculty/profiles/bernard-dobroski.html
+- 785_musiciansfriend.com_791_MUSICIANSFRIEND_COM_Line_6_AmpliFi_Musicians_Friend — http://www.musiciansfriend.com/pages/line-6-amplifi?source=3XFCBK4
+- 868_native-instruments.com_874_NATIVE-INSTRUMENTS_COM_Cubase_Guide_3 — http://www.native-instruments.com/knowledge/categories/Product+Operation+and+Tutorials/Sequencer+Guides/Cubase+Guide
+- Where should I install the VST plug-ins on my Windows computer — http://www.native-instruments.com/knowledge/questions/764/Where+should+I+install+the+VST+plug-ins+on+my+Windows+computer%3F
+- NBC News Falling Ice Closes Bridge — http://www.nbcnews.com/video/nbc-news/53951049
+- The Neat Company - Neat 5 Upgrade Instructions — http://www.neat.com/neat5softwareupgrade/new
+- Ovation Gallery — http://www.ovationgallery.com/specs/spec6string1127.htm
+- Pastoral Staff — http://www.saintjames-church.com/contacts.html
+- How it Works — http://www.singhymns.net/how-it-works
+- Cubase 6 - Cubase 6 Updates and Downloads - http---www.steinberg.net- — http://www.steinberg.net/en/support/downloads/downloads_cubase_6.html
+- Your Orders, Serial Numbers, Registrati--- — http://www.store.cakewalk.com/b2cus/myaccount.aspx
+- 1532_UGADM_NORTHWESTERN_EDU_Majors, Minors, and Dual-Degree Program Office of Undergraduate Admission - Northwestern Uni — http://www.ugadm.northwestern.edu/academics/schools/bienen/majors-minors-and-dual-degree-program.html
+- Verizon Messages - Verizon Wireless (2) — http://www.verizonwireless.com/wcms/consumer/products/verizon-messages.html
+- flash website templates (10) — http://www.wix.com/flash_websites/fish_flash_website_templates
+- Search Results  Yamaha Manual Library — http://www.yamaha.co.jp/manual/english/result.php?div_code=
+- Finale (10) — https://account.makemusic.com/Account/Login?ReturnUrl=%2FOpenId%2FVerifyRequest
+- Finale (10) — https://account.makemusic.com/Account/Login?ReturnUrl=%2fOpenId%2fVerifyRequest
+- Microsoft account | Home — https://account.microsoft.com/?lang=en-US
+- Microsoft account | Home — https://account.microsoft.com?lang=en-US
+- Duplicate Calendars in Outlook 2010-2013 - Microsoft Community — https://answers.microsoft.com/en-us/msoffice/forum/msoffice_outlook/duplicate-calendars-in-outlook-20102013/08da8ae9-b095-4a6b-85a1-0991c27988ed
+- reMarkable — https://app.remarkable.com
+- Photos(175) — https://app.remarkable.com/document/d70c8c62-26bc-4d99-86cd-25d16b8cb303
+- reMarkable — https://app.remarkable.com/folder/612b80c1-ff25-4317-b339-e388ffb1abfa
+- reMarkable — https://app.remarkable.com/folder/home
+- My Information (2) — https://app.vsaex.visualstudio.com/me?mkt=en-US&campaign=o~msft~vscom~signin
+- Automatic Script — https://automaticscript.com/dashboard
+- https---bitbucket.org-account-user-sds-inc-projects-L3 — https://bitbucket.org/account/user/sds-inc/projects/L3
+- sds-inc - L3 SST — Bitbucket (4) — https://bitbucket.org/sds-inc/l3-sst
+- sds-inc - L3 SST - Downloads — Bitbucket (2) — https://bitbucket.org/sds-inc/l3-sst/downloads
+- sds-inc — Bitbucket — https://bitbucket.org/sds-inc/profile/projects
+- Case Search Action Screen (11) — https://dcr.alleghenycounty.us/CaseDetails.asp?AnotherCaseID=TRUE&CaseID=FD-08-007194&ComingFromWelcomeScreen=&BeginDate=&EndDate=&From=
+- Case Search Action Screen — https://dcr.alleghenycounty.us/CaseDetails.asp?AnotherCaseID=TRUE&CaseID=FD-08-007194&ComingFromWelcomeScreen=&BeginDate=&EndDate=&NoLoginRequired=true&From=
+- Select CaseID — https://dcr.alleghenycounty.us/SelectCaseID.asp?filename=Welcome.htm&NoLoginRequired=yes
+- Reading UNIX Manual Pages | Apple Developer Documentation — https://developer.apple.com/documentation/os/reading_unix_manual_pages
+- Big Sur 11.1~11.6.1 and Monterey 12.1~12.3.1 Support – j5create — https://en.j5create.com/pages/big-sur-monterey-support
+- How to Install Upgrades in the MacBook Pro 13-Inch Reti — https://eshop.macsales.com/installvideos/macbookpro_13_retinadisplay_late12_unibody?filter=ssd
+- How to install an SSD into a MacBook Pro 13-Inch with Retina Display — https://eshop.macsales.com/installvideos/macbookpro_13_retinadisplay_late12_unibody_ssd
+- pianomanuel/ManuelOps: ManuelOps primary database — Circles of Joy / Life Resume. Locked: major changes need Robert approval. — https://github.com/pianomanuel/ManuelOps
+- 494_HELP_OKTA_COM_Verify the Okta Browser Plugin is enabled on Internet Explorer  Okta — https://help.okta.com/en/prod/Content/Topics/Apps/Apps_and_SSO_Verifying_IE_Plugin_Enablement.htm
+- 538_ieonline.microsoft.com_540_IEONLINE_MICROSOFT_COM_Suggested_Sites_2 — https://ieonline.microsoft.com
+- 669_login.teamviewer.com_672_LOGIN_TEAMVIEWER_COM_TeamViewer_Management_Console — https://login.teamviewer.com
+- Home - My Visual Studio — https://my.visualstudio.com/?wt.mc_id=VSS_SubNurENT_V1_EML_257700_MYBanner
+- Home - My Visual Studio — https://my.visualstudio.com/Benefits/?mkt=en-us&workflowid=devprogram&wt.mc_id=o~msft~profile~lifecyclemail_devprogram_attach
+- Home - My Visual Studio (2) — https://my.visualstudio.com/Benefits?mkt=en-us&workflowid=devprogram&wt.mc_id=o~msft~profile~lifecyclemail_devprogram_attach
+- Home - My Visual Studio — https://my.visualstudio.com/Benefits?sg=3986e13b-fdc5-4630-be3a-f07d615e16c5
+- SDS My Visual Studio — https://my.visualstudio.com/Benefits?wt.mc_id=AID627893_EML_5150665
+- Product Keys - My Visual Studio — https://my.visualstudio.com/ProductKeys
+- Home - My Visual Studio — https://my.visualstudio.com?wt.mc_id=VSS_SubNurENT_V1_EML_257700_MYBanner
+- NetBeans IDE Java Quick Start Tutorial — https://netbeans.org/kb/docs/java/quickstart.html
+- Documents - OneDrive — https://omnicell-my.sharepoint.com/personal/6969_omnicell_com/_layouts/15/onedrive.aspx
+- https://omnicell.learn.com/learn6.asp?sessionid=3-11111158-590B-4B3E-B796-DC78ADCF1C49&courseid=7222&chapter=1&page=1&command=showpage&searchincourse=&DCT=&c=&mode=:CheckSessionTimeout — https://omnicell.learn.com/learn6.asp?sessionid=3-11111158-590B-4B3E-B796-DC78ADCF1C49&courseid=7222&chapter=1&page=1&command=showpage&searchincourse=&DCT=&c=&mode=
+- Employee LearnCenter -Powered by Taleo Learn — https://omnicell.learn.com/learncenter.asp?id=178411&sessionid=3-D4D15223-6D76-4ECC-8E6D-E07193803F0A&page=240
+- Employee LearnCenter -Powered by Taleo Learn — https://omnicell.learn.com/learncenter.asp?page=240&id=178411&sessionid=3-1E97C9EB-A87F-49D4-B8DA-BA6F0432DAD0
+- Omnicell U — https://omnicell.okta.com/home/bookmark/0oa4dn2u7eheklEXw297/2557?fromPlugin=true
+- Messenger - All Leather Travelers – Patricia Nash — https://patricianashdesigns.com/products/messenger-all-leather-travelers?variant=31424752746635
+- Welcome to ScanScore — https://scan-score.com/files/support/manual/WelcometoScanScore.html?goal=0_de7ed8cd4d-04b7378e83-192087837&mc_c=
+- Welcome to ScanScore — https://scan-score.com/files/support/manual/WelcometoScanScore.html?goal=0_de7ed8cd4d-04b7378e83-192087837&mc_cid=04b7378e83&mc_eid=1fe5e07742
+- Welcome to ScanScore — https://scan-score.com/files/support/manual/WelcometoScanScore.html?utm_source=ScanScore+-+Newsletter&utm_campaign=04b7378e83-%2301_ScanScore_FU_EN_COPY_01&utm_medium=email&utm_term=0_de7ed8cd4d-04b7378e83-192087837&goal=0_de7ed8cd4d-04b7378e83-192087837&mc_c
+- Welcome to ScanScore — https://scan-score.com/files/support/manual/WelcometoScanScore.html?utm_source=ScanScore+-+Newsletter&utm_campaign=04b7378e83-%2301_ScanScore_FU_EN_COPY_01&utm_medium=email&utm_term=0_de7ed8cd4d-04b7378e83-192087837&goal=0_de7ed8cd4d-04b7378e83-192087837&mc_cid=04b7378e83&mc_eid=1fe5e07742
+- Bucknell e-bill — https://secure.touchnet.com/C20464_tsa/web/logout.htm
+- Useful-Links — https://share.philips.com/sites/STS20130214153051/Pages/Useful-Links.aspx
+- I want to delete all photos from Google Photos - Google Photos Community — https://support.google.com/photos/thread/197868/i-want-to-delete-all-photos-from-google-photos?hl=en
+- iKeyboard 8X – Help Center — https://support.iconproaudio.com/hc/en-us/articles/115000882271-iKeyboard-8X
+- Native Instruments — https://support.native-instruments.com/hc/en-us
+- Native Access Error Message: "Download failed" (macOS) &#x2013; Native Instruments — https://support.native-instruments.com/hc/en-us/articles/15604117672349-Native-Access-Error-Message-Download-failed-macOS
+- My NI Software Does Not Appear in my DAW – Native Instruments — https://support.native-instruments.com/hc/en-us/articles/360017789138
+- Support : ToneWoodAmp Support — https://support.tonewoodamp.com/support/home
+- Video and PDF Manual - ToneWoodAmp Support — https://support.tonewoodamp.com/support/solutions/17000062039
+- [#21492] cannot upgrade firmware : ToneWoodAmp Support — https://support.tonewoodamp.com/support/tickets/21492
+- Favorites (17) — https://thepostmansknock.com/?download_file=12973&order=wc_order_5aa5d627eb59e&email=pianomanuel%40gmail.com&key=1ebd6a1de01e1f51ce6f6205a94418f7
+- Favorites (17) — https://thepostmansknock.com?download_file=12973&order=wc_order_5aa5d627eb59e&email=pianomanuel%40gmail.com&key=1ebd6a1de01e1f51ce6f6205a94418f7
+- Moleskine® — https://us.moleskine.com/en
+- 007 Norton Sunglasses By Barton Perreira - (Pre-order) - 007storeUS — https://usa.007store.com/products/007-norton-sunglasses-by-barton-perreira-pre-order
+- 1579_VERIFIED_CAPITALONE_COM_Sign In — https://verified.capitalone.com/auth/signin
+- Clever Devices NY Virtual Office — https://vpn.cleverdevices.com/cgi-bin/portal
+- Altitude University I Drone Pilot Training I Start Flying Today! — https://www.altitude-university.com/products/part-107-test-prep-course
+- 051_ALTITUDE-UNIVERSITY_COM_Altitude University I Drone Pilot Training I Start Flying Today! — https://www.altitude-university.com/products/part-107-test-prep-course/categories/1708524/posts/5734900
+- General Discussion - Aneros Community — https://www.aneros.com/community/forum/general-discussion
+- Forum | Aneros — https://www.aneros.com/newforum
+- Favorites — https://www.berklee.edu/sites/default/files/Music%20Careers%20in%20Dollars%20and%20Cents%202016-rh.pdf
+- Cinematic Composing Official Site — https://www.cinematiccomposing.com/library
+- Alcohol Soft - Online Store (8) — https://www.cleverbridge.com/284?scope=confirmation&transaction=c9XfkNagn6&id=Usb8bzrmf8
+- Doodly - Easily Create Whiteboard Doodle Videos In Minutes! — https://www.doodly.com/affiliates
+- E-Z PassAccount Manager (10) — https://www.ezpass.csc.paturnpike.com/AccountManagement/Summary.aspx
+- 395_fieldglass.net_396_FIELDGLASS_NET_fieldglass_Home — https://www.fieldglass.net/worker_desktop.do?sgjy=woc6xg8svp95heutk4ssjo2c30v5h5ck
+- Finale Music Composing & Notation Software — https://www.finalemusic.com/MyAccount/MySoftware.aspx
+- Martin GPC Special Performing Artist Grand Performance Ovangkol Acoustic-Electric Guitar Sunburst - Guitar Center — https://www.guitarcenter.com/Martin/GPC-Special-Performing-Artist-Grand-Performance-Ovangkol-Acoustic-Electric-Guitar.gc
+- Blues Solo Heatmap — https://www.guitarmasterymethod.com/download/Blues%20Solo%20Heatmap.pdf
+- Favorites (18) — https://www.guitarmasterymethod.com/lp/wp-content/uploads/2017/01/Blues-Solo-Heatmap-www.GuitarMasteryMethod.com_.pdf
+- Healy – Frequenzen für dein Leben — https://www.healyworld.net/en-us
+- Hand Therapy | Heritage Valley Health System — https://www.heritagevalley.org/pages/hand-therapy
+- hot metal horns — https://www.hotmetalhorns.com
+- Industry Night Pittsburgh | Pittsburgh Drink Specials | Private Party Rooms | Howl at the Moon — https://www.howlatthemoon.com/event/service-industry-night-pittsburgh
+- Band in a Box Pro 2019 Windows Upgrade from 2018 - Download — https://www.midi-store.com/Band-in-a-Box-Pro-2019-Windows-p/sku44073ug.htm
+- Sheet Music Downloads at Musicnotes.com — https://www.musicnotes.com/?signinSuccess=true&rc=1
+- Sheet Music Downloads at Musicnotes.com — https://www.musicnotes.com?signinSuccess=true&rc=1
+- NobraControl rhythm and sound control – Nobras Silicone-Dreams — https://www.nobra.de/en/digital-control/nobracontrol-rhythmus-und-soundsteuerung
+- ORCHESTRAL TOOLS — https://www.orchestraltools.com/register/check-email
+- 1013_PAWRADE_COM_Slater - Cavapoo Puppy 40010E | Pawrade — https://www.pawrade.com/puppies/cavapoo/40010e1ec1
+- PayPal — https://www.paypal.com/webapps/mpp/clickthru/backtoschool_logoutct_07312013?v=1.0&t=1378086012&fdata=JA0MW3IOVFFJRlhAH0VYWltlflJxZlZkFSAtUmt-XFtdUH9pfl0-PBBaZAplWX1QdwsBAn4FVFdMR0sTEDojOScBDEw1Pw8vE3QKIxALIT0lNQgNH3oXGTsgGm0FTi4SbCckLwB8SxUaGQlNH0NbXVptf1JjIQ
+- PayPal — https://www.paypal.com/webapps/mpp/clickthru/backtoschool_logoutct_07312013?v=1.0&t=1378086012&fdata=JA0MW3IOVFFJRlhAH0VYWltlflJxZlZkFSAtUmt-XFtdUH9pfl0-PBBaZAplWX1QdwsBAn4FVFdMR0sTEDojOScBDEw1Pw8vE3QKIxALIT0lNQgNH3oXGTsgGm0FTi4SbCckLwB8SxUaGQlNH0NbXVptf1JjIQIrEnR4XWp8X08ODyZlF3wbHCAic1swGHZXdwEGAidDUFdKR1VDG0FZWl5leVpjJQk2SyE9GyltWShIVQF9anQpMRIGJ1V.BS4COAUYCiZPQwUWHUhCaxQJT1wTKgFgYyhxQnF9Qmh9Wl5eUWpgaAF4eEFBNkxsHDkTNA&cks=MmE3OGRmMDEwNGQ2OTQ5ZjFkZDkxODM3ZWNhNDFjZDI
+- 1022_PDFDRIVE_COM_The Firehouse Jazz Band - Dixieland Fake Book - PDF Drive — https://www.pdfdrive.com/the-firehouse-jazz-band-dixieland-fake-book-d37907583.html
+- PGMUSIC.COM: My Account — https://www.pgmusic.com/mm5/merchant.mvc?Session_ID=5e647c76b2cef2f7ec271bad5b0f6359
+- PGMUSIC.COM: My Account — https://www.pgmusic.com/mm5/merchant.mvc?Session_ID=5e647c76b2cef2f7ec271bad5b0f6359&
+- PGMUSIC.COM: My Products — https://www.pgmusic.com/mm5/merchant.mvc?Session_ID=fe495ba934fc14cb8c95f42353869fda&Screen=MYPROD&Store_Code=pgmusic
+- 1099_PSYCHOLOGYTODAY_COM_Marissa Mateer, Clinical Social Work/Therapist, Sewickley, PA, 15143 | Psychology Today — https://www.psychologytoday.com/us/therapists/anxiety/pa/moon-township/363402?sid=5f1077f9a1c8d&spec=415&ref=7&rec_next=1&p=1
+- Flight School - Getting Started | Skydio — https://www.skydio.com/flight-school/category/getting-started
+- Favorites (From Chrome) (3) — https://www.stihlusa.com/WebContent/CMSFileLibrary/InstructionManuals/fs44-trimmer-instruction-manual.pdf
+- Documents | Stockpile - Your Favorite Stocks By The Dollar — https://www.stockpile.com/documents
+- My Systems — https://www.uaudio.com/my/systems/index/systemId/791449
+- My.Uaudio - UAD Registration — https://www.uaudio.com/my/systems/registration/step/install
+
+## Protected links that tested dead but were kept anyway
+- Hans Zimmer Piano — Spitfire Audio — https://www.spitfireaudio.com/virtual-instruments/hans-zimmer-piano
+
+## Junk removed
+- chrome-extension://bfhkfdnddlhfippjbflipboognpdpoeh/options.html — chrome-extension://bfhkfdnddlhfippjbflipboognpdpoeh/options.html
+- My LastPass Vault — chrome-extension://hdokiejnpimakedhajhdlcegeplioahd/vault.html
+- Download History — chrome://downloads
+- Imported Bookmarks from Edge — chrome://extensions/
+- New Tab — chrome://newtab
+- Google Password Manager — chrome://password-manager/passwords
+- file:///Users/pianomanuel/Desktop/Safari%20Bookmarks.html — file:///Users/pianomanuel/Desktop/Safari%20Bookmarks.html
+- Bookmarks — file:///Users/pianomanuel/Desktop/bookmarks_6_29_24.html
+- pianomanel.com — Crossref Index — file:///Users/pianomanuel/Desktop/crossref_index.html
+- pianomanel.com — Unattended Control Center — file:///Users/pianomanuel/Desktop/pianomanel.com.html
+- pianomanel.com — Tags + Significant Issues — file:///Users/pianomanuel/Desktop/pianomanel.com/index.html
+- pianomanel.com — Hub — file:///Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/index.html
+- Unified Control — Single Site — file:///Users/pianomanuel/Downloads/Unified-Control-Center.html
+- Safari Bookmarks.html — file:///Users/robertmanuel/Desktop/Safari%20Bookmarks.html
+- Sibelius Ultimate 2024.10 - Standard menus and shortcuts — file:///Users/robertmanuel/Documents/Sibelius%20Shortcuts%20-%20Standard%20menus%20and%20shortcuts.html
+- Creehan — http://localhost
+- Suggested Sites — javascript:void(0)

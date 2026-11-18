@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "inspection_id": "c4647325-f2d3-443b-a675-7c55f4351607",
+  "slug": "bubble-of-life-level-three-video",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791511957798,
+  "inspector_agent_id": "4326e551-2e18-4c92-b8ab-40c1b50ce961",
+  "inspector_message_id": "d6160107-d33d-4cd0-abc9-494ea0f6fd44",
+  "snapshot": {
+    "slug": "bubble-of-life-level-three-video",
+    "current_build_id": "1d9a1de4-a28e-4446-98ba-7c0ef1b12f44",
+    "source_tree_fingerprint": "9f15467df3b36cee759441e7a9383828f355372985816be8d6373fe0c56124d0",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "ed30aac779585b96bb308160262fdbcd79207fd33d1ecdf5789a6fdfc6fc2854",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "a5e82604658ea0d78880bec7ce477024ad593aa6491167b6f89cc238cd4222f3",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/c4647325-f2d3-443b-a675-7c55f4351607/evidence.json",
+  "diagnosis": {
+    "summary": "This artifact is healthy and unaffected by the \"dead hyperlinks\" complaint: it is a fully self-contained single-file static page that contains zero hyperlinks and makes zero external requests. Render capture (Oct 8, 2026) shows nav 200, no console errors, no broken assets, all interactive probes passing. No repair is needed — there are no links to fix.",
+    "direct_observations": [
+      "Source index.html (16,190 bytes) is a single self-contained file with inline CSS, canvas starfield JS, and WebAudio ambient tones — no <a> tags, no external URLs; the only href in the document is the favicon link href=\"data:,\"",
+      "Fresh render capture from this inspection (Oct 8, 2026, session 8c75e18d) returned ok:true, nav_status 200 on desktop and mobile, zero console errors, zero console warnings, zero broken assets, zero text issues, and mobile layout pass (0px overflow)",
+      "external_requests is empty and external_fetch_failures is 0 — the page makes no outbound network requests at all",
+      "The interactive probe audit found 2 interactive controls (sound toggle, Begin the sequence), all reachable with no unreachable_controls and no blocked affordances; Sep 19 probe run reported 4/4 acts OK with zero findings",
+      "Published manifests (.space-build and .space-build-cvm) exist, entrypoint index.html present, construction_status is succeeded, runtime is static, and the artifact is shared publicly — build/publish chain intact"
+    ],
+    "source_derived_hypotheses": [
+      "The user's 'hyperlinks are dead' report almost certainly refers to a different artifact that actually contains outbound links (or to links on the shared artifact page shell outside this artifact's own content). This artifact's HTML has no hyperlinks that could be dead. — evidence: full source read shows no <a> elements and no external href/src; external_requests array empty"
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "No defect found in this artifact. The 'dead hyperlinks' complaint does not apply here: Bubble of Life — Level Three video is a link-free, fully self-contained static page. Everything it renders and does is generated locally (canvas, CSS, WebAudio), so nothing can break from expired domains, moved URLs, or offline external hosts. The artifact works as built.",
+      "evidence": [
+        "index.html contains no <a> tags and no external URLs (verified by reading the full source; only href=\"data:,\" favicon)",
+        "Render capture: ok:true, nav 200, console_errors [], broken_assets [], external_requests []",
+        "Images audit verdict pass with total 0 images and 0 external_blocked",
+        "Probe audit Sep 19: 4/4 acts OK, findings [], unreachable_controls empty",
+        "last_audit.json ok:true; construction_status succeeded"
+      ]
+    },
+    "unavailable_evidence": [
+      "The exact URLs Robert considers 'dead' — the request 'update all artifacts to work, hyperlinks are dead' names no specific link or artifact. Which artifacts have the dead links could not be determined from this artifact's evidence alone.",
+      "Live shared-page URL behavior: the evidence bundle captures the artifact's own rendered content, not the share-shell framing (e.g., if the complaint is about links on the artifact listing page itself, that is outside this inspection's scope)."
+    ],
+    "preservation_requirements": [
+      "Keep the single self-contained index.html as the only source file — do not add external dependencies (CDNs, fonts, media hosts) during any future edit, since its zero-external-request design is what makes it immune to link rot",
+      "Preserve current behavior: ambient sound toggle, 5-scene cinematic sequence, skip control, reduced-motion support, and mobile layout — all verified working",
+      "If outbound links are ever added (e.g., to sibling Bubble of Life artifacts), use the builder interface per the folder's AGENTS.md house rules and re-audit afterwards"
+    ],
+    "recommended_modification": "No modification required — nothing is broken. The recommended action is elsewhere: identify which artifacts actually contain the dead hyperlinks Robert saw (that inspection will need the specific URLs he clicked). If he wants cross-links between the Bubble of Life artifacts, that is a new feature request for a builder, not a repair of this artifact."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "index.html contains no <a> tags and no external URLs (verified by reading the full source; only href=\"data:,\" favicon)",
+          "Render capture: ok:true, nav 200, console_errors [], broken_assets [], external_requests []",
+          "Images audit verdict pass with total 0 images and 0 external_blocked",
+          "Probe audit Sep 19: 4/4 acts OK, findings [], unreachable_controls empty",
+          "last_audit.json ok:true; construction_status succeeded"
+        ],
+        "summary": "No defect found in this artifact. The 'dead hyperlinks' complaint does not apply here: Bubble of Life — Level Three video is a link-free, fully self-contained static page. Everything it renders and does is generated locally (canvas, CSS, WebAudio), so nothing can break from expired domains, moved URLs, or offline external hosts. The artifact works as built."
+      },
+      "direct_observations": [
+        "Source index.html (16,190 bytes) is a single self-contained file with inline CSS, canvas starfield JS, and WebAudio ambient tones — no <a> tags, no external URLs; the only href in the document is the favicon link href=\"data:,\"",
+        "Fresh render capture from this inspection (Oct 8, 2026, session 8c75e18d) returned ok:true, nav_status 200 on desktop and mobile, zero console errors, zero console warnings, zero broken assets, zero text issues, and mobile layout pass (0px overflow)",
+        "external_requests is empty and external_fetch_failures is 0 — the page makes no outbound network requests at all",
+        "The interactive probe audit found 2 interactive controls (sound toggle, Begin the sequence), all reachable with no unreachable_controls and no blocked affordances; Sep 19 probe run reported 4/4 acts OK with zero findings",
+        "Published manifests (.space-build and .space-build-cvm) exist, entrypoint index.html present, construction_status is succeeded, runtime is static, and the artifact is shared publicly — build/publish chain intact"
+      ],
+      "preservation_requirements": [
+        "Keep the single self-contained index.html as the only source file — do not add external dependencies (CDNs, fonts, media hosts) during any future edit, since its zero-external-request design is what makes it immune to link rot",
+        "Preserve current behavior: ambient sound toggle, 5-scene cinematic sequence, skip control, reduced-motion support, and mobile layout — all verified working",
+        "If outbound links are ever added (e.g., to sibling Bubble of Life artifacts), use the builder interface per the folder's AGENTS.md house rules and re-audit afterwards"
+      ],
+      "recommended_modification": "No modification required — nothing is broken. The recommended action is elsewhere: identify which artifacts actually contain the dead hyperlinks Robert saw (that inspection will need the specific URLs he clicked). If he wants cross-links between the Bubble of Life artifacts, that is a new feature request for a builder, not a repair of this artifact.",
+      "source_derived_hypotheses": [
+        "The user's 'hyperlinks are dead' report almost certainly refers to a different artifact that actually contains outbound links (or to links on the shared artifact page shell outside this artifact's own content). This artifact's HTML has no hyperlinks that could be dead. — evidence: full source read shows no <a> elements and no external href/src; external_requests array empty"
+      ],
+      "summary": "This artifact is healthy and unaffected by the \"dead hyperlinks\" complaint: it is a fully self-contained single-file static page that contains zero hyperlinks and makes zero external requests. Render capture (Oct 8, 2026) shows nav 200, no console errors, no broken assets, all interactive probes passing. No repair is needed — there are no links to fix.",
+      "unavailable_evidence": [
+        "The exact URLs Robert considers 'dead' — the request 'update all artifacts to work, hyperlinks are dead' names no specific link or artifact. Which artifacts have the dead links could not be determined from this artifact's evidence alone.",
+        "Live shared-page URL behavior: the evidence bundle captures the artifact's own rendered content, not the share-shell framing (e.g., if the complaint is about links on the artifact listing page itself, that is outside this inspection's scope)."
+      ]
+    },
+    "inspection_id": "c4647325-f2d3-443b-a675-7c55f4351607",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "1d9a1de4-a28e-4446-98ba-7c0ef1b12f44",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "ed30aac779585b96bb308160262fdbcd79207fd33d1ecdf5789a6fdfc6fc2854"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "a5e82604658ea0d78880bec7ce477024ad593aa6491167b6f89cc238cd4222f3"
+        }
+      ],
+      "slug": "bubble-of-life-level-three-video",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "9f15467df3b36cee759441e7a9383828f355372985816be8d6373fe0c56124d0"
+    },
+    "space_slug": "bubble-of-life-level-three-video",
+    "status": "success",
+    "summary": "This artifact is healthy and unaffected by the \"dead hyperlinks\" complaint: it is a fully self-contained single-file static page that contains zero hyperlinks and makes zero external requests. Render capture (Oct 8, 2026) shows nav 200, no console errors, no broken assets, all interactive probes passing. No repair is needed — there are no links to fix."
+  }
+}

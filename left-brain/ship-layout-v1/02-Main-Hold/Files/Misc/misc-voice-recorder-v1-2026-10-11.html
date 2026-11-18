@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d1012" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="data:," />
+  <title>Voice Recorder</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --bg: #f3f1ec;
+      --surface: #ffffff;
+      --ink: #121516;
+      --muted: #5b6264;
+      --line: #d9d5ce;
+      --soft: #e9e6df;
+      --accent: #e24932;
+      --accent-strong: #c93622;
+      --accent-ink: #ffffff;
+      --ring: rgba(226, 73, 50, .18);
+      --ok: #167352;
+      --danger: #b3291a;
+      --shadow: 0 24px 70px rgba(43, 39, 31, .12);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1012;
+        --surface: #171b1d;
+        --ink: #f4f2ed;
+        --muted: #a9b0b2;
+        --line: #313638;
+        --soft: #23282a;
+        --accent: #ff654e;
+        --accent-strong: #ff806c;
+        --accent-ink: #160503;
+        --ring: rgba(255, 101, 78, .2);
+        --ok: #69c99f;
+        --danger: #ff806c;
+        --shadow: 0 28px 80px rgba(0, 0, 0, .35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-width: 0; }
+
+    body {
+      margin: 0;
+      min-width: 0;
+      min-height: 100svh;
+      background:
+        linear-gradient(90deg, transparent calc(50% - .5px), color-mix(in srgb, var(--line) 45%, transparent) 50%, transparent calc(50% + .5px)),
+        var(--bg);
+      color: var(--ink);
+      font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, textarea { font: inherit; }
+    button { -webkit-tap-highlight-color: transparent; }
+
+    main {
+      width: min(100%, 760px);
+      min-height: 100svh;
+      margin: 0 auto;
+      padding: max(28px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+      display: grid;
+      align-content: center;
+    }
+
+    .recorder {
+      position: relative;
+      overflow: hidden;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: clamp(24px, 6vw, 52px);
+    }
+
+    .recorder::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 5px;
+      background: var(--accent);
+    }
+
+    .intro {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: clamp(34px, 7vw, 62px);
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 480px;
+      font-size: clamp(2rem, 7vw, 4.5rem);
+      line-height: .95;
+      letter-spacing: -.055em;
+      font-weight: 600;
+    }
+
+    .format {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-family: "DM Mono", ui-monospace, monospace;
+      font-size: .72rem;
+      letter-spacing: .05em;
+    }
+
+    .stage {
+      display: grid;
+      justify-items: center;
+      min-height: 296px;
+    }
+
+    .status {
+      min-height: 25px;
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: .93rem;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .status[data-live="true"] { color: var(--accent); }
+
+    .record-button {
+      position: relative;
+      width: clamp(156px, 44vw, 208px);
+      aspect-ratio: 1;
+      border: 0;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--accent-ink);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 0 0 var(--ring);
+      transition: background .2s ease, transform .16s ease, box-shadow .2s ease;
+    }
+
+    .record-button:hover { background: var(--accent-strong); }
+    .record-button:active { transform: scale(.975); }
+    .record-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+
+    .record-button.recording {
+      animation: pulse 1.8s ease-out infinite;
+    }
+
+    .record-button[disabled] {
+      cursor: wait;
+      opacity: .7;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 var(--ring); }
+      70%, 100% { box-shadow: 0 0 0 28px transparent; }
+    }
+
+    .mic-icon {
+      width: 58px;
+      height: 58px;
+      transition: transform .2s ease;
+    }
+
+    .record-button.recording .mic-icon { transform: scale(.72); }
+
+    .record-button.recording .mic-body,
+    .record-button.recording .mic-stem,
+    .record-button.recording .mic-base { display: none; }
+
+    .stop-square { display: none; }
+    .record-button.recording .stop-square { display: block; }
+
+    .button-label {
+      position: absolute;
+      inset: auto 0 31px;
+      font-size: .79rem;
+      font-weight: 600;
+      letter-spacing: .01em;
+    }
+
+    .record-button.recording .button-label { inset: auto 0 36px; }
+
+    .timer {
+      min-height: 31px;
+      margin-top: 21px;
+      font-family: "DM Mono", ui-monospace, monospace;
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meter {
+      width: min(100%, 430px);
+      height: 64px;
+      margin-top: 8px;
+      opacity: .45;
+    }
+
+    .meter.live { opacity: 1; }
+
+    .error {
+      display: none;
+      width: min(100%, 500px);
+      margin: 20px auto 0;
+      padding: 12px 14px;
+      color: var(--danger);
+      background: color-mix(in srgb, var(--danger) 9%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--danger) 32%, var(--line));
+      font-size: .87rem;
+      line-height: 1.45;
+    }
+
+    .error.show { display: block; }
+
+    .result {
+      display: none;
+      margin-top: 34px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .result.show { display: block; }
+
+    .result-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .result h2 {
+      margin: 0;
+      font-size: 1rem;
+      letter-spacing: -.015em;
+    }
+
+    .ready-mark {
+      color: var(--ok);
+      font-size: .78rem;
+      font-weight: 600;
+    }
+
+    audio {
+      display: block;
+      width: 100%;
+      height: 48px;
+      margin-bottom: 18px;
+      color-scheme: light dark;
+    }
+
+    .transcript-wrap { margin-top: 18px; }
+
+    .transcript-label {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: .78rem;
+    }
+
+    textarea {
+      display: block;
+      width: 100%;
+      min-height: 104px;
+      resize: vertical;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: var(--bg);
+      color: var(--ink);
+      padding: 13px 14px;
+      line-height: 1.5;
+    }
+
+    textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+      margin-top: 16px;
+    }
+
+    .action {
+      min-height: 46px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: var(--surface);
+      color: var(--ink);
+      padding: 10px 12px;
+      font-size: .84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .16s ease, border-color .16s ease;
+    }
+
+    .action:hover { background: var(--soft); border-color: var(--muted); }
+    .action:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .action.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+    .action.primary:hover { opacity: .86; }
+    .action[disabled] { opacity: .45; cursor: not-allowed; }
+
+    .footnote {
+      margin: 28px 0 0;
+      color: var(--muted);
+      font-size: .75rem;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(22px, env(safe-area-inset-bottom));
+      translate: -50% 18px;
+      max-width: calc(100vw - 32px);
+      background: var(--ink);
+      color: var(--surface);
+      padding: 10px 14px;
+      font-size: .8rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease, translate .2s ease;
+      z-index: 20;
+    }
+
+    .toast.show { opacity: 1; translate: -50% 0; }
+
+    @media (max-width: 560px) {
+      main { align-content: start; }
+      .recorder { min-height: calc(100svh - 56px); }
+      .intro { align-items: flex-end; margin-bottom: 34px; }
+      .format { writing-mode: vertical-rl; }
+      .stage { min-height: 274px; }
+      .actions { grid-template-columns: 1fr; }
+      .action { width: 100%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="recorder" aria-labelledby="page-title">
+      <div class="intro">
+        <h1 id="page-title">Say it once.</h1>
+        <span class="format">VOICE → LLM</span>
+      </div>
+
+      <div class="stage">
+        <p class="status" id="status" aria-live="polite">One tap starts · silence finishes automatically</p>
+
+        <button class="record-button" id="recordButton" type="button" aria-label="Start recording">
+          <svg class="mic-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect class="mic-body" x="23" y="7" width="18" height="32" rx="9" fill="currentColor"/>
+            <path class="mic-stem" d="M16 31a16 16 0 0 0 32 0M32 47v9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+            <path class="mic-base" d="M24 57h16" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+            <rect class="stop-square" x="21" y="21" width="22" height="22" rx="3" fill="currentColor"/>
+          </svg>
+          <span class="button-label" id="buttonLabel">Record</span>
+        </button>
+
+        <div class="timer" id="timer" aria-live="off">00:00</div>
+        <canvas class="meter" id="meter" width="860" height="128" aria-label="Microphone audio level"></canvas>
+        <div class="error" id="error" role="alert"></div>
+      </div>
+
+      <section class="result" id="result" aria-labelledby="result-title">
+        <div class="result-head">
+          <h2 id="result-title">Recording ready</h2>
+          <span class="ready-mark">● SAVED IN THIS TAB</span>
+        </div>
+        <audio id="playback" controls preload="metadata"></audio>
+
+        <div class="transcript-wrap">
+          <label class="transcript-label" for="transcript">
+            <span>Transcript</span>
+            <span id="transcriptState">Live transcription when supported</span>
+          </label>
+          <textarea id="transcript" placeholder="Your transcript will appear here when this browser supports speech recognition."></textarea>
+        </div>
+
+        <div class="actions">
+          <button class="action primary" id="copyButton" type="button">Copy text</button>
+          <button class="action" id="downloadButton" type="button">Download audio</button>
+          <button class="action" id="newButton" type="button">Record again</button>
+        </div>
+      </section>
+
+      <p class="footnote">Your microphone opens only after you tap Record. The recording ends after a short silence or at 60 seconds. Download the audio or copy the transcript before closing.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const recordButton = document.getElementById('recordButton');
+      const buttonLabel = document.getElementById('buttonLabel');
+      const status = document.getElementById('status');
+      const timer = document.getElementById('timer');
+      const meter = document.getElementById('meter');
+      const ctx = meter.getContext('2d');
+      const errorBox = document.getElementById('error');
+      const result = document.getElementById('result');
+      const playback = document.getElementById('playback');
+      const transcript = document.getElementById('transcript');
+      const transcriptState = document.getElementById('transcriptState');
+      const copyButton = document.getElementById('copyButton');
+      const downloadButton = document.getElementById('downloadButton');
+      const newButton = document.getElementById('newButton');
+      const toast = document.getElementById('toast');
+
+      let stream = null;
+      let recorder = null;
+      let chunks = [];
+      let startedAt = 0;
+      let timerId = null;
+      let animationId = null;
+      let audioContext = null;
+      let analyser = null;
+      let audioUrl = '';
+      let audioBlob = null;
+      let recognition = null;
+      let finalTranscript = '';
+      let isRecording = false;
+      let heardVoice = false;
+      let silenceStartedAt = 0;
+      let autoStopId = null;
+
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        window.clearTimeout(showToast.timeout);
+        showToast.timeout = window.setTimeout(() => toast.classList.remove('show'), 1900);
+      }
+
+      function showError(message) {
+        errorBox.textContent = message;
+        errorBox.classList.add('show');
+      }
+
+      function clearError() {
+        errorBox.textContent = '';
+        errorBox.classList.remove('show');
+      }
+
+      function formatTime(ms) {
+        const total = Math.floor(ms / 1000);
+        const min = String(Math.floor(total / 60)).padStart(2, '0');
+        const sec = String(total % 60).padStart(2, '0');
+        return `${min}:${sec}`;
+      }
+
+      function supportedMimeType() {
+        const types = [
+          'audio/mp4',
+          'audio/webm;codecs=opus',
+          'audio/webm',
+          'audio/ogg;codecs=opus'
+        ];
+        return types.find(type => window.MediaRecorder?.isTypeSupported(type)) || '';
+      }
+
+      function extensionFor(type) {
+        if (type.includes('mp4')) return 'm4a';
+        if (type.includes('ogg')) return 'ogg';
+        return 'webm';
+      }
+
+      function drawIdleMeter() {
+        const w = meter.width;
+        const h = meter.height;
+        ctx.clearRect(0, 0, w, h);
+        const color = getComputedStyle(document.documentElement).getPropertyValue('--line').trim();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(0, h / 2);
+        ctx.lineTo(w, h / 2);
+        ctx.stroke();
+      }
+
+      function drawMeter() {
+        if (!analyser || !isRecording) return;
+        const data = new Uint8Array(analyser.fftSize);
+        analyser.getByteTimeDomainData(data);
+        ctx.clearRect(0, 0, meter.width, meter.height);
+        const color = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        const slice = meter.width / data.length;
+        let x = 0;
+        let sumSquares = 0;
+        for (let i = 0; i < data.length; i++) {
+          const centered = (data[i] - 128) / 128;
+          sumSquares += centered * centered;
+          const y = (data[i] / 128) * (meter.height / 2);
+          i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+          x += slice;
+        }
+        ctx.stroke();
+
+        const rms = Math.sqrt(sumSquares / data.length);
+        const now = Date.now();
+        if (rms > 0.025) {
+          heardVoice = true;
+          silenceStartedAt = 0;
+        } else if (heardVoice && now - startedAt > 1200) {
+          if (!silenceStartedAt) silenceStartedAt = now;
+          const quietFor = now - silenceStartedAt;
+          if (quietFor > 2600) {
+            status.textContent = 'Silence detected · finishing…';
+            stopRecording();
+            return;
+          }
+        }
+        animationId = requestAnimationFrame(drawMeter);
+      }
+
+      function beginRecognition() {
+        if (!SpeechRecognition) {
+          transcriptState.textContent = 'Not available in this browser';
+          return;
+        }
+        try {
+          recognition = new SpeechRecognition();
+          recognition.continuous = true;
+          recognition.interimResults = true;
+          recognition.lang = navigator.language || 'en-US';
+          recognition.onresult = event => {
+            let interim = '';
+            for (let i = event.resultIndex; i < event.results.length; i++) {
+              const words = event.results[i][0].transcript;
+              if (event.results[i].isFinal) finalTranscript += `${words.trim()} `;
+              else interim += words;
+            }
+            transcript.value = `${finalTranscript}${interim}`.trim();
+          };
+          recognition.onerror = event => {
+            if (event.error !== 'no-speech' && event.error !== 'aborted') {
+              transcriptState.textContent = 'Audio recorded · transcript unavailable';
+            }
+          };
+          recognition.start();
+          transcriptState.textContent = 'Listening';
+        } catch (_) {
+          transcriptState.textContent = 'Audio recorded · transcript unavailable';
+        }
+      }
+
+      async function startRecording() {
+        clearError();
+        result.classList.remove('show');
+        transcript.value = '';
+        finalTranscript = '';
+        recordButton.disabled = true;
+        status.textContent = 'Requesting microphone…';
+
+        if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+          showError('Audio recording is not supported in this browser. Try Safari, Chrome, or Edge on a current device.');
+          status.textContent = 'Recording unavailable';
+          recordButton.disabled = false;
+          return;
+        }
+
+        try {
+          stream = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+          });
+
+          const mimeType = supportedMimeType();
+          recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
+          chunks = [];
+          recorder.ondataavailable = event => { if (event.data.size) chunks.push(event.data); };
+          recorder.onstop = finishRecording;
+          recorder.start(250);
+
+          audioContext = new (window.AudioContext || window.webkitAudioContext)();
+          await audioContext.resume();
+          const source = audioContext.createMediaStreamSource(stream);
+          analyser = audioContext.createAnalyser();
+          analyser.fftSize = 512;
+          source.connect(analyser);
+
+          isRecording = true;
+          heardVoice = false;
+          silenceStartedAt = 0;
+          startedAt = Date.now();
+          recordButton.classList.add('recording');
+          recordButton.setAttribute('aria-label', 'Finish recording early');
+          recordButton.disabled = false;
+          buttonLabel.textContent = 'Finish early';
+          status.textContent = 'Recording · pause when you’re done';
+          status.dataset.live = 'true';
+          meter.classList.add('live');
+          timer.textContent = '00:00';
+          timerId = window.setInterval(() => timer.textContent = formatTime(Date.now() - startedAt), 250);
+          autoStopId = window.setTimeout(() => {
+            if (isRecording) {
+              status.textContent = '60-second limit reached · finishing…';
+              stopRecording();
+            }
+          }, 60000);
+          drawMeter();
+          beginRecognition();
+        } catch (error) {
+          const denied = error && (error.name === 'NotAllowedError' || error.name === 'PermissionDeniedError');
+          showError(denied
+            ? 'Microphone access was not allowed. Enable microphone permission for this page, then try again.'
+            : 'The microphone could not be opened. Check that another app is not using it, then try again.');
+          status.textContent = 'Microphone unavailable';
+          recordButton.disabled = false;
+          cleanupStream();
+        }
+      }
+
+      function stopRecording() {
+        if (!isRecording) return;
+        isRecording = false;
+        recordButton.disabled = true;
+        status.textContent = 'Finishing recording…';
+        status.dataset.live = 'false';
+        window.clearInterval(timerId);
+        window.clearTimeout(autoStopId);
+        cancelAnimationFrame(animationId);
+        if (recognition) {
+          try { recognition.stop(); } catch (_) {}
+        }
+        if (recorder && recorder.state !== 'inactive') recorder.stop();
+      }
+
+      function finishRecording() {
+        const type = recorder?.mimeType || chunks[0]?.type || 'audio/webm';
+        audioBlob = new Blob(chunks, { type });
+        if (audioUrl) URL.revokeObjectURL(audioUrl);
+        audioUrl = URL.createObjectURL(audioBlob);
+        playback.src = audioUrl;
+        cleanupStream();
+        recordButton.classList.remove('recording');
+        recordButton.setAttribute('aria-label', 'Start a new recording');
+        recordButton.disabled = false;
+        buttonLabel.textContent = 'Record';
+        status.textContent = 'Ready to use';
+        meter.classList.remove('live');
+        drawIdleMeter();
+        transcriptState.textContent = transcript.value.trim()
+          ? 'Editable · check before using'
+          : (SpeechRecognition ? 'No transcript captured · audio is ready' : 'Not available in this browser');
+        copyButton.disabled = !transcript.value.trim();
+        result.classList.add('show');
+        result.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+      }
+
+      function cleanupStream() {
+        if (stream) stream.getTracks().forEach(track => track.stop());
+        stream = null;
+        if (audioContext) audioContext.close().catch(() => {});
+        audioContext = null;
+        analyser = null;
+      }
+
+      function resetForNew() {
+        if (audioUrl) URL.revokeObjectURL(audioUrl);
+        audioUrl = '';
+        audioBlob = null;
+        playback.removeAttribute('src');
+        playback.load();
+        transcript.value = '';
+        finalTranscript = '';
+        result.classList.remove('show');
+        timer.textContent = '00:00';
+        status.textContent = 'One tap starts · silence finishes automatically';
+        status.dataset.live = 'false';
+        clearError();
+        window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }
+
+      recordButton.addEventListener('click', () => isRecording ? stopRecording() : startRecording());
+
+      copyButton.addEventListener('click', async () => {
+        const text = transcript.value.trim();
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast('Transcript copied');
+        } catch (_) {
+          transcript.focus();
+          transcript.select();
+          document.execCommand('copy');
+          showToast('Transcript copied');
+        }
+      });
+
+      transcript.addEventListener('input', () => {
+        copyButton.disabled = !transcript.value.trim();
+        transcriptState.textContent = transcript.value.trim() ? 'Editable · check before using' : 'No transcript captured · audio is ready';
+      });
+
+      downloadButton.addEventListener('click', () => {
+        if (!audioBlob || !audioUrl) return;
+        const link = document.createElement('a');
+        const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+        link.href = audioUrl;
+        link.download = `voice-note-${stamp}.${extensionFor(audioBlob.type)}`;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        showToast('Audio download started');
+      });
+
+      newButton.addEventListener('click', resetForNew);
+      window.addEventListener('beforeunload', cleanupStream);
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', drawIdleMeter);
+      drawIdleMeter();
+      copyButton.disabled = true;
+    })();
+  </script>
+</body>
+</html>

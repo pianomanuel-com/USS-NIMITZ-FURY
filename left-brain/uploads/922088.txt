@@ -1,0 +1,94 @@
+---
+pid: 20055
+cwd: "/Users/pianomanuel"
+command: "df -h /System/Volumes/Data / 2>&1; echo '===HOME==='; du -sh /Users/pianomanuel/* /Users/pianomanuel/Library 2>/dev/null | sort -hr | head -25; echo '===DOWNLOADS==='; du -sh /Users/pianomanuel/Downloads/* 2>/dev/null | sort -hr | head -15; echo '===CACHES==='; du -sh /Users/pianomanuel/Library/Caches 2>/dev/null; du -sh /Users/pianomanuel/Library/Caches/* 2>/dev/null | sort -hr | head -15; echo '===TRASH==='; du -sh /Users/pianomanuel/.Trash 2>/dev/null; echo '===LARGE FILES==='; find /Users/pianomanuel -xdev -type f -size +500M 2>/dev/null | head -40"
+title: "Inventory Mac disk usage and large files"
+status: succeeded
+started_at: 2026-09-04T02:25:45.382Z
+running_for_ms: 2490497  
+---
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1     1.8Ti   1.7Ti    97Gi    95%    2.0M  1.0G    0%   /System/Volumes/Data
+/dev/disk3s3s1   1.8Ti    12Gi    97Gi    11%    459k  1.0G    0%   /
+===HOME===
+ 75G	/Users/pianomanuel/Library
+ 75G	/Users/pianomanuel/Library
+ 37G	/Users/pianomanuel/Music
+ 26G	/Users/pianomanuel/Desktop
+ 25G	/Users/pianomanuel/Documents
+4.6M	/Users/pianomanuel/Applications
+2.0M	/Users/pianomanuel/Movies
+624K	/Users/pianomanuel/Downloads
+416K	/Users/pianomanuel/terminals
+ 12K	/Users/pianomanuel/Public
+8.0K	/Users/pianomanuel/Pictures
+  0B	/Users/pianomanuel/OneDrive
+===DOWNLOADS===
+516K	/Users/pianomanuel/Downloads/My_Gloria_clean.pdf
+ 72K	/Users/pianomanuel/Downloads/Passwords.csv
+ 24K	/Users/pianomanuel/Downloads/onedrive-organize-plan.md
+===CACHES===
+199M	/Users/pianomanuel/Library/Caches
+183M	/Users/pianomanuel/Library/Caches/GeoServices
+5.6M	/Users/pianomanuel/Library/Caches/com.apple.appstoreagent
+4.9M	/Users/pianomanuel/Library/Caches/com.apple.systempreferences
+2.2M	/Users/pianomanuel/Library/Caches/AudioUnitCache
+2.1M	/Users/pianomanuel/Library/Caches/com.microsoft.autoupdate.fba
+192K	/Users/pianomanuel/Library/Caches/com.apple.duetexpertd
+156K	/Users/pianomanuel/Library/Caches/com.apple.Family-Settings.extension
+144K	/Users/pianomanuel/Library/Caches/GameKit
+ 96K	/Users/pianomanuel/Library/Caches/com.apple.AppleMediaServices
+ 16K	/Users/pianomanuel/Library/Caches/com.apple.nsservicescache.plist
+8.0K	/Users/pianomanuel/Library/Caches/Google
+4.0K	/Users/pianomanuel/Library/Caches/com.apple.systemsettings.menucache
+4.0K	/Users/pianomanuel/Library/Caches/com.apple.preferencepanes.usercache
+  0B	/Users/pianomanuel/Library/Caches/menkaure.enabled
+  0B	/Users/pianomanuel/Library/Caches/com.toontrack.ezkeys
+===TRASH===
+===LARGE FILES===
+/Users/pianomanuel/Desktop/Save tts copy 2.zip
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/05/20260516_190757000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/05/20260516_191400000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/05/20260525_153954000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/05/20260514_034937000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/05/20260518_205124000_iOS.MP4
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/05/20260516_191146000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/07/20260731_164530000_iOS.MP4
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/07/20260719_150128000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/07/20260711_215924000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/08/20260813_191133000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/08/20260816_012149000_iOS.MOV
+/Users/pianomanuel/Desktop/Pictures(1)/Camera Roll/2026/08/20260813_190756000_iOS.MOV
+/Users/pianomanuel/Library/Application Support/Google/GoogleUpdater/crx_cache/0669f2316ad15a15d22cb1a58861b45e6b91ce20b19511ba233f3dd8d5344a98
+/Users/pianomanuel/Library/Application Support/Google/Chrome/OptGuideOnDeviceModel/2025.8.8.1141/weights.bin
+/Users/pianomanuel/Library/Application Support/CELSYS/promenade/dbcache/64ABBDD44415441199730B7BBF00E0E4
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/05/20260516_190757000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/05/20260516_191400000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/05/20260525_153954000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/05/20260514_034937000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/05/20260518_205124000_iOS.MP4
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/05/20260516_191146000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/07/20260731_164530000_iOS.MP4
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/07/20260719_150128000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/07/20260711_215924000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/08/20260813_191133000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/08/20260816_012149000_iOS.MOV
+/Users/pianomanuel/Library/Group Containers/UBF8T346G9.OneDriveSyncClientSuite/OneDrive.noindex/OneDrive/Pictures(1)/Camera Roll/2026/08/20260813_190756000_iOS.MOV
+/Users/pianomanuel/Library/Containers/com.aa.anyllm/Data/Documents/gguf models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
+/Users/pianomanuel/Library/Containers/com.aa.anyllm/Data/Documents/gguf models/mmproj-ultravox-v0_5-llama-3_2-1b-f16.gguf
+/Users/pianomanuel/Library/Containers/com.aa.anyllm/Data/Documents/gguf models/Llama-3.2-1B-Instruct-Q4_K_M.gguf
+/Users/pianomanuel/Library/Containers/com.aa.anyllm/Data/Documents/gguf models/Qwen3.8-27B-Uncensored-Q4_K_M.gguf.download
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/05/20260516_190757000_iOS.MOV
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/05/20260516_191400000_iOS.MOV
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/05/20260525_153954000_iOS.MOV
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/05/20260514_034937000_iOS.MOV
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/05/20260518_205124000_iOS.MP4
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/05/20260516_191146000_iOS.MOV
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/07/20260731_164530000_iOS.MP4
+/Users/pianomanuel/Documents/Pictures(1)/Camera Roll/2026/07/20260719_150128000_iOS.MOV
+
+---
+exit_code: 0
+elapsed_ms: 2490497
+ended_at: 2026-09-04T03:07:15.879Z
+---

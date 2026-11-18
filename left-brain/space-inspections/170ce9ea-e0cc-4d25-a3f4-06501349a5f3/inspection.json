@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "inspection_id": "170ce9ea-e0cc-4d25-a3f4-06501349a5f3",
+  "slug": "web-app",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512083605,
+  "inspector_agent_id": "1ea7843c-622e-4cb9-97d0-5ad83d7081bc",
+  "inspector_message_id": "29133e11-fd73-40ff-b972-de27aca71c85",
+  "snapshot": {
+    "slug": "web-app",
+    "current_build_id": "72164c0a-ccb6-4fb9-9877-8b6d4e674afb",
+    "source_tree_fingerprint": "0a8c76eaf8299c586d3ffb5c7aeb1af663d01d84795f77560bf6c0a068dd9779",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "4fa74c8e334760c6226f14f55ae22b7e8cf47528e138c9345f2780e9ad9f58ab",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "90645e393444194554d6a292eb3405cdaf2d9f6ac1be3b1e1594589ccbc3b693",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/170ce9ea-e0cc-4d25-a3f4-06501349a5f3/evidence.json",
+  "diagnosis": {
+    "summary": "The web-app artifact is healthy and fully functional as built: it renders (HTTP 200), all 12 interactive controls are reachable with zero console errors, and both published builds are intact. Crucially, the artifact contains zero hyperlinks anywhere — every \"link-like\" control is a JavaScript-driven button — so the reported \"dead hyperlinks\" symptom cannot be caused by this artifact's content. The complaint likely refers to a different artifact (e.g., private-web-app, amble) or to a share/URL that no longer resolves, since this artifact is not publicly shared.",
+    "direct_observations": [
+      "Artifact source is only index.html (27,757 bytes) + space.json; static runtime, construction_status succeeded.",
+      "Full document read of the source: the page contains NO <a> hyperlink elements and no href attributes anywhere. All navigation and calls-to-action are <button> elements driven by JavaScript (view switching, floor tabs, Mental Canvas/Sims mode switch, entry gate, role toggle, lock preview, scroll jump).",
+      "The only external URL in the page is the IBM Plex font stylesheet fetched via CSS @import from fonts.googleapis.com/fonts.gstatic.com — it is a resource fetch, not a clickable hyperlink.",
+      "Latest render capture (shared-concurrent audit): nav_status 200, render ok=true, 12 interactive nodes, 0 unreachable controls, 0 blocked affordances, 0 console errors, 0 broken assets, mobile layout verdict pass (no overflow), color-scheme light+dark, settled on both desktop and mobile.",
+      "Both published manifests exist (.space-build and .space-build-cvm) with entrypoint index.html present; source and build trees match (index.html byte-identical in source and .space-build).",
+      "Artifact is a static preview with no server, database, or published server actions; catalog shows shared_publicly=false — it is not publicly shared.",
+      "An older Sep-18 audit probe had egress lockdown on, so the Google Fonts fetch failed inside the sandbox (policy_denied); in the newer shared-concurrent render the font requests succeeded (fonts.googleapis.com + fonts.gstatic.com with bytes down), confirming no systemic asset failure."
+    ],
+    "source_derived_hypotheses": [
+      "Robert's 'hyperlinks are dead' report may stem from the artifact's buttons being mistaken for hyperlinks: if he expected links to external destinations (e.g., his SoundCloud/YouTube/GitHub/Jira), there are none — this page is self-contained by design. Recommendation: add real external hyperlinks only via a proper edit request through the builder interface.",
+      "Alternatively the dead-link experience may come from a share URL for this artifact that no longer resolves (the artifact is currently unpublished/shared_publicly=false), or from a completely different artifact such as private-web-app or amble — neither possibility is visible from this artifact's evidence.",
+      "The 'update all artifacts to work' scope exceeds this one inspection; sibling artifacts each need their own diagnosis before any blanket fix is applied."
+    ],
+    "cause": {
+      "confidence": "undetermined",
+      "summary": "No defect in the web-app artifact explains the 'dead hyperlinks' report: the artifact renders and behaves exactly as built, and it contains no hyperlinks that could be dead. The reported symptom must originate outside this artifact (a different artifact, a share URL, or missing hyperlinks the user expected to exist). No repair is warranted to this artifact's content.",
+      "evidence": [
+        "Complete read of index.html shows zero <a> elements and zero href attributes; the only external URL is the font stylesheet @import, not a hyperlink.",
+        "Render capture: ok=true, nav_status=200, 12 interactive nodes, 0 unreachable controls, 0 console errors, 0 broken assets.",
+        "Both published manifests exist with entrypoint index.html present; build trees match the source.",
+        "catalog.shared_publicly=false — artifact is not publicly shared, so any dead share link is not this artifact's content failing."
+      ]
+    },
+    "unavailable_evidence": [
+      "The specific 'dead hyperlinks' Robert clicked were not identified in the evidence: no share URL, message text, or artifact names were provided for the links he found broken.",
+      "Live resolution of any share URL Robert may have used could not be checked from the isolated evidence (the artifact is not publicly shared and the capture host is sandbox-only).",
+      "Sibling artifacts (private-web-app, amble, emergency-break-glass-button, etc.) were not part of this inspection; their link health was not evaluated here."
+    ],
+    "preservation_requirements": [
+      "Do not hand-edit the built bundles under .space-build/ or .space-build-cvm/; any content change must go through the web-artifact builder interface per the artifact's AGENTS.md.",
+      "Preserve the existing working behaviors: entry gate flow (admin/public view), 3-D hotel canvas with floor tabs and Mental Canvas/Sims cutaway modes, the permission-matrix page, and role-switcher toast feedback — all verified functional.",
+      "Keep canonical artifact state unmutated; this diagnosis is read-only evidence only."
+    ],
+    "recommended_modification": "No modification to the web-app artifact is recommended: it builds, renders, and operates correctly as designed. The parent's next step should be to identify which specific hyperlinks Robert found dead (ask him to paste one, or inspect the other artifacts — private-web-app, amble, emergency-break-glass-button — each under its own diagnosis), because this artifact contains no hyperlinks to repair. If Robert wants real external hyperlinks added to this page (e.g., SoundCloud, YouTube, GitHub, Jira), file that as a separate edit request through the builder interface rather than treating it as a bug fix."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "undetermined",
+        "evidence": [
+          "Complete read of index.html shows zero <a> elements and zero href attributes; the only external URL is the font stylesheet @import, not a hyperlink.",
+          "Render capture: ok=true, nav_status=200, 12 interactive nodes, 0 unreachable controls, 0 console errors, 0 broken assets.",
+          "Both published manifests exist with entrypoint index.html present; build trees match the source.",
+          "catalog.shared_publicly=false — artifact is not publicly shared, so any dead share link is not this artifact's content failing."
+        ],
+        "summary": "No defect in the web-app artifact explains the 'dead hyperlinks' report: the artifact renders and behaves exactly as built, and it contains no hyperlinks that could be dead. The reported symptom must originate outside this artifact (a different artifact, a share URL, or missing hyperlinks the user expected to exist). No repair is warranted to this artifact's content."
+      },
+      "direct_observations": [
+        "Artifact source is only index.html (27,757 bytes) + space.json; static runtime, construction_status succeeded.",
+        "Full document read of the source: the page contains NO <a> hyperlink elements and no href attributes anywhere. All navigation and calls-to-action are <button> elements driven by JavaScript (view switching, floor tabs, Mental Canvas/Sims mode switch, entry gate, role toggle, lock preview, scroll jump).",
+        "The only external URL in the page is the IBM Plex font stylesheet fetched via CSS @import from fonts.googleapis.com/fonts.gstatic.com — it is a resource fetch, not a clickable hyperlink.",
+        "Latest render capture (shared-concurrent audit): nav_status 200, render ok=true, 12 interactive nodes, 0 unreachable controls, 0 blocked affordances, 0 console errors, 0 broken assets, mobile layout verdict pass (no overflow), color-scheme light+dark, settled on both desktop and mobile.",
+        "Both published manifests exist (.space-build and .space-build-cvm) with entrypoint index.html present; source and build trees match (index.html byte-identical in source and .space-build).",
+        "Artifact is a static preview with no server, database, or published server actions; catalog shows shared_publicly=false — it is not publicly shared.",
+        "An older Sep-18 audit probe had egress lockdown on, so the Google Fonts fetch failed inside the sandbox (policy_denied); in the newer shared-concurrent render the font requests succeeded (fonts.googleapis.com + fonts.gstatic.com with bytes down), confirming no systemic asset failure."
+      ],
+      "preservation_requirements": [
+        "Do not hand-edit the built bundles under .space-build/ or .space-build-cvm/; any content change must go through the web-artifact builder interface per the artifact's AGENTS.md.",
+        "Preserve the existing working behaviors: entry gate flow (admin/public view), 3-D hotel canvas with floor tabs and Mental Canvas/Sims cutaway modes, the permission-matrix page, and role-switcher toast feedback — all verified functional.",
+        "Keep canonical artifact state unmutated; this diagnosis is read-only evidence only."
+      ],
+      "recommended_modification": "No modification to the web-app artifact is recommended: it builds, renders, and operates correctly as designed. The parent's next step should be to identify which specific hyperlinks Robert found dead (ask him to paste one, or inspect the other artifacts — private-web-app, amble, emergency-break-glass-button — each under its own diagnosis), because this artifact contains no hyperlinks to repair. If Robert wants real external hyperlinks added to this page (e.g., SoundCloud, YouTube, GitHub, Jira), file that as a separate edit request through the builder interface rather than treating it as a bug fix.",
+      "source_derived_hypotheses": [
+        "Robert's 'hyperlinks are dead' report may stem from the artifact's buttons being mistaken for hyperlinks: if he expected links to external destinations (e.g., his SoundCloud/YouTube/GitHub/Jira), there are none — this page is self-contained by design. Recommendation: add real external hyperlinks only via a proper edit request through the builder interface.",
+        "Alternatively the dead-link experience may come from a share URL for this artifact that no longer resolves (the artifact is currently unpublished/shared_publicly=false), or from a completely different artifact such as private-web-app or amble — neither possibility is visible from this artifact's evidence.",
+        "The 'update all artifacts to work' scope exceeds this one inspection; sibling artifacts each need their own diagnosis before any blanket fix is applied."
+      ],
+      "summary": "The web-app artifact is healthy and fully functional as built: it renders (HTTP 200), all 12 interactive controls are reachable with zero console errors, and both published builds are intact. Crucially, the artifact contains zero hyperlinks anywhere — every \"link-like\" control is a JavaScript-driven button — so the reported \"dead hyperlinks\" symptom cannot be caused by this artifact's content. The complaint likely refers to a different artifact (e.g., private-web-app, amble) or to a share/URL that no longer resolves, since this artifact is not publicly shared.",
+      "unavailable_evidence": [
+        "The specific 'dead hyperlinks' Robert clicked were not identified in the evidence: no share URL, message text, or artifact names were provided for the links he found broken.",
+        "Live resolution of any share URL Robert may have used could not be checked from the isolated evidence (the artifact is not publicly shared and the capture host is sandbox-only).",
+        "Sibling artifacts (private-web-app, amble, emergency-break-glass-button, etc.) were not part of this inspection; their link health was not evaluated here."
+      ]
+    },
+    "inspection_id": "170ce9ea-e0cc-4d25-a3f4-06501349a5f3",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "72164c0a-ccb6-4fb9-9877-8b6d4e674afb",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "4fa74c8e334760c6226f14f55ae22b7e8cf47528e138c9345f2780e9ad9f58ab"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "90645e393444194554d6a292eb3405cdaf2d9f6ac1be3b1e1594589ccbc3b693"
+        }
+      ],
+      "slug": "web-app",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "0a8c76eaf8299c586d3ffb5c7aeb1af663d01d84795f77560bf6c0a068dd9779"
+    },
+    "space_slug": "web-app",
+    "status": "success",
+    "summary": "The web-app artifact is healthy and fully functional as built: it renders (HTTP 200), all 12 interactive controls are reachable with zero console errors, and both published builds are intact. Crucially, the artifact contains zero hyperlinks anywhere — every \"link-like\" control is a JavaScript-driven button — so the reported \"dead hyperlinks\" symptom cannot be caused by this artifact's content. The complaint likely refers to a different artifact (e.g., private-web-app, amble) or to a share/URL that no longer resolves, since this artifact is not publicly shared."
+  }
+}
