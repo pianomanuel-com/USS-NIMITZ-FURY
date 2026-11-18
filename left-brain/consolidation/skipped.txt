@@ -1,0 +1,52 @@
+uss-surrender/Phoenix_Flare_Storyline_StaticSim.mp4 (364317)
+uss-surrender/Phoenix_Flare_commish_eve.mp3 (250368)
+uss-surrender/Phoenix_Flare_Storyline_StaticSim.mp4 (364317)
+uss-surrender/Phoenix_Flare_commish_eve.mp3 (250368)
+uss-surrender/Phoenix_Flare_Storyline_StaticSim.mp4 (364317)
+uss-surrender/Phoenix_Flare_commish_eve.mp3 (250368)
+TTS/Phoenix_Flare_Storyline_StaticSim.mp4 (364317) OVERSIZED
+TTS/Phoenix_Flare_commish_eve.mp3 (250368) OVERSIZED
+TTS/three.min.js (669884) OVERSIZED
+css-surrender-backup/Phoenix_Flare_Storyline_StaticSim.mp4 (364317) OVERSIZED
+css-surrender-backup/Phoenix_Flare_commish_eve.mp3 (250368) OVERSIZED
+css-surrender-backup/three.min.js (669884) OVERSIZED
+css-surrender-mirror/Phoenix_Flare_Storyline_StaticSim.mp4 (364317) OVERSIZED
+css-surrender-mirror/Phoenix_Flare_commish_eve.mp3 (250368) OVERSIZED
+css-surrender-mirror/three.min.js (669884) OVERSIZED
+uss-surrender/Phoenix_Flare_Storyline_StaticSim.mp4 (364317) OVERSIZED
+uss-surrender/Phoenix_Flare_commish_eve.mp3 (250368) OVERSIZED
+uss-surrender/three.min.js (669884) OVERSIZED
+USS_STARSHIP-NIMITZ-FURY/Phoenix_Flare_Storyline_StaticSim.mp4 (364317) OVERSIZED
+USS_STARSHIP-NIMITZ-FURY/Phoenix_Flare_commish_eve.mp3 (250368) OVERSIZED
+USS_STARSHIP-NIMITZ-FURY/three.min.js (669884) OVERSIZED
+pianomanuel.github.io/uss-surrender/Phoenix_Flare_Storyline_StaticSim.mp4 (364317) OVERSIZED
+pianomanuel.github.io/uss-surrender/Phoenix_Flare_commish_eve.mp3 (250368) OVERSIZED
+pianomanuel.github.io/uss-surrender/three.min.js (669884) OVERSIZED
+starship-agent/site/resume/Resume-J-Robert-Manuel-EXTENDED-2026-09-26.docx (49796) BINARY
+starship-agent/site/resume/Resume-J-Robert-Manuel-EXTENDED-2026-09-26.pdf (172189) OVERSIZED
+starship-agent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-music-2026-09-26.docx (42359) BINARY
+starship-agent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-music-2026-09-26.pdf (85935) OVERSIZED
+starship-agent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-sqa-vv-2026-09-26.docx (43886) BINARY
+starship-agent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-sqa-vv-2026-09-26.pdf (104803) OVERSIZED
+starship-agent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-teaching-2026-09-26.docx (41156) BINARY
+starship-agent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-teaching-2026-09-26.pdf (69180) BINARY
+starship-agent/site/resume/preview/Extended-CV-2026-09-26-page-1.png (244621) OVERSIZED
+starship-agent/site/resume/preview/Extended-CV-2026-09-26-page-2.png (258492) OVERSIZED
+starship-agent/site/fonts/Inter-Variable-latin-ext.woff2 (85272) OVERSIZED
+starship-agent/site/fonts/Inter-Variable-latin.woff2 (48432) BINARY
+starship-agent/hub/root/css/fonts/Inter-Variable-latin-ext.woff2 (85272) OVERSIZED
+starship-agent/hub/root/css/fonts/Inter-Variable-latin.woff2 (48432) BINARY
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-EXTENDED-2026-09-26.docx (49796) BINARY
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-EXTENDED-2026-09-26.pdf (172189) OVERSIZED
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-music-2026-09-26.docx (42359) BINARY
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-music-2026-09-26.pdf (85935) OVERSIZED
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-sqa-vv-2026-09-26.docx (43886) BINARY
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-sqa-vv-2026-09-26.pdf (104803) OVERSIZED
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-teaching-2026-09-26.docx (41156) BINARY
+Starship-Poenix-Ascent/site/resume/Resume-J-Robert-Manuel-INTERVIEW-teaching-2026-09-26.pdf (69180) BINARY
+Starship-Poenix-Ascent/site/resume/preview/Extended-CV-2026-09-26-page-1.png (244621) OVERSIZED
+Starship-Poenix-Ascent/site/resume/preview/Extended-CV-2026-09-26-page-2.png (258492) OVERSIZED
+Starship-Poenix-Ascent/site/fonts/Inter-Variable-latin-ext.woff2 (85272) OVERSIZED
+Starship-Poenix-Ascent/site/fonts/Inter-Variable-latin.woff2 (48432) BINARY
+Starship-Poenix-Ascent/hub/root/css/fonts/Inter-Variable-latin-ext.woff2 (85272) OVERSIZED
+Starship-Poenix-Ascent/hub/root/css/fonts/Inter-Variable-latin.woff2 (48432) BINARY

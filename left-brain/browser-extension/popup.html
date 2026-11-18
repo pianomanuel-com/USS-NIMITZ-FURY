@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amble Trunk Companion</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <img src="icons/icon-48.png" alt="Amble icon" class="app-icon">
+    <div>
+      <h1>Amble Trunk Companion</h1>
+      <p class="subtitle">Quick capture for your life timeline</p>
+    </div>
+  </header>
+
+  <!-- 1. Quick capture -->
+  <section class="card" aria-labelledby="capture-heading">
+    <h2 id="capture-heading">Capture a memory</h2>
+    <form id="capture-form">
+      <label for="capture-kind">Type</label>
+      <select id="capture-kind">
+        <option value="Memory">Memory</option>
+        <option value="Note">Note</option>
+        <option value="Idea">Idea</option>
+        <option value="Task">Task</option>
+      </select>
+
+      <label for="capture-title">Title <span class="optional">(optional)</span></label>
+      <input type="text" id="capture-title" maxlength="200" placeholder="A short title">
+
+      <label for="capture-note">Note</label>
+      <textarea id="capture-note" rows="4" maxlength="5000" placeholder="Write it down before it fades." required></textarea>
+
+      <button type="submit" class="primary">Save to queue</button>
+      <p class="hint" id="capture-hint" role="status"></p>
+    </form>
+  </section>
+
+  <!-- Queue + export -->
+  <section class="card" aria-labelledby="queue-heading">
+    <h2 id="queue-heading">Capture queue <span class="count" id="queue-count">0</span></h2>
+    <p class="hint">
+      Items stay on this device until you export them. Export downloads a JSON
+      file you can place in your trunk folder.
+    </p>
+    <ul id="queue-list" class="queue-list"></ul>
+    <div class="button-row">
+      <button id="export-btn" class="primary" disabled>Export queue (JSON)</button>
+      <button id="copy-btn" disabled>Copy JSON</button>
+      <button id="clear-btn" class="danger" disabled>Clear queue</button>
+    </div>
+    <p class="hint" id="queue-hint" role="status"></p>
+  </section>
+
+  <!-- 2. Trunk status -->
+  <section class="card" aria-labelledby="trunk-heading">
+    <h2 id="trunk-heading">Trunk sync status</h2>
+    <div id="trunk-status"></div>
+    <p class="hint">
+      Paste the latest db-sync run log into the options page to refresh this view.
+    </p>
+  </section>
+
+  <!-- 3. Links -->
+  <section class="card" aria-labelledby="links-heading">
+    <h2 id="links-heading">Quick links</h2>
+    <div id="links-list" class="links-list"></div>
+  </section>
+
+  <footer>
+    <button id="options-btn" class="link-button">Open options</button>
+    <span class="version">Amble Trunk Companion 1.0.0</span>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

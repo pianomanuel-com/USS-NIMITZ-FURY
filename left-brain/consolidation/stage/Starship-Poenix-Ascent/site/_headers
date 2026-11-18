@@ -1,0 +1,16 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://www.mentalcanvas.net; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'
+
+/memory.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/data/memory.json
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/data/ci_status.json
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store

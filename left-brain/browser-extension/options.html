@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amble Trunk Companion — Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <img src="icons/icon-48.png" alt="Amble icon" class="app-icon">
+      <div>
+        <h1>Amble Trunk Companion — Options</h1>
+        <p class="subtitle">Everything here is stored locally in this browser. Nothing is sent anywhere.</p>
+      </div>
+    </header>
+
+    <!-- Trunk status source -->
+    <section class="card" aria-labelledby="status-heading">
+      <h2 id="status-heading">Trunk sync status</h2>
+      <p>
+        The extension cannot read your computer's files, so the trunk status is
+        updated by hand: open the latest run log under
+        <code>~/workspace/automation/microsoft-db-sync/hidden_files/</code>,
+        copy its contents (or upload the file), and save it below. The popup
+        will render the last run time, the databases checked, the integrity
+        results, and the mirror state.
+      </p>
+      <p>
+        Faster option: if the trunk HTTP server is running
+        (<code>python3 ~/workspace/automation/trunk-http/server.py</code>),
+        fetch the live status straight from it:
+      </p>
+      <label for="status-url">Trunk server status URL</label>
+      <div class="button-row">
+        <input type="url" id="status-url" value="http://127.0.0.1:8463/status"
+               spellcheck="false" aria-label="Trunk server status URL">
+        <button id="status-fetch" class="primary">Fetch status</button>
+      </div>
+      <p class="hint">Localhost only. Manual paste/upload below still works as a fallback.</p>
+      <label for="status-file">Upload a run log file (.log or .txt)</label>
+      <input type="file" id="status-file" accept=".log,.txt,.json">
+      <label for="status-text">Or paste the run log (or a status JSON object)</label>
+      <textarea id="status-text" rows="10" spellcheck="false"
+        placeholder="# microsoft-db-sync run 20260919-000753&#10;2026-09-19T00:07:53 DBS_FOUND 9 sqlite files&#10;..."></textarea>
+      <div class="button-row">
+        <button id="status-save" class="primary">Parse and save status</button>
+        <button id="status-clear">Remove saved status</button>
+      </div>
+      <p class="hint" id="status-hint" role="status"></p>
+      <div id="status-preview"></div>
+    </section>
+
+    <!-- Quick links -->
+    <section class="card" aria-labelledby="links-heading">
+      <h2 id="links-heading">Quick links</h2>
+      <p>
+        Add links to your web artifacts (the Amble app, dashboards, anything
+        you open often). No links are shipped with the extension — every entry
+        here is one you define.
+      </p>
+      <div id="link-rows"></div>
+      <div class="button-row">
+        <button id="link-add">Add a link</button>
+        <button id="link-save" class="primary">Save links</button>
+      </div>
+      <p class="hint" id="link-hint" role="status"></p>
+    </section>
+
+    <!-- Local data -->
+    <section class="card" aria-labelledby="data-heading">
+      <h2 id="data-heading">Local data</h2>
+      <p>
+        The capture queue, the saved status, and the links live in this
+        browser's local extension storage. You can export everything as one
+        JSON file for backup, or erase it all.
+      </p>
+      <div class="button-row">
+        <button id="data-export">Download all extension data</button>
+        <button id="data-erase" class="danger">Erase all extension data</button>
+      </div>
+      <p class="hint" id="data-hint" role="status"></p>
+    </section>
+
+    <footer>
+      <span class="version">Amble Trunk Companion 1.0.0 — local-first, no network calls.</span>
+    </footer>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

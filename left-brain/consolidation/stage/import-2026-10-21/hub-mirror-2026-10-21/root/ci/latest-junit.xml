@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="ManuelOps local CI" tests="76" failures="9" skipped="2" timestamp="2026-10-20T12:48:23">
+<testsuite name="10-hub" tests="20" failures="8" skipped="0" time="23.14">
+<testcase classname="ManuelOps.10-hub" name="hub local /login 200">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local response time">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local /nimitz-fury/ protected">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local /nimitz-fury-dev/ protected">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local /db-view/ protected">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local /phoenix-fury/ protected">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local /site/ protected">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub local /ci/ protected">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /login 200">
+<failure message="got 000 0.003304  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet response time">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /nimitz-fury/ protected">
+<failure message="expected 302-&gt;/login, got 000 0.000148  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /nimitz-fury-dev/ protected">
+<failure message="expected 302-&gt;/login, got 000 0.010168  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /db-view/ protected">
+<failure message="expected 302-&gt;/login, got 000 0.000125  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /phoenix-fury/ protected">
+<failure message="expected 302-&gt;/login, got 000 0.002014  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /site/ protected">
+<failure message="expected 302-&gt;/login, got 000 0.000065  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub tailnet /ci/ protected">
+<failure message="expected 302-&gt;/login, got 000 0.000128  (retried)"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="TLS cert 127.0.0.1:8444">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="TLS cert roberts-macbook-pro.tailf6ea6e.ts.net:443">
+<failure message="could not read cert"/>
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="hub LaunchAgent running">
+</testcase>
+<testcase classname="ManuelOps.10-hub" name="Main Thing :8443">
+</testcase>
+</testsuite>
+<testsuite name="15-browser" tests="2" failures="1" skipped="1" time="3.56">
+<testcase classname="ManuelOps.15-browser" name="external browser /login (tailnet)">
+<failure message="Chrome could not verify the login form (exit=0, screenshot=unavailable)"/>
+</testcase>
+<testcase classname="ManuelOps.15-browser" name="external browser signed-in pages">
+<skipped message="no secure credential method; passwords are never typed or stored"/>
+</testcase>
+</testsuite>
+<testsuite name="20-security" tests="11" failures="0" skipped="0" time="1.65">
+<testcase classname="ManuelOps.20-security" name="no unexpected wildcard listeners">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="no python http.server">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="tailscale funnel off">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="no world-writable CI/hub/site">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="secrets grep hub/root+site">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="LaunchAgents on allowlist">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="no fake com.Apple.* agents">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="no plist w/ osascript/base64/curl|sh">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="no long-running osascript">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="no IOCs (gran1xea.xyz, jenspogjkphtclfu)">
+</testcase>
+<testcase classname="ManuelOps.20-security" name="malware stays quarantined">
+</testcase>
+</testsuite>
+<testsuite name="30-integrity" tests="8" failures="0" skipped="0" time="0.31">
+<testcase classname="ManuelOps.30-integrity" name="critical file bin/start_pianomanuel_hub.sh">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="critical file hub/server/hub_server.py">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="critical file hub/server/hub_extras.py">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="critical file hub/server/favorites_store.py">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="critical file hub/root/css/hub.css">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="critical file site/index.html">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="critical file hub/root/index.html">
+</testcase>
+<testcase classname="ManuelOps.30-integrity" name="no deleted files vs last run">
+</testcase>
+</testsuite>
+<testsuite name="40-site" tests="11" failures="0" skipped="0" time="0.15">
+<testcase classname="ManuelOps.40-site" name="site nimitz-fury internal links">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site nimitz-fury manifest.json">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site nimitz-fury config.js no secret">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site nimitz-fury-dev internal links">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site nimitz-fury-dev manifest.json">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site nimitz-fury-dev config.js no secret">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site phoenix-fury internal links">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site phoenix-fury manifest.json">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site phoenix-fury config.js no secret">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site/manifest.json">
+</testcase>
+<testcase classname="ManuelOps.40-site" name="site dev/prod drift report">
+</testcase>
+</testsuite>
+<testsuite name="50-databases" tests="8" failures="0" skipped="0" time="0.11">
+<testcase classname="ManuelOps.50-databases" name="db main_thing.db quick_check">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db main_thing.db row-count drift">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db photos_main.db quick_check">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db photos_main.db row-count drift">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db social_main.db quick_check">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db social_main.db row-count drift">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db tags_main.db quick_check">
+</testcase>
+<testcase classname="ManuelOps.50-databases" name="db tags_main.db row-count drift">
+</testcase>
+</testsuite>
+<testsuite name="60-backups" tests="2" failures="0" skipped="1" time="0.02">
+<testcase classname="ManuelOps.60-backups" name="backup freshness">
+<skipped message="volume not mounted"/>
+</testcase>
+<testcase classname="ManuelOps.60-backups" name="free space /">
+</testcase>
+</testsuite>
+<testsuite name="70-protected" tests="3" failures="0" skipped="0" time="0.06">
+<testcase classname="ManuelOps.70-protected" name="protected Gloria">
+</testcase>
+<testcase classname="ManuelOps.70-protected" name="protected Spitfire">
+</testcase>
+<testcase classname="ManuelOps.70-protected" name="protected Vocals">
+</testcase>
+</testsuite>
+<testsuite name="80-github" tests="3" failures="0" skipped="0" time="12.05">
+<testcase classname="ManuelOps.80-github" name="repo visibility unchanged">
+</testcase>
+<testcase classname="ManuelOps.80-github" name="no private/ on public repos">
+</testcase>
+<testcase classname="ManuelOps.80-github" name="latest workflow status">
+<system-out>WARN: pianomanuel/Starship-Poenix-Ascent:Python SQA=success pianomanuel/USS_STARSHIP-NIMITZ-FURY:Pages smoke test=failure pianomanuel/pianomanuel.github.io:pages-build-deployment=success pianomanuel/revelation-study:pages-build-deployment=success pianomanuel/starship-agent:Swift source validation=success pianomanuel/uss-nimitz-fury:SQA Full-Stack Build &amp; Publish=success pianomanuel/uss-nimitz-fury-site:pages-build-deployment=success pianomanuel/uss-surrender:Pages smoke test=success</system-out>
+</testcase>
+</testsuite>
+<testsuite name="90-tools" tests="8" failures="0" skipped="0" time="0.37">
+<testcase classname="ManuelOps.90-tools" name="tool python3">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool sqlite3">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool git">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool curl">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool openssl">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool tailscale">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool gh">
+</testcase>
+<testcase classname="ManuelOps.90-tools" name="tool brew">
+</testcase>
+</testsuite>
+</testsuites>
