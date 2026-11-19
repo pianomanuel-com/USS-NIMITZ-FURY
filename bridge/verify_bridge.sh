@@ -2,7 +2,7 @@
 # KAN-109 verify checks for the Bridge app. Usage: verify_bridge.sh <base-url> [private-path]
 # No credentials are used: it checks that the gate is in front of everything.
 # TLS certificate verification stays enabled; trust the endpoint's CA instead of bypassing it.
-set -u
+set -euo pipefail
 BASE="${1:?base url required}"
 PRIV="${2:-/deck/}"
 pass=0
@@ -12,7 +12,8 @@ check() { # name url allowed-codes...
   local name="$1" url="$2"
   shift 2
   local code
-  code="$(curl -sS -o /dev/null -w '%{http_code}' --connect-timeout 5 --max-time 10 "$url")" || code="${code:-000}"
+  # curl failure (network/TLS) becomes code 000 so the check fails closed
+  code="$(curl -sS -o /dev/null -w '%{http_code}' --connect-timeout 5 --max-time 10 "$url" 2>/dev/null)" || code="${code:-000}"
   if [[ " $* " == *" $code "* ]]; then
     echo "PASS $name ($code)"
     pass=$((pass + 1))
