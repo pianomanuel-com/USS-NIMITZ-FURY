@@ -1,0 +1,18 @@
+name: Trilogy intake (private)
+
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: 'Optional note for the next five pages'
+        required: false
+
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record request
+        run: |
+          echo "Private trilogy intake requested."
+          echo "Next five pages will be generated and linked on the private station."
+          echo "No public output."
