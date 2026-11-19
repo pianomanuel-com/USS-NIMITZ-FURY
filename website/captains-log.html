@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Captain’s Log — USS-NIMITZ-FURY</title>
+<style>
+  :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+  nav a { color: var(--text); text-decoration: none; margin-left: 1.2rem; }
+  nav a:hover { color: var(--accent); }
+  .container { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; }
+  h1 { color: var(--accent); }
+  .era { background: var(--panel); border-left: 3px solid var(--accent); padding: 1rem 1.2rem; margin: 1rem 0; border-radius: 0 6px 6px 0; }
+  .era h2 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+  .tag { display: inline-block; background: #1a2332; color: var(--accent); padding: 0.15rem 0.5rem; border-radius: 3px; font-size: 0.75rem; margin-right: 0.4rem; }
+  footer { text-align: center; padding: 2rem; color: var(--dim); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">USS-NIMITZ-FURY</div>
+  <nav>
+    <a href="index.html">Bridge</a>
+    <a href="captains-log.html">Captain’s Log</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="database.html">Database</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Captain’s Log / Life Resume</h1>
+  <p>Private. Tags + dynamic links (DLL) as data accrues. Full SQL Server CaptainsLog backend (KAN-118).</p>
+  <div class="era"><h2>Baltimore — Early Years</h2><span class="tag">era</span><span class="tag">origin</span><p>Foundation. Autobiography draft source.</p></div>
+  <div class="era"><h2>Miami / UM Singers</h2><span class="tag">tour</span><span class="tag">music</span><p>Linked to Sydney 1989 photos and people when media arrives.</p></div>
+  <div class="era"><h2>Present — Ship Command</h2><span class="tag">bridge</span><span class="tag">monorepo</span><p>USS-NIMITZ-FURY sole remaining repo. Sources imported and deleted.</p></div>
+</main>
+<footer>Private · Do not publish</footer>
+</body>
+</html>

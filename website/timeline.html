@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeline — USS-NIMITZ-FURY</title>
+<style>
+  :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+  nav a { color: var(--text); text-decoration: none; margin-left: 1.2rem; }
+  nav a:hover { color: var(--accent); }
+  .container { max-width: 800px; margin: 2rem auto; padding: 0 1.5rem; }
+  h1 { color: var(--accent); }
+  .tl { border-left: 2px solid var(--accent); margin-left: 1rem; padding-left: 1.5rem; }
+  .tl-item { margin-bottom: 1.5rem; position: relative; }
+  .tl-item::before { content: ''; position: absolute; left: -1.65rem; top: 0.4rem; width: 10px; height: 10px; background: var(--accent); border-radius: 50%; }
+  footer { text-align: center; padding: 2rem; color: var(--dim); }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">USS-NIMITZ-FURY</div>
+  <nav>
+    <a href="index.html">Bridge</a>
+    <a href="captains-log.html">Captain’s Log</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="database.html">Database</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Lifetime Timeline</h1>
+  <p>Matched to photos, contacts, ID3 tags as data accrues. Dynamic links via shared tags.</p>
+  <div class="tl">
+    <div class="tl-item"><strong>Baltimore</strong> — Origin era</div>
+    <div class="tl-item"><strong>Miami / UM Singers tour</strong> — Linked media pending Mac online</div>
+    <div class="tl-item"><strong>Sydney 1989</strong> — Photo/era cross-link ready</div>
+    <div class="tl-item"><strong>2026-11-19</strong> — Monorepo consolidation complete. Only USS-NIMITZ-FURY remains.</div>
+  </div>
+</main>
+<footer>Private</footer>
+</body>
+</html>

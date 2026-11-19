@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USS-NIMITZ-FURY — Ship Bridge</title>
+<style>
+  :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 1.4rem; font-weight: 700; color: var(--accent); letter-spacing: 1px; }
+  nav { display: flex; gap: 1.5rem; }
+  nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; padding: 0.4rem 0; border-bottom: 2px solid transparent; }
+  nav a:hover, nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+  .bridge-screen { background: var(--panel); border: 1px solid #1e2a3a; border-radius: 8px; padding: 2rem; margin-top: 1rem; }
+  h1 { color: var(--accent); margin-bottom: 1rem; }
+  .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .menu-card { background: #0f1520; border: 1px solid #1e2a3a; border-radius: 6px; padding: 1.2rem; transition: border-color 0.2s; }
+  .menu-card:hover { border-color: var(--accent); }
+  .menu-card h3 { color: var(--accent); margin-bottom: 0.5rem; }
+  .menu-card p { color: var(--dim); font-size: 0.9rem; }
+  footer { text-align: center; padding: 2rem; color: var(--dim); font-size: 0.85rem; border-top: 1px solid #1e2a3a; margin-top: 3rem; }
+  .status { font-size: 0.8rem; color: #4ade80; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">USS-NIMITZ-FURY</div>
+  <nav>
+    <a href="index.html" class="active">Bridge</a>
+    <a href="captains-log.html">Captain’s Log</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="repos.html">Repos</a>
+    <a href="database.html">Database</a>
+    <a href="systems.html">Systems</a>
+  </nav>
+  <span class="status">● ONLINE</span>
+</header>
+
+<main class="container">
+  <div class="bridge-screen">
+    <h1>Ship Bridge — Main Screen</h1>
+    <p>Private monorepo command center. All sources consolidated under <code>repos/</code>. Only USS-NIMITZ-FURY remains on GitHub.</p>
+    <div class="menu-grid">
+      <a href="captains-log.html" class="menu-card"><h3>Captain’s Log</h3><p>Life resume, eras, tags, dynamic links (DLL)</p></a>
+      <a href="timeline.html" class="menu-card"><h3>Lifetime Timeline</h3><p>Matched photos, contacts, ID3, events</p></a>
+      <a href="database.html" class="menu-card"><h3>CaptainsLog DB</h3><p>Full SQL Server schema, tuning, testable</p></a>
+      <a href="repos.html" class="menu-card"><h3>Imported Repos</h3><p>All sources under repos/ — sources deleted</p></a>
+      <a href="systems.html" class="menu-card"><h3>Systems</h3><p>CI, Bridge, pigeon, publish status</p></a>
+      <a href="https://uss-nimitz-fury.atlassian.net/jira/software/projects/KAN" class="menu-card" target="_blank"><h3>Jira KAN</h3><p>Open board — Database Tuning Epic KAN-118</p></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  USS-NIMITZ-FURY · Private · 2026-11-19 · Monorepo consolidation complete
+</footer>
+</body>
+</html>

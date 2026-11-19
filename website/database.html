@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Database — USS-NIMITZ-FURY</title>
+<style>
+  :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+  nav a { color: var(--text); text-decoration: none; margin-left: 1.2rem; }
+  nav a:hover { color: var(--accent); }
+  .container { max-width: 800px; margin: 2rem auto; padding: 0 1.5rem; }
+  h1 { color: var(--accent); }
+  pre { background: #0f1520; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+  footer { text-align: center; padding: 2rem; color: var(--dim); }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">USS-NIMITZ-FURY</div>
+  <nav>
+    <a href="index.html">Bridge</a>
+    <a href="captains-log.html">Captain’s Log</a>
+    <a href="database.html">Database</a>
+    <a href="https://uss-nimitz-fury.atlassian.net/browse/KAN-118" target="_blank">KAN-118</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>CaptainsLog — Full SQL Server</h1>
+  <p>Not Express. Not LocalDB. Full Microsoft SQL Server 2022 Developer (or Standard/Enterprise).</p>
+  <ul>
+    <li>Database: <code>CaptainsLog</code></li>
+    <li>Tables: eras, events, people, places, photos, audio_id3, themes, tags, links</li>
+    <li>Dynamic linking routine rebuilds as data accrues</li>
+    <li>Testable scripts + verification queries (Eve building)</li>
+  </ul>
+  <pre>Epic: KAN-118 Database Tuning Sprint
+Status: Schema and scripts in progress
+Target: Mac SQL Server when online</pre>
+</main>
+<footer>Private · KAN-118</footer>
+</body>
+</html>

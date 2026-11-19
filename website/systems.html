@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Systems — USS-NIMITZ-FURY</title>
+<style>
+  :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+  nav a { color: var(--text); text-decoration: none; margin-left: 1.2rem; }
+  nav a:hover { color: var(--accent); }
+  .container { max-width: 800px; margin: 2rem auto; padding: 0 1.5rem; }
+  h1 { color: var(--accent); }
+  .status-ok { color: #4ade80; }
+  .status-wait { color: #fbbf24; }
+  footer { text-align: center; padding: 2rem; color: var(--dim); }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">USS-NIMITZ-FURY</div>
+  <nav>
+    <a href="index.html">Bridge</a>
+    <a href="systems.html">Systems</a>
+    <a href="database.html">Database</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Systems Status</h1>
+  <ul>
+    <li><span class="status-ok">●</span> Monorepo: complete (only USS-NIMITZ-FURY)</li>
+    <li><span class="status-ok">●</span> CI: bridge-verify.yml lane active</li>
+    <li><span class="status-wait">●</span> Publish to prod/dev: no target yet (STAR-49)</li>
+    <li><span class="status-wait">●</span> Mac / Bridge host: offline</li>
+    <li><span class="status-ok">●</span> Pigeon: updated 2026-11-19 18:17 ET</li>
+    <li><span class="status-ok">●</span> CaptainsLog SQL: full Server scripts in progress (KAN-118)</li>
+  </ul>
+</main>
+<footer>Private ship systems</footer>
+</body>
+</html>
