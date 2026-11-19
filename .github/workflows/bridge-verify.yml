@@ -17,6 +17,12 @@ on:
       - "bridge/**"
       - ".github/workflows/bridge-verify.yml"
 
+# Cancel in-progress runs for the same branch/PR to save minutes
+concurrency:
+  group: bridge-verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Least privilege: read-only contents is sufficient for these checks
 permissions:
   contents: read
 
@@ -24,12 +30,20 @@ jobs:
   bridge-smoke-script:
     name: Bridge smoke-script checks
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Check out source
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false   # not needed for read-only verification
+
       - name: Validate shell syntax
         run: |
+          set -euo pipefail
           bash -n bridge/verify_bridge.sh
           bash -n bridge/verify_bridge_test.sh
+
       - name: Run offline behavior tests
-        run: bash bridge/verify_bridge_test.sh
+        run: |
+          set -euo pipefail
+          bash bridge/verify_bridge_test.sh
