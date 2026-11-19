@@ -1,0 +1,169 @@
+{
+ "ok": true,
+ "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs",
+ "total_count": 23,
+ "truncated": false,
+ "entries": [
+  {
+   "name": "Desktop",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/Desktop",
+   "size_bytes": 0,
+   "modified_at": "2026-09-29T21:55:56Z",
+   "is_directory": true
+  },
+  {
+   "name": "Documents",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/Documents",
+   "size_bytes": 0,
+   "modified_at": "2026-09-28T18:14:53Z",
+   "is_directory": true
+  },
+  {
+   "name": "Downloads",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/Downloads",
+   "size_bytes": 0,
+   "modified_at": "2026-09-27T01:51:12Z",
+   "is_directory": true
+  },
+  {
+   "name": "IMG_1959.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1959.JPG",
+   "size_bytes": 402056,
+   "modified_at": "2026-09-25T19:34:01Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1960.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1960.JPG",
+   "size_bytes": 391723,
+   "modified_at": "2026-09-25T19:34:05Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1961.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1961.JPG",
+   "size_bytes": 536914,
+   "modified_at": "2026-09-25T19:38:48Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1962.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1962.JPG",
+   "size_bytes": 385851,
+   "modified_at": "2026-09-25T19:37:39Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1963.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1963.JPG",
+   "size_bytes": 356440,
+   "modified_at": "2026-09-25T19:38:58Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1964.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1964.JPG",
+   "size_bytes": 351580,
+   "modified_at": "2026-09-25T19:38:04Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1965.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1965.JPG",
+   "size_bytes": 538030,
+   "modified_at": "2026-09-25T19:38:16Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1966.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1966.JPG",
+   "size_bytes": 376906,
+   "modified_at": "2026-09-25T19:38:27Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1967.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1967.JPG",
+   "size_bytes": 635871,
+   "modified_at": "2026-09-25T19:38:41Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1970.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1970.JPG",
+   "size_bytes": 634478,
+   "modified_at": "2026-09-25T19:39:20Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1971.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1971.JPG",
+   "size_bytes": 327367,
+   "modified_at": "2026-09-25T19:39:29Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1972.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1972.JPG",
+   "size_bytes": 317263,
+   "modified_at": "2026-09-25T19:39:51Z",
+   "is_directory": false
+  },
+  {
+   "name": "IMG_1973.JPG",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/IMG_1973.JPG",
+   "size_bytes": 301722,
+   "modified_at": "2026-09-25T19:40:06Z",
+   "is_directory": false
+  },
+  {
+   "name": "MainDB",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/MainDB",
+   "size_bytes": 0,
+   "modified_at": "2026-09-26T17:00:19Z",
+   "is_directory": true
+  },
+  {
+   "name": "Manuel-Organized",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/Manuel-Organized",
+   "size_bytes": 0,
+   "modified_at": "2026-09-28T18:14:59Z",
+   "is_directory": true
+  },
+  {
+   "name": "ManuelOps",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/ManuelOps",
+   "size_bytes": 0,
+   "modified_at": "2026-09-19T22:56:56Z",
+   "is_directory": true
+  },
+  {
+   "name": "ManuelOps-Backup-2026-09-12",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/ManuelOps-Backup-2026-09-12",
+   "size_bytes": 0,
+   "modified_at": "2026-09-26T16:59:47Z",
+   "is_directory": true
+  },
+  {
+   "name": "ManuelOps-Mirror-2026-09-26",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/ManuelOps-Mirror-2026-09-26",
+   "size_bytes": 0,
+   "modified_at": "2026-09-26T22:31:33Z",
+   "is_directory": true
+  },
+  {
+   "name": "ManuelOps-Secure-Store",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/ManuelOps-Secure-Store",
+   "size_bytes": 0,
+   "modified_at": "2026-09-19T23:44:50Z",
+   "is_directory": true
+  },
+  {
+   "name": "Screenshot 2026-09-27 at 3.01.56 PM.heic",
+   "path": "/Users/pianomanuel/Library/Mobile Documents/com~apple~CloudDocs/Screenshot 2026-09-27 at 3.01.56 PM.heic",
+   "size_bytes": 376682,
+   "modified_at": "2026-09-27T19:02:01Z",
+   "is_directory": false
+  }
+ ]
+}

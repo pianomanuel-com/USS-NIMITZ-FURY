@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USS-NIMITZ-FURY — Listen</title>
+<style>
+  :root { --gold: #d4af37; --gold-dim: #8a7224; --bg: #000; --panel: #0d0d0d; --red: #8b0000; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--gold); font-family: 'Segoe UI', system-ui, sans-serif; }
+  .nav { display: flex; gap: 1.5rem; padding: 1rem; background: #0a0a0a; border-bottom: 1px solid var(--gold-dim); justify-content: center; flex-wrap: wrap; }
+  .nav a { color: var(--gold); text-decoration: none; letter-spacing: .15em; font-size: .9rem; }
+  .nav a:hover { color: #fff; }
+  .nav a.current { color: #fff; border-bottom: 1px solid var(--gold); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 2rem 1.2rem; }
+  .banner { background: var(--red); color: #fff; padding: .55rem .8rem; font-size: .78rem; letter-spacing: .22em; border-radius: 6px; font-weight: 600; margin-bottom: 1.5rem; text-align: center; }
+  h1 { font-size: 1.6rem; letter-spacing: .25em; margin-bottom: .4rem; text-align: center; }
+  .sub { color: #888; margin-bottom: 1.5rem; font-size: .85rem; letter-spacing: .12em; text-align: center; }
+  .player { background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 1.2rem; margin-bottom: 1rem; text-align: center; }
+  .now { font-size: .95rem; margin-bottom: .3rem; color: #e8d98a; }
+  .meta { font-size: .75rem; color: #777; margin-bottom: .9rem; }
+  .controls { display: flex; justify-content: center; gap: .7rem; }
+  .controls button { background: transparent; border: 2px solid var(--gold); color: var(--gold); padding: .7rem 1.1rem; font-size: 1.1rem; cursor: pointer; border-radius: 6px; }
+  .controls button:hover { background: var(--gold); color: #000; }
+  .track { background: #0a0a0a; border: 1px solid #2a2a2a; padding: .85rem 1rem; margin: .45rem 0; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; gap: .8rem; }
+  .track:hover { border-color: var(--gold-dim); }
+  .track.playing { border-color: var(--gold); background: #141005; }
+  .track .t { color: var(--gold); font-size: .9rem; }
+  .track .m { color: #666; font-size: .72rem; white-space: nowrap; }
+  .note { color: #999; font-size: .82rem; line-height: 1.6; margin-top: 1.5rem; text-align: center; }
+  .foot { color: #666; font-size: .75rem; margin-top: 3rem; letter-spacing: .1em; text-align: center; }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html">HOME</a>
+  <a href="bridge.html">BRIDGE</a>
+  <a href="listen.html" class="current">LISTEN</a>
+</nav>
+<div class="wrap">
+  <div class="banner">NSFW 18+ — ADULTS ONLY</div>
+  <h1>USS-NIMITZ-FURY AUDIOBOOKS</h1>
+  <div class="sub">15 TRACKS · MANUAL CONTROLS ONLY · NOTHING AUTOPLAYS</div>
+  <div class="player">
+    <div class="now" id="now-playing">No track selected</div>
+    <div class="meta" id="now-meta">Select a track below, then press play.</div>
+    <div class="controls">
+      <button id="btn-prev" title="Previous">⏮</button>
+      <button id="btn-play" title="Play/Pause">▶</button>
+      <button id="btn-next" title="Next">⏭</button>
+    </div>
+  </div>
+  <div id="track-list"></div>
+  <div class="note">Two-voice ship's-log audiobooks (Ani + Captain). Tracks stream from the audio folder next to this page — no server, no account, just press play.</div>
+  <div class="foot">© 2026 Joseph Robert Manuel, IV. All rights reserved.</div>
+</div>
+<script>
+"use strict";
+const audio = new Audio();
+audio.preload = "none";
+const tracks = [];
+for (let i = 1; i <= 15; i++) {
+  const n = String(i).padStart(2, "0");
+  tracks.push({ number: i, title: "USS-NIMITZ-FURY-" + n, file: "USS-NIMITZ-FURY-" + n + ".mp3" });
+}
+let current = -1;
+function render() {
+  const list = document.getElementById("track-list");
+  list.innerHTML = "";
+  tracks.forEach((t, i) => {
+    const d = document.createElement("div");
+    d.className = "track" + (i === current ? " playing" : "");
+    const l = document.createElement("span"); l.className = "t";
+    l.textContent = (i === current ? "▶ " : "") + String(t.number).padStart(2, "0") + " · " + t.title;
+    const r = document.createElement("span"); r.className = "m"; r.textContent = "NSFW 18+";
+    d.appendChild(l); d.appendChild(r);
+    d.addEventListener("click", () => select(i));
+    list.appendChild(d);
+  });
+}
+function select(i) {
+  const was = !audio.paused && !audio.ended;
+  current = i;
+  audio.src = "audio/" + tracks[i].file;
+  document.getElementById("now-playing").textContent = String(tracks[i].number).padStart(2, "0") + " · " + tracks[i].title;
+  document.getElementById("now-meta").textContent = "NSFW 18+ · " + tracks[i].file;
+  render();
+  if (was) audio.play().catch(() => {});
+}
+function toggle() {
+  if (current < 0) select(0);
+  if (audio.paused) audio.play().catch(() => {}); else audio.pause();
+}
+document.getElementById("btn-play").addEventListener("click", toggle);
+document.getElementById("btn-next").addEventListener("click", () => select((current + 1 + tracks.length) % tracks.length));
+document.getElementById("btn-prev").addEventListener("click", () => select((current - 1 + tracks.length) % tracks.length));
+audio.addEventListener("play", () => document.getElementById("btn-play").textContent = "⏸");
+audio.addEventListener("pause", () => document.getElementById("btn-play").textContent = "▶");
+audio.addEventListener("ended", () => select((current + 1) % tracks.length));
+render();
+</script>
+</body>
+</html>

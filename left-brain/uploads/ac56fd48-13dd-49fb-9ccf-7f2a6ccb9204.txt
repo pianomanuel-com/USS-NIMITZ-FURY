@@ -1,0 +1,552 @@
+=== Trash contents (10) ===
+total 20320
+drwx------+ 15 pianomanuel  staff      480 Sep  5 15:40 .
+drwxr-x---+ 21 pianomanuel  staff      672 Sep  5 01:24 ..
+-rwx------@  1 pianomanuel  staff    35697 Oct 13  2025 Blue Bayou 2 (1) 2.pdf
+-rwx------@  1 pianomanuel  staff   214273 Oct 13  2025 IMG_0225 (2).pdf
+-rwx------@  1 pianomanuel  staff  3754465 Oct 13  2025 IMG_0229 (1).pdf
+-rwx------@  1 pianomanuel  staff  1653428 Oct 13  2025 IMG_1378 (1).pdf
+-rwx------@  1 pianomanuel  staff   334554 Oct 13  2025 IMG_1474 2.pdf
+-rwx------@  1 pianomanuel  staff   250979 Oct 13  2025 IMG_1657 (2).pdf
+-rwx------@  1 pianomanuel  staff   156335 Oct 13  2025 IMG_1661 (2).pdf
+-rwx------@  1 pianomanuel  staff   652315 Oct 13  2025 IMG_2097 2.pdf
+-rwx------@  1 pianomanuel  staff  1158340 Oct 13  2025 IMG_2130 2.pdf
+-rwx------@  1 pianomanuel  staff    12819 Oct 13  2025 Jurassic Park 3.pdf
+-rwx------@  1 pianomanuel  staff   841084 Aug 19 13:43 Low Life (Live In Rome)_Smart Metronome_mixed 2.m4a
+-rwx------@  1 pianomanuel  staff    82219 Oct 13  2025 Pages from Daria Grey vredits for head 2.pdf
+-rwx------@  1 pianomanuel  staff  1227684 Oct 13  2025 poseIt (2).pdf
+Trash after:
+       2
+=== OD root ===
+total 42240
+drwx------@   9 pianomanuel  staff       288 Sep  5 15:33 .
+drwxr-xr-x+   4 pianomanuel  staff       128 Aug 21 20:35 ..
+-rwx------@   1 pianomanuel  staff        63 Sep  5 15:32 .849C9593-D756-4E56-8D6E-42412F2A707B
+-rw-r--r--@   1 pianomanuel  staff     10244 Sep  5 15:39 .DS_Store
+drwxr-xr-x  738 pianomanuel  staff     23616 Sep  5 15:40 All from One DRive
+-rwx------@   1 pianomanuel  staff  10155159 Sep  5 01:18 Gloria-Manuel 9-4-2026 -clean.pdf
+-rw-r--r--@   1 pianomanuel  staff  10151421 Sep  5 01:23 Gloria-Manuel-clean.pdf
+-rwx------@   1 pianomanuel  staff         0 Sep  5 15:32 Icon
+drwxr-xr-x@   9 pianomanuel  staff       288 Sep  5 15:39 Manuel-Archive
+=== Archive PDFs ===
+total 39672
+drwxr-xr-x@ 4 pianomanuel  staff       128 Sep  5 15:39 .
+drwxr-xr-x@ 9 pianomanuel  staff       288 Sep  5 15:39 ..
+-rwx------@ 1 pianomanuel  staff  10155159 Sep  5 01:18 Gloria-Manuel 9-4-2026 -clean.pdf
+-rw-r--r--@ 1 pianomanuel  staff  10151421 Sep  5 01:23 Gloria-Manuel-clean.pdf
+=== PDFs in All from One DRive (maxdepth 2) ===
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0348.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0360.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0374.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Robert's Keys.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Progress Notes_1.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/435 At the Name of Jesus.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1650.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Robert Manuel - director of music 3.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0228.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1122.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/563 Go Forward Christian Soldiers 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1644.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1687.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1686.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1692.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1679.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Et_resurrexit-a4 3 (1) 2.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1651.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0229.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1137.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/PIANO.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Jurassic Park copy.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Cycle Insurance Card.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Drive 2 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Piano Sonata № 1 - 3rd Movement 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/The Lord Almighty Reigns - A.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Rodgon a copy copy.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Project 59.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0349.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1043.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Document.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/photo-5832_singular_display_fullPicture.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Project 73.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_0363.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Christianity Explored 1.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_2038.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Melissa.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_2158.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1121.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/BA2BE6DB-987C-4C71-B9B1-13DE748099B7.pdf
+count: 691
+=== duplicates copy/(1) ===
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/563 Go Forward Christian Soldiers 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Et_resurrexit-a4 3 (1) 2.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Jurassic Park copy.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Piano Sonata № 1 - 3rd Movement 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Rodgon a copy copy.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/mens group copy copy.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/I Saw Her Standing There 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Drawing Faces Booklet_pdf (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Rocket Man 5 (1) 2.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/488 Be Thou My Vision 3 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Complete Score - Cello Suite No_1 in G major, BWV 1007 (Bach)(1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Billy Joel - Storm Front 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/beatles-a_hard_days_night-chordpro2 8 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Abba - Dancing Queen 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/apprightnowmediaorg2 1 (1) 2.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Images/zFB9Yw6XWMzeDAsI-profile-picture copy.webp
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Images/zFB9Yw6XWMzeDAsI-profile-picture copy 3.webp
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Images/Set copy.tif
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Images/zFB9Yw6XWMzeDAsI-profile-picture copy 2.webp
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Images/Set copy 2.tif
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Images/zFB9Yw6XWMzeDAsI-profile-picture copy 4.webp
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/THE DOWNEASTER Alexa 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/RightNow Media (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1388 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1661 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/Rocket Man 5 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1644 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1377 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_0233 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1555 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/561a Stand Up Stand Up for Jesus 3 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/How sweet its to be loved by you 4 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1610Muppets  (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/Et_resurrexit-a4 3 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1688 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/IMG_1653 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Pdfss/apprightnowmediaorg2 1 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Health Records - Joseph Robert Manuel - 2026-08-22 at 19.02.01(1)(Recovered)(Recovered)(Recovered).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/Lullaby 2 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/All from One DRive/IMG_1610Muppets  (1) 2.pdf
+=== iCloud ===
+total 288
+drwx------    7 pianomanuel  staff     224 Aug 21 23:16 .
+dr-x------@ 256 pianomanuel  staff    8192 Aug 15 20:43 ..
+-rw-r--r--@   1 pianomanuel  staff    8196 Sep  4 13:23 .DS_Store
+lrwxr-xr-x@   1 pianomanuel  staff      26 Aug 17 16:23 Desktop -> /Users/pianomanuel/Desktop
+lrwxr-xr-x@   1 pianomanuel  staff      28 Aug 17 16:23 Documents -> /Users/pianomanuel/Documents
+drwx------@   3 pianomanuel  staff      96 Sep  3 12:47 Downloads
+-rw-------@   1 pianomanuel  staff  134101 Aug 23  2016 USS Ship 84.JPG
+=== backups ===
+---- 00008103-001E70DE1107001E ----
+no Info.plist
+total 0
+drwxr-xr-x  2 pianomanuel  staff   64 Sep  4 12:34 .
+drwxr-xr-x  5 pianomanuel  staff  160 Sep  4 12:34 ..
+---- 00008150-000E7089022B401C ----
+no Info.plist
+total 8
+drwxr-xr-x  260 pianomanuel  staff  8320 Sep  3 19:29 .
+drwxr-xr-x    5 pianomanuel  staff   160 Sep  4 12:34 ..
+drwxr-xr-x    2 pianomanuel  staff    64 Sep  3 19:22 00
+drwxr-xr-x    2 pianomanuel  staff    64 Sep  3 19:22 01
+drwxr-xr-x    2 pianomanuel  staff    64 Sep  3 19:22 02
+=== Archive all files ===
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/USS Ship 84.JPG
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/RightNow Media (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1651 (5).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1388 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/how to draw comics - the marvel way - by stan lee & john buscema (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1661 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1651 (4).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1671 (6).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/Rocket Man 5 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1651 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1387 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_0233 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1644 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1377 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1671 (7).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_0233 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1555 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/561a Stand Up Stand Up for Jesus 3 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1654 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/Find an Auto Repair Location Near You  Meineke Car Care (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_0226 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1672 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1671 (5).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/How sweet its to be loved by you 4 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1610Muppets  (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1671 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/Et_resurrexit-a4 3 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1671 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1688 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/IMG_1653 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Pdfss/apprightnowmediaorg2 1 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Spreadsheets/Music Planning - Robert Manuel.xlsx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/soundgasm.net.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Free Sex Stories & Erotic Stories @ XNXX.COM.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/reMarkable.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Chaturbate - Free Adult Webcams, Live Sex, Free Sex Chat, Exhibitionist & Pornstar Free Cams.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/xvideos - Google Search.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Mindgasm - a Mind & Body Experience.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Free Sex Stories & Erotic Stories @ XNXX.COM 2.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Stocking Tease - Exhibitionist & Voyeur - Literotica.com.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/soundgasm.net 2.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/ChatGPT - Visual Prompt Expert-NSFW.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Literotica Free Adult Community - Erotic Story and Audio Index - Literotica.com.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Cannabis and Sexual Ecstasy for Men- Awaken the Prostate for... | Microcosm Publishing.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Pornhub Overview and Risks.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Shemale Porn Homepage, Free Tranny Sex Videos - XVIDEOS.COM.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Web Locations/Shibbydex.webloc
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Supertramp-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/playlists(1).csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/USER-SUBSCRIPTIONS.CSV
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Images copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-FBBB267E-5FCA-4ECC-99D6-A9664BCAA9DE-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/video recordings copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Hp-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-B12C207D-2EA3-4A7C-94A5-7B1509C0B685-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Mental canvas-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/James Taylor-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/recently viewed groups.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-17A43CA2-ACF6-4D42-9CE2-95240A2D698E-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/contacts.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords copy 2 copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords copy 3 copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Storm Front-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-475C05B5-AAC4-4CBA-A7D0-379F909ED00C-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-2CCF0B32-CAA9-475F-BA55-3E454243141E-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Screenshots.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Impact worship music-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-DDD3DC25-80BD-43B4-9FF0-758F7B749769-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Tim Morozov-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/UA Appolo-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Your Follows.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/ML-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/QTP Training-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Organ-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Merchant Reviews copy 6.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Notes dictation-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/contacts 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Home office-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/posts.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Misc-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-55A67E08-9ED1-43CA-94C0-89E80013FC08-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-B26AF565-719A-4EAF-B127-2355B63899FE-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-C586A73A-0234-412F-8F3A-FCC806ED390B-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Other attempts at John Williams-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Pro Tools-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Omnicell-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/NI-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Political-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Spitfire BBC-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Mixing pop-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Jazz theory excerpts-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Jaazz-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-2CEC0F00-D2D8-46D2-8EF1-249D20A3ECD0-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/John Williams Hedwigs Theme Unpacked-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-F70E6E77-FC27-4507-8100-3C76B2A85B56-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Hot Metal Horns-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Home growth group-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Your local followed places copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/MSFS-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/J Park-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Simon and Garfunkel-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/openai-recovery-keys-2026-07-30-21-37-57Z.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-A946A48A-62D2-44FE-B3F0-BD0BCFBE3861-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Vape-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Rodgom-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Moon HS-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/P lanes-videos copy 3.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-F624A854-3D74-4D57-98F6-CA83825F0937-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/magazines.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Impact-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/log_2026-04-15--22-19-39.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords copy copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Jazz improvisation-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Piano pedagogy-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Voice live-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/USER-SETTINGS.CSV
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Joel-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-FEBD0609-DE02-4BB7-86D4-BE9DCDF65850-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Sketchbook-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-DC679330-5196-41FB-B051-7F2A9BB56546-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Kroger MicroKey-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Why not-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Tucker-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Product Reviews copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Puff o cleaning-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Siding-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Loomis-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Mindgasm-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-E00A802E-53A4-4BEF-8746-2151E4A81C02-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-F9A984FA-C456-484E-A62D-4E8362F19600-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/README
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Piano with Johnny-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/NAMM jazz 2022-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/RC-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Nord jazz great players-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/playlists.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/IPhone sounds-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Keyboard repair-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/PDF Sheet Music-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Live gigs-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-DD9D3E0C-FE32-4688-9B01-70B62EDDE475-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Live-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/New-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-C2B47F6B-2496-4F1D-84EB-3BB567F05E12-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Ranorex-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Private Pilot-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Senator Kennedy-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Jeff J.-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-B042EABC-BDDA-4F0E-83AB-AE2BB626D4AC-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Want to go copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Jakob-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-0DB7CA50-C4FB-4343-9262-359CAAA1AEDB-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Piano tuning-videos(1) copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-1950381B-4D77-4729-9B9B-A2681C39089E-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-86BEF9CE-055F-404F-B428-726F66F6F49A-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Mark.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/James Taylor - Greatest Hits, Vol. 1-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/No Music videos-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-F06F25EE-84B0-4CAE-9307-E25CBCAF4DF4-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Trump-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/my favs-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Keyboards-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Rotring-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Procreate-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/SQL-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Preach it-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/You Tube Draw-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Townwood Amp-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Sibelius-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-45842F67-EC94-49B5-BDEE-FFC633F864BF-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Logic Sibelius NInUA-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Ml350-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Sting stuff-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Music-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Timmy-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-2E759193-20A1-4666-B4DA-BB434A4E69EB-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/John Williams scoring-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/TTS1.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Jazz-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Live music pro-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Live-videos(1).csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-FC5AFCA0-0D86-41DE-A092-CC28C32D606C-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/How to play guitar-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Trimmers-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/John Williams-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/The Downeaster Alexa-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-9954FF55-E983-4E07-B31B-8F8E05EBB4CC-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/landings ces-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Ml sound-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords copy 6.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Pro Mixing-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Piano cocktail music-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-9CBDE1CE-A359-44F5-93D7-4469EFDFFFA1-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Mac-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Hooka-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-D131349E-4309-47F1-BAE5-C3B2E06FA569-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Joseph and the Amazing Technicolor Dreamcoat (C.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Lawn mower-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/post comments settings.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-FF38CB63-4365-49BC-A22A-165469DBD92E-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Sax-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Live voice-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Older-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Maggiedevlin contacts  copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Pop-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-B2884483-2D5F-4C39-9E9B-FB7B14162DC2-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/uad.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Piano Tuning-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Liv Harland-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Rick Beato-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords copy 7.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Main stage-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Nashville Guitarist-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Proportion-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Robert Billy Joel-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Your Liked Content copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-6EFEBEE7-B285-4BB3-9AFA-4009869A6508-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Part 107 FAa-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Worship keys live-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Small engine repair-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/live chats.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/profile copy 8.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/I keyboard x icon-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Money sends and requests copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Sheet music reader device-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/text.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Studio Recording music tips mixing-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/music uploads metadata.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-3CE5AF86-AF3E-482B-8C30-A075CF3FECCD-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Joseph -videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/What_s new in 1.0.4 (Nov 2021).txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/James Taylor lessons-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Ttssss.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Sebastian-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Morning sketch-videos copy 3.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Live workshop clicks-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-2278AB0A-1FF2-4600-9388-4918C594CF33-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Seduct-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-FAF28434-47F3-4BAF-80A2-601F38683658-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Profile_Sketch_of_Woman_with_Sword.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-8E57A1A1-02BF-4EF5-84DF-9FAF297460CF-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Piano cocktail music-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-A5B24DD9-F6C5-4415-B6C3-AC4834CD77E8-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/text copy 3.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Men’s health-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Progress Notes.rtf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/keys-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Project 1 Lyrics.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/playlists(1) copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/recently viewed discussions.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/reMarkable-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/SDS-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/TTS -1 copy.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-B3FAC7B7-D9D8-4B74-8F01-D1AE5A020310-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Impact Worship-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Tim Morison-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-F3EA41B0-F867-438D-9A62-C3E267C37375-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/sheet music-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-C3878B8B-17CC-49AF-B0F7-342EF67474C3-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-959D9CAE-E463-46EF-B933-EC822514CB6D-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-7D5AFEA1-29B8-4756-B6C8-0BAF0808AECA-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/log_2026-04-15--22-21-53.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-5C59F5D9-A2E0-4E09-8FA9-619168062145-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-C9B4D6B8-C6A2-41DA-B8D4-18DA41DB38BC-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Medical-videos copy 3.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Mickey mega-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-C6C86AEC-05AE-4621-9AB7-DDB21A0BCFE6- copy.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/MicroStation Kong-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-CF5F58FD-751E-4085-9806-01DA161DAFA4-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Worship Songs-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Orchestral Scoring-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Yasko-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Orchestration-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Impact Christmas-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Lawncare-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/My Keys Impact-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Voice Live 3-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Not Interested Setting copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/IPad Pro-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/contacts_cleaned.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-1AC8271C-7817-4F0A-BEB3-D6A05BBE1DAE-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/video texts.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/How to draw-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/settings copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Lady Antebellum-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Tractor-videos copy 2.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Playlist-DFAF9A76-88DE-4290-9918-48921596228C-.m3u8
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Passwords copy copy copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Ibanez guitar-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/The tech lead guy-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Local Talent-piano-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Home plumbing-videos copy.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/What_s new in 1.0.3 (Jan 2020).txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Ibanez-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Stand Up-videos.csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Documents-from-iCloud/Mac-Offload-Documents-misc/Text/Spitfire-videos(1).csv
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/August-1-2026/6E4D081F-88A9-475A-B61E-5F31742D87C5_4_5005_c_df6c9c65.tiff
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/ Gloria .musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/RightNow Media (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1651 (5).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1388 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/how to draw comics - the marvel way - by stan lee & john buscema (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1661 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1651 (4).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1671 (6).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Rocket Man 5 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/openai-recovery-keys-2026-07-30-21-37-57Z.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1651 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/magazines.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/log_2026-04-15--22-19-39.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1387 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_0233 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1644 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1377 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1671 (7).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Mark.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_0233 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1555 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/561a Stand Up Stand Up for Jesus 3 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1654 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/TTS1.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Find an Auto Repair Location Near You  Meineke Car Care (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_0226 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/uad.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1672 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/text.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1671 (5).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/What_s new in 1.0.4 (Nov 2021).txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Ttssss.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/How sweet its to be loved by you 4 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Profile_Sketch_of_Woman_with_Sword.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1610Muppets  (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/text copy 3.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Progress Notes.rtf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1671 (2).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Project 1 Lyrics.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/TTS -1 copy.docx
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/log_2026-04-15--22-21-53.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/Et_resurrexit-a4 3 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1671 (3).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1688 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/IMG_1653 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/apprightnowmediaorg2 1 (1).pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/from-Mac-Offload-Desktop/What_s new in 1.0.3 (Jan 2020).txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/Gloria-Manuel-2026-09-05.mscz
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/Gloria-Manuel-2026-09-05.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/Gloria-Manuel-2026-09-05.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-important/Gloria-Manuel-2026-09-05-INFO.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/untitled.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/ Gloria .musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria MASTER JRM 2007-2026 LOCKED.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-final.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-cleaned.mscz
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-engraved.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-final.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-final.mscz
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-clean.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria-Manuel-cleaned.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria 2.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026/Gloria.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/ Gloria-2026-09-05-13316 - Full score - 01  Gloria.mxl
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Sibelius Score.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 9-4-2026.zip
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/ Gloria-2026-09-05-13316.mid
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-pre-2026-09-05/Gloria 3.0 copy.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-2026-09-05-prestige/Gloria-Manuel-2026-09-05.mscz
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-2026-09-05-prestige/Gloria-Manuel-2026-09-05.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-2026-09-05-prestige/Gloria-Manuel-2026-09-05.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-2026-09-05-prestige/Gloria-Manuel-2026-09-05-INFO.txt
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/ Gloria .musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria MASTER JRM 2007-2026 LOCKED.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-final.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-cleaned.mscz
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-engraved.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-final.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-final.mscz
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-clean.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria-Manuel-cleaned.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria 2.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026/Gloria.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/ Gloria-2026-09-05-13316 - Full score - 01  Gloria.mxl
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Sibelius Score.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 9-4-2026.zip
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/ Gloria-2026-09-05-13316.mid
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Gloria-archive-from-backup-vol/Gloria 3.0 copy.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/Gloria_1.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/Gloria_2.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/untitled_1.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/untitled_3.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/untitled_2.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/Gloris 9-4-26_1.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Scores/Backup Scores/untitled_4.sib
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-clutter/August 1, 2026/6E4D081F-88A9-475A-B61E-5F31742D87C5_4_5005_c_df6c9c65.tiff
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/Desktop-clutter/Gloria-older-spaced-name.musicxml
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/PDFs/Gloria-Manuel 9-4-2026 -clean.pdf
+/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Manuel-Archive/PDFs/Gloria-Manuel-clean.pdf
+=== Desktop ===
+total 1576
+drwx------@  7 pianomanuel  staff     224 Sep  5 15:39 .
+drwxr-x---+ 21 pianomanuel  staff     672 Sep  5 01:24 ..
+-rw-r--r--@  1 pianomanuel  staff    6148 Sep  5 15:34 .DS_Store
+-rw-r--r--@  1 pianomanuel  staff     456 Sep  5 15:22 Gloria-Manuel-2026-09-05-INFO.txt
+-rw-r--r--@  1 pianomanuel  staff   27569 Sep  5 15:20 Gloria-Manuel-2026-09-05.mscz
+-rw-r--r--@  1 pianomanuel  staff  645794 Sep  5 15:22 Gloria-Manuel-2026-09-05.musicxml
+-rw-r--r--@  1 pianomanuel  staff  115392 Sep  5 15:35 Gloria-Manuel-2026-09-05.pdf
+done

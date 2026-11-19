@@ -1,0 +1,548 @@
+/Users/pianomanuel/Documents/Manuel-Organized/Ops-Docs/manuel-ops/exports
+/Users/pianomanuel/Documents/Manuel-Organized/Sheet-Music/Gloria/Active-Projects
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/Video
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/HEIC
+/Users/pianomanuel/Documents/Manuel-Organized/Photos-Intelligent/By-Type/RAW
+/Users/pianomanuel/Documents/Manuel-Organized/Secure/_Unlocked/ManuelOps-Normal-Encrypted-20260911-225949
+/Users/pianomanuel/Documents/Manuel-Organized/Secure/_Unlocked/ManuelOps-Normal-Encrypted-20260911-225931
+/Users/pianomanuel/Documents/Manuel-Organized/TTS/TTS-Inbox
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/pianomanel-com-sync/site/assets
+/Users/pianomanuel/Documents/Manuel-Organized/pianomanel.com/js
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/VID
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/OTHER/pianomanel.com/pianomanel-com-sync/site/assets
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/OTHER/pianomanel.com/assets
+/Users/pianomanuel/Documents/Manuel-Organized/Downloads-Inbox/IMG
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/88888
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/MOISES SQNDBOX !
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/Sheet-Music-Inbox
+/Users/pianomanuel/Documents/Manuel-Organized/Inbox-Review/pianomanel.com/js
+/Users/pianomanuel/Documents/Manuel-Organized/OCR-Docs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/ir_samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters/BandPass
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters/Multi
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters/EQ
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters/Effect
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters/Peak-Notch
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters/Solid G-EQ
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Filters
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (send)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Tables/Keytrack Tables
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Tables
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/AHDSR Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/Glide
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/Envelope Follower
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/Step Mod
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/DBD Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/LFO
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators/Flex Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Modulators
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Source
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Multiscripts/Harmonize
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Multiscripts/Utilities
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Multiscripts/Transform
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Multiscripts
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (main)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Randomize & Change
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Sequencing
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Harmonize
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Instrument Specific
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Utilities
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Tuning
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Performance
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts/Transform
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Scripts
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (insert)/Diverse Chains
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (insert)/Guitar Effects Presets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (insert)/Synth Effects Presets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (insert)/Low-Fi Acoustic Drum Loop Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effect Chains (insert)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Cat
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/HotSolo
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Supercharger GT
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Stereo
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Bass Invader
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Transient Master
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Tape Saturator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Solid Bus Comp
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Distortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Surround Panner
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Flair/Resonator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Flair/Spaces
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Flair/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Flair/Flanger
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Flair
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Plate Reverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Phasis/Keys + Guitars
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Phasis/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Phasis/Synths + Pads
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Phasis/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Phasis
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Compressor
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Van51
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Cabinet
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/ACBox
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Rotator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Jump
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Shaper
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/RDelay/Analogue
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/RDelay/Vintage
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/RDelay/Diffusion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/RDelay/Tape
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/RDelay/Modern
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/RDelay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Lofi
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Reverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Transparent Limiter
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Send Levels
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Bass Pro
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Flanger
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/DStortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Skreamer
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Phaser
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Chorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/GaloisReverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Delay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Feedback Compressor
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/11 Unsusual Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/11 Unsusual Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/18 Instruments/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/18 Instruments
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/07 Piano Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/07 Piano Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/01 Real Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Brit 212/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Brit 212
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Rock 412/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Rock 412
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Tweed 212/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Tweed 212
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Tweed 410/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Tweed 410
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Modern 412/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Modern 412
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Tweed 112/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets/Tweed 112
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/17 Cabinets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/16 Household/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/16 Household
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/12 Reverse Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/12 Reverse Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs/L480
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs/L224
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs/Quadstick
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs/L300
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs/BRT 7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs/L96
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/02 Digital Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/14 Surround Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/14 Surround Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/09 Medium Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/09 Medium Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/08 Tiny Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/08 Tiny Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/03 Real Plate Reverbs/E252 NON-LIN
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/03 Real Plate Reverbs/E245
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/03 Real Plate Reverbs/E250
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/03 Real Plate Reverbs/E252 D-REV
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/03 Real Plate Reverbs/E252
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/03 Real Plate Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/06 Drum Filters/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/06 Drum Filters
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/ModulatorsShort/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/ModulatorsShort
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/Mix/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/Mix
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/Reverser/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/Reverser
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/ModulatorsMedium/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects/ModulatorsMedium
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/15 Special Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/10 Big Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/10 Big Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/13 Plate Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/13 Plate Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/05 Drum Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/05 Drum Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/04 Vocal Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution/04 Vocal Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Convolution
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Choral/Spaces
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Choral/Chorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Choral
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects/Twang
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets/Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt/presets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/ir_samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Filters/BandPass
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Filters/Multi
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Filters/EQ
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Filters/Effect
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Filters/Peak-Notch
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Filters/Solid G-EQ
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effect Chains (Send)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Tables/Keytrack Tables
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Tables
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Modulators/AHDSR Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Modulators/Envelope Follower
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Modulators/Step Mod
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Modulators/DBD Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Modulators/LFO
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Modulators/Flex Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Output Section
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Source
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Multiscripts/Harmonize
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Multiscripts/Utilities
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Multiscripts/Transform
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effect Chains (Main)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Randomize & Change
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Sequencing
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Harmonize
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Instrument Specific
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Utilities
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Tuning
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Performance
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Scripts/Transform
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effect Chains (Insert)/Synth FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effect Chains (Insert)/Diverse Chains
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effect Chains (Insert)/Lo-Fi Drum Loop FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effect Chains (Insert)/Guitar FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Cat
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/HotSolo
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/WowFlutter/GR7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/WowFlutter
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Supercharger GT
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bite/Distortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bite/Filtered
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bite/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bite/Crushed
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bite/Resampled
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Stereo
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bass Invader
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Transient Master
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Tape Saturator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Solid Bus Comp
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Distortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Surround Panner
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Flair/Resonator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Flair/Spaces
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Flair/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Flair/Flanger
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Plate Reverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Phasis/Keys + Guitars
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Phasis/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Phasis/Synths + Pads
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Phasis/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Compressor
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Van51
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Cabinet
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/ACBox
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Rotator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Jump
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Shaper
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/RDelay/Analogue
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/RDelay/Vintage
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/RDelay/Diffusion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/RDelay/Tape
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/RDelay/Modern
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Lofi
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/VibratoChorus/GR7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/VibratoChorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Reverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/RingModulator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Transparent Limiter
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Send Levels
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Bass Pro
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Flanger
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/TwinDelay/Guitar Rig
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/TwinDelay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/DStortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Skreamer
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Phaser
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Chorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/PsycheDelay/Creative
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/PsycheDelay/GR6
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Dirt/Guitar & Bass
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Dirt/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Dirt/Vocal
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Dirt/Synth & Keys
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Dirt/Mixbus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/GaloisReverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Delay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Feedback Compressor
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/11 Unsusual Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/11 Unsusual Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/18 Instruments/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/18 Instruments
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/07 Piano Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/07 Piano Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/01 Real Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Brit 212/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Brit 212
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Rock 412/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Rock 412
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Tweed 212/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Tweed 212
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Tweed 410/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Tweed 410
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Modern 412/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Modern 412
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Tweed 112/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets/Tweed 112
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/17 Cabinets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/16 Household/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/16 Household
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/12 Reverse Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/12 Reverse Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs/L480
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs/L224
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs/Quadstick
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs/L300
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs/BRT 7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs/L96
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/02 Digital Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/14 Surround Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/14 Surround Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/09 Medium Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/09 Medium Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/08 Tiny Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/08 Tiny Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/03 Real Plate Reverbs/E252 NON-LIN
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/03 Real Plate Reverbs/E245
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/03 Real Plate Reverbs/E250
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/03 Real Plate Reverbs/E252 D-REV
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/03 Real Plate Reverbs/E252
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/03 Real Plate Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/06 Drum Filters/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/06 Drum Filters
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/ModulatorsShort/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/ModulatorsShort
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/Mix/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/Mix
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/Reverser/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/Reverser
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/ModulatorsMedium/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects/ModulatorsMedium
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/15 Special Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/10 Big Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/10 Big Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/13 Plate Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/13 Plate Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/05 Drum Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/05 Drum Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/04 Vocal Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Convolution/04 Vocal Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/ReverbDelight
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Choral/Spaces
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Choral/Chorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Freak/Keys & Guitar
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Freak/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Freak/Vocal
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Freak/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Raum/Large
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Raum/Medium
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Raum/Small
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Raum/Echoes
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Raum/Creative
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 8/presets/Effects/Twang
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/ir_samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/Edited Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters/BandPass
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters/Multi
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters/EQ
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters/Effect
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters/Peak-Notch
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters/Solid G-EQ
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Filters
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Send)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Tables/Keytrack Tables
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Tables
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators/AHDSR Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators/Envelope Follower
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators/Step Mod
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators/DBD Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators/LFO
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators/Flex Envelope
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Modulators
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Output Section
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Source
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Multiscripts/Harmonize
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Multiscripts/Utilities
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Multiscripts/Transform
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Multiscripts
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Main)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Randomize & Change
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Sequencing
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Harmonize
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Instrument Specific
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Utilities
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Tuning
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Performance
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts/Transform
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Scripts
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Insert)/Synth FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Insert)/Diverse Chains
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Insert)/Lo-Fi Drum Loop FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Insert)/Guitar FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effect Chains (Insert)
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Cat
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/HotSolo
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/WowFlutter/GR7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/WowFlutter
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Supercharger GT
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bite/Distortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bite/Filtered
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bite/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bite/Crushed
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bite/Resampled
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bite
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Stereo
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bass Invader
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Transient Master
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Tape Saturator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Solid Bus Comp
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Distortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Surround Panner
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Flair/Resonator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Flair/Spaces
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Flair/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Flair/Flanger
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Flair
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Plate Reverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Phasis/Keys + Guitars
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Phasis/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Phasis/Synths + Pads
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Phasis/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Phasis
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Compressor
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Van51
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Cabinet
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/ACBox
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Rotator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Jump
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Shaper
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RDelay/Analogue
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RDelay/Vintage
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RDelay/Diffusion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RDelay/Tape
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RDelay/Modern
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RDelay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Lofi
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/VibratoChorus/GR7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/VibratoChorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Reverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/RingModulator
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Transparent Limiter
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Send Levels
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Bass Pro
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Flanger
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/TwinDelay/Guitar Rig
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/TwinDelay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/DStortion
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Skreamer
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Phaser
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Chorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/PsycheDelay/Creative
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/PsycheDelay/GR6
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/PsycheDelay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Dirt/Guitar & Bass
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Dirt/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Dirt/Vocal
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Dirt/Synth & Keys
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Dirt/Mixbus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Dirt
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/GaloisReverb
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Delay
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Feedback Compressor
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/11 Unsusual Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/11 Unsusual Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/18 Instruments/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/18 Instruments
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/07 Piano Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/07 Piano Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/01 Real Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Brit 212/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Brit 212
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Rock 412/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Rock 412
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Tweed 212/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Tweed 212
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Tweed 410/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Tweed 410
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Modern 412/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Modern 412
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Tweed 112/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets/Tweed 112
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/17 Cabinets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/16 Household/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/16 Household
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/12 Reverse Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/12 Reverse Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs/L480
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs/L224
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs/Quadstick
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs/L300
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs/BRT 7
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs/L96
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/02 Digital Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/14 Surround Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/14 Surround Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/09 Medium Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/09 Medium Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/08 Tiny Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/08 Tiny Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/03 Real Plate Reverbs/E252 NON-LIN
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/03 Real Plate Reverbs/E245
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/03 Real Plate Reverbs/E250
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/03 Real Plate Reverbs/E252 D-REV
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/03 Real Plate Reverbs/E252
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/03 Real Plate Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/06 Drum Filters/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/06 Drum Filters
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/ModulatorsShort/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/ModulatorsShort
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/Mix/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/Mix
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/Reverser/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/Reverser
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/ModulatorsMedium/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects/ModulatorsMedium
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/15 Special Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/10 Big Rooms/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/10 Big Rooms
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/13 Plate Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/13 Plate Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/05 Drum Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/05 Drum Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/04 Vocal Reverbs/IR Samples
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution/04 Vocal Reverbs
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Convolution
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Choral/Spaces
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Choral/Chorus
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Choral
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Freak/Keys & Guitar
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Freak/Drums
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Freak/Vocal
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Freak/Special FX
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Freak
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Raum/Large
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Raum/Medium
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Raum/Small
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Raum/Echoes
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Raum/Creative
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Raum
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects/Twang
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets/Effects
+/Users/pianomanuel/Documents/Documents/Native Instruments/Kontakt 7/presets
+/Users/pianomanuel/Documents/Documents/Native Instruments/Reaktor 6/Blocks
+/Users/pianomanuel/Documents/Documents/Native Instruments/Reaktor 6/Ensembles
+/Users/pianomanuel/Documents/Documents/Native Instruments/Reaktor 6/Library/Core
+/Users/pianomanuel/Documents/Documents/Native Instruments/Reaktor 6/Library/Primary
+/Users/pianomanuel/Documents/Documents/Native Instruments/Reaktor 6/Library
+/Users/pianomanuel/Documents/Documents/Universal Audio/Volt Sessions
+/Users/pianomanuel/Documents/Documents/Universal Audio/Sessions
+/Users/pianomanuel/Desktop/MY Gloria Aug 1 2026.logicx/Alternatives/000/Undo Data.nosync
+/Users/pianomanuel/Desktop/MY Gloria Aug 1 2026.logicx/Media/Audio Files
+/Users/pianomanuel/Desktop/MY Gloria Aug 1 2026.logicx/Media

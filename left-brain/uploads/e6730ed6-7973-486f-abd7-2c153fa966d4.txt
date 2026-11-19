@@ -1,0 +1,814 @@
+CHROME urls 1724 folders 952
+bar children ['ManuelOps-Clean']
+other 0 synced 0
+sample titles:
+  iLO 4: localhost - undefined
+  Log in - VMware ESXi (From Chrome) (5)
+  CADMinistrator
+  Vehicle & Operator Assignment Modification (2) (2)
+  95 - VOAM
+SAFARI url nodes 1775
+top children [('WebBookmarkTypeProxy', 'History', 0), ('WebBookmarkTypeList', 'BookmarksBar', 730), ('WebBookmarkTypeList', 'BookmarksMenu', 0), ('WebBookmarkTypeList', 'com.apple.ReadingList', 4), ('WebBookmarkTypeLeaf', None, 0)]
+BACKUPS
+  True /Users/pianomanuel/Library/Application Support/Google/Chrome/Profile 1/Bookmarks.bak-20260912-dedupe 3922172
+  True /Users/pianomanuel/Library/Safari/Bookmarks.plist.bak-20260912-dedupe 14548496
+  True /Users/pianomanuel/Documents/MainDB/bookmarks_main.db.bak-20260912-dedupe 1527808
+/sbin/launchd
+/usr/libexec/logd
+/usr/libexec/smd
+/usr/libexec/UserEventAgent
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+/usr/sbin/systemstats
+/usr/libexec/configd
+endpointsecurityd
+/System/Library/CoreServices/powerd.bundle/powerd
+/usr/libexec/IOMFB_bics_daemon
+/usr/libexec/amfid
+/usr/libexec/remoted
+/usr/libexec/keybagd
+/System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated
+/System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+/usr/libexec/watchdogd
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+/System/Library/CoreServices/iconservicesd
+/usr/libexec/kernelmanagerd
+/usr/libexec/diskarbitrationd
+/usr/libexec/coreduetd
+/usr/sbin/syslogd
+/usr/libexec/thermalmonitord
+/System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+/usr/libexec/xprotectd
+/usr/libexec/opendirectoryd
+/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+/System/Library/CoreServices/launchservicesd
+/usr/libexec/timed
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+/usr/sbin/securityd
+/usr/libexec/locationd
+/usr/libexec/nesessionmanager
+autofsd
+/usr/libexec/dasd
+/usr/libexec/corerepaird
+/usr/sbin/distnoted
+/System/Library/CoreServices/logind
+/System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+/usr/sbin/KernelEventAgent
+/usr/libexec/usermanagerd
+/usr/sbin/bluetoothd
+/usr/sbin/notifyd
+/usr/libexec/sandboxd
+/usr/libexec/corebrightnessd
+/usr/libexec/AirPlayXPCHelper
+/System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+/usr/libexec/logd_helper
+/System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+/System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+/usr/sbin/cfprefsd
+/System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+/usr/libexec/fskitd
+/usr/libexec/securityd_system
+/usr/libexec/runningboardd
+/System/Library/CoreServices/coreservicesd
+/usr/libexec/trustd
+/usr/sbin/coreaudiod
+/System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+/usr/libexec/lsd
+/System/Library/CoreServices/TimeMachine/backupd-helper
+/usr/libexec/PowerUIAgent
+/usr/libexec/nsurlsessiond
+/usr/libexec/apfsd
+/usr/libexec/nehelper
+/usr/libexec/biometrickitd
+/System/Library/PrivateFrameworks/SystemStatusServer.framework/Support/systemstatusd
+/usr/libexec/mobileassetd
+/usr/sbin/mDNSResponder
+/usr/libexec/airportd
+/usr/libexec/eligibilityd
+/usr/sbin/distnoted
+/usr/sbin/distnoted
+/System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+/usr/sbin/distnoted
+/usr/libexec/symptomsd
+/System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+/usr/libexec/ApplicationFirewall/socketfilterfw
+/usr/sbin/mDNSResponderHelper
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+/usr/libexec/syspolicyd
+/System/Library/CoreServices/TimeMachine/backupd
+/System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+Core Audio Driver (ParrotAudioPlugin.driver)
+/usr/sbin/distnoted
+/usr/libexec/audiomxd
+/usr/sbin/distnoted
+/usr/sbin/WirelessRadioManagerd
+/System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/XPCServices/PerfPowerTelemetryClientRegistrationService.xpc/Contents/MacOS/PerfPowerTelemetryClientRegistrationService
+/usr/libexec/findmybeaconingd
+/usr/sbin/cfprefsd
+/usr/libexec/com.apple.cmio.videodriverkithostextension.systemextension/Contents/MacOS/com.apple.cmio.videodriverkithostextension
+/usr/libexec/trustd
+/usr/sbin/appleh13camerad
+/usr/libexec/storagekitd
+/usr/libexec/aneuserd
+/usr/libexec/aned
+/usr/libexec/mobileactivationd
+/System/Library/CoreServices/appleeventsd
+/System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Resources/backgroundtaskmanagementd
+/usr/libexec/audioclocksyncd
+/usr/libexec/audioanalyticsd
+/Library/PrivilegedHelperTools/com.spitfireaudio.LibraryManagerHelper
+/Library/Application Support/Audinate/ConMon.bundle/Contents/MacOS/conmon_cmm
+/Library/PrivilegedHelperTools/licenseDaemon.app/Contents/MacOS/licenseDaemon
+/usr/libexec/cameracaptured
+/usr/libexec/modelmanagerd
+/System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+/System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN
+/System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial
+/System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+/System/Library/DriverExtensions/com.apple.DriverKit.AppleUserECM.dext/com.apple.DriverKit.AppleUserECM
+/System/Library/DriverExtensions/com.apple.DriverKit.AppleUserECM.dext/com.apple.DriverKit.AppleUserECM
+/usr/sbin/distnoted
+/System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+/System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/modelcatalogd
+/usr/libexec/searchpartyd
+/System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+/usr/libexec/triald_system
+/usr/sbin/distnoted
+/usr/sbin/distnoted
+/usr/sbin/BTLEServer
+/System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+/usr/sbin/cfprefsd
+/System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+/usr/sbin/distnoted
+/usr/libexec/secd
+/usr/sbin/cfprefsd
+/usr/libexec/wifip2pd
+/System/Library/Frameworks/Security.framework/Versions/A/XPCServices/TrustedPeersHelper.xpc/Contents/MacOS/TrustedPeersHelper
+/usr/libexec/UserEventAgent
+/usr/libexec/knowledge-agent
+/System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+/usr/sbin/universalaccessd
+/System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+/System/Library/CoreServices/audioaccessoryd
+/usr/libexec/bluetoothuserd
+/System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+/usr/libexec/pboard
+/usr/libexec/secinitd
+/usr/libexec/neagent
+/System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+/System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+/usr/libexec/lsd
+/usr/libexec/linkd
+/System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+/usr/libexec/containermanagerd
+/usr/libexec/findmydevice-user-agent
+/usr/libexec/trustd
+/System/Library/PrivateFrameworks/AccessibilitySupport.framework/Versions/A/Resources/AccessibilityVisualsAgent.app/Contents/MacOS/AccessibilityVisualsAgent
+/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+/System/Library/CoreServices/talagentd
+/System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+/System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+/System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+/usr/libexec/pkd
+/System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+/usr/sbin/distnoted
+/usr/libexec/rapportd
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+/System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon
+/System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+/usr/libexec/dmd
+/System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+/System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+/usr/sbin/filecoordinationd
+/System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+/System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+/System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+/System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+automountd
+/System/Library/PrivateFrameworks/SocialLayer.framework/sociallayerd.app/Contents/MacOS/sociallayerd
+/System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+/System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+/System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+/System/Library/CoreServices/iconservicesagent
+/System/Library/CoreServices/sharedfilelistd
+/usr/libexec/ContinuityCaptureAgent
+/System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+/usr/libexec/intelligentroutingd
+/System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+/System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+/System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+/System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter
+/System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+/System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+/System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+/System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+/usr/libexec/nsurlsessiond
+/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+/System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+/System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+/usr/libexec/countryd
+/usr/libexec/findmylocateagent
+/System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+/System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+/usr/libexec/transparencyd
+/System/Library/ExtensionKit/Extensions/WallpaperImageExtension.appex/Contents/MacOS/WallpaperImageExtension
+/System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+/System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+/usr/libexec/rosetta/oahd
+/usr/libexec/nearbyd
+/System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+/System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+/System/Library/PrivateFrameworks/EcosystemAnalytics.framework/Support/ecosystemanalyticsd
+/System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+/usr/libexec/sharingd
+/System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+/System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+/usr/sbin/usernoted
+/System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+/System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+/System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+/System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+/System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem
+/System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Notification
+/System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Helpers/ProtectedCloudKeySyncing
+/System/Library/PrivateFrameworks/CoreCDP.framework/Versions/A/Resources/cdpd
+/System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+/System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistoryPluginHelper
+/System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+/System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+/System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+/usr/libexec/appleaccountd
+/System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+/System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+/System/Library/CoreServices/APFSUserAgent
+/System/Library/CoreServices/lockoutagent
+/usr/libexec/routined
+/System/Library/CoreServices/ScopedBookmarkAgent
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+/System/Library/Frameworks/Translation.framework/translationd
+/usr/libexec/duetexpertd
+/System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+/usr/libexec/searchpartyuseragent
+/usr/libexec/avconferenced
+/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+/System/Library/PrivateFrameworks/CoreADI.framework/adid
+/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+/System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+/System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+/System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+/System/Library/Frameworks/Security.framework/Versions/A/Resources/CloudKeychainProxy.bundle/Contents/MacOS/CloudKeychainProxy
+/usr/libexec/swcd
+/System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+/System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+/System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexperiencesd
+/usr/libexec/SidecarRelay
+/usr/libexec/siriknowledged
+/usr/libexec/triald
+/System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+/System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+/usr/libexec/milod
+/System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd
+/usr/libexec/networkserviceproxy
+/System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+/System/Library/PrivateFrameworks/HearingCore.framework/heard
+/System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+/System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+/System/Library/CoreServices/Siri.app/Contents/MacOS/Siri
+/System/Library/Image Capture/Support/icdd
+com.apple.Passwords.MenuBarExtra
+/Library/Frameworks/PACEEdenExperience.framework/Versions/Current/Software Activation
+/Applications/Avid/Avid Link/Avid Link.app/Contents/MacOS/AvidLink
+/System/Library/PrivateFrameworks/AskPermission.framework/Versions/A/Resources/askpermissiond
+/Library/Application Support/Universal Audio/Apollo/UA Mixer Engine.app/Contents/MacOS/UA Mixer Engine
+/System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent
+com.apple.weather.menu
+/System/Library/CoreServices/diagnostics_agent
+/System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+/System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+/System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/Contents/MacOS/com.apple.CloudDocs.iCloudDriveFileProvider
+/System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+/System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+/System/Library/CoreServices/TextInputSwitcher.app/Contents/MacOS/TextInputSwitcher
+/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+/System/Library/CoreServices/UniversalControl.app/Contents/MacOS/UniversalControl
+/System/Library/ExtensionKit/Extensions/ImageThumbnailExtension.appex/Contents/MacOS/ImageThumbnailExtension
+/System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+/System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/CoreServices/osanalyticshelper
+/Applications/Meta AI.app/Contents/MacOS/Meta AI
+/System/Library/Input Methods/PressAndHold.app/Contents/PlugIns/PAH_Extension.appex/Contents/MacOS/PAH_Extension
+/Applications/OneDrive.app/Contents/MacOS/OneDrive
+/System/Library/PrivateFrameworks/SoftwareUpdate.framework/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager
+/Applications/Meta AI.app/Contents/MacOS/EndoVanillaCrashpadHandler
+/usr/libexec/ioupsd
+/usr/libexec/gamepolicyd
+/System/Library/PrivateFrameworks/FamilyControls.framework/Resources/parentalcontrolsd
+/usr/sbin/BTLEServerAgent
+/System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+/System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+/System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+/System/Library/CoreServices/pbs
+/usr/libexec/ospredictiond
+/System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+/Applications/UA Connect.app/Contents/MacOS/UA Connect
+cloudphotod
+/System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+/System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService
+/usr/libexec/swtransparencyd
+/System/Library/Frameworks/StoreKit.framework/Support/storekitagent
+/Applications/UA Connect.app/Contents/Frameworks/Electron Framework.framework/Helpers/chrome_crashpad_handler
+/usr/sbin/distnoted
+/Applications/UA Connect.app/Contents/Frameworks/UA Connect Helper (GPU).app/Contents/MacOS/UA Connect Helper (GPU)
+/Applications/UA Connect.app/Contents/Frameworks/UA Connect Helper.app/Contents/MacOS/UA Connect Helper
+/Applications/UA Connect.app/Contents/Helpers/UA Cloud Helper.app/Contents/MacOS/UA Cloud Helper
+/System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver
+/System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+/System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper
+/System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+/usr/sbin/distnoted
+/usr/sbin/netbiosd
+/System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport
+/System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+/System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+/usr/sbin/distnoted
+/System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+/System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotificationAgent
+/System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+/Applications/Universal Audio/UAD Console.app/Contents/Helpers/UA Mixer Helper.app/Contents/MacOS/UA Mixer Helper
+/System/Library/Frameworks/CoreMIDI.framework/MIDIServer
+/usr/libexec/rtcreportingd
+/usr/libexec/inputanalyticsd
+/System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistorySyncHelper
+/usr/sbin/distnoted
+/Applications/Avid/Avid Link/Avid Link.app/Contents/Frameworks/QtWebEngineCore.framework/Helpers/QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
+nginx: master process /Applications/Avid/Avid Link/nginx/AvidAppManHelper -p /Users/pianomanuel/Library/Logs/Avid/AppManagerUI/nginx -c /Applications/Avid/Avid Link/nginx/conf/nginx.conf -e /Users/pianomanuel/Library/Logs/Avid/AppManagerUI/nginx/AvidLink.log
+nginx: worker process
+/System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+/Applications/Avid/Avid Link/Avid Link.app/Contents/Frameworks/QtWebEngineCore.framework/Helpers/QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
+/Applications/Avid/Avid Link/Avid Link.app/Contents/Frameworks/QtWebEngineCore.framework/Helpers/QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
+/Applications/Avid/Avid Link/Avid Link.app/Contents/Frameworks/QtWebEngineCore.framework/Helpers/QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
+/usr/libexec/nfcd
+/usr/sbin/distnoted
+/System/Library/PrivateFrameworks/IntelligenceFlowContextRuntime.framework/Versions/A/intelligencecontextd
+/System/Library/PrivateFrameworks/WeatherDaemon.framework/weatherd
+/usr/libexec/adprivacyd
+/System/Library/PrivateFrameworks/iCloudDriveService.framework/XPCServices/ContainerMetadataExtractor.xpc/Contents/MacOS/ContainerMetadataExtractor
+/System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+/System/Library/PrivateFrameworks/JetCore.framework/Support/jetpackassetd
+/System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/Support/voicebankingd
+/System/Library/PrivateFrameworks/MacinTalk.framework/PlugIns/WardaSynthesizer.appex/Contents/MacOS/WardaSynthesizer
+/System/iOSSupport/System/Library/ExtensionKit/Extensions/SiriAUSP.appex/Contents/MacOS/SiriAUSP
+/System/iOSSupport/System/Library/ExtensionKit/Extensions/KonaSynthesizer.appex/Contents/MacOS/KonaSynthesizer
+/System/Library/PrivateFrameworks/MacinTalk.framework/PlugIns/MacinTalkAUSP.appex/Contents/MacOS/MacinTalkAUSP
+/System/iOSSupport/System/Library/ExtensionKit/Extensions/MauiAUSP.appex/Contents/MacOS/MauiAUSP
+/System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+/System/Library/PrivateFrameworks/CoreRecents.framework/Versions/A/Support/recentsd
+/System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/MessagesBlastDoorService.xpc/Contents/MacOS/MessagesBlastDoorService
+/System/Library/PrivateFrameworks/People.framework/peopled
+/usr/libexec/textunderstandingd
+/System/Library/Frameworks/Contacts.framework/Support/postersyncd
+/usr/libexec/keychainsharingmessagingd
+/System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+/System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+/usr/libexec/symptomsd-diag
+/System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+/usr/sbin/distnoted
+/System/Library/ExtensionKit/Extensions/TGOnDeviceInferenceProviderService.appex/Contents/MacOS/TGOnDeviceInferenceProviderService
+/System/Library/PrivateFrameworks/IntelligencePlatformCompute.framework/Versions/A/XPCServices/IntelligencePlatformComputeService.xpc/Contents/MacOS/IntelligencePlatformComputeService
+/usr/sbin/distnoted
+/System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+/System/Library/PrivateFrameworks/IDSBlastDoorSupport.framework/Versions/A/XPCServices/IDSBlastDoorService.xpc/Contents/MacOS/IDSBlastDoorService
+/usr/libexec/sysmond
+/System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+/System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XProtectBridgeService.xpc/Contents/MacOS/XProtectBridgeService
+/System/Library/PrivateFrameworks/StocksKit.framework/XPCServices/StocksKitService.xpc/Contents/MacOS/StocksKitService
+/usr/sbin/systemstats
+/usr/sbin/cfprefsd
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/usr/libexec/promotedcontentd
+/usr/libexec/trustd
+/usr/sbin/distnoted
+/System/Library/Frameworks/ClassKit.framework/Versions/A/progressd
+/System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+/System/Library/CoreServices/Siri.app/Contents/XPCServices/SiriNCService.xpc/Contents/MacOS/SiriNCService
+/Applications/Actions.app/Contents/Extensions/App Intents.appex/Contents/MacOS/App Intents
+/System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+/System/Applications/Calendar.app/Contents/Extensions/CalendarIntentsExtension.appex/Contents/MacOS/CalendarIntentsExtension
+/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariLinkExtension.appex/Contents/MacOS/SafariLinkExtension
+/System/Applications/Messages.app/Contents/Extensions/MessagesActionExtension.appex/Contents/MacOS/MessagesActionExtension
+/usr/sbin/cfprefsd
+/usr/libexec/trustd
+/usr/libexec/fskit_agent
+/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos
+/usr/libexec/fskit_helper
+/System/Library/Frameworks/Contacts.framework/Support/contactsd
+/usr/libexec/online-auth-agent
+/System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app/Contents/MacOS/BackgroundTaskManagementAgent
+/System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+/System/Library/PrivateFrameworks/Ecosystem.framework/Support/ecosystemd
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+/System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+/usr/libexec/proactived
+/usr/libexec/GamePolicyAgent
+/System/Library/CoreServices/SubmitDiagInfo
+/System/Library/PrivateFrameworks/AppPredictionFoundation.framework/Versions/A/XPCServices/AppPredictionIntentsHelperService.xpc/Contents/MacOS/AppPredictionIntentsHelperService
+/System/Library/CoreServices/CrashReporterSupportHelper
+/System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService
+/usr/sbin/distnoted
+/usr/libexec/seputil
+/System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+/System/Library/PrivateFrameworks/BusinessChatService.framework/businessservicesd
+/usr/libexec/powerdatad
+/usr/libexec/betaenrollmentagent
+/usr/libexec/mlhostd
+/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+/usr/sbin/spindump
+/System/Library/PrivateFrameworks/SiriAnalytics.framework/Versions/A/XPCServices/SAExtensionOrchestrator.xpc/Contents/MacOS/SAExtensionOrchestrator
+/System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+/System/Library/ExtensionKit/Extensions/GMSSELFIngestor.appex/Contents/MacOS/GMSSELFIngestor
+/System/Library/ExtensionKit/Extensions/BiomeSELFIngestor.appex/Contents/MacOS/BiomeSELFIngestor
+/System/Library/ExtensionKit/Extensions/IFTelemetrySELFIngestor.appex/Contents/MacOS/IFTelemetrySELFIngestor
+/System/Library/ExtensionKit/Extensions/IFTranscriptSELFIngestor.appex/Contents/MacOS/IFTranscriptSELFIngestor
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/usr/sbin/cfprefsd
+/System/Library/PrivateFrameworks/BookKit.framework/Versions/A/XPCServices/com.apple.BKAgentService.xpc/Contents/MacOS/com.apple.BKAgentService
+/System/Library/PrivateFrameworks/CloudPhotoServices.framework/Versions/A/XPCServices/com.apple.CloudPhotosConfiguration.xpc/Contents/MacOS/com.apple.CloudPhotosConfiguration
+/System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/intelligenceplatformd
+/System/Library/ExtensionKit/Extensions/TGOnDeviceInferenceProviderService.appex/Contents/MacOS/TGOnDeviceInferenceProviderService
+/System/Library/ExtensionKit/Extensions/GenerativeExperiencesSafetyInferenceProvider.appex/Contents/MacOS/GenerativeExperiencesSafetyInferenceProvider
+/usr/libexec/naturallanguaged
+/usr/libexec/dprivacyd
+/System/Cryptexes/App/usr/libexec/SafariLaunchAgent
+/System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+/usr/sbin/distnoted
+/usr/sbin/cfprefsd
+/System/Library/PrivateFrameworks/KerberosHelper/Helpers/DiskUnmountWatcher
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdwrite
+/System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged
+/usr/libexec/tipsd
+/System/Library/PrivateFrameworks/MediaConversionService.framework/Versions/A/XPCServices/com.apple.photos.ImageConversionService.xpc/Contents/MacOS/com.apple.photos.ImageConversionService
+/System/Library/PrivateFrameworks/IMTranscoding.framework/XPCServices/IMTranscoderAgent.xpc/Contents/MacOS/IMTranscoderAgent
+/System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/MessagesBlastDoorService.xpc/Contents/MacOS/MessagesBlastDoorService
+/System/Applications/Messages.app/Contents/PlugIns/Messages Assistant Extension.appex/Contents/MacOS/Messages Assistant Extension
+/usr/libexec/textcomposerd
+/System/Library/CoreServices/ReportCrash
+/System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension
+/System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+/System/Library/Frameworks/LocalAuthentication.framework/Support/coreautha.bundle/Contents/MacOS/coreautha
+/System/Cryptexes/App/usr/libexec/SafariNotificationAgent
+/System/Library/PrivateFrameworks/PassKitCore.framework/passd
+/System/Library/PrivateFrameworks/Synapse.framework/Support/contentlinkingd
+/Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/XPCServices/remotepairingd.xpc/Contents/MacOS/remotepairingd
+/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents/MacOS/com.apple.CoreSimulator.CoreSimulatorService
+/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+/Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimulatorTrampoline.xpc/Contents/MacOS/SimulatorTrampoline
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell
+/usr/libexec/keyboardservicesd
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+/System/Library/CoreServices/Dock.app/Contents/XPCServices/DockHelper.xpc/Contents/MacOS/DockHelper
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/usr/libexec/studentd
+/usr/libexec/icloudwebd
+/System/Applications/Mail.app/Contents/PlugIns/com.apple.mail.SpotlightIndexExtension.appex/Contents/MacOS/com.apple.mail.SpotlightIndexExtension
+/System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService
+/Applications/Grok Bot.app/Contents/MacOS/Grok Bot
+/Applications/Grok Bot.app/Contents/Frameworks/Electron Framework.framework/Helpers/chrome_crashpad_handler
+/Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper.app/Contents/MacOS/Grok Bot Helper
+/Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper.app/Contents/MacOS/Grok Bot Helper
+/Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper.app/Contents/MacOS/Grok Bot Helper
+/Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper.app/Contents/MacOS/Grok Bot Helper
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/ExtensionKit/Extensions/WebThumbnailExtension.appex/Contents/MacOS/WebThumbnailExtension
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+/usr/libexec/usbpowerd
+/System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/managedcorespotlightd
+/System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Versions/A/XPCServices/ArchiveService.xpc/Contents/MacOS/ArchiveService
+/System/Library/PrivateFrameworks/ContactsDonation.framework/Versions/A/Support/contactsdonationagent
+/System/Library/PrivateFrameworks/AvatarPersistence.framework/Support/avatarsd
+/System/Library/ExtensionKit/Extensions/TextThumbnailExtension.appex/Contents/MacOS/TextThumbnailExtension
+/System/Library/ExtensionKit/Extensions/OfficeThumbnailExtension.appex/Contents/MacOS/OfficeThumbnailExtension
+/System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANECompilerService.xpc/Contents/MacOS/ANECompilerService
+/System/Library/PrivateFrameworks/NewsDaemon.framework/newsd
+/System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+/usr/libexec/ciphermld
+/usr/libexec/microstackshot
+/System/Library/PrivateFrameworks/DifferentialPrivacy.framework/XPCServices/DPSubmissionService.xpc/Contents/MacOS/DPSubmissionService
+/System/Library/PrivateFrameworks/PrivateCloudCompute.framework/privatecloudcomputed.app/Contents/MacOS/privatecloudcomputed
+/System/Library/PrivateFrameworks/GeoAnalytics.framework/geoanalyticsd
+/usr/libexec/filevaultd
+/System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+/System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+/System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+/usr/libexec/assessmentagent
+/usr/libexec/feedbackd
+/usr/libexec/seserviced
+/usr/libexec/dirhelper
+/usr/libexec/trustd
+/usr/libexec/trustdFileHelper
+/System/Library/Frameworks/Security.framework/authtrampoline
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/QuickLook.framework/Versions/A/XPCServices/QuickLookSatellite.xpc/Contents/MacOS/QuickLookSatellite
+/System/Library/PrivateFrameworks/DiskImages.framework/Resources/hdiejectd
+/System/Library/PrivateFrameworks/DiskImages.framework/Resources/diskimages-helper
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/usr/libexec/replayd
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/PrivateFrameworks/CoreKDL.framework/Support/corekdld
+/System/Library/Frameworks/CoreGraphics.framework/Versions/A/XPCServices/CGPDFService.xpc/Contents/MacOS/CGPDFService
+/usr/libexec/MTLAssetUpgraderD
+/System/Library/Frameworks/MediaExtension.framework/Versions/A/Helpers/MENotificationAgent
+/System/Library/PrivateFrameworks/SiriSuggestionsSupport.framework/Versions/A/XPCServices/SiriSuggestionsBookkeepingService.xpc/Contents/MacOS/SiriSuggestionsBookkeepingService
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/XPCServices/csnameddatad.xpc/Contents/MacOS/csnameddatad
+/usr/libexec/spindump_agent
+/usr/libexec/misagent
+/Applications/Adobe Acrobat DC/Adobe Acrobat.app/Contents/Helpers/AdobeResourceSynchronizer.app/Contents/MacOS/AdobeResourceSynchronizer
+/System/Library/Frameworks/ColorSync.framework/Support/colorsync.useragent
+/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+/usr/libexec/colorsyncd
+/usr/sbin/systemsoundserverd
+/System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+/System/Library/Frameworks/SystemExtensions.framework/Versions/A/Helpers/sysextd
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+/usr/libexec/AssetCache/AssetCache
+/System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+/System/Library/PrivateFrameworks/PackageKit.framework/Resources/installd
+/System/Library/PrivateFrameworks/PackageKit.framework/Resources/system_installd
+/System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+/System/Library/CoreServices/ReportSystemMemory
+/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Versions/A/printtool
+/Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper (Renderer).app/Contents/MacOS/Grok Bot Helper (Renderer)
+/Applications/Grok Bot.app/Contents/Frameworks/Grok Bot Helper.app/Contents/MacOS/Grok Bot Helper
+/Applications/Grok Bot.app/Contents/MacOS/Grok Bot
+/System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+/System/Cryptexes/App/usr/libexec/webpushd
+/System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+/System/Library/PrivateFrameworks/IntlPreferences.framework/Support/localizationswitcherd
+/usr/libexec/metrickitd
+/System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/Frameworks/GSS.framework/Helpers/GSSCred
+/System/Library/PrivateFrameworks/AppStoreComponents.framework/Support/appstorecomponentsd
+/System/Library/PrivateFrameworks/AppleCredentialManager.framework/AppleCredentialManagerDaemon
+/System/Library/CoreServices/iconservicesagent
+/usr/libexec/powerexperienced
+/System/Library/PrivateFrameworks/ContinuousDialogManagerService.framework/assistant_cdmd
+/usr/libexec/PerfPowerServices
+/usr/libexec/containermanagerd_system
+/System/Library/PrivateFrameworks/MobileInstallation.framework/Support/appinstalld
+/System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/Contents/MacOS/com.apple.MobileInstallationHelperService
+/System/Library/CoreServices/ReportCrash
+aslmanager
+/System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+/System/Library/PrivateFrameworks/MediaAnalysisAccess.framework/Versions/A/XPCServices/mediaanalysisd-access.xpc/Contents/MacOS/mediaanalysisd-access
+/System/Library/Frameworks/DiskArbitration.framework/Versions/A/Support/DiskArbitrationAgent
+/System/Library/CryptoTokenKit/com.apple.ifdreader.slotd/Contents/MacOS/com.apple.ifdreader
+/System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+/usr/libexec/backgroundassets.user
+/System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+/usr/libexec/remindd
+/usr/libexec/mmaintenanced
+/Library/Apple/System/Library/CoreServices/XProtect.app/Contents/MacOS/XProtect
+/Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+/Library/Apple/System/Library/CoreServices/XProtect.app/Contents/MacOS/XProtect
+/Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+/usr/libexec/rapportd
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+/usr/libexec/trustd
+/usr/libexec/uarpassetmanagerd
+/usr/libexec/assetsubscriptiond
+/usr/libexec/griddatad
+/System/Library/PrivateFrameworks/UARPAssetManager.framework/XPCServices/UARPAssetManagerServiceMobileAsset.xpc/Contents/MacOS/UARPAssetManagerServiceMobileAsset
+/System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XProtectUpdateService.xpc/Contents/MacOS/XProtectUpdateService
+/usr/libexec/tzd
+/System/Library/PrivateFrameworks/IMDPersistence.framework/IMAutomaticHistoryDeletionAgent.app/Contents/MacOS/IMAutomaticHistoryDeletionAgent
+/usr/libexec/dprivacyd
+/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+/usr/libexec/proactiveeventtrackerd
+/usr/libexec/sysdiagnosed
+/System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+/System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+/System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANEStorageMaintainer.xpc/Contents/MacOS/ANEStorageMaintainer
+/usr/sbin/distnoted
+/usr/sbin/cfprefsd
+/System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANEStorageMaintainer.xpc/Contents/MacOS/ANEStorageMaintainer
+/System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/XPCServices/media-indexer.xpc/Contents/MacOS/media-indexer
+/System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPLibraryAgent
+/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceLegacyAudio.xpc/Contents/MacOS/UARPUpdaterServiceLegacyAudio
+/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceDisplay.xpc/Contents/MacOS/UARPUpdaterServiceDisplay
+/System/Library/PrivateFrameworks/PodcastServices.framework/XPCServices/PodcastContentService.xpc/Contents/MacOS/PodcastContentService
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPArtworkAgent
+/System/Library/PrivateFrameworks/CloudServices.framework/Helpers/com.apple.sbd
+/System/Library/CoreServices/EscrowSecurityAlert.app/Contents/MacOS/EscrowSecurityAlert
+/System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyDaemon.framework/Support/homeenergyd
+/usr/libexec/mlruntimed
+/System/Library/PrivateFrameworks/IntelligenceTasksEngine.framework/Support/intelligencetasksd
+/System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributiond
+/System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributionagent
+/System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+/System/Library/PrivateFrameworks/ManagedBackgroundAssets.framework/Versions/A/XPCServices/Managed Background Assets Helper Service.xpc/Contents/MacOS/Managed Background Assets Helper Service
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/ModelCatalogAgent
+/System/Library/PrivateFrameworks/RemoteManagement.framework/RemoteManagementAgent
+/System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/Contents/MacOS/SecuritySubscriber
+/System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/XPCServices/SafariConfigurationSubscriber.xpc/Contents/MacOS/SafariConfigurationSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/Contents/MacOS/InteractiveLegacyProfilesSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/Contents/MacOS/SecuritySubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/Contents/MacOS/InteractiveLegacyProfilesSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AccountSubscriber.xpc/Contents/MacOS/AccountSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/DiskManagementSubscriber.xpc/Contents/MacOS/DiskManagementSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xpc/Contents/MacOS/ManagedAppsSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedPreferencesSubscriber.xpc/Contents/MacOS/ManagedPreferencesSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ASConfigurationSubscriber.xpc/Contents/MacOS/ASConfigurationSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SoftwareUpdateSubscriber.xpc/Contents/MacOS/SoftwareUpdateSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedSettingsSubscriber.xpc/Contents/MacOS/ManagedSettingsSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/MigrationSubscriber.xpc/Contents/MacOS/MigrationSubscriber
+/System/Library/PrivateFrameworks/SystemMigration.framework/Resources/systemmigrationd
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xpc/Contents/MacOS/ManagedAppsSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedConfigurationFilesSubscriber.xpc/Contents/MacOS/ManagedConfigurationFilesSubscriber
+/System/Library/PrivateFrameworks/AppleAccountTransparency.framework/Versions/A/Resources/appleaccounttransparencyd
+/System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/Versions/A/XPCServices/com.apple.siri.embeddedspeech.xpc/Contents/MacOS/com.apple.siri.embeddedspeech
+/System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+/usr/libexec/frauddefensed
+/System/Library/PrivateFrameworks/AppleIntelligenceReportingProcessing.framework/Versions/A/XPCServices/AppleIntelligenceReportingProcessingService.xpc/Contents/MacOS/AppleIntelligenceReportingProcessingService
+/System/Library/PrivateFrameworks/HomeKitEvents.framework/Support/homeeventsd
+/System/Library/PrivateFrameworks/FileProviderDaemon.framework/XPCServices/FPCKService.xpc/Contents/MacOS/FPCKService
+/usr/libexec/findmydeviced
+/usr/libexec/applekeystored
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/XPCServices/com.apple.amp.devicesui.xpc/Contents/MacOS/com.apple.amp.devicesui
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+/Library/Apple/System/Library/PrivateFrameworks/DeviceInterface.framework/Support/deviceinterfaced
+/usr/libexec/kernelmanager_helper
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/Current/AppleMobileDeviceHelper.app/Contents/MacOS/AppleMobileDeviceHelper
+/usr/libexec/spotlightknowledged.updater
+/usr/libexec/mobilerepaird
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+/System/Library/ExtensionKit/Extensions/PackageThumbnailExtension.appex/Contents/MacOS/PackageThumbnailExtension
+/System/Library/CoreServices/UserNotificationCenter.app/Contents/MacOS/UserNotificationCenter
+/System/Library/PrivateFrameworks/SystemAdministration.framework/XPCServices/writeconfig.xpc/Contents/MacOS/writeconfig
+/System/Library/PrivateFrameworks/CSExattrCrypto.framework/Versions/A/XPCServices/CSExattrCryptoService.xpc/Contents/MacOS/CSExattrCryptoService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/XPCServices/CredentialProviderExtensionHelper.xpc/Contents/MacOS/CredentialProviderExtensionHelper
+/System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/MessagesBlastDoorService.xpc/Contents/MacOS/MessagesBlastDoorService
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+/System/Applications/Mail.app/Contents/MacOS/Mail
+/usr/libexec/icloudmailagent
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+/System/Library/PrivateFrameworks/AOSKit.framework/Versions/A/XPCServices/com.apple.iCloudHelper.xpc/Contents/MacOS/com.apple.iCloudHelper
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.EnhancedSecurity.xpc/Contents/MacOS/com.apple.WebKit.WebContent.EnhancedSecurity
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.EnhancedSecurity.xpc/Contents/MacOS/com.apple.WebKit.WebContent.EnhancedSecurity
+/Applications/Microsoft Word.app/Contents/MacOS/Microsoft Word
+/System/Library/Frameworks/Foundation.framework/Versions/C/XPCServices/com.apple.foundation.UserScriptService.xpc/Contents/MacOS/com.apple.foundation.UserScriptService
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+/System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+/System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/XPCServices/CredentialProviderExtensionHelper.xpc/Contents/MacOS/CredentialProviderExtensionHelper
+/Applications/CLIP STUDIO 1.5/App/CLIP STUDIO PAINT.app/Contents/PlugIns/LipThumbnail.appex/Contents/MacOS/LipThumbnail
+/System/Library/ExtensionKit/Extensions/ContactThumbnailExtension.appex/Contents/MacOS/ContactThumbnailExtension
+/System/Library/ExtensionKit/Extensions/AudiovisualThumbnailExtension.appex/Contents/MacOS/AudiovisualThumbnailExtension
+/System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.framework/Versions/A/XPCServices/SpeechSynthesisServerXPC.xpc/Contents/MacOS/SpeechSynthesisServerXPC
+/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+/System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.framework/Versions/A/XPCServices/SpeechSynthesisServerXPC.xpc/Contents/MacOS/SpeechSynthesisServerXPC
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/usr/libexec/gamecontrollerd
+/usr/libexec/gamecontrolleragentd
+/System/Applications/Calendar.app/Contents/MacOS/Calendar
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+/System/Library/PrivateFrameworks/CalendarWeatherKit.framework/Versions/A/XPCServices/com.apple.CalendarWeatherKitService.xpc/Contents/MacOS/com.apple.CalendarWeatherKitService
+/Applications/Logic Pro.app/Contents/PlugIns/LogicProThumbnailExtension.appex/Contents/MacOS/LogicProThumbnailExtension
+/System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+/System/Applications/Utilities/Script Editor.app/Contents/MacOS/Script Editor
+/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+/System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/reversetemplated
+/System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/storeuid.app/Contents/MacOS/storeuid
+/usr/libexec/gamed
+/System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+/System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StorePrivilegedTaskService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StorePrivilegedTaskService
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+/System/Library/PrivateFrameworks/HelpData.framework/Versions/A/Resources/helpd
+/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.EnhancedSecurity.xpc/Contents/MacOS/com.apple.WebKit.WebContent.EnhancedSecurity
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreGraphics.framework/Versions/A/XPCServices/CGPDFService.xpc/Contents/MacOS/CGPDFService
+/usr/libexec/biomesyncd
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+trustevaluationagent
+trustevaluationagent
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/Applications/OneDrive.app/Contents/PlugIns/OneDrive File Provider.appex/Contents/MacOS/OneDrive File Provider
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app/Contents/MacOS/Microsoft Update Assistant.app/Contents/MacOS/Microsoft Update Assistant
+/usr/libexec/taskgated-helper
+/Library/PrivilegedHelperTools/com.microsoft.autoupdate.helper
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+/bin/zsh
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+/bin/ps
+
+=== safari still quit? ===
+887 com.apple.Safar
+1083 com.apple.Safar
+1362 SafariLinkExten
+1644 SafariBookmarks
+2391 SafariLaunchAge
+2405 com.apple.Safar
+4619 SafariNotificat
+31672 SafariConfigura
+42281 com.apple.Safar
+=== deleted clutter check ===
+total 1312
+drwxr-xr-x@  5 pianomanuel  staff     160 Sep 12 12:57 .
+drwxr-xr-x@ 24 pianomanuel  staff     768 Sep 12 12:57 ..
+-rw-r--r--@  1 pianomanuel  staff    6148 Sep 12 12:56 .DS_Store
+-rw-r--r--@  1 pianomanuel  staff  331594 Sep 12 12:57 Cleaned_Bookmarks_Logical.html
+-rw-r--r--@  1 pianomanuel  staff  331584 Sep 12 12:57 Safari-Import-Unique-2026-09-12.html
+=== safari copies leftover ===
+-rw-r--r--@ 1 pianomanuel  staff   5.6M Sep 12 12:57 /Users/pianomanuel/Library/Safari/Bookmarks.plist
+-rw-r--r--@ 1 pianomanuel  staff    14M Sep 12 12:46 /Users/pianomanuel/Library/Safari/Bookmarks.plist.bak-20260912-dedupe
+=== report ===
+-rw-r--r--@ 1 pianomanuel  staff  4642 Sep 12 12:57 /Users/pianomanuel/Documents/Manuel-Organized/Reports-Excel/Bookmarks-Dedupe-Sync-2026-09-12.md
+-rw-r--r--@ 1 pianomanuel  staff  4642 Sep 12 12:57 /Volumes/SANDBOX/_WORK/GrokBot-Sandbox/Bookmarks-Dedupe-Sync-2026-09-12.md
+=== db ===
+1724
+1724
+=== result ===
+#Bookmarks|hashtag

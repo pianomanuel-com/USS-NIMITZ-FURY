@@ -1,0 +1,14 @@
+Beat: tracking
+Angle: Sweep Gmail and Outlook Mail for what arrived since this morning: Grok daily reports and SQA status emails from noreply@x.ai, any delivery/tracking updates, and anything needing Robert's tap (approvals, billing, security prompts). Report only items still actionable this afternoon or evening.
+
+## Finding 1
+A Meta account login code was sent to pianomanuel@gmail.com at 1:46 PM EDT today, Monday September 21, 2026, from Meta (notification@email.meta.com), subject 'Use code [redacted] to log in' (the one-time code value is withheld here). The email addresses him as 'Hi Robert' and states 'You can log into your Meta account by entering the following code,' adding 'If you did not try to log in, you can disregard this message.' Still actionable tonight: if Robert did not request this login, this is a login attempt on his Meta account worth his attention; if he did, the code may still be usable this evening. (Found in today's Gmail sweep; Outlook Mail was read successfully and held nothing new — its newest item is from July 2026.)
+
+## Finding 2
+Dropbox emailed Robert at 7:10 AM EDT today, Monday September 21, 2026, from Dropbox (no-reply@em-s.dropbox.com), subject 'You're getting close to your storage limit, Robert.' The message states 'Your Dropbox Basic account is 100% full' and warns that if he goes over he won't be able to upload new content, sync work, or back up photos, and that Dropbox may remove items to bring the account within its allowance. It recommends moving to a 2 TB Dropbox Plus plan (priced in the email's own checkout flow on dropbox.com). Still actionable tonight: this is his tap — upgrade, clear space, or do nothing — and uploads/syncs/photo backups are at risk until decided.
+
+## Finding 3
+A USPS shipment from PRECISION OPTICAL GROUP is on its way, per a USPS Tracking email (auto-reply@tracking.usps.com) received 10:53 AM EDT today, Monday September 21, 2026. Tracking number 9200190412437100328275. The notice states USPS took possession of the item at 9:45 AM on September 21, 2026 in CRESTON, IA 50801, with expected delivery by Friday, September 25, 2026, arriving by 9:00pm. Actionable through Friday: Robert can track it with the number above or just watch for it at the end of the week.
+
+## Finding 4
+Grok's daily automation sent a 'Medication time reminder' at 1:36 PM EDT today, Monday September 21, 2026, from Grok (noreply@x.ai). Body: 'Daily meds 1:30 PM is ready' and 'It is 1:30 PM Eastern. Take your medication.' Separately at 8:04 AM today the same sender emailed 'Robert needs attention on cards' (ManuelOps weekday attention automation), a nudge that his authorization cards need his tap. Both still actionable this evening: the meds reminder stands if the 1:30 PM dose was missed, and the cards attention prompt is a standing tap request.

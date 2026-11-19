@@ -1,0 +1,1156 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/last_audit.json",
+      "size_bytes": 155
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/plan.json",
+      "size_bytes": 803
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/probe-ui/session.json",
+      "size_bytes": 379
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/probe-ui/summary.json",
+      "size_bytes": 283
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build-cvm/index.html",
+      "size_bytes": 505673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build-cvm/manifest.json",
+      "size_bytes": 296
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build/assets/index-2mvn89sn.css",
+      "size_bytes": 48603
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build/assets/index-hy8hjwra.js",
+      "size_bytes": 277781
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build/index.html",
+      "size_bytes": 742
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build/manifest.json",
+      "size_bytes": 210
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/DATA-PLAN.md",
+      "size_bytes": 2089
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/act-001.png",
+      "size_bytes": 122501
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/act-002.png",
+      "size_bytes": 93203
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/act-003.png",
+      "size_bytes": 107031
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/observe-001.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/observe-002.png",
+      "size_bytes": 122501
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/observe-003.png",
+      "size_bytes": 93198
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/observe-004.png",
+      "size_bytes": 107031
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/report.json",
+      "size_bytes": 3348
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/screenshot-full.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/screenshot-mobile.png",
+      "size_bytes": 532076
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-28-43Z-631221340/screenshot.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-001.png",
+      "size_bytes": 122489
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-002.png",
+      "size_bytes": 93203
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-003.png",
+      "size_bytes": 107031
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-004.png",
+      "size_bytes": 109929
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-005.png",
+      "size_bytes": 109822
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-006.png",
+      "size_bytes": 109867
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-007.png",
+      "size_bytes": 111945
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-008.png",
+      "size_bytes": 84976
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-009.png",
+      "size_bytes": 85368
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-010.png",
+      "size_bytes": 108988
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-011.png",
+      "size_bytes": 109514
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-012.png",
+      "size_bytes": 113962
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-013.png",
+      "size_bytes": 145672
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-014.png",
+      "size_bytes": 69449
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-015.png",
+      "size_bytes": 72063
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-016.png",
+      "size_bytes": 76064
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/act-017.png",
+      "size_bytes": 109714
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-001.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-002.png",
+      "size_bytes": 122489
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-003.png",
+      "size_bytes": 93198
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-004.png",
+      "size_bytes": 107031
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-005.png",
+      "size_bytes": 84976
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-006.png",
+      "size_bytes": 85368
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-007.png",
+      "size_bytes": 108113
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-008.png",
+      "size_bytes": 113962
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-009.png",
+      "size_bytes": 113962
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-010.png",
+      "size_bytes": 72111
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-011.png",
+      "size_bytes": 72111
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-012.png",
+      "size_bytes": 69449
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-013.png",
+      "size_bytes": 69449
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-014.png",
+      "size_bytes": 71379
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-015.png",
+      "size_bytes": 71379
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-016.png",
+      "size_bytes": 72063
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-017.png",
+      "size_bytes": 76064
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/observe-018.png",
+      "size_bytes": 76064
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/report.json",
+      "size_bytes": 3354
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/screenshot-full.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/screenshot-mobile.png",
+      "size_bytes": 532076
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-31-25Z-949495989/screenshot.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/act-001.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/act-002.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/observe-001.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/observe-002.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/report.json",
+      "size_bytes": 4825
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/screenshot-full.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/screenshot-mobile.png",
+      "size_bytes": 711564
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-48-15Z-097468409/screenshot.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-001.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-002.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-003.png",
+      "size_bytes": 134035
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-004.png",
+      "size_bytes": 128820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-005.png",
+      "size_bytes": 139328
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-006.png",
+      "size_bytes": 139544
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-007.png",
+      "size_bytes": 140576
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-008.png",
+      "size_bytes": 136796
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-009.png",
+      "size_bytes": 134631
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/act-010.png",
+      "size_bytes": 134577
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-001.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-002.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-003.png",
+      "size_bytes": 134035
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-004.png",
+      "size_bytes": 139328
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-005.png",
+      "size_bytes": 139548
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-006.png",
+      "size_bytes": 140576
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-007.png",
+      "size_bytes": 134631
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/observe-008.png",
+      "size_bytes": 134577
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/report.json",
+      "size_bytes": 4831
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/screenshot-full.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/screenshot-mobile.png",
+      "size_bytes": 711564
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-54-39Z-510046941/screenshot.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/act-001.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/act-002.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/act-003.png",
+      "size_bytes": 133840
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/act-004.png",
+      "size_bytes": 128680
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/act-005.png",
+      "size_bytes": 139186
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/observe-001.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/observe-002.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/observe-003.png",
+      "size_bytes": 133840
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/observe-004.png",
+      "size_bytes": 128680
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/observe-005.png",
+      "size_bytes": 139186
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/observe-006.png",
+      "size_bytes": 77404
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/report.json",
+      "size_bytes": 4840
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/screenshot-full.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/screenshot-mobile.png",
+      "size_bytes": 711564
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T22-59-34Z-762277648/screenshot.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-001.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-002.png",
+      "size_bytes": 241619
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-003.png",
+      "size_bytes": 133608
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-004.png",
+      "size_bytes": 136922
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-005.png",
+      "size_bytes": 113131
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-006.png",
+      "size_bytes": 147027
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/act-007.png",
+      "size_bytes": 154266
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-001.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-002.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-003.png",
+      "size_bytes": 133608
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-004.png",
+      "size_bytes": 136922
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-005.png",
+      "size_bytes": 112355
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-006.png",
+      "size_bytes": 146258
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/observe-007.png",
+      "size_bytes": 154266
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/report.json",
+      "size_bytes": 4839
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/screenshot-full.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/screenshot-mobile.png",
+      "size_bytes": 711564
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-12-57Z-229708749/screenshot.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-001.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-002.png",
+      "size_bytes": 246960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-003.png",
+      "size_bytes": 251205
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-004.png",
+      "size_bytes": 251078
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-005.png",
+      "size_bytes": 253968
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-006.png",
+      "size_bytes": 246960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-007.png",
+      "size_bytes": 133714
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/act-008.png",
+      "size_bytes": 160035
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-001.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-002.png",
+      "size_bytes": 275407
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-003.png",
+      "size_bytes": 246960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-004.png",
+      "size_bytes": 251205
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-005.png",
+      "size_bytes": 251078
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-006.png",
+      "size_bytes": 253968
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-007.png",
+      "size_bytes": 246960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/observe-008.png",
+      "size_bytes": 133714
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/report.json",
+      "size_bytes": 4846
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/screenshot-full.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/screenshot-mobile.png",
+      "size_bytes": 711564
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-18T23-26-23Z-314675149/screenshot.png",
+      "size_bytes": 275248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/act-001.png",
+      "size_bytes": 136765
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/act-002.png",
+      "size_bytes": 84671
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/act-003.png",
+      "size_bytes": 88387
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/act-004.png",
+      "size_bytes": 84671
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/act-005.png",
+      "size_bytes": 133248
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/observe-001.png",
+      "size_bytes": 136453
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/observe-002.png",
+      "size_bytes": 136765
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/observe-003.png",
+      "size_bytes": 84671
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/observe-004.png",
+      "size_bytes": 88387
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/observe-005.png",
+      "size_bytes": 84671
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/observe-006.png",
+      "size_bytes": 66458
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/report.json",
+      "size_bytes": 4821
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/screenshot-full.png",
+      "size_bytes": 136453
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/screenshot-mobile.png",
+      "size_bytes": 316064
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits/2026-09-20T18-12-07Z-848528731/screenshot.png",
+      "size_bytes": 136453
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/bun.lock",
+      "size_bytes": 19166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/bunfig.toml",
+      "size_bytes": 497
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/build.mjs",
+      "size_bytes": 361
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/index.html",
+      "size_bytes": 648
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/src/App.tsx",
+      "size_bytes": 57366
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/src/api.ts",
+      "size_bytes": 935
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/src/globals.d.ts",
+      "size_bytes": 24
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/src/main.tsx",
+      "size_bytes": 1151
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/src/theme.css",
+      "size_bytes": 46610
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/tsconfig.json",
+      "size_bytes": 430
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle/0001_initial.sql",
+      "size_bytes": 118
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle/0002_create_private_admin_control_center.sql",
+      "size_bytes": 2378
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle/0003_add_security_logs_and_bugs.sql",
+      "size_bytes": 1059
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle/0004_add_package_vault.sql",
+      "size_bytes": 2580
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle/0005_add_phone_login_settings.sql",
+      "size_bytes": 442
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle/meta/_journal.json",
+      "size_bytes": 812
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/package.json",
+      "size_bytes": 950
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/server/src/actions.ts",
+      "size_bytes": 53273
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/server/src/schema.ts",
+      "size_bytes": 6610
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/server/tsconfig.json",
+      "size_bytes": 343
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/space.json",
+      "size_bytes": 175
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/tsconfig.base.json",
+      "size_bytes": 635
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/space.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/src"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/migrations"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/assets"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/package.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/bun.lock"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/bunfig.toml"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/tsconfig.base.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/build.mjs"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/client/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/plan.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/private-web-app/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "ee52f981-60d1-4616-a9bd-9ead482bbbb5",
+    "has_server_actions": true,
+    "runtime": "typescript",
+    "shared_publicly": false
+  },
+  "data": {
+    "tables": [
+      {
+        "name": "__drizzle_migrations",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 5,
+        "schema_sql": "CREATE TABLE \"__drizzle_migrations\" (\n\t\t\tid SERIAL PRIMARY KEY,\n\t\t\thash text NOT NULL,\n\t\t\tcreated_at numeric\n\t\t)"
+      },
+      {
+        "name": "audit_events",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 29,
+        "schema_sql": "CREATE TABLE audit_events (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  user_id INTEGER REFERENCES users(id),\n  event_type TEXT NOT NULL,\n  subject TEXT NOT NULL,\n  detail TEXT NOT NULL DEFAULT '',\n  created_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "auth_pathways",
+        "primary_key_columns": [
+          "provider"
+        ],
+        "row_count": 3,
+        "schema_sql": "CREATE TABLE auth_pathways (\n  provider TEXT PRIMARY KEY CHECK (provider IN ('microsoft', 'google', 'github')),\n  status TEXT NOT NULL CHECK (status IN ('not_configured', 'ready_for_configuration')),\n  note TEXT NOT NULL DEFAULT '',\n  updated_by INTEGER REFERENCES users(id),\n  updated_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "backup_snapshots",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 3,
+        "schema_sql": "CREATE TABLE backup_snapshots (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  label TEXT NOT NULL,\n  digest TEXT NOT NULL,\n  primary_blob_key TEXT NOT NULL,\n  mirror_blob_key TEXT NOT NULL,\n  resource_count INTEGER NOT NULL,\n  audit_count INTEGER NOT NULL,\n  status TEXT NOT NULL CHECK (status IN ('verified', 'failed')),\n  created_by INTEGER NOT NULL REFERENCES users(id),\n  created_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "bugs",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE bugs (\n  id TEXT PRIMARY KEY,\n  title TEXT NOT NULL,\n  description TEXT NOT NULL DEFAULT '',\n  status TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open', 'investigating', 'resolved')),\n  security_log_id TEXT UNIQUE REFERENCES security_logs(id) ON DELETE SET NULL,\n  created_by INTEGER NOT NULL REFERENCES users(id),\n  created_at INTEGER NOT NULL,\n  updated_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "document_packages",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 1,
+        "schema_sql": "CREATE TABLE document_packages (\n  id TEXT PRIMARY KEY,\n  display_name TEXT NOT NULL,\n  original_name TEXT NOT NULL,\n  format_family TEXT NOT NULL CHECK (format_family IN ('office', 'pdf', 'archive', 'database', 'other')),\n  media_type TEXT NOT NULL,\n  extension TEXT NOT NULL,\n  size_bytes INTEGER NOT NULL,\n  sha256 TEXT NOT NULL,\n  primary_blob_key TEXT NOT NULL,\n  blind_a_blob_key TEXT NOT NULL,\n  blind_b_blob_key TEXT NOT NULL,\n  mirror_digest TEXT NOT NULL,\n  integrity_status TEXT NOT NULL CHECK (integrity_status IN ('verified', 'failed', 'not_applicable')),\n  review_status TEXT NOT NULL CHECK (review_status IN ('review_required', 'approved', 'quarantined', 'bundled')),\n  scan_status TEXT NOT NULL CHECK (scan_status IN ('structural_only', 'engine_unavailable')),\n  scan_summary TEXT NOT NULL,\n  secure_zip_tag TEXT,\n  created_by INTEGER NOT NULL REFERENCES users(id),\n  created_at INTEGER NOT NULL,\n  updated_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "package_bundle_items",
+        "primary_key_columns": [
+          "bundle_id",
+          "package_id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE package_bundle_items (\n  bundle_id TEXT NOT NULL REFERENCES package_bundles(id) ON DELETE CASCADE,\n  package_id TEXT NOT NULL REFERENCES document_packages(id) ON DELETE RESTRICT,\n  PRIMARY KEY (bundle_id, package_id)\n)"
+      },
+      {
+        "name": "package_bundles",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE package_bundles (\n  id TEXT PRIMARY KEY,\n  label TEXT NOT NULL,\n  item_count INTEGER NOT NULL,\n  size_bytes INTEGER NOT NULL,\n  sha256 TEXT NOT NULL,\n  bundle_blob_key TEXT NOT NULL,\n  blind_mirror_blob_key TEXT NOT NULL,\n  manifest_blob_key TEXT NOT NULL,\n  status TEXT NOT NULL CHECK (status IN ('verified', 'failed')),\n  created_by INTEGER NOT NULL REFERENCES users(id),\n  created_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "phone_login_settings",
+        "primary_key_columns": [
+          "user_id"
+        ],
+        "row_count": 1,
+        "schema_sql": "CREATE TABLE `phone_login_settings` (\n  `user_id` integer PRIMARY KEY NOT NULL,\n  `phone_e164` text NOT NULL,\n  `status` text NOT NULL CHECK (`status` IN ('pending_provider', 'disabled')),\n  `updated_at` integer NOT NULL,\n  FOREIGN KEY (`user_id`) REFERENCES `users`(`id`) ON UPDATE no action ON DELETE cascade\n)"
+      },
+      {
+        "name": "resources",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 1,
+        "schema_sql": "CREATE TABLE resources (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  title TEXT NOT NULL,\n  kind TEXT NOT NULL CHECK (kind IN ('database', 'project', 'document', 'service')),\n  locator TEXT,\n  notes TEXT NOT NULL DEFAULT '',\n  status TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'paused', 'archived')),\n  created_by INTEGER NOT NULL REFERENCES users(id),\n  created_at INTEGER NOT NULL,\n  updated_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "security_logs",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 27,
+        "schema_sql": "CREATE TABLE security_logs (\n  id TEXT PRIMARY KEY,\n  user_id INTEGER REFERENCES users(id),\n  severity TEXT NOT NULL CHECK (severity IN ('info', 'warning', 'critical')),\n  category TEXT NOT NULL,\n  summary TEXT NOT NULL,\n  detail TEXT NOT NULL DEFAULT '',\n  created_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "sessions",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 10,
+        "schema_sql": "CREATE TABLE sessions (\n  id TEXT PRIMARY KEY,\n  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,\n  token_hash TEXT NOT NULL UNIQUE,\n  expires_at INTEGER NOT NULL,\n  created_at INTEGER NOT NULL,\n  last_seen_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "users",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 1,
+        "schema_sql": "CREATE TABLE users (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  email TEXT NOT NULL UNIQUE,\n  display_name TEXT NOT NULL,\n  role TEXT NOT NULL CHECK (role IN ('super_admin', 'admin', 'viewer')),\n  status TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'suspended')),\n  created_at INTEGER NOT NULL,\n  last_login_at INTEGER\n)"
+      }
+    ]
+  },
+  "inspection_id": "1335924a-8e81-4b64-a220-691d259e4287",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - region \"Review before entering.\":\n    - paragraph: Authorized-use notice\n    - heading \"Review before entering.\" [level=1]\n    - paragraph: This private system is restricted to authorized users and approved purposes.\n  - heading \"Terms of access and use\" [level=2]\n  - paragraph: \"By continuing, you acknowledge and agree to all of the following:\"\n  - list:\n    - listitem: You are authorized to access this system and will comply with all posted policies, instructions, and applicable federal, state, local, and international laws and regulations.\n    - listitem: You are responsible for the accuracy, completeness, lawfulness, and appropriateness of information you submit, as well as activity performed through your account or session.\n    - listitem: Information presented here may be incomplete, delayed, unintended, inaccurate, or misleading. You will independently verify material information before relying on it or using it to make legal, medical, financial, safety, regulatory, or other consequential decisions.\n    - listitem: You will not attempt unauthorized access; evade security controls; misuse, alter, disrupt, reverse engineer, or interfere with the system; or improperly obtain, use, or disclose confidential, personal, proprietary, or regulated information.\n    - listitem: Access may be monitored, recorded, limited, suspended, or terminated. Unauthorized access or misuse may result in disciplinary action and civil or criminal liability to the fullest extent permitted by applicable law.\n  - text: Regulatory clarification\n  - paragraph: This system and its content do not constitute legal advice, medical advice, a diagnosis, treatment, or an FDA approval, clearance, authorization, certification, or endorsement. Unless expressly identified in official documentation, content must not be treated as validated for regulated decision-making or as a substitute for qualified professional review.\n  - checkbox \"I have read, understand, and agree to the terms of access and use above.\"\n  - text: I have read, understand, and agree to the terms of access and use above.\n  - button \"Continue\" [disabled]\n  - paragraph: If you do not agree, do not continue or use this system.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "7c21812f-6a4f-4007-8da1-1e0d63ca67e4",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2468.604889,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 14622.931442,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 18674.28461,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 2,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 14319.557898,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/1335924a-8e81-4b64-a220-691d259e4287/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": 0,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2627,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": 0,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2152,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2487,
+        "bytes_up": 4036,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-ca5d207a-40d7-4f41-8fc1-3139c9973744/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/1335924a-8e81-4b64-a220-691d259e4287/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/1335924a-8e81-4b64-a220-691d259e4287/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/1335924a-8e81-4b64-a220-691d259e4287/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "private-web-app",
+  "snapshot": {
+    "current_build_id": "ee52f981-60d1-4616-a9bd-9ead482bbbb5",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "a44fdd8e0a976c52112f22eb352a84999eea2021d634290e482e24a6175a43d5"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "e38c770cb9d5256602a849efbcc6fc68a01572a6ae95b83cad0b63ffa33fa3a5"
+      }
+    ],
+    "slug": "private-web-app",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_create_private_admin_control_center.sql",
+      "drizzle/0003_add_security_logs_and_bugs.sql",
+      "drizzle/0004_add_package_vault.sql",
+      "drizzle/0005_add_phone_login_settings.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "source_tree_fingerprint": "5f56adc838f919ad1f3ca5b0181ae38794a66ab018943554b513774d3515c396"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

@@ -1,0 +1,386 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/last_audit.json",
+      "size_bytes": 150
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/probe-ui/session.json",
+      "size_bytes": 369
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/probe-ui/summary.json",
+      "size_bytes": 264
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.space-build-cvm/index.html",
+      "size_bytes": 82159
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.space-build/index.html",
+      "size_bytes": 33288
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/act-001.png",
+      "size_bytes": 444652
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/act-002.png",
+      "size_bytes": 419906
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/act-003.png",
+      "size_bytes": 324575
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/act-004.png",
+      "size_bytes": 114829
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/act-005.png",
+      "size_bytes": 414686
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/observe-001.png",
+      "size_bytes": 443039
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/observe-002.png",
+      "size_bytes": 444652
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/observe-003.png",
+      "size_bytes": 114829
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/observe-004.png",
+      "size_bytes": 114829
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/observe-005.png",
+      "size_bytes": 12120
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/observe-006.png",
+      "size_bytes": 444652
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/probe-network.json",
+      "size_bytes": 822
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/report.json",
+      "size_bytes": 6714
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/screenshot-full.png",
+      "size_bytes": 590684
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/screenshot-mobile.png",
+      "size_bytes": 998956
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits/2026-09-20T21-45-07Z-160745003/screenshot.png",
+      "size_bytes": 443039
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/index.html",
+      "size_bytes": 33288
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/space.json",
+      "size_bytes": 149
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/the-bridge/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "3042ca80-5d60-4c3d-85e5-ea2e22ef7bd9",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "bd4562b6-43c6-4a68-a033-9fc12ef5b67c",
+  "render_capture": {
+    "aria_snapshot": "- text: Bridge standing by Pianomanuel · Robert Manuel\n- main:\n  - region \"Command starts here.\":\n    - img \"Original exploratory starship silhouette\"\n    - text: Really Important Template · Command View\n    - blockquote: “Climb every mountain, ford every stream, follow every rainbow, ’til you find your dream.”\n    - text: — “Climb Ev’ry Mountain,”\n    - emphasis: The Sound of Music\n    - paragraph: Captain on the bridge\n    - heading \"Command starts here.\" [level=1]\n    - paragraph: Robert Manuel is the central character. The bridge links his mission, his crew, the five-level world, and every branch of service into one place of command.\n    - button \"START BRIDGE\"\n    - button \"MUSIC OFF\"\n    - paragraph: Startup is silent by default.\n    - link \"Add music from SoundCloud · Pianomanuel\":\n      - /url: https://soundcloud.com/pianomanuel\n  - region \"Control panels\":\n    - heading \"Control panels\" [level=2]\n    - paragraph: Camera, microphone, and location stay off until you ask. Each control uses your device’s own permission screen.\n    - button \"offline Camera Open a live visual channel.\":\n      - text: offline\n      - strong: Camera\n      - text: Open a live visual channel.\n    - button \"offline Microphone Monitor input level; nothing is recorded. Microphone level\":\n      - text: offline\n      - strong: Microphone\n      - text: Monitor input level; nothing is recorded.\n    - button \"not requested Location Read this device’s current coordinates.\":\n      - text: not requested\n      - strong: Location\n      - text: Read this device’s current coordinates.\n    - link \"ready Prompt Stage a thought in the session log.\":\n      - /url: \"#promptDesk\"\n      - text: ready\n      - strong: Prompt\n      - text: Stage a thought in the session log.\n    - text: session only\n    - strong: Captain’s prompt desk\n    - text: Drafts stay in this open session and are not sent anywhere.\n    - textbox \"Captain's prompt\"\n    - button \"STAGE PROMPT\"\n  - region \"Crew and mission structure\":\n    - heading \"Command chain\" [level=2]\n    - text: \"01\"\n    - strong: Captain Robert Manuel\n    - text: Main character · has the conn 02\n    - strong: Lt. Commander Eve\n    - text: Number One · holds the structure 03\n    - strong: Conn\n    - text: Flight control · pilot post open 04\n    - strong: Bones · Dr. Grok\n    - text: Ship’s surgeon · diagnostics and triage\n    - heading \"The thesis lens\" [level=2]\n    - paragraph: \"This bridge treats interface as narrative: the person isn’t a passenger navigating menus, but a captain directing a living system. Controls become roles, decisions become a command log, and the world responds through one coherent point of view.\"\n    - paragraph: \"Prime directive: “My mission is to help others.”\"\n    - paragraph: The Bridge is the command card linking the five-level Monopoly cosmology to Space Force and the full armed-services set.\n    - text: Army Navy Air Force Marine Corps Space Force Coast Guard\n  - region \"Captain’s log\":\n    - heading \"Captain’s log\" [level=2]\n    - paragraph: Bridge conversation imported · September 20, 2026\n    - group: Open the bridge origin thread\n- contentinfo: © 2026 Joseph Robert Manuel, IV. All rights reserved. Never for sale.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "f6594cf3-7953-44e7-a49a-53eea41f75e1",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 370.5025959999999,
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 7118.1273519999995,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 12827.887119,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=Oxanium:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/oxanium/v21/RrQQboN_4yJ0JmiMe2LE0Q.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 10,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 11686.164401,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/bd4562b6-43c6-4a68-a033-9fc12ef5b67c/captures/render",
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2487,
+        "bytes_up": 4068,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9149,
+        "bytes_up": 9444,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 97219,
+        "bytes_up": 18780,
+        "connects": 8,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c7842198-35ad-4ea9-93ed-2ae2b3102222/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/bd4562b6-43c6-4a68-a033-9fc12ef5b67c/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/bd4562b6-43c6-4a68-a033-9fc12ef5b67c/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/bd4562b6-43c6-4a68-a033-9fc12ef5b67c/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "the-bridge",
+  "snapshot": {
+    "current_build_id": "3042ca80-5d60-4c3d-85e5-ea2e22ef7bd9",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "889f19b2d8bcf716a550bf1a0548064f5ef3685c5529fa6960a807757dc74081"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "a83c3f1d607bdf31478ecbeefd5f1ec0e1587841e693e6c8eef758f80c427933"
+      }
+    ],
+    "slug": "the-bridge",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "ffe2954c5b9737ce88c1ba396affbe1668848abb5f6730e83b5868fc62192a4a"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

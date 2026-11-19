@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>USS-NIMITZ-FURY — Bridge, Over the Shoulder (Prototype)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; color: #d4af37; font-family: Georgia, serif; overflow: hidden; }
+  #scene { position: fixed; inset: 0; perspective: 900px; }
+  /* Viewscreen: the stars ahead */
+  #screen {
+    position: absolute; left: 12%; right: 12%; top: 4%; height: 46%;
+    border: 2px solid #d4af37; border-radius: 10px; overflow: hidden;
+    box-shadow: 0 0 40px rgba(212,175,55,.35), inset 0 0 60px rgba(0,0,0,.8);
+    transform: rotateX(4deg);
+  }
+  #screen canvas { width: 100%; height: 100%; display: block; }
+  #screen-label {
+    position: absolute; left: 10px; top: 8px; font-size: 12px; letter-spacing: 2px;
+    color: #d4af37; text-shadow: 0 0 6px #000; z-index: 2;
+  }
+  /* Bridge stations, below the screen */
+  #stations {
+    position: absolute; left: 8%; right: 8%; top: 53%; height: 14%;
+    display: flex; gap: 12px; transform: rotateX(8deg);
+  }
+  .station {
+    flex: 1; border: 1px solid #d4af37; border-radius: 8px; padding: 8px;
+    background: rgba(212,175,55,.06); text-align: center; font-size: 13px;
+    letter-spacing: 1px; cursor: pointer;
+  }
+  .station b { display: block; font-size: 15px; margin-bottom: 4px; }
+  .station.on { background: rgba(212,175,55,.22); box-shadow: 0 0 18px rgba(212,175,55,.4); }
+  /* The captain's chair, over the shoulder */
+  #chair {
+    position: absolute; left: 50%; bottom: -4%; width: 340px; height: 42%;
+    transform: translateX(-50%);
+    background: linear-gradient(#1a1a1a, #000);
+    border: 2px solid #d4af37; border-bottom: none; border-radius: 170px 170px 0 0;
+    box-shadow: 0 -10px 50px rgba(0,0,0,.9);
+  }
+  #chair::before { /* headrest */
+    content: ""; position: absolute; left: 50%; top: -8%; width: 120px; height: 70px;
+    transform: translateX(-50%);
+    background: #111; border: 2px solid #d4af37; border-radius: 60px 60px 0 0;
+  }
+  #captain { /* the captain, seated, seen from behind */
+    position: absolute; left: 50%; bottom: 34%; transform: translateX(-50%);
+    width: 150px; text-align: center; z-index: 3;
+  }
+  #captain .head {
+    width: 64px; height: 74px; margin: 0 auto; border-radius: 50% 50% 46% 46%;
+    background: radial-gradient(circle at 50% 30%, #2a2a2a, #000);
+    border: 1px solid #d4af37;
+  }
+  #captain .shoulders {
+    width: 150px; height: 60px; margin-top: -8px; border-radius: 75px 75px 0 0;
+    background: linear-gradient(#222, #000); border: 1px solid #d4af37; border-bottom: none;
+  }
+  #captain .pip { color: #d4af37; font-size: 11px; letter-spacing: 3px; margin-top: 2px; }
+  /* HUD */
+  #hud {
+    position: absolute; left: 14px; top: 12px; font-size: 13px; line-height: 1.7;
+    letter-spacing: 1px; z-index: 5; text-shadow: 0 0 6px #000;
+  }
+  #greeting {
+    position: absolute; right: 14px; top: 12px; max-width: 260px; text-align: right;
+    font-style: italic; font-size: 14px; line-height: 1.5; z-index: 5;
+    text-shadow: 0 0 6px #000;
+  }
+  #banner {
+    position: absolute; right: 14px; bottom: 12px; font-size: 11px; letter-spacing: 2px;
+    border: 1px solid #d4af37; padding: 4px 8px; border-radius: 4px; z-index: 5;
+  }
+  #note {
+    position: absolute; left: 14px; bottom: 12px; font-size: 11px; letter-spacing: 1px;
+    opacity: .7; z-index: 5;
+  }
+</style>
+</head>
+<body>
+<div id="scene">
+  <div id="screen">
+    <div id="screen-label">MAIN VIEWSCREEN — DEEP SPACE</div>
+    <canvas id="stars"></canvas>
+  </div>
+  <div id="stations">
+    <div class="station on" data-view="space"><b>HELM</b>steady as she goes</div>
+    <div class="station" data-view="planet"><b>OPS</b>orbiting</div>
+    <div class="station" data-view="status"><b>SCIENCE</b>stardate</div>
+    <div class="station" data-view="space"><b>COMMS</b>open channel</div>
+  </div>
+  <div id="chair"></div>
+  <div id="captain">
+    <div class="head"></div>
+    <div class="shoulders"></div>
+    <div class="pip">CAPTAIN</div>
+  </div>
+  <div id="hud">
+    USS-NIMITZ-FURY<br>
+    STARDATE <span id="stardate">—</span><br>
+    LOCAL <span id="local">—</span>
+  </div>
+  <div id="greeting">“Welcome to the bridge, Captain.”<br>— Eve</div>
+  <div id="banner">18+</div>
+  <div id="note">PROTOTYPE — local only, not for prod. Over-the-shoulder: the captain seated in the captain’s chair, as in the Sea Scouts.</div>
+</div>
+<script>
+  // Stardate = local time + 144,000 years (Captain's spec, Nov 5, 2026).
+  var now = new Date();
+  var sd = (now.getFullYear() + 144000) + "." +
+    String(now.getMonth() + 1).padStart(2, "0") + "." +
+    String(now.getDate()).padStart(2, "0");
+  document.getElementById("stardate").textContent = sd;
+  document.getElementById("local").textContent =
+    now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") +
+    "-" + String(now.getDate()).padStart(2, "0");
+
+  // Starfield on the viewscreen.
+  var cv = document.getElementById("stars"), ctx = cv.getContext("2d");
+  var stars = [], view = "space", planetX = 0;
+  function size() {
+    cv.width = cv.offsetWidth; cv.height = cv.offsetHeight;
+    stars = [];
+    for (var i = 0; i < 220; i++)
+      stars.push({ x: Math.random() * cv.width, y: Math.random() * cv.height,
+                   r: Math.random() * 1.6 + 0.3, s: Math.random() * 0.6 + 0.15 });
+  }
+  window.addEventListener("resize", size); size();
+  function draw() {
+    ctx.fillStyle = "#000"; ctx.fillRect(0, 0, cv.width, cv.height);
+    if (view === "planet") {
+      var g = ctx.createRadialGradient(cv.width * .7, cv.height * .45, 10,
+        cv.width * .7, cv.height * .45, 120);
+      g.addColorStop(0, "#d4af37"); g.addColorStop(.55, "#7a5c14"); g.addColorStop(1, "#000");
+      ctx.fillStyle = g; ctx.beginPath();
+      ctx.arc(cv.width * .7, cv.height * .45, 120, 0, Math.PI * 2); ctx.fill();
+    }
+    if (view === "status") {
+      ctx.fillStyle = "#d4af37"; ctx.font = "16px Georgia";
+      ctx.fillText("SHIP STATUS — ALL SYSTEMS NOMINAL", 24, 40);
+      ctx.fillText("CREW 6  •  TTS 15/15  •  JIRA 1,724  •  KEEPER c1affb4", 24, 70);
+    }
+    ctx.fillStyle = "#fff";
+    for (var i = 0; i < stars.length; i++) {
+      var st = stars[i];
+      st.x -= st.s; if (st.x < 0) st.x = cv.width;
+      ctx.globalAlpha = .4 + Math.random() * .6;
+      ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(draw);
+  }
+  draw();
+  document.querySelectorAll(".station").forEach(function (el) {
+    el.addEventListener("click", function () {
+      document.querySelectorAll(".station").forEach(function (s) { s.classList.remove("on"); });
+      el.classList.add("on");
+      view = el.getAttribute("data-view");
+      document.getElementById("screen-label").textContent =
+        "MAIN VIEWSCREEN — " + (view === "space" ? "DEEP SPACE" :
+          view === "planet" ? "ORBIT" : "SHIP STATUS");
+    });
+  });
+</script>
+</body>
+</html>

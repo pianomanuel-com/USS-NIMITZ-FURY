@@ -1,0 +1,121 @@
+=== Mac Unattended Control Center — Drive Scan ===
+Timestamp: 2026-09-12T15:43:30Z UTC / 2026-09-12 11:43:30 ET
+Host: MacBook-Pro
+
+--- df -h ---
+Filesystem                                                    Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s3s1                                               1.8Ti    12Gi   613Gi     2%    459k  4.3G    0%   /
+devfs                                                        226Ki   226Ki     0Bi   100%     780     0  100%   /dev
+/dev/disk3s6                                                 1.8Ti   2.0Gi   613Gi     1%       2  6.4G    0%   /System/Volumes/VM
+/dev/disk3s4                                                 1.8Ti   8.4Gi   613Gi     2%    1.4k  6.4G    0%   /System/Volumes/Preboot
+/dev/disk3s2                                                 1.8Ti    63Mi   613Gi     1%     104  6.4G    0%   /System/Volumes/Update
+/dev/disk1s2                                                 500Mi   6.0Mi   358Mi     2%       1  3.7M    0%   /System/Volumes/xarts
+/dev/disk1s1                                                 500Mi    67Mi   358Mi    16%      52  3.7M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                                                 500Mi   3.5Mi   358Mi     1%      60  3.7M    0%   /System/Volumes/Hardware
+/dev/disk3s1                                                 1.8Ti   1.2Ti   613Gi    67%    2.8M  6.4G    0%   /System/Volumes/Data
+map auto_home                                                  0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk9s1                                                 931Gi   940Ki   931Gi     1%     110  9.8G    0%   /Volumes/1TB Fast
+/dev/disk9s2                                                 931Gi   964Ki   931Gi     1%     120  9.8G    0%   /Volumes/SANDBOX
+/dev/disk9s3                                                 931Gi    28Mi   931Gi     1%     325  9.8G    0%   /Volumes/TRANSFER
+/dev/disk5s1                                                 2.8Gi   793Mi   2.0Gi    28%      49   21M    0%   /Volumes/Fun-Conversations-Locked
+/dev/disk10s1                                                256Mi    20Mi   236Mi     8%     387  4.3G    0%   /Volumes/Meta AI Installer
+/dev/disk7s2                                                 1.8Ti   1.2Ti   619Gi    67%    2.3M  6.5G    0%   /Volumes/WD 2TB TM
+/dev/disk12s2                                                1.8Ti   1.1Ti   693Gi    63%    2.2M  7.3G    0%   /Volumes/LACie 2TB
+com.apple.TimeMachine.2026-09-12-113712.local@/dev/disk3s1   1.8Ti   1.2Ti   613Gi    67%    2.8M  6.4G    0%   /Volumes/com.apple.TimeMachine.localsnapshots/Backups.backupdb/Robert’s MacBook Pro/2026-09-12-113712/Macintosh HD - Data
+
+--- Named volumes ---
+## /Volumes/TRANSFER
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk9s3   931Gi    28Mi   931Gi     1%     325  9.8G    0%   /Volumes/TRANSFER
+## /Volumes/SANDBOX
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk9s2   931Gi   964Ki   931Gi     1%     120  9.8G    0%   /Volumes/SANDBOX
+## /Volumes/1TB Fast
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk9s1   931Gi   940Ki   931Gi     1%     110  9.8G    0%   /Volumes/1TB Fast
+## /Volumes/LACie 2TB
+Filesystem       Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk12s2   1.8Ti   1.1Ti   693Gi    63%    2.2M  7.3G    0%   /Volumes/LACie 2TB
+## /Volumes/WD 2TB TM
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk7s2   1.8Ti   1.2Ti   619Gi    67%    2.3M  6.5G    0%   /Volumes/WD 2TB TM
+
+--- TM dests: df only (skip du on LACie/WD snapshots) ---
+
+--- Key directory du -d1 (no /Volumes — TM dests df-only) ---
+## /Users/pianomanuel/Desktop
+2.2G	/Users/pianomanuel/Desktop
+777M	/Users/pianomanuel/Desktop/ttl
+777M	/Users/pianomanuel/Desktop/SAVE
+215M	/Users/pianomanuel/Desktop/INBOX.mbox
+211M	/Users/pianomanuel/Desktop/PDFs
+187M	/Users/pianomanuel/Desktop/INBOX.partial.mbox
+ 17M	/Users/pianomanuel/Desktop/Bookmark-Sync-2026-09-11
+5.4M	/Users/pianomanuel/Desktop/History-Match-YT-FB-2026-09-11
+2.6M	/Users/pianomanuel/Desktop/Encrypted-Jesus
+2.1M	/Users/pianomanuel/Desktop/MY Gloria Aug 1 2026.logicx
+460K	/Users/pianomanuel/Desktop/Project.logicx
+380K	/Users/pianomanuel/Desktop/ucc-pack
+352K	/Users/pianomanuel/Desktop/manuel-ops
+208K	/Users/pianomanuel/Desktop/pianomanel.com
+208K	/Users/pianomanuel/Desktop/iPad-Manage-2026-09-11
+140K	/Users/pianomanuel/Desktop/TTS
+128K	/Users/pianomanuel/Desktop/Gloria 9-11-2026
+ 40K	/Users/pianomanuel/Desktop/Contacts-Xref-2026-09-11
+  0B	/Users/pianomanuel/Desktop/TTS-Inbox
+  0B	/Users/pianomanuel/Desktop/Sheet-Music-Inbox
+  0B	/Users/pianomanuel/Desktop/MOISES SQNDBOX !
+  0B	/Users/pianomanuel/Desktop/88888
+
+## /Users/pianomanuel/Downloads
+2.1M	/Users/pianomanuel/Downloads
+348K	/Users/pianomanuel/Downloads/pianomanel.com
+264K	/Users/pianomanuel/Downloads/ucc-dashboard
+
+## /Users/pianomanuel/Documents
+3.5G	/Users/pianomanuel/Documents
+3.4G	/Users/pianomanuel/Documents/Documents
+ 59M	/Users/pianomanuel/Documents/Manuel-Organized
+4.4M	/Users/pianomanuel/Documents/MainDB
+
+## /Users/pianomanuel/Pictures
+357G	/Users/pianomanuel/Pictures/Photos Library.photoslibrary
+357G	/Users/pianomanuel/Pictures
+4.0K	/Users/pianomanuel/Pictures/Rodgon-Daily-Inbox
+
+## /Users/pianomanuel/Library/CloudStorage
+ 13G	/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal
+ 13G	/Users/pianomanuel/Library/CloudStorage
+
+## /Volumes/TRANSFER
+ 28M	/Volumes/TRANSFER
+9.3M	/Volumes/TRANSFER/_BACKUP
+7.5M	/Volumes/TRANSFER/_REPORTS
+6.6M	/Volumes/TRANSFER/.Spotlight-V100
+4.7M	/Volumes/TRANSFER/_SWAP
+8.0K	/Volumes/TRANSFER/_INBOX
+4.0K	/Volumes/TRANSFER/.fseventsd
+  0B	/Volumes/TRANSFER/TempSwap
+  0B	/Volumes/TRANSFER/Export
+  0B	/Volumes/TRANSFER/Archive
+
+## /Volumes/SANDBOX
+892K	/Volumes/SANDBOX
+856K	/Volumes/SANDBOX/.Spotlight-V100
+ 20K	/Volumes/SANDBOX/_WORK
+4.0K	/Volumes/SANDBOX/.fseventsd
+  0B	/Volumes/SANDBOX/To-Review
+  0B	/Volumes/SANDBOX/To-Delete-Quarantine
+  0B	/Volumes/SANDBOX/TempSwap
+  0B	/Volumes/SANDBOX/Duplicates-Suspected
+
+## /Volumes/1TB Fast
+872K	/Volumes/1TB Fast
+856K	/Volumes/1TB Fast/.Spotlight-V100
+4.0K	/Volumes/1TB Fast/.fseventsd
+
+
+--- Large files (>1GB) count: 37 ---
+CSV: /Volumes/TRANSFER/_REPORTS/sorted_large_files.csv
+LACie 2TB: mounted
+WD 2TB TM: mounted

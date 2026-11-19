@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "inspection_id": "be843aeb-64f8-4e78-b135-b3a983ea1fc3",
+  "slug": "manuelops-release-event",
+  "verbatim_request": "The begin the briefing bottom is dead",
+  "diagnosis_outcome": "repair",
+  "state": "evidence_collected",
+  "created_at_ms": 1789788271391,
+  "inspector_agent_id": "b7483ec0-62a0-4658-a36c-9b58cc49d3f9",
+  "inspector_message_id": "7464641f-7725-4bf5-86a6-86702d093969",
+  "snapshot": {
+    "slug": "manuelops-release-event",
+    "current_build_id": "6b17c8f8-5aca-47e9-bf9a-0622b04a9a42",
+    "source_tree_fingerprint": "8b9be94bb44307b5caec352753a5be1dbc67f641ff880f39c2733c6ef2041223",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "cca23a7998b29b872caaca52bb9c26bb05382523f0d31168abbc371a158d8a19",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "5d1c0112e539f8f770f5cd10e7a0c9b1c7170785ce1c5b1112ce6567d55c9042",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/be843aeb-64f8-4e78-b135-b3a983ea1fc3/evidence.json"
+}

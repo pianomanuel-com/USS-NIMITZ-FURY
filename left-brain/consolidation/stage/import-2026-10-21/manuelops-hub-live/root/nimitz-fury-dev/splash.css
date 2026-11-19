@@ -1,0 +1,25 @@
+:root{--gold:#d4af37;--gold2:#f5d77a;--black:#000}
+html,body{margin:0;height:100%;background:var(--black);color:var(--gold);font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;overflow:hidden}
+#scene{position:fixed;inset:0;perspective:800px}
+.stars{position:absolute;inset:-50%;background-repeat:repeat;animation:warp 34s linear forwards}
+.s1{background-image:radial-gradient(1px 1px at 20px 30px,var(--gold2),transparent),radial-gradient(1px 1px at 120px 80px,#fff,transparent);background-size:160px 160px}
+.s2{background-image:radial-gradient(1.5px 1.5px at 60px 110px,var(--gold),transparent);background-size:240px 240px;animation-duration:30s}
+.s3{background-image:radial-gradient(2px 2px at 90px 40px,#fff,transparent);background-size:380px 380px;animation-duration:26s;opacity:.7}
+@keyframes warp{from{transform:scale(1)}to{transform:scale(3.2)}}
+#ship{position:absolute;left:50%;top:50%;width:240px;height:120px;margin:-60px 0 0 -120px;animation:approach 34s cubic-bezier(.55,0,.85,.4) forwards;transform:scale(.04)}
+.saucer{position:absolute;left:20px;top:10px;width:130px;height:40px;border:2px solid var(--gold);border-radius:50%;box-shadow:0 0 18px rgba(212,175,55,.5)}
+.hull{position:absolute;left:110px;top:42px;width:90px;height:22px;border:2px solid var(--gold);border-radius:12px}
+.nacelle{position:absolute;width:100px;height:10px;border:2px solid var(--gold);border-radius:6px;left:140px}
+.nacelle.l{top:72px}.nacelle.r{top:96px}
+.bridge-dot{position:absolute;left:80px;top:24px;width:10px;height:10px;border-radius:50%;background:var(--gold2);box-shadow:0 0 14px var(--gold2)}
+@keyframes approach{0%{transform:scale(.04)}60%{transform:scale(1.1)}85%{transform:scale(4) translate(15px,6px)}100%{transform:scale(40) translate(36px,20px)}}
+#titles{position:fixed;left:0;right:0;bottom:16%;text-align:center;letter-spacing:.5em}
+.t{opacity:0;margin:.4em;font-weight:300;animation:fade 7s ease forwards}
+.t1{animation-delay:2s}.t2{font-size:1.6em;animation-delay:10s}.t3{animation-delay:19s}
+@keyframes fade{0%,100%{opacity:0}25%,75%{opacity:1}}
+#flash{position:fixed;inset:0;background:var(--black);opacity:0;pointer-events:none;transition:opacity 1.2s}
+#flash.on{opacity:1}
+#skip{position:fixed;right:20px;bottom:20px;background:transparent;color:var(--gold);border:1px solid var(--gold);padding:.6em 1.2em;border-radius:4px;font-size:1em;cursor:pointer}
+#skip:focus,#skip:hover{background:var(--gold);color:var(--black)}
+.nojs{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.stars,#ship,.t{animation:none!important}#ship{transform:scale(1)}.t2{opacity:1}}

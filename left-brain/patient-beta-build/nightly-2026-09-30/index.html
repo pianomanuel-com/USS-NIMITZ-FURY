@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<meta name="description" content="Phoenix Walk — nightly test build. A calm companion for patients. Demo only.">
+<title>Phoenix Walk — Nightly Build</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <button id="btn-back" class="topbar-btn" type="button" aria-label="Go back" hidden>&larr;</button>
+  <div class="topbar-title" aria-label="Phoenix Walk">
+    <span class="phoenix-mark" aria-hidden="true">&#10022;</span>
+    <span>Phoenix Walk</span>
+  </div>
+  <div class="topbar-actions">
+    <button id="btn-speak" class="topbar-btn speak-toggle" type="button" aria-pressed="false" aria-label="Read screens aloud: off">
+      <span aria-hidden="true">&#128266;</span><span class="btn-label">Read aloud</span>
+    </button>
+    <button id="btn-settings" class="topbar-btn" type="button" aria-label="Settings and about">&#9881;</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ WELCOME ============ -->
+  <section class="screen" id="screen-welcome" data-title="Welcome" aria-labelledby="welcome-h">
+    <p class="kicker">Nightly build &middot; for Robert&rsquo;s review &middot; demo only</p>
+    <h1 id="welcome-h">Welcome aboard.</h1>
+    <p class="lede" data-speak>This is Phoenix Walk &mdash; a quiet companion for your day. One step at a time, at your pace.</p>
+    <div class="voyage" aria-label="Your voyage today">
+      <div class="voyage-step is-here"><span class="dot" aria-hidden="true"></span>Launch</div>
+      <div class="voyage-line" aria-hidden="true"></div>
+      <div class="voyage-step"><span class="dot" aria-hidden="true"></span>Halfway</div>
+      <div class="voyage-line" aria-hidden="true"></div>
+      <div class="voyage-step"><span class="dot" aria-hidden="true"></span>Another galaxy</div>
+    </div>
+    <p class="voyage-note">Today you are at <strong>Launch</strong>. No hurry. The stars will wait.</p>
+    <button class="big-btn primary slant" type="button" data-goto="screen-feeling" data-speak-extra="Begin the walk.">Begin the walk</button>
+    <p class="fine-print">This is a test build. It is not a medical device. It does not diagnose or treat anything. All content here is demo content.</p>
+  </section>
+
+  <!-- ============ FEELING ============ -->
+  <section class="screen" id="screen-feeling" data-title="How are you today" aria-labelledby="feeling-h" hidden>
+    <p class="kicker">Step one</p>
+    <h1 id="feeling-h">How are you today?</h1>
+    <p class="lede" data-speak>How are you today? Pick the one that fits best. There is no wrong answer.</p>
+    <div class="choice-stack" role="group" aria-label="How are you feeling">
+      <button class="big-btn choice slant" type="button" data-feeling="good"><span class="choice-word">Good</span><span class="choice-sub">Steady and bright</span></button>
+      <button class="big-btn choice slant" type="button" data-feeling="okay"><span class="choice-word">Okay</span><span class="choice-sub">Getting through</span></button>
+      <button class="big-btn choice slant" type="button" data-feeling="rough"><span class="choice-word">Rough</span><span class="choice-sub">A hard one today</span></button>
+    </div>
+    <p class="response-line" id="feeling-response" role="status" aria-live="polite"></p>
+    <button class="big-btn primary slant" id="btn-feeling-next" type="button" data-goto="screen-anchor" hidden>Continue</button>
+  </section>
+
+  <!-- ============ ANCHOR ============ -->
+  <section class="screen" id="screen-anchor" data-title="Today's anchor" aria-labelledby="anchor-h" hidden>
+    <p class="kicker">Step two</p>
+    <h1 id="anchor-h">Today&rsquo;s anchor</h1>
+    <p class="lede" data-speak>One small memory to hold onto today.</p>
+    <figure class="memory-card">
+      <div class="memory-frame" aria-hidden="true"><span class="phoenix-mark large" aria-hidden="true">&#10022;</span></div>
+      <blockquote class="memory-text" id="anchor-text" data-speak></blockquote>
+      <figcaption class="memory-tag">Demo memory &mdash; a placeholder. Your real memories will live here.</figcaption>
+    </figure>
+    <div class="btn-row">
+      <button class="big-btn slant" type="button" id="btn-anchor-next-memory">Another one</button>
+      <button class="big-btn primary slant" type="button" data-goto="screen-routine">Continue</button>
+    </div>
+  </section>
+
+  <!-- ============ ROUTINE ============ -->
+  <section class="screen" id="screen-routine" data-title="Today's gentle routine" aria-labelledby="routine-h" hidden>
+    <p class="kicker">Step three</p>
+    <h1 id="routine-h">A gentle routine</h1>
+    <p class="lede" data-speak>Four small things. Do what you can. Skip what you cannot. Tap each one when it is done.</p>
+    <div class="routine-list" id="routine-list" role="group" aria-label="Today's routine"></div>
+    <p class="response-line" id="routine-response" role="status" aria-live="polite"></p>
+    <button class="big-btn primary slant" type="button" data-goto="screen-calm">Continue</button>
+    <p class="fine-print">General wellness suggestions for demo purposes only &mdash; not medical advice. Follow your own care team&rsquo;s guidance.</p>
+  </section>
+
+  <!-- ============ CALM ============ -->
+  <section class="screen" id="screen-calm" data-title="Calm space" aria-labelledby="calm-h" hidden>
+    <p class="kicker">Step four</p>
+    <h1 id="calm-h">The calm space</h1>
+    <p class="lede" data-speak>Let&rsquo;s breathe together. Follow the circle. There is no rush.</p>
+    <div class="breath-stage">
+      <div class="breath-circle" id="breath-circle" aria-hidden="true"></div>
+      <p class="breath-word" id="breath-word" role="status" aria-live="polite">Ready?</p>
+    </div>
+    <div class="btn-row">
+      <button class="big-btn primary slant" type="button" id="btn-breath-start">Begin breathing</button>
+      <button class="big-btn slant" type="button" id="btn-breath-stop" hidden>Stop</button>
+    </div>
+    <div class="btn-row" id="breath-manual-row" hidden>
+      <button class="big-btn slant" type="button" id="btn-breath-next">Next breath</button>
+    </div>
+    <button class="big-btn primary slant" type="button" data-goto="screen-reach" id="btn-calm-next" hidden>Continue</button>
+  </section>
+
+  <!-- ============ REACH ============ -->
+  <section class="screen" id="screen-reach" data-title="Reach someone" aria-labelledby="reach-h" hidden>
+    <p class="kicker">Step five</p>
+    <h1 id="reach-h">Reach someone</h1>
+    <p class="lede" data-speak>You never have to walk alone. These buttons are here whenever you need them.</p>
+    <div class="choice-stack">
+      <button class="big-btn choice slant" type="button" data-reach="caregiver"><span class="choice-word">My caregiver</span><span class="choice-sub">Demo &mdash; no real number</span></button>
+      <button class="big-btn choice slant" type="button" data-reach="loved"><span class="choice-word">My loved one</span><span class="choice-sub">Demo &mdash; no real number</span></button>
+      <button class="big-btn choice emergency slant" type="button" data-reach="emergency"><span class="choice-word">Emergency</span><span class="choice-sub">Demo &mdash; no call is placed</span></button>
+    </div>
+    <button class="big-btn primary slant" type="button" data-goto="screen-welcome">Walk it again</button>
+    <p class="fine-print">In this demo build no calls are placed. Real numbers are added only with Robert&rsquo;s approval.</p>
+  </section>
+
+  <!-- ============ SETTINGS ============ -->
+  <section class="screen" id="screen-settings" data-title="Settings and about" aria-labelledby="settings-h" hidden>
+    <p class="kicker">A quiet corner</p>
+    <h1 id="settings-h">Settings &amp; about</h1>
+
+    <h2 class="section-h">Comfort</h2>
+    <div class="setting-row">
+      <div><strong>Read screens aloud</strong><br><span class="muted">A voice reads each screen to you.</span></div>
+      <button class="toggle" id="toggle-speak" type="button" aria-pressed="false">Off</button>
+    </div>
+    <div class="setting-row">
+      <div><strong>Larger text</strong><br><span class="muted">Make all words bigger.</span></div>
+      <button class="toggle" id="toggle-textsize" type="button" aria-pressed="false">Off</button>
+    </div>
+
+    <h2 class="section-h">Today</h2>
+    <div class="setting-row">
+      <div><strong>Start the day over</strong><br><span class="muted">Clears today&rsquo;s check-ins on this device.</span></div>
+      <button class="toggle action" id="btn-reset-day" type="button">Reset</button>
+    </div>
+
+    <h2 class="section-h">About this build</h2>
+    <div class="about-box">
+      <p><strong>Phoenix Walk</strong> &mdash; nightly build 2026-09-30. Built for Robert&rsquo;s review. Demo only.</p>
+      <p>This is a test build. It is <strong>not a medical device</strong>. It does not diagnose, treat, or advise on any condition. It will never replace your doctor or care team.</p>
+      <p>Everything on these screens is demo content. Nothing you tap here calls anyone, sends anything anywhere, or leaves this device. Your check-ins are stored only on this device.</p>
+      <p>Working title. Robert chooses the final name, words, and what &ldquo;final&rdquo; means.</p>
+    </div>
+    <button class="big-btn slant" type="button" id="btn-settings-done">Done</button>
+  </section>
+</main>
+
+<!-- Persistent safety bar: help is always one tap away -->
+<footer class="safety-bar">
+  <button class="safety-btn" type="button" data-goto="screen-reach">
+    <span aria-hidden="true">&#128172;</span> Reach someone
+  </button>
+  <span class="build-marker">Nightly &middot; Robert&rsquo;s review</span>
+</footer>
+
+<!-- Demo dialog -->
+<div class="dialog-backdrop" id="dialog-backdrop" hidden>
+  <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dialog-title" aria-describedby="dialog-text">
+    <h2 id="dialog-title">Demo</h2>
+    <p id="dialog-text"></p>
+    <button class="big-btn primary slant" type="button" id="dialog-ok">Okay</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () { /* offline-first is a plus, not a promise */ });
+  });
+}
+</script>
+</body>
+</html>

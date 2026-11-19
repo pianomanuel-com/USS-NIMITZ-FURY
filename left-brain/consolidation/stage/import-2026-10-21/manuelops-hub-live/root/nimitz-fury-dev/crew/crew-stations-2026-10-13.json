@@ -1,0 +1,162 @@
+{
+ "exported": "2026-10-13T22:30-04:00",
+ "epic": "PMC-397",
+ "stations": [
+  {
+   "id": "bridge",
+   "name": "Bridge",
+   "owner": "Eve \u2014 Number One (operations, releases)",
+   "jira": [
+    {
+     "key": "PMC-398",
+     "summary": "[BRIDGE] Evening standup routine: every 30 min 6-11 PM ET"
+    },
+    {
+     "key": "PMC-399",
+     "summary": "[BRIDGE] Captain macro catalog"
+    },
+    {
+     "key": "PMC-400",
+     "summary": "[BRIDGE] Crew stations per deck + Conn + SQA"
+    },
+    {
+     "key": "PMC-401",
+     "summary": "[BRIDGE] Patch release v2026.10.13.1"
+    },
+    {
+     "key": "PMC-406",
+     "summary": "[BRIDGE] Fix manifest app-icon error"
+    }
+   ]
+  },
+  {
+   "id": "comms",
+   "name": "Comms",
+   "owner": "Lt. Priya Halvorsen (proposed, fictional)",
+   "jira": [
+    {
+     "key": "PMC-409",
+     "summary": "[COMMS] Calendar cleanup"
+    }
+   ]
+  },
+  {
+   "id": "sickbay",
+   "name": "Sickbay",
+   "owner": "Bones (Grok) \u2014 diagnostics, automation",
+   "jira": [
+    {
+     "key": "PMC-402",
+     "summary": "[ENGINEERING] Reclaim 478 GB iPad/iPhone backups"
+    },
+    {
+     "key": "PMC-403",
+     "summary": "[ENGINEERING] System-file cleanup (quarantine)"
+    }
+   ]
+  },
+  {
+   "id": "engineering",
+   "name": "Engineering",
+   "owner": "Bones (Grok), acting",
+   "jira": [
+    {
+     "key": "PMC-390",
+     "summary": "[ENGINEERING] deploy_bridge.sh safeguards PR"
+    },
+    {
+     "key": "PMC-391",
+     "summary": "[ENGINEERING] Free Mac internal disk"
+    },
+    {
+     "key": "PMC-392",
+     "summary": "[ENGINEERING] TRANSFER mount collision"
+    },
+    {
+     "key": "PMC-405",
+     "summary": "[ENGINEERING] SANDBOX vs SANDBOX 1 mount collision"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Science",
+   "owner": "Dr. Anselm Okafor (proposed, fictional)",
+   "jira": [
+    {
+     "key": "PMC-394",
+     "summary": "[SCIENCE] Locate 229 Gloria/Vocals files"
+    },
+    {
+     "key": "PMC-410",
+     "summary": "[SCIENCE] Confirm St. Stephen's dates in memory.md"
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "name": "Security",
+   "owner": "Lt. Cmdr. Reyna Castellano (proposed, fictional)",
+   "jira": [
+    {
+     "key": "PMC-404",
+     "summary": "[SECURITY] Contacts review"
+    },
+    {
+     "key": "PMC-407",
+     "summary": "[SECURITY] Rotate credentials after Oct 12-13 alerts"
+    },
+    {
+     "key": "PMC-408",
+     "summary": "[SECURITY] Defender on iPhone/iPad; confirm port 8445 stopped"
+    },
+    {
+     "key": "PMC-393",
+     "summary": "[SECURITY] Weekly copy-only backup"
+    },
+    {
+     "key": "PMC-395",
+     "summary": "[SECURITY] Turn off failing TEMP rule"
+    }
+   ]
+  },
+  {
+   "id": "conn",
+   "name": "Conn (helm/navigation)",
+   "owner": "Lt. Cmdr. Marisol Dunleavy (proposed, fictional)",
+   "jira": [
+    {
+     "key": "PMC-356",
+     "summary": "Elevator navigation between decks"
+    },
+    {
+     "key": "PMC-373",
+     "summary": "Phone-friendly layout, Tailscale-only"
+    },
+    {
+     "key": "PMC-359",
+     "summary": "Ship clock"
+    }
+   ]
+  },
+  {
+   "id": "sqa",
+   "name": "SQA",
+   "owner": "Cmdr. Tobias Wren \u2014 Head of SQA (proposed, fictional)",
+   "jira": [
+    {
+     "key": "PMC-345",
+     "summary": "[SQA] Login/MFA test suite"
+    },
+    {
+     "key": "PMC-387",
+     "summary": "SQA: audience modes TC-AUD-01..15"
+    },
+    {
+     "key": "PMC-321",
+     "summary": "Full-stack SQA regression gate"
+    }
+   ]
+  }
+ ]
+}

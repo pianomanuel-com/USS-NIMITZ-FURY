@@ -1,0 +1,140 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "191dc0e96472003d",
+      "sender": "DJI Enterprise <enterprise@dji.com>",
+      "endpoint_host": "hs-5569287.s.hubspotemail.net",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "191d71738a1b0a80",
+      "sender": "The Points Guy <tpg@thepointsguy.com>",
+      "endpoint_host": "links.thepointsguy.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "191d6ff60e1d3ae2",
+      "sender": "Advance Auto Parts <advanceauto@email-advanceautoparts.com>",
+      "endpoint_host": "click.email-advanceautoparts.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "191d22f3a3d3ebc8",
+      "sender": "ShopSimon™ <info@email.premiumoutlets.com>",
+      "endpoint_host": "view.email.premiumoutlets.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 404
+    },
+    {
+      "message_id": "191d1f3cae2841d6",
+      "sender": "Bravo <bravo@bravo.fbmta.com>",
+      "status": "unsupported",
+      "reason": "ambiguous_or_missing_dkim_signature"
+    },
+    {
+      "message_id": "191cd89b639e62e6",
+      "sender": "Puffco <info@puffco.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "191caa47374c305e",
+      "sender": "Patricia Nash <info@email.patricianashdesigns.com>",
+      "endpoint_host": "patricia-nash.attentivemail.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "191c7e06d9c042c1",
+      "sender": "Guitar Center <guitarcenter@notes.guitarcenter.com>",
+      "endpoint_host": "notes.guitarcenter.com",
+      "status": "unknown",
+      "reason": "request_timed_out"
+    },
+    {
+      "message_id": "191c7856182e2f1b",
+      "sender": "Discount Tire <dtc-email@discounttire-email.com>",
+      "endpoint_host": "cl.s4.exct.net",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "1912877bc6048f61",
+      "sender": "Tile <tile@email.tile.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "191250bac49019eb",
+      "sender": "Onkyo USA <send@onkyousa.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "191188a47d34befb",
+      "sender": "Imgur <emails@msg.imgur.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "190fabb0e0b64915",
+      "sender": "Academy of Model Aeronautics <websupport@modelaircraft.org>",
+      "endpoint_host": "app.propfuel.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "190eca10e4fc2c2f",
+      "sender": "Reddit <noreply@redditmail.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "190ec18341f9d4d3",
+      "sender": "Samsung <samsung-rt1@samsunggalaxy.email>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "190ea9c90f44a1f1",
+      "sender": "Gibson App <hello@pm-email.gibson.com>",
+      "endpoint_host": "list-unsubscribe.eservice.emarsys.net",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "190df94ce4ccc867",
+      "sender": "Carhartt.com <work-strong@carhartt-email.com>",
+      "endpoint_host": "click.carhartt-email.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "190df853f355fb14",
+      "sender": "Cult Pens <help@cultpens.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "190dc3f4207f6069",
+      "sender": "Scosche News <news@scosche.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "190c08d5b78cafca",
+      "sender": "news | sonible <newsletter@sonible.com>",
+      "endpoint_host": "unsub.cmail20.com",
+      "status": "request_accepted",
+      "http_status": 200
+    }
+  ]
+}

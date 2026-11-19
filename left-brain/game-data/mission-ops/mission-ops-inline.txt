@@ -1,0 +1,66 @@
+MISSION OPS — inline view
+exported 2026-09-30T02:38:27Z
+
+== ASSIGNMENTS ==
+[P1] Robert — Captain / Owner — creative right brain
+    task: Final tap on YouTube upload and social sharing of the intro demo; approve demo requests one-by-one; decide beta name and dark-and-gold vs softer styling.
+    status: awaiting_captain
+[P1] Eve — Second in Command, Chief of Staff, CEO, First Officer Commander — structural left brain
+    task: Orchestrate the ship-build integration; hold the structure across all six deliverables; deliver daily patient guidance per DELIVERY.md.
+    status: in_progress
+[P1] Victor Salazar — Tech Lead, Squad B
+    task: Compose the intro demo: background screen-capture video + title cards + TTS narration at 1080p.
+    status: assigned
+[P1] Alicia Grant — Squad B
+    task: Design the Bridge dark-and-gold title cards and screen-window frames for the intro demo.
+    status: assigned
+[P1] Sam Whitaker — Squad B
+    task: Synthesize the intro-demo narration with TTS; verify audio levels (not silent, not clipped).
+    status: assigned
+[P1] Derek Vance — Squad B
+    task: ffmpeg assembly of intro-demo.mp4: concat, 1080p, burn in 'STAGED DEMO - NOT PUBLISHED', verify streams.
+    status: assigned
+[P1] Holly Mercer — Squad B
+    task: Render the scripted UI walkthrough frames (screen-window background) with PIL in Bridge styling.
+    status: assigned
+[P1] Ruth Calloway — Senior QA
+    task: Acceptance criteria and final verification of all six deliverables. Nothing ships without her sign-off.
+    status: assigned
+[P2] Marcus Hale — Engineering Manager (EM)
+    task: Sequence remaining work after battle-stations sweep; run planning for the next build cycle; protect focus time.
+    status: assigned
+[P2] Carol Benson — Project Manager (PM)
+    task: Map every open ticket to Robert's stated priorities; maintain the 'what Robert actually asked for' list; reconcile gap-analysis items.
+    status: assigned
+[P2] Dana Whitfield — Tech Lead, Squad A
+    task: Architecture review of the ship-build integration; triage the normalize_package.py output for schema gaps.
+    status: assigned
+[P2] Rachel Donnelly — Squad A
+    task: Verify normalize_package.py output: JSON schema conformance and CSV row counts against source DBs.
+    status: assigned
+[P2] Tom Beckett — Squad A
+    task: Test db-viewer.html in a plain browser (file://): all tabs render, no external requests.
+    status: assigned
+[P2] Joey Callahan — Squad A
+    task: Exercise the demo-approvals console end to end: pending -> approved/denied via approve_demo.py, verify DB writes.
+    status: assigned
+[P2] Megan Sloane — Squad A
+    task: Integrate the six ship-build sections into index.html; confirm offline (no external requests) and Bridge styling.
+    status: assigned
+[P2] Abby Thornton — Squad B
+    task: README for the shareable zip; document the normalization schema and the exclusion list.
+    status: assigned
+[P2] Eddie Marsh — QA
+    task: Test the demo approval workflow edge cases: unrecognized source auto-gating, double-approval attempts.
+    status: assigned
+[P2] Hank Delaney — DevOps
+    task: Package normalized-datapoints.zip; verify zip contents listing; keep all builds reproducible and local.
+    status: assigned
+[P3] Cody Fletcher — Squad A
+    task: Write and proof DEMO-APPROVAL-WORKFLOW.md and HOW-TO-VIEW-DATABASES.md; plain language, short.
+    status: assigned
+
+== DEMO REQUESTS ==
+#1 Example Colleague (recognized) -> intro-demo.mp4 (screen-window background + narration) [pending]
+#2 Unknown Web Visitor (unrecognized) -> patient-walkthrough-demo.mp4 [pending]
+#3 Family Friend (recognized) -> investor one-pager walkthrough [pending]

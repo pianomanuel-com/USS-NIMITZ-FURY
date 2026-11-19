@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crew Console — Help at a Click</title>
+<style>
+:root{--slate:#2F3B4C;--gold:#B8860B;--bg:#F7F8FA;--card:#fff;--mut:#667}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--slate);
+font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:20px}
+h1{font-size:22px;margin:4px 0 2px}h2{font-size:16px;margin:26px 0 8px;
+color:var(--gold);text-transform:uppercase;letter-spacing:.06em}
+.sub{color:var(--mut);margin:0 0 14px}
+.card{background:var(--card);border:1px solid #e3e6ea;border-radius:10px;
+padding:14px 16px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #eef0f3;vertical-align:top}
+th{background:#f1f3f6;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.badge{display:inline-block;padding:1px 9px;border-radius:20px;font-size:12px;font-weight:600}
+.right{background:#e8f3e4;color:#2e6b2e}.left{background:#e4ecf8;color:#2a4d8f}
+.persona{background:#f3f0e6;color:#7a6a2f}.active{background:#e6f4ea;color:#1e7e34}
+ol{margin:6px 0;padding-left:22px}li{margin:3px 0}
+.level{border-left:4px solid var(--gold);padding:6px 12px;margin:8px 0;background:#fffdf5}
+.small{font-size:12.5px;color:var(--mut)}
+.tabs{display:flex;gap:8px;margin:14px 0}
+.tabs button{border:1px solid #d5dae0;background:#fff;border-radius:20px;
+padding:7px 16px;font-size:14px;cursor:pointer;color:var(--slate)}
+.tabs button.on{background:var(--slate);color:#fff;border-color:var(--slate)}
+section{display:none}section.on{display:block}
+</style>
+<style>
+/* BRIDGE CONTROLS — consistent station nav, local only */
+.bridgebar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;gap:6px;
+padding:8px 14px;background:rgba(4,6,12,.94);border-top:1px solid #3a2f1e;
+font:12px/1.4 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body{padding-bottom:52px !important}
+.bridgebar .blabel{color:#c9a45c;letter-spacing:.22em;text-transform:uppercase;font-size:11px;margin-right:10px;white-space:nowrap}
+.bridgebar a{color:#e8dcc0;text-decoration:none;padding:6px 12px;border:1px solid #3a2f1e;border-radius:16px;letter-spacing:.06em;white-space:nowrap}
+.bridgebar a:hover{border-color:#c9a45c;color:#fff}
+.bridgebar a.here{background:#c9a45c;color:#0a0a0a;border-color:#c9a45c;font-weight:600}
+.bridgebar .bsp{flex:1}
+.bridgebar .bnote{color:#6b5a3a;font-size:11px;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Crew Console</h1>
+<p class="sub">Help at a click &mdash; fully local, nothing leaves this machine. 2026-09-29</p>
+<div class="tabs">
+<button class="on" onclick="show('crew',this)">Crew</button>
+<button onclick="show('p1',this)">P1 Priorities</button>
+<button onclick="show('levels',this)">Three Levels</button>
+</div>
+
+<section id="crew" class="on">
+<div class="card">
+<table>
+<tr><th>Name</th><th>Rank</th><th>Function</th><th>Brain</th><th>Status</th></tr>
+<tr><td><b>Robert</b></td><td>Captain / Owner</td><td>Owner, Lead SQA Overseer, creative right brain. Final authority on spending, legal, hiring, publication, signatures, releases.</td><td><span class="badge right">Right</span></td><td><span class="badge active">active</span></td></tr>
+<tr><td><b>Eve</b></td><td>Second in Command, Chief of Staff, CEO, First Officer Commander</td><td>Structural left brain. Runs day-to-day, holds the structure, orchestrates the dev team; master in the Captain's absence.</td><td><span class="badge left">Left</span></td><td><span class="badge active">active</span></td></tr>
+<tr><td>Marcus Hale</td><td>Engineering Manager</td><td>Sequences work, runs planning, protects focus time.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Carol Benson</td><td>Project Manager</td><td>Maps every ticket to Robert's stated priorities.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Dana Whitfield</td><td>Tech Lead, Squad A</td><td>Triage, architecture, careful builds.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Rachel Donnelly</td><td>Squad A</td><td>Triage, architecture, builds, refactors.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Tom Beckett</td><td>Squad A</td><td>Triage, architecture, builds, refactors.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Joey Callahan</td><td>Squad A</td><td>Triage, architecture, builds, refactors.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Megan Sloane</td><td>Squad A</td><td>Triage, architecture, builds, refactors.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Cody Fletcher</td><td>Squad A</td><td>Triage, architecture, builds, refactors.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Victor Salazar</td><td>Tech Lead, Squad B</td><td>Feature builds, prototypes, UI, automation.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Alicia Grant</td><td>Squad B</td><td>Feature builds, prototypes, UI, automation.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Sam Whitaker</td><td>Squad B</td><td>Feature builds, prototypes, UI, automation.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Derek Vance</td><td>Squad B</td><td>Feature builds, prototypes, UI, automation.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Holly Mercer</td><td>Squad B</td><td>Feature builds, prototypes, UI, automation.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Abby Thornton</td><td>Squad B</td><td>Feature builds, prototypes, UI, automation.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Ruth Calloway</td><td>Senior QA</td><td>Acceptance criteria, test plans. Nothing ships without her sign-off.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Eddie Marsh</td><td>QA</td><td>Acceptance criteria, test plans, verification.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+<tr><td>Hank Delaney</td><td>DevOps</td><td>Environments, CI, release mechanics.</td><td>&mdash;</td><td><span class="badge persona">persona</span></td></tr>
+</table>
+<p class="small">Personas are working planning roles staffed by agent runs, not real people.</p>
+</div>
+</section>
+
+<section id="p1">
+<div class="card">
+<ol>
+<li>Execute Priority-1 package now</li>
+<li>Encrypt all new deliverable files</li>
+<li>Dynamic resume &mdash; regenerate on demand (Word + PDF, password-protected)</li>
+<li>Crew database &mdash; names, rank, function, Left/Right brain labels</li>
+<li>Help-at-a-click console</li>
+<li>Sync checks: iCloud, Meta, Spotify, GitHub, Google</li>
+<li>Jira/GitHub/Confluence in tandem for regular AI login</li>
+<li>Dynamic calendar organization (read-only plan)</li>
+<li>Task-erase follow-up</li>
+<li>Fix duplicates + organize workspace</li>
+</ol>
+</div>
+</section>
+
+<section id="levels">
+<div class="card">
+<div class="level"><b>Level 1 &mdash; The Captain (Robert).</b> Full and final authority: spending, legal, hiring, publication, signatures, releases. Nothing public without his tap.</div>
+<div class="level"><b>Level 2 &mdash; The Master (Eve).</b> Second in Command, Chief of Staff, CEO. Runs day-to-day in his absence; never spends, signs, publishes, hires, or commits without his standing order.</div>
+<div class="level"><b>Level 3 &mdash; The Backup.</b> Named by the Captain. Blank until he fills it.</div>
+<p class="small">DRAFT &mdash; takes effect only with the Captain's signature. Standing limits always apply: his tap on authorization cards, end-to-end encryption, contacts protected, Eve never handles his credentials.</p>
+</div>
+</section>
+</div>
+<script>
+function show(id,btn){document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));
+document.getElementById(id).classList.add('on');
+document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');}
+</script>
+<nav class="bridgebar" aria-label="Bridge stations">
+<span class="blabel">Bridge</span>
+<a href="help.html" class="here">Console</a><a href="../private-room/room.html">Private Room</a><a href="../private-room/fly-in.html">Flight In</a><a href="../your_files/ship-world-start-page/start-page.html">Start Page</a>
+<span class="bsp"></span><span class="bnote">Local only &mdash; nothing leaves this machine</span>
+</nav>
+</body>
+</html>

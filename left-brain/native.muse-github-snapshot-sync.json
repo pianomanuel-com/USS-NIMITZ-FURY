@@ -1,0 +1,36 @@
+[
+ {
+  "owner": "pianomanuel",
+  "repo": "uss-nimitz-fury",
+  "branch": "dev",
+  "source_dir": "/home/hatch/workspace/native",
+  "commit_sha": "412abd8260dc973a25952c5b97b560887ac950d8",
+  "paths": [
+   "NimitzFuryApp/AppFlowTests/main.swift",
+   "NimitzFuryApp/NimitzFuryApp.xcodeproj/project.pbxproj",
+   "NimitzFuryApp/NimitzFuryApp/Assets.xcassets/AccentColor.colorset/Contents.json",
+   "NimitzFuryApp/NimitzFuryApp/Assets.xcassets/AppIcon.appiconset/Contents.json",
+   "NimitzFuryApp/NimitzFuryApp/Assets.xcassets/Contents.json",
+   "NimitzFuryApp/NimitzFuryApp/Audio/PlaceholderAudio.swift",
+   "NimitzFuryApp/NimitzFuryApp/AudioAssets/README.md",
+   "NimitzFuryApp/NimitzFuryApp/Auth/AuthSession.swift",
+   "NimitzFuryApp/NimitzFuryApp/ContentView.swift",
+   "NimitzFuryApp/NimitzFuryApp/FuryTheme.swift",
+   "NimitzFuryApp/NimitzFuryApp/Models/ShipContent.swift",
+   "NimitzFuryApp/NimitzFuryApp/NimitzFuryApp.entitlements",
+   "NimitzFuryApp/NimitzFuryApp/NimitzFuryApp.swift",
+   "NimitzFuryApp/NimitzFuryApp/Security/IntegrityCheck.swift",
+   "NimitzFuryApp/NimitzFuryApp/Security/LockSession.swift",
+   "NimitzFuryApp/NimitzFuryApp/Security/README.md",
+   "NimitzFuryApp/NimitzFuryApp/Security/SHA1.swift",
+   "NimitzFuryApp/NimitzFuryApp/Security/SHA256.swift",
+   "NimitzFuryApp/NimitzFuryApp/Security/ShipsLog.swift",
+   "NimitzFuryApp/NimitzFuryApp/Security/TOTP.swift",
+   "NimitzFuryApp/NimitzFuryApp/Views/BridgeView.swift",
+   "NimitzFuryApp/NimitzFuryApp/Views/LoginView.swift",
+   "NimitzFuryApp/NimitzFuryApp/Views/SecretRoomView.swift",
+   "NimitzFuryApp/README.md",
+   "NimitzFuryApp/SecurityTests/main.swift"
+  ]
+ }
+]

@@ -1,0 +1,256 @@
+# =============================================================================
+# Triple-Development Merge Gate
+# =============================================================================
+# Captain's order: no sprint code reaches trunk/main until it has been
+# TRIPLE-DEVELOPED — built on three independent development branches, each
+# green in CI — and every branch shows clean inheritance from its parent.
+#
+# HOW TO USE
+#   1. Copy this file into a sprint repo at .github/workflows/triple-dev-gate.yml
+#   2. Add a sprint manifest at .github/sprint-manifest.json, e.g.:
+#        {
+#          "sprint": "42",
+#          "target": "main",
+#          "dev_branches": [
+#            "sprint/42/dev-a",
+#            "sprint/42/dev-b",
+#            "sprint/42/dev-c"
+#          ]
+#        }
+#   3. Mark this workflow as a REQUIRED status check on main/trunk.
+#      Until all three cues below pass, the merge button stays red.
+#
+# THE THREE CUES
+#   Cue 1 — TRIPLE: exactly three independent dev branches exist, each with
+#            green CI on its tip commit. One branch, or two, is not a sprint.
+#   Cue 2 — INHERITANCE: every dev branch (and the PR head itself) is
+#            rebase-clean on the target — merge-base(branch, target) equals
+#            the target tip, and no merge commits smuggle the target in.
+#            Child branches must show clean inheritance from the parent.
+#   Cue 3 — FLOW: the three branches are genuinely independent of each other
+#            (no branch contains another's commits), and the PR head actually
+#            inherits all three (each dev tip is an ancestor of HEAD).
+#            This is the "increasing inherit flows" rule: code flows
+#            dev-a/b/c -> integration/PR -> trunk, never sideways, never stale.
+# =============================================================================
+
+name: Triple-Development Merge Gate
+
+on:
+  pull_request:
+    branches: [main, trunk]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  checks: read
+  statuses: read
+  pull-requests: read
+
+concurrency:
+  group: triple-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  # -------------------------------------------------------------------------
+  # CUE 1 + CUE 2 (per-branch): triple existence, green CI, clean inheritance
+  # -------------------------------------------------------------------------
+  triple-dev-check:
+    name: "Cue 1+2: triple branches, green CI, clean inheritance"
+    runs-on: ubuntu-latest
+    outputs:
+      dev_shas: ${{ steps.collect.outputs.dev_shas }}
+      target: ${{ steps.collect.outputs.target }}
+    steps:
+      - name: Read sprint manifest
+        id: manifest
+        run: |
+          # The manifest is the single source of truth for "which three
+          # branches count as this sprint's triple development."
+          if [ ! -f .github/sprint-manifest.json ]; then
+            echo "::error::Missing .github/sprint-manifest.json — a sprint cannot merge without declaring its three dev branches."
+            exit 1
+          fi
+          echo "$GITHUB_WORKSPACE"
+        working-directory: ${{ github.workspace }}
+
+      - name: Checkout (full history — merge-base needs it)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Collect and verify the three dev branches
+        id: collect
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          REPO="${{ github.repository }}"
+          MANIFEST=".github/sprint-manifest.json"
+          TARGET="$(jq -r '.target' "$MANIFEST")"
+          echo "target=$TARGET" >> "$GITHUB_OUTPUT"
+
+          # --- CUE 1a: exactly three branches must be declared ---
+          COUNT="$(jq '.dev_branches | length' "$MANIFEST")"
+          if [ "$COUNT" -ne 3 ]; then
+            echo "::error::CUE 1 FAILED: manifest declares $COUNT dev branches — triple development requires exactly 3."
+            exit 1
+          fi
+          echo "CUE 1a: manifest declares exactly 3 dev branches."
+
+          git fetch origin "$TARGET" --quiet
+          TARGET_SHA="$(git rev-parse "origin/$TARGET")"
+          SHAS=""
+
+          for BRANCH in $(jq -r '.dev_branches[]' "$MANIFEST"); do
+            echo "--- branch: $BRANCH ---"
+
+            # --- CUE 1b: the branch must exist on origin ---
+            SHA="$(git ls-remote origin "refs/heads/$BRANCH" | awk '{print $1}')"
+            if [ -z "$SHA" ]; then
+              echo "::error::CUE 1 FAILED: dev branch '$BRANCH' does not exist on origin."
+              exit 1
+            fi
+            echo "CUE 1b: branch exists at $SHA"
+            git fetch origin "$BRANCH" --quiet
+
+            # --- CUE 1c: the branch tip must be GREEN in CI ---
+            # Every completed check run on the tip must have succeeded,
+            # and at least one check must have run (no silent branches).
+            EVAL="$(gh api "repos/$REPO/commits/$SHA/check-runs?per_page=100" \
+              --jq '{total: .total_count,
+                     completed: [.check_runs[] | select(.status=="completed")] | length,
+                     failed: [.check_runs[] | select(.status=="completed" and .conclusion!="success" and .conclusion!="skipped")] | length}')"
+            TOTAL="$(echo "$EVAL" | jq -r .total)"
+            FAILED="$(echo "$EVAL" | jq -r .failed)"
+            if [ "$TOTAL" -eq 0 ]; then
+              echo "::error::CUE 1 FAILED: '$BRANCH' has no CI check runs on its tip — untested code cannot count toward the triple."
+              exit 1
+            fi
+            if [ "$FAILED" -ne 0 ]; then
+              echo "::error::CUE 1 FAILED: '$BRANCH' has $FAILED failing check run(s) on its tip."
+              exit 1
+            fi
+            echo "CUE 1c: tip CI is green ($TOTAL check runs, 0 failures)."
+
+            # --- CUE 2a: rebase-clean on target ---
+            # merge-base(branch, target) must BE the target tip: the branch
+            # was rebased onto the latest parent, not merged, not stale.
+            MB="$(git merge-base "$SHA" "origin/$TARGET")"
+            if [ "$MB" != "$TARGET_SHA" ]; then
+              echo "::error::CUE 2 FAILED: '$BRANCH' is not rebase-clean on '$TARGET'. Rebase it onto origin/$TARGET and push."
+              exit 1
+            fi
+            echo "CUE 2a: rebase-clean on $TARGET."
+
+            # --- CUE 2b: no merge commits in the branch's own delta ---
+            # A clean inheritance shows as a linear delta over the parent.
+            MERGES="$(git rev-list --count --merges "origin/$TARGET..$SHA")"
+            if [ "$MERGES" -ne 0 ]; then
+              echo "::error::CUE 2 FAILED: '$BRANCH' contains $MERGES merge commit(s) above $TARGET — squash/rebase to a linear inheritance."
+              exit 1
+            fi
+            echo "CUE 2b: linear inheritance, no merge commits."
+
+            SHAS="$SHAS $SHA"
+          done
+
+          echo "dev_shas=$SHAS" >> "$GITHUB_OUTPUT"
+          echo "ALL CUE 1+2 CHECKS PASSED for the three dev branches."
+
+  # -------------------------------------------------------------------------
+  # CUE 3: independence of the three branches + inherit-flow into the PR head
+  # -------------------------------------------------------------------------
+  inherit-flow-check:
+    name: "Cue 3: independent branches, full inherit flow into PR head"
+    runs-on: ubuntu-latest
+    needs: triple-dev-check
+    steps:
+      - name: Checkout PR head (full history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Verify independence and inherit flow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          MANIFEST=".github/sprint-manifest.json"
+          TARGET="${{ needs.triple-dev-check.outputs.target }}"
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          git fetch origin "$TARGET" --quiet
+          for BRANCH in $(jq -r '.dev_branches[]' "$MANIFEST"); do
+            git fetch origin "$BRANCH" --quiet
+          done
+
+          mapfile -t BRANCHES < <(jq -r '.dev_branches[]' "$MANIFEST")
+
+          # --- CUE 3a: pairwise independence ---
+          # No dev branch may contain another's commits. If dev-b is a
+          # descendant of dev-a, that is not independent development —
+          # it is one line wearing two names.
+          for i in 0 1 2; do
+            for j in 0 1 2; do
+              if [ "$i" -lt "$j" ]; then
+                A="origin/${BRANCHES[$i]}"; B="origin/${BRANCHES[$j]}"
+                if git merge-base --is-ancestor "$A" "$B"; then
+                  echo "::error::CUE 3 FAILED: '${BRANCHES[$j]}' contains '${BRANCHES[$i]}' — branches are not independent."
+                  exit 1
+                fi
+                if git merge-base --is-ancestor "$B" "$A"; then
+                  echo "::error::CUE 3 FAILED: '${BRANCHES[$i]}' contains '${BRANCHES[$j]}' — branches are not independent."
+                  exit 1
+                fi
+              fi
+            done
+          done
+          echo "CUE 3a: the three branches are pairwise independent."
+
+          # --- CUE 3b: the PR head inherits ALL THREE dev tips ---
+          # "Increasing inherit flows": the merge candidate must demonstrably
+          # carry every line of the triple development, not just one of them.
+          for BRANCH in "${BRANCHES[@]}"; do
+            if ! git merge-base --is-ancestor "origin/$BRANCH" "$HEAD_SHA"; then
+              echo "::error::CUE 3 FAILED: PR head does not inherit '$BRANCH'. Merge/rebase all three dev branches into the PR branch."
+              exit 1
+            fi
+          done
+          echo "CUE 3b: PR head inherits all three dev branches."
+
+          # --- CUE 3c: the PR head itself is rebase-clean on target ---
+          # The final hop — integration into trunk — must also be linear.
+          TARGET_SHA="$(git rev-parse "origin/$TARGET")"
+          MB="$(git merge-base "$HEAD_SHA" "origin/$TARGET")"
+          if [ "$MB" != "$TARGET_SHA" ]; then
+            echo "::error::CUE 3 FAILED: PR head is not rebase-clean on '$TARGET'. Rebase onto origin/$TARGET."
+            exit 1
+          fi
+          MERGES="$(git rev-list --count --merges "origin/$TARGET..$HEAD_SHA")"
+          if [ "$MERGES" -ne 0 ]; then
+            echo "::error::CUE 3 FAILED: PR head carries $MERGES merge commit(s) — rebase to a linear inheritance."
+            exit 1
+          fi
+          echo "CUE 3c: PR head rebase-clean on $TARGET."
+
+          echo "ALL CUE 3 CHECKS PASSED — inherit flows verified."
+
+  # -------------------------------------------------------------------------
+  # Final gate: one required status for branch protection
+  # -------------------------------------------------------------------------
+  merge-gate:
+    name: "Triple-Development Merge Gate"
+    runs-on: ubuntu-latest
+    needs: [triple-dev-check, inherit-flow-check]
+    steps:
+      - name: Gate verdict
+        run: |
+          echo "=============================================================="
+          echo " TRIPLE-DEVELOPMENT GATE: PASSED"
+          echo "   - 3 independent dev branches, each green in CI"
+          echo "   - every branch rebase-clean on target (clean inheritance)"
+          echo "   - PR head inherits all three branches, linear onto target"
+          echo " The merge may proceed."
+          echo "=============================================================="

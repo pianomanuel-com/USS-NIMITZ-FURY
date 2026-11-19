@@ -1,0 +1,468 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/last_audit.json",
+      "size_bytes": 166
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/probe-ui/session.json",
+      "size_bytes": 402
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/probe-ui/summary.json",
+      "size_bytes": 294
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.space-build-cvm/index.html",
+      "size_bytes": 91916
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.space-build/index.html",
+      "size_bytes": 42609
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-17-05Z-119045441/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-17-05Z-119045441/report.json",
+      "size_bytes": 5733
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-17-05Z-119045441/screenshot-full.png",
+      "size_bytes": 154135
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-17-05Z-119045441/screenshot-mobile.png",
+      "size_bytes": 284931
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-17-05Z-119045441/screenshot.png",
+      "size_bytes": 154112
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-001.png",
+      "size_bytes": 104349
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-002.png",
+      "size_bytes": 165586
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-003.png",
+      "size_bytes": 128192
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-004.png",
+      "size_bytes": 121270
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-005.png",
+      "size_bytes": 159624
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-006.png",
+      "size_bytes": 68814
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-007.png",
+      "size_bytes": 71366
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-008.png",
+      "size_bytes": 73518
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/act-009.png",
+      "size_bytes": 60954
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-001.png",
+      "size_bytes": 164095
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-002.png",
+      "size_bytes": 106149
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-003.png",
+      "size_bytes": 168860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-004.png",
+      "size_bytes": 131315
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-005.png",
+      "size_bytes": 124487
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-006.png",
+      "size_bytes": 164095
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-007.png",
+      "size_bytes": 72264
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-008.png",
+      "size_bytes": 72264
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-009.png",
+      "size_bytes": 72543
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-010.png",
+      "size_bytes": 73177
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-011.png",
+      "size_bytes": 74371
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/observe-012.png",
+      "size_bytes": 61758
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/probe-network.json",
+      "size_bytes": 834
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/report.json",
+      "size_bytes": 5832
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/screenshot-full.png",
+      "size_bytes": 164104
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/screenshot-mobile.png",
+      "size_bytes": 274349
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits/2026-09-19T02-19-03Z-338056564/screenshot.png",
+      "size_bytes": 164095
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/index.html",
+      "size_bytes": 42609
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/space.json",
+      "size_bytes": 183
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/doctor-portal-private-demo/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "fc3d1c52-472f-4817-9012-05a0e6379284",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "9b147438-6ac6-4d63-b7c3-cb5094979c4f",
+  "render_capture": {
+    "aria_snapshot": "- banner:\n  - strong: Clinical record overview\n  - text: \"Read-only snapshot Data class: controlled demonstration 19 Sep 2026\"\n- note \"Deployment notice\":\n  - strong: Demonstration boundary.\n  - text: This is a private demo shell, not a clinical system; real deployment requires HIPAA compliance review, role-based access controls, and a signed BAA chain.\n- navigation \"Portal sections\":\n  - text: Workspace\n  - button \"Overview\"\n  - button \"Patient records\"\n  - button \"Working dataset\"\n  - button \"Synthetic research\"\n  - button \"Database map\"\n  - text: \"Source: PHI trunk database and masked research export. No network connection is made from this page.\"\n- main:\n  - region \"Clinical record overview\":\n    - heading \"Clinical record overview\" [level=1]\n    - paragraph: A read-only view of the patient-data structure, synthetic research rows, and collection boundaries.\n    - text: Snapshot generated\n    - strong: 19 Sep 2026 · 02:17 UTC\n    - text: Real patients\n    - strong: \"0\"\n    - text: No patient data on file. Bogus patients\n    - strong: \"25\"\n    - text: Fictitious working data Synthetic patients\n    - strong: \"3\"\n    - text: Masked research rows Bogus encounters\n    - strong: \"60\"\n    - text: Working records Bogus consents\n    - strong: \"25\"\n    - text: Working records\n    - heading \"Patient-data boundary\" [level=3]\n    - paragraph: The real-patient layer remains empty.\n    - text: 0 real rows\n    - heading \"No patient data on file.\" [level=3]\n    - paragraph: BOGUS working data and SYNTHETIC research data are separated into their own clearly labeled views.\n    - heading \"Controls in this snapshot\" [level=3]\n    - paragraph: What the page will and will not display.\n    - list:\n      - listitem:\n        - img\n        - text: BOGUS and SYNTHETIC records are labeled on every row.\n      - listitem:\n        - img\n        - text: Masked contact and identity patterns remain redacted.\n      - listitem:\n        - img\n        - text: No edit, export, or clinical-decision controls are exposed.\n      - listitem:\n        - img\n        - text: The page does not fetch or transmit records.\n- contentinfo:\n  - paragraph: All mentions of copyrighted material are intended as reference to help the end user.\n  - paragraph: Private demonstration · Read only · No clinical use",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "05e37ea2-2355-4147-95ee-060c506608c4",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 1436.8480249999998,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 16704.241364999998,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 1,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 21269.252503,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2iZPwg3BucvUa_ukDXr4.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 5,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 14556.906309000002,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/9b147438-6ac6-4d63-b7c3-cb5094979c4f/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 5114,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 4056,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2488,
+        "bytes_up": 4036,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9568,
+        "bytes_up": 9692,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 178482,
+        "bytes_up": 18961,
+        "connects": 8,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-ed5c5c47-9051-425c-9a76-d9e65be3d83b/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/9b147438-6ac6-4d63-b7c3-cb5094979c4f/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/9b147438-6ac6-4d63-b7c3-cb5094979c4f/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/9b147438-6ac6-4d63-b7c3-cb5094979c4f/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "doctor-portal-private-demo",
+  "snapshot": {
+    "current_build_id": "fc3d1c52-472f-4817-9012-05a0e6379284",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "1690d1b372be35dee07ca44449180768a596ee4a881760f702ca0bc24194febf"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "44196fb17a9bcd66823a08c4b9a88a22982c94cf603d43fda61f1356b0eced4e"
+      }
+    ],
+    "slug": "doctor-portal-private-demo",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "b07fc123fdc5c681858c0daa074eeb571bb2d9ad7e86614ac4e71cfa83e83f65"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

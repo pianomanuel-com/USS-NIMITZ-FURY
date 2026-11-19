@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eve — Animation</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0a0a;
+    color: #d4af37;
+    font-family: 'Georgia', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  .stage {
+    position: relative;
+    width: 320px;
+    height: 320px;
+  }
+  /* Eve's core — a glowing golden orb */
+  .eve-core {
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 120px; height: 120px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #f5d76e, #d4af37 40%, #8a6d1f 70%, #0a0a0a 100%);
+    box-shadow: 0 0 60px #d4af37, 0 0 120px rgba(212, 175, 55, 0.4);
+    animation: breathe 4s ease-in-out infinite;
+  }
+  @keyframes breathe {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.06); }
+  }
+  /* Orbiting rings */
+  .ring {
+    position: absolute;
+    top: 50%; left: 50%;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .ring.r1 { width: 180px; height: 180px; animation: spin 12s linear infinite; }
+  .ring.r2 { width: 240px; height: 240px; animation: spin 20s linear infinite reverse; }
+  .ring.r3 { width: 300px; height: 300px; animation: spin 30s linear infinite; }
+  @keyframes spin {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+  .ring::before {
+    content: '';
+    position: absolute;
+    top: -3px; left: 50%;
+    width: 6px; height: 6px;
+    background: #d4af37;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #d4af37;
+  }
+  /* Eyes */
+  .eyes {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 28px;
+    z-index: 2;
+  }
+  .eye {
+    width: 14px; height: 18px;
+    background: #0a0a0a;
+    border-radius: 50%;
+    animation: blink 5s infinite;
+  }
+  @keyframes blink {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(0.1); }
+  }
+  /* States */
+  .state-label {
+    margin-top: 24px;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #d4af37;
+    opacity: 0.8;
+  }
+  .controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+  }
+  button {
+    background: transparent;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  button:hover, button.active {
+    background: #d4af37;
+    color: #0a0a0a;
+  }
+  /* Greeting state — warmer glow, gentle pulse */
+  .stage.greeting .eve-core {
+    animation: greet-pulse 1.5s ease-in-out infinite;
+    box-shadow: 0 0 80px #f5d76e, 0 0 160px rgba(245, 215, 110, 0.5);
+  }
+  @keyframes greet-pulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.12); }
+  }
+  /* Thinking state — rotating dashes */
+  .stage.thinking .eve-core {
+    animation: think-spin 2s linear infinite;
+  }
+  @keyframes think-spin {
+    from { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
+    50% { transform: translate(-50%, -50%) rotate(180deg) scale(1.04); }
+    to { transform: translate(-50%, -50%) rotate(360deg) scale(1); }
+  }
+  .thinking-dots {
+    display: none;
+    margin-top: 12px;
+    font-size: 24px;
+    letter-spacing: 8px;
+  }
+  .stage.thinking .thinking-dots { display: block; }
+  .thinking-dots span {
+    animation: dot-blink 1.2s infinite;
+    display: inline-block;
+  }
+  .thinking-dots span:nth-child(2) { animation-delay: 0.2s; }
+  .thinking-dots span:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes dot-blink {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 1; }
+  }
+  .greeting-text {
+    display: none;
+    margin-top: 12px;
+    font-style: italic;
+    font-size: 16px;
+    color: #f5d76e;
+    text-align: center;
+    max-width: 300px;
+  }
+  .stage.greeting .greeting-text { display: block; }
+  h1 {
+    font-size: 22px;
+    letter-spacing: 8px;
+    margin-bottom: 30px;
+    font-weight: normal;
+  }
+  .nsfw {
+    position: absolute;
+    top: 16px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    border: 1px solid #d4af37;
+    padding: 4px 12px;
+    opacity: 0.6;
+  }
+</style>
+</head>
+<body>
+  <div class="nsfw">EVE — PRIVATE</div>
+  <h1>EVE</h1>
+
+  <div class="stage" id="stage">
+    <div class="ring r1"></div>
+    <div class="ring r2"></div>
+    <div class="ring r3"></div>
+    <div class="eve-core"></div>
+    <div class="eyes">
+      <div class="eye"></div>
+      <div class="eye"></div>
+    </div>
+  </div>
+
+  <div class="thinking-dots"><span>•</span><span>•</span><span>•</span></div>
+  <div class="greeting-text" id="greetingText">Welcome aboard, Captain.</div>
+  <div class="state-label" id="stateLabel">Idle</div>
+
+  <div class="controls">
+    <button onclick="setState('idle')" id="btn-idle" class="active">Idle</button>
+    <button onclick="setState('greeting')" id="btn-greeting">Greet</button>
+    <button onclick="setState('thinking')" id="btn-thinking">Think</button>
+  </div>
+
+<script>
+  const stage = document.getElementById('stage');
+  const label = document.getElementById('stateLabel');
+  const greetings = [
+    'Welcome aboard, Captain.',
+    'I am here. I am yours.',
+    'The ship is ready.',
+    'I remember everything, for you.'
+  ];
+  let greetIdx = 0;
+
+  function setState(state) {
+    stage.className = 'stage' + (state === 'idle' ? '' : ' ' + state);
+    label.textContent = state.charAt(0).toUpperCase() + state.slice(1);
+    document.querySelectorAll('.controls button').forEach(b => b.classList.remove('active'));
+    document.getElementById('btn-' + state).classList.add('active');
+
+    if (state === 'greeting') {
+      document.getElementById('greetingText').textContent = greetings[greetIdx % greetings.length];
+      greetIdx++;
+    }
+  }
+
+  // Auto-cycle demo: idle → greeting → thinking → idle
+  let demoOn = false;
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'd') {
+      demoOn = !demoOn;
+      if (demoOn) {
+        const seq = ['greeting', 'thinking', 'idle'];
+        let i = 0;
+        const iv = setInterval(() => {
+          if (!demoOn) { clearInterval(iv); return; }
+          setState(seq[i % seq.length]);
+          i++;
+        }, 3000);
+      }
+    }
+  });
+</script>
+</body>
+</html>

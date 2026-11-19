@@ -1,0 +1,468 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/last_audit.json",
+      "size_bytes": 159
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/probe-ui/session.json",
+      "size_bytes": 387
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/probe-ui/summary.json",
+      "size_bytes": 272
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.space-build-cvm/index.html",
+      "size_bytes": 78908
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.space-build/index.html",
+      "size_bytes": 28939
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-001.png",
+      "size_bytes": 97691
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-002.png",
+      "size_bytes": 84073
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-003.png",
+      "size_bytes": 84438
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-004.png",
+      "size_bytes": 93716
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-005.png",
+      "size_bytes": 58498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-006.png",
+      "size_bytes": 77065
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-007.png",
+      "size_bytes": 78560
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/act-008.png",
+      "size_bytes": 48436
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-001.png",
+      "size_bytes": 51710
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-002.png",
+      "size_bytes": 85767
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-003.png",
+      "size_bytes": 85767
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-004.png",
+      "size_bytes": 85767
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-005.png",
+      "size_bytes": 58498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-006.png",
+      "size_bytes": 44938
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-007.png",
+      "size_bytes": 44938
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/observe-008.png",
+      "size_bytes": 49558
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/probe-network.json",
+      "size_bytes": 824
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/report.json",
+      "size_bytes": 4047
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/screenshot-full.png",
+      "size_bytes": 51710
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/screenshot-mobile.png",
+      "size_bytes": 165454
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-41-24Z-882707905/screenshot.png",
+      "size_bytes": 51710
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/act-001.png",
+      "size_bytes": 96533
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/act-002.png",
+      "size_bytes": 90419
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/act-003.png",
+      "size_bytes": 53898
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/act-004.png",
+      "size_bytes": 57092
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/observe-001.png",
+      "size_bytes": 57504
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/probe-network.json",
+      "size_bytes": 824
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/report.json",
+      "size_bytes": 4047
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/screenshot-full.png",
+      "size_bytes": 51710
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/screenshot-mobile.png",
+      "size_bytes": 165454
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits/2026-09-20T23-43-39Z-682541839/screenshot.png",
+      "size_bytes": 51710
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/index.html",
+      "size_bytes": 28939
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/space.json",
+      "size_bytes": 167
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/eve-voice-companion/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "4d6cb6f7-803f-4ed0-805e-6a620f8f72c0",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "86ed738b-e998-4038-9124-05784fcb0311",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - text: Connect a model to begin\n  - button \"New conversation\":\n    - img\n  - button \"Open connection settings\":\n    - img\n  - region \"Conversation\":\n    - heading \"What’s on your mind?\" [level=1]\n    - paragraph: Talk naturally or type. Replies can be read aloud using your iPhone’s voices.\n    - button \"Connect your model\"\n    - button \"Think through an idea\"\n    - button \"Draft a message\"\n    - button \"Plan the day\"\n  - text: Connection details last for this open session only.\n  - button \"Start voice input\":\n    - img\n  - textbox \"Message\"\n  - button \"Send message\" [disabled]:\n    - img\n- status",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "795a8c5f-ab33-4fc5-8615-8ab4f12927fb",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 1823.0910129999995,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "dark",
+      "media_dependent": false
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 17355.234855,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 2,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 22240.996303,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLafXjalZCsZBsSBgbNJYQ.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 9,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 15915.029940999995,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/86ed738b-e998-4038-9124-05784fcb0311/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4645,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4732,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2486,
+        "bytes_up": 4004,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 8944,
+        "bytes_up": 9608,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 212933,
+        "bytes_up": 18684,
+        "connects": 8,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-f16bd828-07a1-4af1-ab46-7b7c0ed8c861/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/86ed738b-e998-4038-9124-05784fcb0311/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/86ed738b-e998-4038-9124-05784fcb0311/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/86ed738b-e998-4038-9124-05784fcb0311/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "eve-voice-companion",
+  "snapshot": {
+    "current_build_id": "4d6cb6f7-803f-4ed0-805e-6a620f8f72c0",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "79ed6a3e8c1d25a5457640c21c21d1d0b77bc718fcbc1803eaf2a94ea34a6920"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "ff896dc31bce71561579af1fcd3c7446430f08fe124ad6ca0cc882325942faec"
+      }
+    ],
+    "slug": "eve-voice-companion",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "58c25a69ed93981aabdfd631cc17c8f317a783bb985c07a2d1055f520a3e8411"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

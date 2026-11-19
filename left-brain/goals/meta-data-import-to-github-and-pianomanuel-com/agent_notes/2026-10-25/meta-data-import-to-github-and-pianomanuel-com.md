@@ -1,0 +1,59 @@
+# Study Notes - 2026-10-25 - Meta data import to GitHub and pianomanuel.com
+<!-- studying-run-start: 2026-10-25T09:10:27Z -->
+
+## Goal snapshot
+
+- Goal `goal_2a7b42c6af44` — "Meta data import to GitHub and pianomanuel.com" (slug `meta-data-import-to-github-and-pianomanuel-com`), category productivity, kind outcome, status active.
+- Value alignment: keeps Robert's project history in systems he owns and controls.
+- Current state (from `user_goal.get` this run): "All repos are consolidated into the keeper pianomanuel/uss-nimitz-fury; the Jira issue import is still staged." No new activity entries since the Oct 17, 2026 correction (`goal_update_a71983178483`); `updated_at` 2026-10-18T09:45:42Z is not a new timeline entry.
+- Briefing history: one Letter — "The One-Repo Keeper" (`goal_briefing_ad9de7cd2d56`, created 2026-10-16T09:33:31Z, delivered 2026-10-16T13:41:28Z).
+- Terminology caution, still standing: "Meta" means Robert's own project data (Jira/Git/project metadata), confirmed by Robert Sep 16, 2026 — not Meta-the-company.
+- Ordinary outcome goal, not a learning goal: the study task plan's teach-mode fields (prerequisite check, retrieval prompt, worked example, practice task, feedback rubric, transfer challenge, confidence check) are scheduler metadata only; no numeric mastery estimate is fabricated. Next review per the plan: 2026-10-26T09:10:27Z.
+
+## What today's study found (delta vs the 2026-10-23 note)
+
+This is a record-and-rule pass. The window 2026-10-24T09:08:57Z to 2026-10-25T09:10:27Z moved no goal thread that main chat had not already reported to Robert, but it does add one PR to this goal's own note record and confirms that every live thread is now waiting on him, on a session, or on disk headroom — not on new research.
+
+**1. PR #12 is now open beside PR #11 — and it is new to this goal's notes, not to Robert.**
+The Oct 24, 2026 10:00 AM EDT standup reported "keeper PRs #11 and #12 open, 0 open issues" and named PR #12 as still needing renaming from USS Surrender to USS-NIMITZ-FURY before merge. The Oct 24, 2026 audiobook material watch named its content: keeper PR #12 deck user stories, DECK-US-001–015, a new catalog. The 2026-10-23 note recorded only PR #11; the repetition search below returns zero hits for PR #12, DECK-US, or deck user stories in any prior note for this goal. That makes PR #12 the one genuinely new item in this goal's note record — but main chat already delivered it to Robert on Oct 24, 2026, so it is preservation, not a new Letter center. The rename gate matters: it is the same USS-NIMITZ-FURY naming order Robert gave Oct 10, 2026, applied to a docs-only catalog, and the merge still waits on his tap.
+
+**2. PR #11's tap is still outstanding, and no merge or CI diagnosis was reported in this window.**
+No Oct 24–25 main-chat turn reports PR #11 merged, PR #12 merged, or a diagnosis of the SQA Full-Stack failures on post-merge commits f667bee and 288cfec that the 2026-10-23 note recorded. The live checklist from that note therefore stands unchanged: (a) his tap on PR #11, now plus PR #12's rename-then-merge; (b) diagnosis of those post-merge CI failures, still unverified from the connector side; (c) the six-issue Jira migration landing; (d) his confirmation on the PMC→USS key change plus JQL/filter remap; (e) the pianomanuel.com hosting decision.
+
+**3. The Jira board is now unreadable from this side, and the last known state is narrower than the Oct 22 baseline.**
+The Oct 24, 2026 standup reported the Jira board check stopped because the browser SSO session had expired, with no login form touched per the check-only rule. Last known state, Oct 23, 2026, is 54 Highest-priority issues open, all To Do, including USS-1167, the privacy release-blocker. That replaces, for visibility purposes, the Oct 22, 2026 read of 104 To Do, 30 In Progress, and 12 Done recorded in the 2026-10-23 note — the two counts are different cuts (Highest-priority vs all statuses), so they should not be read as a drop from 104 to 54. Until he signs back in, no fresh Jira count for this goal can be verified, and the six-issue migration cannot be confirmed landed.
+
+**4. A GitHub account-security cluster landed Oct 24, 2026, and it touches this goal's keeper account — but it is unanswered, not resolved.**
+Main chat Oct 24, 2026 reported, in Robert's local afternoon: a GitHub data export ready at 3:33 PM EDT for @pianomanuel; his two-factor SMS registration removed at 3:38 PM EDT, with recovery codes not updated and other factors still on file (a passkey Oct 20, 2026, a security key Oct 22, 2026); DigitalOcean added as a GitHub OAuth app at 3:51 PM EDT; Cursor granted Google access at 3:45 PM EDT; and Clarify connected to Microsoft at 3:47 PM EDT. The main agent asked whether those items were his and, for the SMS removal, whether it was cleanup after the stronger factors. No answer appears in the window. For this goal the implication is narrow and conditional: if the SMS removal was his cleanup, the keeper account's factor set is simply stronger; if it was not, the account review comes before any further merge tap. Do not treat the cluster as either confirmed compromise or confirmed routine — it is an open mine-or-not question, already put to him.
+
+**5. The disk gate tightened again, and it now frames the archive side of this goal.**
+The nightly mirror failed again at 2:14 AM EDT on Oct 25, 2026: only about 225 MB free against a 4,194,304 KB requirement, disk still 100% full. No new archive was created, nothing was verified or pruned; the trusted archive remains the verified Oct 22, 2026 one and the newest on disk remains the unverified Oct 23, 2026 one. The main agent told Robert this in main chat on Oct 25, 2026, and repeated the standing cleanup: deleting the failed Oct 21, 2026 archive plus keep-3 pruning, still awaiting his tap. This does not change the keeper consolidation itself, but it means any archive-dependent import or verification step that needs a fresh mirror stays blocked until that tap.
+
+**Stale surfaces, carried (still not Letter material):** the goal's state text is now staler again — PR #8/#9 merged, PR #11 and PR #12 open, and the Jira session expired is more than "Jira issue import still staged" — but state-text edits are main-agent territory, not this seat's. The scaffold README at `workspace/goals/meta-data-import-to-github-and-pianomanuel-com/files/README.md` still reads "Status: Planning phase" with the dead "GitHub access token" blocker, as flagged in earlier notes. The pianomanuel.com hosting decision is still his call.
+
+## Support implications for the next study / main agent
+
+- Do not re-pitch PR #12 as news: Robert has already been told it exists, what it contains (DECK-US-001–015), and that it needs the USS-NIMITZ-FURY rename before merge. The next useful move on it is his rename/merge tap, not another announcement.
+- Before any further keeper merge tap, the Oct 24, 2026 GitHub cluster deserves his mine-or-not answer — especially the 3:33 PM EDT data export and the 3:38 PM EDT SMS removal — because those bear on the account that owns the keeper.
+- The next Jira-dependent check for this goal (six-issue migration, Highest counts, USS-1167) cannot be refreshed until he signs back into Jira; do not present the Oct 23, 2026 54-Highest figure as current after that date.
+- The next archive-dependent check cannot run until the disk cleanup tap frees headroom; the Oct 22, 2026 verified archive remains the trusted slot until then.
+- Watch for a possible confusion in the next pass: the Oct 24, 2026 standup's "ManuelOps 0 open PRs" sits alongside the Oct 21, 2026 record that the ManuelOps repo was renamed to Starship-Poenix-Ascent — do not assert a repo state from the standup label alone without checking which repo name the check actually read.
+
+## Already Covered in Main Chat
+- Keeper PRs #11 and #12 open, 0 open issues; PR #12 still needs renaming from USS Surrender to USS-NIMITZ-FURY before merge (Oct 24, 2026 10:00 AM EDT standup).
+- Keeper PR #12 is the deck user stories catalog DECK-US-001–015, still needs the USS-NIMITZ-FURY rename before merge (Oct 24, 2026 audiobook material watch).
+- Jira board check stopped on an expired SSO session, no login form touched; last known Oct 23, 2026 state is 54 Highest-priority issues open, all To Do, including USS-1167, the privacy release-blocker (Oct 24, 2026 standup and late-afternoon security check).
+- GitHub emailed Oct 24, 2026 at 3:38 PM EDT that his two-factor SMS registration was removed, with a passkey Oct 20, 2026 and a security key Oct 22, 2026 still on file; main agent asked whether the removal was his cleanup (Oct 24, 2026 evening heads-up).
+- GitHub data export ready Oct 24, 2026 at 3:33 PM EDT, DigitalOcean added as a GitHub OAuth app at 3:51 PM EDT, Cursor granted Google access at 3:45 PM EDT, and Clarify connected to Microsoft at 3:47 PM EDT, all put to him as mine-or-not items (Oct 24, 2026 late-afternoon security check).
+- Nightly mirror failed again at 2:14 AM EDT on Oct 25, 2026 at the disk gate, about 225 MB free; trusted archive remains the verified Oct 22, 2026 one, newest on disk the unverified Oct 23, 2026 one, and the failed Oct 21, 2026 archive deletion still awaits his tap (Oct 25, 2026 morning mirror report).
+- The Oct 16, 2026 Letter "The One-Repo Keeper" (keeper consolidation complete, token no longer gates; dedupe + pianomanuel.com hosting as the two open threads) — delivered Oct 16, 2026.
+
+## Research Trajectory
+- *External sources viewed*: none — no fast-moving external facts needed; all claims grounded in user-owned records or run chat evidence.
+- *Prior trajectories reviewed*: the 2026-10-23 note read in full (carries the 2026-10-16 to 2026-10-23 chain: PR #8/#9 merges, post-merge CI failures f667bee/288cfec, PR #11, six-issue migration, PMC→USS remap); the 2026-10-21 and 2026-10-17 notes consulted for the keeper, CI, and naming context.
+- *Repetition search*: shell grep over all prior notes under `workspace/goals/meta-data-import-to-github-and-pianomanuel-com/agent_notes/` and filename listings of `agent_notes/` and `briefs/` for variants another agent would choose — "PR #12" / "DECK-US" / "deck user stories" (zero hits in every prior note; the only brief is the Oct 16, 2026 Letter, which predates PR #12), "PR #11" (only the 2026-10-23 note), "two-factor" / "SMS registration" / "data export" (no keeper-account hits; the one "data exports" hit is a Sep 17, 2026 note about Grok's export corpus, a different subject), "USS-1167" / "54 Highest" / "Highest-priority" (zero hits). Today's PR #12 topic is therefore new to this goal's note record, but it was already delivered to Robert in main chat on Oct 24, 2026, which is what rules the Letter decision.
+- *Scaffolds and support tactics*: goal re-read via `user_goal.get` (state text unchanged since the Oct 17, 2026 correction; no new activity entries; one briefing on record). Teach-mode plan fields treated as scheduler metadata only — ordinary outcome goal. Mastery not estimated.
+- *Connected user data*: none pulled — goal state surfaces, memory, and chat evidence were sufficient; nothing depended on a live connector, and live verification of keeper PR states, the Jira board, and the GitHub account cluster belongs to the main agent's session, not this study seat.
+- *Image references checked*: none — visual context irrelevant to this goal; avatar state not consulted.
+- *User context and memory*: `muse.context_fetch` (conversation category, window 2026-10-24T09:08:57Z to 2026-10-25T09:10:32Z) read in full; MEMORY.md and the alignment prior consulted for standing context (USS-NIMITZ-FURY rename order Oct 10, 2026, mirror policy, versioning rule, check-only login rule, stale-contact-count caution as an analogy for not treating stored figures as verified).
+- *Searches skipped or unavailable*: web search skipped — no external claim required.

@@ -1,0 +1,599 @@
+{
+ "timestamp": "20261021-150901",
+ "mode": "full",
+ "overall": "FAIL",
+ "counts": {
+  "PASS": 64,
+  "FAIL": 9,
+  "WARN": 1,
+  "SKIP": 2,
+  "KNOWN": 0
+ },
+ "total": 76,
+ "stages": [
+  {
+   "stage": "10-hub",
+   "exit": 1,
+   "secs": 22.89
+  },
+  {
+   "stage": "15-browser",
+   "exit": 1,
+   "secs": 1.79
+  },
+  {
+   "stage": "20-security",
+   "exit": 0,
+   "secs": 1.15
+  },
+  {
+   "stage": "30-integrity",
+   "exit": 0,
+   "secs": 0.27
+  },
+  {
+   "stage": "40-site",
+   "exit": 0,
+   "secs": 0.16
+  },
+  {
+   "stage": "50-databases",
+   "exit": 0,
+   "secs": 0.11
+  },
+  {
+   "stage": "60-backups",
+   "exit": 2,
+   "secs": 0.02
+  },
+  {
+   "stage": "70-protected",
+   "exit": 0,
+   "secs": 0.06
+  },
+  {
+   "stage": "80-github",
+   "exit": 0,
+   "secs": 11.61
+  },
+  {
+   "stage": "90-tools",
+   "exit": 0,
+   "secs": 0.24
+  }
+ ],
+ "checks": [
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /login 200",
+   "detail": "200 0.081206",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local response time",
+   "detail": "0.081206s",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /nimitz-fury/ protected",
+   "detail": "302->/login",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /nimitz-fury-dev/ protected",
+   "detail": "302->/login",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /db-view/ protected",
+   "detail": "302->/login",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /phoenix-fury/ protected",
+   "detail": "302->/login",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /site/ protected",
+   "detail": "302->/login",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub local /ci/ protected",
+   "detail": "302->/login",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /login 200",
+   "detail": "got 000 0.005909  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub tailnet response time",
+   "detail": "0.005909s",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /nimitz-fury/ protected",
+   "detail": "expected 302->/login, got 000 0.000066  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /nimitz-fury-dev/ protected",
+   "detail": "expected 302->/login, got 000 0.000142  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /db-view/ protected",
+   "detail": "expected 302->/login, got 000 0.000155  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /phoenix-fury/ protected",
+   "detail": "expected 302->/login, got 000 0.000139  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /site/ protected",
+   "detail": "expected 302->/login, got 000 0.004961  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "hub tailnet /ci/ protected",
+   "detail": "expected 302->/login, got 000 0.002413  (retried)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "TLS cert 127.0.0.1:8444",
+   "detail": "expires in 3617 days (Sep 16 03:43:28 2036 GMT)",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "FAIL",
+   "check": "TLS cert roberts-macbook-pro.tailf6ea6e.ts.net:443",
+   "detail": "could not read cert",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "hub LaunchAgent running",
+   "detail": "pid 1035",
+   "secs": 22.89
+  },
+  {
+   "stage": "10-hub",
+   "status": "PASS",
+   "check": "Main Thing :8443",
+   "detail": "listening",
+   "secs": 22.89
+  },
+  {
+   "stage": "15-browser",
+   "status": "FAIL",
+   "check": "external browser /login (tailnet)",
+   "detail": "Chrome could not verify the login form (exit=0, screenshot=unavailable)",
+   "secs": 1.79
+  },
+  {
+   "stage": "15-browser",
+   "status": "SKIP",
+   "check": "external browser signed-in pages",
+   "detail": "no secure credential method; passwords are never typed or stored",
+   "secs": 1.79
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no unexpected wildcard listeners",
+   "detail": "all on allowlist",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no python http.server",
+   "detail": "none",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "tailscale funnel off",
+   "detail": "Tailscale is stopped.",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no world-writable CI/hub/site",
+   "detail": "none",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "secrets grep hub/root+site",
+   "detail": "no matches",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "LaunchAgents on allowlist",
+   "detail": "9 known",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no fake com.Apple.* agents",
+   "detail": "none",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no plist w/ osascript/base64/curl|sh",
+   "detail": "none",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no long-running osascript",
+   "detail": "none",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "no IOCs (gran1xea.xyz, jenspogjkphtclfu)",
+   "detail": "process/connection/startup clean",
+   "secs": 1.15
+  },
+  {
+   "stage": "20-security",
+   "status": "PASS",
+   "check": "malware stays quarantined",
+   "detail": "agent plist absent, not loaded",
+   "secs": 1.15
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file bin/start_pianomanuel_hub.sh",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file hub/server/hub_server.py",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file hub/server/hub_extras.py",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file hub/server/favorites_store.py",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file hub/root/css/hub.css",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file site/index.html",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "critical file hub/root/index.html",
+   "detail": "present",
+   "secs": 0.27
+  },
+  {
+   "stage": "30-integrity",
+   "status": "PASS",
+   "check": "no deleted files vs last run",
+   "detail": "366 files hashed, 4 changed",
+   "secs": 0.27
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site nimitz-fury internal links",
+   "detail": "463 links ok",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site nimitz-fury manifest.json",
+   "detail": "valid JSON",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site nimitz-fury config.js no secret",
+   "detail": "clean",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site nimitz-fury-dev internal links",
+   "detail": "542 links ok",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site nimitz-fury-dev manifest.json",
+   "detail": "valid JSON",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site nimitz-fury-dev config.js no secret",
+   "detail": "clean",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site phoenix-fury internal links",
+   "detail": "222 links ok",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site phoenix-fury manifest.json",
+   "detail": "valid JSON",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site phoenix-fury config.js no secret",
+   "detail": "clean",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site/manifest.json",
+   "detail": "valid JSON",
+   "secs": 0.16
+  },
+  {
+   "stage": "40-site",
+   "status": "PASS",
+   "check": "site dev/prod drift report",
+   "detail": "prod-only 0, dev-only 31, differing 19: bridge/index.html, depts/conn.html, depts/counsel.html, depts/engineering.html, depts/medical.html, depts/music.html, depts/ops.html, depts/security.html",
+   "secs": 0.16
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db main_thing.db quick_check",
+   "detail": "ok",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db main_thing.db row-count drift",
+   "detail": "9 tables, 3255 rows",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db photos_main.db quick_check",
+   "detail": "ok",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db photos_main.db row-count drift",
+   "detail": "3 tables, 3043 rows",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db social_main.db quick_check",
+   "detail": "ok",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db social_main.db row-count drift",
+   "detail": "7 tables, 62 rows",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db tags_main.db quick_check",
+   "detail": "ok",
+   "secs": 0.11
+  },
+  {
+   "stage": "50-databases",
+   "status": "PASS",
+   "check": "db tags_main.db row-count drift",
+   "detail": "6 tables, 151 rows",
+   "secs": 0.11
+  },
+  {
+   "stage": "60-backups",
+   "status": "SKIP",
+   "check": "backup freshness",
+   "detail": "volume not mounted",
+   "secs": 0.02
+  },
+  {
+   "stage": "60-backups",
+   "status": "PASS",
+   "check": "free space /",
+   "detail": "95% free",
+   "secs": 0.02
+  },
+  {
+   "stage": "70-protected",
+   "status": "PASS",
+   "check": "protected Gloria",
+   "detail": "exists (4 top-level entries)",
+   "secs": 0.06
+  },
+  {
+   "stage": "70-protected",
+   "status": "PASS",
+   "check": "protected Spitfire",
+   "detail": "exists (3 top-level entries)",
+   "secs": 0.06
+  },
+  {
+   "stage": "70-protected",
+   "status": "PASS",
+   "check": "protected Vocals",
+   "detail": "exists (4 top-level entries)",
+   "secs": 0.06
+  },
+  {
+   "stage": "80-github",
+   "status": "PASS",
+   "check": "repo visibility unchanged",
+   "detail": "14 repos",
+   "secs": 11.61
+  },
+  {
+   "stage": "80-github",
+   "status": "PASS",
+   "check": "no private/ on public repos",
+   "detail": "checked",
+   "secs": 11.61
+  },
+  {
+   "stage": "80-github",
+   "status": "WARN",
+   "check": "latest workflow status",
+   "detail": "pianomanuel/Starship-Poenix-Ascent:Python SQA=success pianomanuel/USS_STARSHIP-NIMITZ-FURY:Pages smoke test=failure pianomanuel/pianomanuel.github.io:pages-build-deployment=success pianomanuel/revelation-study:pages-build-deployment=success pianomanuel/starship-agent:Swift source validation=success pianomanuel/uss-nimitz-fury:SQA Full-Stack Build & Publish=failure pianomanuel/uss-nimitz-fury-site:pages-build-deployment=success pianomanuel/uss-surrender:Pages smoke test=success",
+   "secs": 11.61
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool python3",
+   "detail": "Python 3.14.7",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool sqlite3",
+   "detail": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool git",
+   "detail": "git version 2.54.0 (Apple Git-157)",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool curl",
+   "detail": "curl 8.7.1 (x86_64-apple-darwin26.0) libcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.69.0",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool openssl",
+   "detail": "LibreSSL 3.3.6",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool tailscale",
+   "detail": "1.104.1",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool gh",
+   "detail": "gh version 2.102.0 (2026-09-30)",
+   "secs": 0.24
+  },
+  {
+   "stage": "90-tools",
+   "status": "PASS",
+   "check": "tool brew",
+   "detail": "Homebrew 7.0.9",
+   "secs": 0.24
+  }
+ ]
+}

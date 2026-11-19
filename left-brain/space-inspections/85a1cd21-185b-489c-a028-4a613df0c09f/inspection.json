@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "inspection_id": "85a1cd21-185b-489c-a028-4a613df0c09f",
+  "slug": "family-connect",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead. In family-connect, fix these confirmed link defects only: (1) the 'Open authenticator' link ships with a literally dead href='#' placeholder — make it copy the already-visible manual setup key instead, so it is never an inert link; (2) fix the malformed invite link 'sms:&body=' to the standard 'sms:?body=' form so it prefills on iOS/Android; (3) add desktop fallbacks for the tel:/sms: links (a 'Copy number' affordance next to each, labeled as needing a phone) so no click is ever a silent no-op on desktop; (4) add one line on the Secure entry gate explaining the family-call and message links unlock after verification. Do not weaken the passkey/TOTP gate, the 5-failure lockout, the client-only nothing-saved privacy posture, or the emergency links. Do not invent any contact, meeting, or map links. Do not hand-edit .space-build/ — use the builder flow and re-audit.",
+  "diagnosis_outcome": "repair",
+  "state": "evidence_collected",
+  "created_at_ms": 1791513613519,
+  "inspector_agent_id": "e31cf39c-64b7-4884-9864-1367c555abe2",
+  "inspector_message_id": "72e78c42-2bae-4575-81ac-f5765c6bfd3d",
+  "snapshot": {
+    "slug": "family-connect",
+    "current_build_id": "7cf13496-a8b8-4711-8b92-e15d5899f984",
+    "source_tree_fingerprint": "71b1491a540e494a9a9fe094b3789bff28b328a1b33c83a5993bf32facf76ed5",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "f2631033065568f0e3ddcaa2a9580dbe3d9accf474dd99519b8b7e0a5b1e436c",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "8ad95cdea793000341caf96c1cff5a42c850f94c97937f2fd86a8cfccdfd94b9",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/85a1cd21-185b-489c-a028-4a613df0c09f/evidence.json"
+}

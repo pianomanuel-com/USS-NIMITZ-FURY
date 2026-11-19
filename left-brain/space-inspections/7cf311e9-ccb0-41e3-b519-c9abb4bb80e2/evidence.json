@@ -1,0 +1,852 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/last_audit.json",
+      "size_bytes": 160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/probe-ui/session.json",
+      "size_bytes": 389
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/probe-ui/summary.json",
+      "size_bytes": 291
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.space-build-cvm/index.html",
+      "size_bytes": 85125
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.space-build/index.html",
+      "size_bytes": 36310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-02Z-128190763/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-02Z-128190763/report.json",
+      "size_bytes": 3276
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/act-001.png",
+      "size_bytes": 346533
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/act-002.png",
+      "size_bytes": 342836
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/act-003.png",
+      "size_bytes": 327267
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/observe-001.png",
+      "size_bytes": 349543
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/observe-002.png",
+      "size_bytes": 346533
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/observe-003.png",
+      "size_bytes": 328054
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/probe-network.json",
+      "size_bytes": 860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/report.json",
+      "size_bytes": 5648
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/screenshot-full.png",
+      "size_bytes": 349543
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/screenshot-mobile.png",
+      "size_bytes": 655205
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-15-38Z-048475722/screenshot.png",
+      "size_bytes": 349543
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-001.png",
+      "size_bytes": 344083
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-002.png",
+      "size_bytes": 346693
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-003.png",
+      "size_bytes": 348834
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-004.png",
+      "size_bytes": 343207
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-005.png",
+      "size_bytes": 346940
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-006.png",
+      "size_bytes": 345956
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-007.png",
+      "size_bytes": 344557
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-008.png",
+      "size_bytes": 341779
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-009.png",
+      "size_bytes": 341147
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-010.png",
+      "size_bytes": 344044
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-011.png",
+      "size_bytes": 342840
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-012.png",
+      "size_bytes": 345106
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-013.png",
+      "size_bytes": 344275
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-014.png",
+      "size_bytes": 347480
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-015.png",
+      "size_bytes": 346070
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-016.png",
+      "size_bytes": 344740
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-017.png",
+      "size_bytes": 343605
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-018.png",
+      "size_bytes": 369847
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-019.png",
+      "size_bytes": 370038
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-020.png",
+      "size_bytes": 369643
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-021.png",
+      "size_bytes": 369183
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/act-022.png",
+      "size_bytes": 369598
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/observe-001.png",
+      "size_bytes": 347135
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/observe-002.png",
+      "size_bytes": 347140
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/observe-003.png",
+      "size_bytes": 369697
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/probe-network.json",
+      "size_bytes": 860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/report.json",
+      "size_bytes": 7813
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/screenshot-full.png",
+      "size_bytes": 663713
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/screenshot-mobile.png",
+      "size_bytes": 655205
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-19-55Z-603500955/screenshot.png",
+      "size_bytes": 347135
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-001.png",
+      "size_bytes": 345153
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-002.png",
+      "size_bytes": 338984
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-003.png",
+      "size_bytes": 339766
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-004.png",
+      "size_bytes": 343141
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-005.png",
+      "size_bytes": 343791
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-006.png",
+      "size_bytes": 369018
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-007.png",
+      "size_bytes": 368482
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-008.png",
+      "size_bytes": 369687
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-009.png",
+      "size_bytes": 367457
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-010.png",
+      "size_bytes": 367575
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/act-011.png",
+      "size_bytes": 323042
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/observe-001.png",
+      "size_bytes": 324967
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/probe-network.json",
+      "size_bytes": 860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/report.json",
+      "size_bytes": 7846
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/screenshot-full.png",
+      "size_bytes": 660816
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/screenshot-mobile.png",
+      "size_bytes": 655205
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-22-50Z-334743063/screenshot.png",
+      "size_bytes": 347135
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-001.png",
+      "size_bytes": 370336
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-002.png",
+      "size_bytes": 373516
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-003.png",
+      "size_bytes": 347628
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-004.png",
+      "size_bytes": 384811
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-005.png",
+      "size_bytes": 333626
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-006.png",
+      "size_bytes": 345314
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-007.png",
+      "size_bytes": 340398
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-008.png",
+      "size_bytes": 324763
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-009.png",
+      "size_bytes": 311164
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-010.png",
+      "size_bytes": 60975
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/act-011.png",
+      "size_bytes": 137082
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-001.png",
+      "size_bytes": 354364
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-002.png",
+      "size_bytes": 370336
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-003.png",
+      "size_bytes": 333631
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-004.png",
+      "size_bytes": 347628
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-005.png",
+      "size_bytes": 369234
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-006.png",
+      "size_bytes": 333626
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-007.png",
+      "size_bytes": 345314
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-008.png",
+      "size_bytes": 320678
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-009.png",
+      "size_bytes": 309406
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-010.png",
+      "size_bytes": 309406
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-011.png",
+      "size_bytes": 106147
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-012.png",
+      "size_bytes": 117966
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-013.png",
+      "size_bytes": 117966
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/observe-014.png",
+      "size_bytes": 60975
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/probe-network.json",
+      "size_bytes": 860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/report.json",
+      "size_bytes": 4203
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/screenshot-full.png",
+      "size_bytes": 354937
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/screenshot-mobile.png",
+      "size_bytes": 614985
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-29-53Z-261372356/screenshot.png",
+      "size_bytes": 354364
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-001.png",
+      "size_bytes": 60975
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-002.png",
+      "size_bytes": 74256
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-003.png",
+      "size_bytes": 119011
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-004.png",
+      "size_bytes": 94712
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-005.png",
+      "size_bytes": 117358
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-006.png",
+      "size_bytes": 88566
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-007.png",
+      "size_bytes": 91976
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-008.png",
+      "size_bytes": 93084
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-009.png",
+      "size_bytes": 96021
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-010.png",
+      "size_bytes": 97444
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/act-011.png",
+      "size_bytes": 124965
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-001.png",
+      "size_bytes": 354364
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-002.png",
+      "size_bytes": 117966
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-003.png",
+      "size_bytes": 60975
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-004.png",
+      "size_bytes": 74256
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-005.png",
+      "size_bytes": 119011
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-006.png",
+      "size_bytes": 94712
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-007.png",
+      "size_bytes": 110398
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-008.png",
+      "size_bytes": 88566
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-009.png",
+      "size_bytes": 88566
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-010.png",
+      "size_bytes": 88566
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-011.png",
+      "size_bytes": 88566
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-012.png",
+      "size_bytes": 118831
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-013.png",
+      "size_bytes": 93084
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-014.png",
+      "size_bytes": 96605
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-015.png",
+      "size_bytes": 125062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-016.png",
+      "size_bytes": 125062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/observe-017.png",
+      "size_bytes": 117966
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/probe-network.json",
+      "size_bytes": 860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/report.json",
+      "size_bytes": 4202
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/screenshot-full.png",
+      "size_bytes": 354937
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/screenshot-mobile.png",
+      "size_bytes": 614985
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits/2026-09-19T01-35-06Z-819035741/screenshot.png",
+      "size_bytes": 354364
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/index.html",
+      "size_bytes": 36310
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/space.json",
+      "size_bytes": 169
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/3d-see-through-brain/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "3e2978a0-9dd5-469e-991f-891567b9dafc",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "7cf311e9-ccb0-41e3-b519-c9abb4bb80e2",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - text: INTERACTIVE ANATOMY STUDY · SPECIMEN VIEW\n  - heading \"Look past the surface.\" [level=1]\n  - paragraph: Rotate the model, separate its layers, and select a region to trace how the brain’s outer lobes and deeper structures work together.\n  - region \"Interactive brain explorer\":\n    - navigation \"Brain explorer menus\":\n      - button \"VIEW SPECIMEN\"\n      - button \"REGIONS FL\"\n      - button \"LAYERS\"\n    - img \"Deep structures of the brain\"\n    - img \"Transparent brain specimen showing the outer lobes\"\n    - button \"Reset view\":\n      - img\n  - text: OPEN A MENU · SELECT A REGION · DRAG TO ORBIT STRUCTURE IS SHOWN IN APPROXIMATE RELATION",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "61741a8f-251c-49a4-8691-8cdc7057d167",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 4370.996297,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "dark",
+      "media_dependent": false
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 26861.770114,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 2,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 32616.378657000005,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLafXjalZCsZBsSBgbNJYQ.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 4,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 22327.956045,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/7cf311e9-ccb0-41e3-b519-c9abb4bb80e2/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4835,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4554,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2487,
+        "bytes_up": 4100,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9893,
+        "bytes_up": 9680,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 305060,
+        "bytes_up": 37818,
+        "connects": 16,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-27f64b2c-4962-43a7-9d47-f7c938cdad9f/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/7cf311e9-ccb0-41e3-b519-c9abb4bb80e2/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/7cf311e9-ccb0-41e3-b519-c9abb4bb80e2/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/7cf311e9-ccb0-41e3-b519-c9abb4bb80e2/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "3d-see-through-brain",
+  "snapshot": {
+    "current_build_id": "3e2978a0-9dd5-469e-991f-891567b9dafc",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "931a6f75de8b105551810e7a9d1d7c13083d8e2522a94a36e9e008ab24de974c"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "3e4c724e2107877a15cab7516b83e53fd2dc6eec45829f2488da7eb604e83eac"
+      }
+    ],
+    "slug": "3d-see-through-brain",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "7832be2f1f7db5d54f6646dfd820521751a68a11b0d5303187a87c10423dfeb1"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

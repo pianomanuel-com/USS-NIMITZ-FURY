@@ -1,0 +1,141 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "19b180fe251a0253",
+      "sender": "Sonos <no-reply@con.sonos.com>",
+      "endpoint_host": "05.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b13d73f5e55d4d",
+      "sender": "Meta Horizon <quest@campaigns.meta.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19b119c3c5f6ce78",
+      "sender": "Candy AI 🍭 <info@emails.candy.ai>",
+      "endpoint_host": "links.candy.ai",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b09cd836afc840",
+      "sender": "Paul The Trombonist <info@paulthetrombonist.com>",
+      "endpoint_host": "paulthetrombonist.activehosted.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19b09af2040ddd1e",
+      "sender": "Ring Team <no-reply@mail.ring.com>",
+      "endpoint_host": "03.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b08a0451e67927",
+      "sender": "Canva Create HQ <canvacreate@engage.canva.com>",
+      "endpoint_host": "api.canva.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19b0554628802a3b",
+      "sender": "Live Nation Concerts <reply@email.livenation.com>",
+      "endpoint_host": "click.email.livenation.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "19ae18a8022eec80",
+      "sender": "Nutaku Email <info@newsletters.nutakugames.com>",
+      "status": "unsupported",
+      "reason": "invalid_unsubscribe_header"
+    },
+    {
+      "message_id": "19ae0a50badd1dc4",
+      "sender": "The Finer Points <support@learnthefinerpoints.com>",
+      "endpoint_host": "email.learnthefinerpoints.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ad9d7753271eaf",
+      "sender": "MacPaw Team <news@macpaw.com>",
+      "status": "unsupported",
+      "reason": "no_aligned_signature_covering_unsubscribe"
+    },
+    {
+      "message_id": "19ad9c67f8e5aab6",
+      "sender": "Be My Eyes <noreply@bemyeyes.com>",
+      "endpoint_host": "api.bemyeyes.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ad964bafcec564",
+      "sender": "Power Music Software Ltd <support@powermusicsoftware.com>",
+      "endpoint_host": "visitor.constantcontact.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ad7d5307f0b56e",
+      "sender": "RetroSupply Co. <hello@retrosupply.co>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ad62903fe0c5be",
+      "sender": "Team Stickybones <hello@stickybones.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ad067678940cbf",
+      "sender": "Garmin <garmin@americas.garmin.com>",
+      "status": "unsupported",
+      "reason": "invalid_unsubscribe_header"
+    },
+    {
+      "message_id": "19a7911af6eebe4f",
+      "sender": "Behance <noreply-behance@behance.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19a470b96750ffc7",
+      "sender": "Shutterfly <Shutterfly@em.shutterfly.com>",
+      "endpoint_host": "click.em.shutterfly.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19a0d57a63245b4c",
+      "sender": "Scribe Team <hello@scribehow.com>",
+      "endpoint_host": "email.scribehow.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19a093968d076041",
+      "sender": "Wendy's <mywendys@em.wendys.com>",
+      "endpoint_host": "06.emailinboundprocessing.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199e2d6ade5fd704",
+      "sender": "DJI <enews@e.dji.com>",
+      "endpoint_host": "list-unsubscribe.eservice.emarsys.net",
+      "status": "request_accepted",
+      "http_status": 200
+    }
+  ]
+}

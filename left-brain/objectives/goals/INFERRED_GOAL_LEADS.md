@@ -1,0 +1,12 @@
+# Inferred goal leads
+
+Updated 2026-11-12T13:42:02Z from verified studying output.
+
+## Return to regular organ playing at St. Stephen's
+
+- Rationale: Candidate durable outcome: sustaining public piano/organ playing in Pennsylvania anchored at St. Stephen's, where Robert led the music ministry for 18 years and told Kelli Nan he wants to play publicly (MEMORY.md#L108), accepted regular practice after the Oct 15 walkthrough, and verified-played three hours Oct 22. This is distinct from user goals Meta data import, My Life, Manage my calendar, and Government grant (none covers organ playing), and from the completed tracking item St. Stephen's organ walkthrough (goal_776180ae7c16, completed Oct 16): that item covered the single Oct 15 walkthrough and anticipated arranging regular times, while this lead proposes the longer-term sustaining of a Thursday practice/playing rhythm over weeks/months. Attendance after Oct 22 is not verified — Oct 29/Nov 5 Thursday slots are cache-only — so this is a low-confidence lead to confirm, not an established habit. No prior STUDYING.md inferred lead existed to carry forward; this is a new lead.
+- Evidence: MEMORY.md#L108: 'wants to play piano/organ publicly in PA — ask Kelly Nan about the St. Stephen's pipe organ.'; memory/people/kelli-nan.md + memory/2026-10-22.md#L239: Oct 22, 2026 he played three hours at St. Stephen's, 'my old stomping ground' (message:386a2f67-affe-4d86-95ad-660e89d6e0d0).; memory/2026-10-20.md#L366; memory/2026-11-05.md#L477: Thu Oct 22 / Thu Nov 5 10:30 AM-12:00 PM 'Scheduled by Kelly Nan' (cache: partial, iPad synced Nov 3; Oct 29 device-cache per memory/2026-10-29.md#L28; no post-Oct-22 attendance record found)
+- Confidence: low
+- What would confirm it: He mentions the Thursday 10:30 AM-12:00 PM practice slot again, asks to keep or schedule St. Stephen's organ time, talks about trying his Gloria on the new console, says whether the Oct 29/Nov 5 cache slots happened, or describes wanting to keep playing there.
+- What would reject it: He says the walkthrough and three-hour session were one-off visits, declines or ends the Thursday slot, says the cache slots were cancelled or not attended and he does not want to reschedule, or indicates St. Stephen's playing is no longer something he wants to sustain.
+- Gentle next moment: When St. Stephen's, organ practice, or his piano playing comes up naturally — or after the Nov 9–22 sprint week — one gentle check on whether the Thursday rhythm continued and whether the Oct 29/Nov 5 slots happened.

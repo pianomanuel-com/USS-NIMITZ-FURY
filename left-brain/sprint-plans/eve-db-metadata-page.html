@@ -1,0 +1,30 @@
+<h1>Eve Database — File Index (Metadata Only)</h1>
+<p><strong>Location:</strong> <code>~/workspace/game-data/eve/eve.db</code> (SQLite, 16 MB)<br/>
+<strong>Indexed:</strong> 2026-11-04<br/>
+<strong>Scope:</strong> file metadata only — paths, names, sizes, timestamps. No binary content is stored in this index.</p>
+<h2>Totals</h2>
+<table>
+<tr><th>Source</th><th>Files</th><th>Total size</th></tr>
+<tr><td>local (<code>~/workspace/</code>)</td><td>55,500</td><td>40.71 GB</td></tr>
+<tr><td>gdrive</td><td>460</td><td>643.7 MB</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>55,960</strong></td><td><strong>43.36 GB</strong></td></tr>
+</table>
+<p>OneDrive: not indexed — no connector exists in this environment.</p>
+<h2>Schema</h2>
+<p>Table <code>files</code>: id, source, path, name, size, modified, hash, mime_type, metadata (JSON), imported_at. Indexes on source, path, name. Table <code>import_log</code>: per-source run records.</p>
+<h2>Largest files (metadata)</h2>
+<table>
+<tr><th>Name</th><th>Size</th></tr>
+<tr><td>full-mirror-2026-10-22T061408Z.tar.gz.enc</td><td>23.25 GB</td></tr>
+<tr><td>light-mirror-2026-10-20T200439Z.tar.enc</td><td>1.16 GB</td></tr>
+<tr><td>swift-6.2.3-ubuntu24.04.tar.gz</td><td>961.5 MB</td></tr>
+<tr><td>workspace-backup-2026-09-19T163338Z.tar.enc</td><td>799.1 MB</td></tr>
+<tr><td>workspace-backup-2026-09-19T022231Z.tar.enc</td><td>782.9 MB</td></tr>
+</table>
+<h2>Notes</h2>
+<ul>
+<li>Hidden dot-directories (<code>.cache</code>, <code>.git</code>) excluded by design.</li>
+<li>4 local files skipped on permission/OS errors during stat.</li>
+<li>Query example: <code>SELECT * FROM files WHERE source='gdrive' AND name LIKE '%.mp3'</code></li>
+<li>Disaster-recovery verified 2026-11-04: <code>PRAGMA integrity_check</code> = ok; backup restorable.</li>
+</ul>

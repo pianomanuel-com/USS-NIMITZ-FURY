@@ -1,0 +1,136 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "1a006277436154ec",
+      "sender": "LG Electronics USA <noreply@thinq-email-lge.com>",
+      "endpoint_host": "click.thinq-email-lge.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "1a0011e7f92da39c",
+      "sender": "The Weather Channel <updates@news.weather.com>",
+      "status": "unsupported",
+      "reason": "invalid_unsubscribe_header"
+    },
+    {
+      "message_id": "19ffcb480819679b",
+      "sender": "Nest Home Report <account@nest.com>",
+      "endpoint_host": "myaccount.google.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ffbd57f64f6d10",
+      "sender": "Drone Nerds | ElevateUAV Summit <info@elevateuavsummit.com>",
+      "endpoint_host": "blog.dronenerds.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19ffb710947d3800",
+      "sender": "Margaritaville Beach House Key West <margaritavillebeachhousekeywest@travel.margaritavilleresorts.com>",
+      "endpoint_host": "click.travel.margaritavilleresorts.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "19ff85260150dc54",
+      "sender": "Google Store <googlestore-noreply@google.com>",
+      "endpoint_host": "myaccount.google.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ff649efab40034",
+      "sender": "Lemon <noreply@heylemon.ai>",
+      "endpoint_host": "api.encharge.io",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ff381de7bb14e9",
+      "sender": "Sketchfab <community@sketchfab.com>",
+      "endpoint_host": "r.email3.sketchfab.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19ff1fef53099a32",
+      "sender": "Meta <email@marketing.metamail.com>",
+      "endpoint_host": "click.digital.metaquestmail.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "19feff826b883956",
+      "sender": "Avinash from DrawGestures <hello@drawgestures.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fe2e2b01143044",
+      "sender": "Chordify <info@chordify.net>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fe236c392cc301",
+      "sender": "Scribe Team <scribeteam@scribe.com>",
+      "endpoint_host": "email.scribe.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19fdcb57aebe87db",
+      "sender": "Onity Mortgage <onity@onityhomelending.com>",
+      "status": "unsupported",
+      "reason": "sender_not_authenticated"
+    },
+    {
+      "message_id": "19fd8f6c018b014e",
+      "sender": "Kaggle <no-reply@kaggle.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fd800e81f499dd",
+      "sender": "Chick-fil-A <info@notifications.chick-fil-a.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fcfa83e58218a2",
+      "sender": "OpenRouter Team <welcome@openrouter.ai>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fc89796c5b3435",
+      "sender": "Tombot, Inc. <hello@tombot.com>",
+      "endpoint_host": "unsub.shspma.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 303
+    },
+    {
+      "message_id": "19fc412522d379f0",
+      "sender": "reMarkable <donotreply@remarkable.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fbe7de74f92593",
+      "sender": "Discord <noreply@discord.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "19fbd37078e533d1",
+      "sender": "Scoring Notes <newsletter@scoringnotes.com>",
+      "status": "unsupported",
+      "reason": "dmarc_not_authenticated"
+    }
+  ]
+}

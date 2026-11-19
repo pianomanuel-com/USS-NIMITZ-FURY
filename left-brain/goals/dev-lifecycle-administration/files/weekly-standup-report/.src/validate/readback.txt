@@ -1,0 +1,284 @@
+Week to date
+September 14-16, 2026
+
+M A N U E LO P S · W E E K LY S TA N D - U P
+
+The operating backbone is
+live. The final beta is ready for
+review, not yet promotion.
+This week moved pianomanuel.com from scattered setup into a
+governed system: Jira was rebuilt, GitHub was connected, quality
+ownership was assigned, encrypted backups were proved
+recoverable, and unattended checks were scheduled.
+Congratulations, Robert. The work now has an owner, a quality lane, a recoverable data
+baseline, and a release gate. The right next move is the one you chose: manual review first,
+sign-off second, final beta push last.
+
+9
+
+2
+
+SQA Level IV issues
+assigned to pianomanuel
+
+encrypted backup formats
+restored successfully
+
+566
+
+contacts in the intended
+post-dedupe export
+
+2
+
+unattended operating
+cadences enabled
+
+Stand-up headline
+Release posture
+
+Pre-release review is appropriate. Promotion remains
+intentionally blocked until the local site is manually checked
+and Robert signs off.
+
+CONDITIONAL
+
+Platform
+
+Jira project pianomanuel.com (PMC) is live; GitHub for
+Atlassian is authorized for the pianomanuel account and
+ManuelOps.
+
+CONFIGURED
+
+Quality
+
+Robert is assigned to the parent SQA issue #13 and all eight
+child dimensions, #16-#23.
+
+OWNED
+
+Data resilience
+
+SQL and SQLite encrypted exports both restore cleanly. Cloud
+replication is complete on Google Drive, partial on OneDrive,
+and pending on iCloud.
+
+PARTIAL
+
+ManuelOps stand-up and beta gate
+
+HOLD
+
+1/4
+
+W H AT C H A N G E D T H I S W E E K
+
+Verified work and committed effects
+
+Setup became a managed development lifecycle
+Sep 14-15
+
+Account context was consolidated. Connected mail, calendar, Drive, contacts, and social
+channels were inventoried. Grok and ManuelOps history established the active SQA lane
+and site file set.
+
+Sep 15
+
+The contact problem was measured before deletion. A 1,601-record snapshot produced
+489 exact-duplicate groups and six near-duplicate groups. Robert approved only the 1,035
+exact duplicates; 900 deletions were verified and one further target was already absent.
+
+Sep 16
+
+Jira was rebuilt cleanly. The empty PIAN project was moved to trash with Jira's 60-day
+restore window. A new team-managed Scrum project, pianomanuel.com, key PMC, was
+created with an empty backlog.
+
+Sep 16
+
+GitHub and Jira were connected. The Atlassian app was installed for the pianomanuel
+GitHub account with access to ManuelOps. The six-month backfill was queued; Jira had not
+yet surfaced the repository on its Development page at the latest check.
+
+Sep 16
+
+SQA ownership became explicit. GitHub user pianomanuel was assigned to issue #13
+and child issues #16-#23. No titles, bodies, labels, states, or repository files were changed
+during assignment.
+
+The import project has a reviewable
+scaffold
+
+Unattended work now has
+boundaries
+
+A local, version-ready structure now includes:
+
+Daily AI sync: scheduled around 7:14 AM
+Eastern to prepare an Eve-Grok brief and
+update the shared context when repository
+access is available.
+
+Migration plan and Jira-to-GitHub field
+mapping
+Version-controlled mapping configuration
+Export, transform, load, and validation
+script stubs
+Five issue templates and a failure-aware
+runbook
+
+Weekly holistic pass: scheduled Mondays
+around 6:14 AM Eastern to test backups,
+mirrors, integrations, and recent activity.
+Both jobs are configured; their first scheduled runs
+had not yet been observed at report time.
+
+It has not been pushed as a new repository. Source
+scope must be resolved first: Robert named Meta's
+internal systems, which are not available through the
+current account access.
+
+ManuelOps stand-up and beta gate
+
+2/4
+
+Data integrity · backup posture · open gaps
+
+V E R I F I C AT I O N A N D VA L I DAT I O N
+
+The backup baseline is recoverable; replication is
+not yet complete
+Both encrypted exports passed
+restore tests
+
+Cloud status follows the threeplatform boundary
+
+AES-256-CBC with PBKDF2 decrypted
+successfully for SQL and SQLite.
+
+Google Drive: key note plus both
+encrypted exports verified in Keys.
+
+SQLite integrity check returned ok.
+
+OneDrive: private Keys folder and key note
+verified; encrypted backup uploads remain
+pending because the Microsoft session
+expired.
+
+Restored counts: 566 contacts, 596
+emails, 711 phones.
+The SQL dump contained all 1,873 INSERT
+statements.
+No plaintext export copies remained after
+validation.
+
+iCloud: key copy still requires Robert's
+manual move.
+The passphrase is not stored in memory. It does
+appear in chat history, which cannot be erased.
+
+Open gaps are visible and bounded
+Item
+
+Status
+
+Local pianomanuel.com page smoke test
+
+Not verified
+
+Robert's manual pre-release review
+
+Pending
+
+Jira Development view shows ManuelOps after backfill
+
+Queued
+
+OneDrive contains both encrypted backup artifacts
+
+Pending sign-in
+
+iCloud holds the approved key copy
+
+Manual action
+
+Remaining exact duplicates removed from live iPad contacts
+
+134 pending
+
+Six near-duplicate contact groups
+
+Out of scope
+
+Important distinction: the encrypted database export reflects the intended post-dedupe state
+with all 1,035 approved duplicate IDs excluded. The live iPad contact store has not yet reached that
+state because 134 deletions remain unverified.
+
+ManuelOps stand-up and beta gate
+
+3/4
+
+Manual acceptance before promotion
+
+P R E - R E L E A S E B E TA G AT E
+
+One deliberate sign-off separates review from release
+Current recommendation: HOLD for manual review
+The system is organized enough to review, but the website itself has not been inspected from this
+environment. Do not call the beta complete until Robert has reviewed the local Mac-hosted build and
+accepted the release scope.
+
+Robert's pre-release review
+Open the local starting page on the Mac
+
+Required
+
+Verify navigation to board and 3D Jira pages
+
+Required
+
+Check layout in Safari, Chrome, and Edge
+
+Required
+
+Confirm no private data or key material is exposed
+
+Required
+
+Confirm the exact commit and release scope
+
+Required
+
+Record known issues accepted for beta
+
+Required
+
+After explicit sign-off, the final beta push should
+1. Freeze the reviewed commit and preserve the existing main branch state.
+2. Create the repository's pre-release beta marker using the project's existing naming convention; do not
+invent a new convention without confirmation.
+3. Push only the reviewed site and configuration scope. Exclude keys, decrypted data, temporary files, and
+local database artifacts.
+4. Run the post-push smoke check, verify GitHub-to-Jira visibility, and record any failure without silently
+broadening the release.
+
+Manual sign-off
+GO: I approve the reviewed pre-release build for the final beta push.
+HOLD: I am returning the build for changes listed below.
+Reviewer / sign-off
+
+Date and time
+
+Accepted issues or requested changes
+
+Working references
+GitHub SQA parent: https://github.com/pianomanuel/ManuelOps/issues/13
+Jira PMC backlog: https://pianomanuel.atlassian.net/jira/software/projects/PMC/boards/37/backlog
+
+ManuelOps stand-up and beta gate
+
+4/4
+
+

@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "inspection_id": "c8c65c24-5643-4e63-9e30-31f4964c5fb7",
+  "slug": "voice-recorder",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512083601,
+  "inspector_agent_id": "1e056ea3-68b8-496e-8abb-c9934e74dd39",
+  "inspector_message_id": "2c070555-1045-4ca8-b35a-212b05aba5c4",
+  "snapshot": {
+    "slug": "voice-recorder",
+    "current_build_id": "3985d2a6-9d58-43ec-ab98-5b3d2ef62829",
+    "source_tree_fingerprint": "cf91075bf20a93a7f90767477a52379b201363382dbca83401de8d332dedc079",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "ee54e13de9b1d7385e78f6622f4832e09d2ce1c4051dc8104929230b40b0d9a4",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "842ae8970e7c542e637269bdb84d1ab62714ed45abf9df2d26dca74b3d7018a9",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/c8c65c24-5643-4e63-9e30-31f4964c5fb7/evidence.json",
+  "diagnosis": {
+    "summary": "The \"dead hyperlinks\" complaint does not apply to the Voice Recorder artifact: the page contains zero hyperlinks. It is a fully self-contained static page whose only external reference (the Google Fonts stylesheet) loads successfully. The render capture shows a clean load with no failures, and there is no defect to fix.",
+    "direct_observations": [
+      "The page source (index.html, 24,491 bytes) contains no <a> anchor elements at all — there are no hyperlinks in the artifact, dead or otherwise.",
+      "The only external URL on the page is the Google Fonts CSS @import (fonts.googleapis.com); the render capture shows it and its font files (fonts.gstatic.com) fetched successfully with 0 external_fetch_failures.",
+      "Render capture: nav_status 200, ok:true, no console errors, no console warnings, no broken assets, no unreachable controls; desktop and mobile layout verdicts both pass.",
+      "The artifact is client-only (static runtime, no server actions, no data layer); artifact.list_actions confirms it has no action worker."
+    ],
+    "source_derived_hypotheses": [
+      "The user's 'dead hyperlinks' report most likely originates from a different artifact among the set they asked to be updated — this artifact was probably swept into the blanket request but has no links of its own.",
+      "It is possible the user perceived a non-working control (e.g. the record button failing without microphone permission) as a 'dead' element, but the audit shows all controls reachable and functional; the microphone permission path simply cannot be exercised in the isolated harness."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "No defect exists in this artifact. There are no hyperlinks to be dead — the page is a self-contained recorder with no links, and its sole external dependency (Google Fonts) loads cleanly.",
+      "evidence": [
+        "Full index.html source contains zero <a> elements",
+        "Render capture: nav 200, 0 external fetch failures, 0 console errors, all controls reachable",
+        "artifact.list_actions confirms client-only with no action worker"
+      ]
+    },
+    "unavailable_evidence": [
+      "The microphone-permission recording path (getUserMedia + MediaRecorder + SpeechRecognition) cannot be exercised in the isolated audit harness, so live recording was not end-to-end verified.",
+      "Evidence about hyperlinks in the user's other artifacts was not in scope for this per-artifact inspection."
+    ],
+    "preservation_requirements": [
+      "Do not modify this artifact: there is nothing broken, and the AGENTS.md house rules forbid hand-editing the built bundle under .space-build/."
+    ],
+    "recommended_modification": "No modification needed. If the user is seeing dead links, the fix belongs to whichever other artifact(s) contain them — this one should be excluded from the repair sweep and its build left untouched."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Full index.html source contains zero <a> elements",
+          "Render capture: nav 200, 0 external fetch failures, 0 console errors, all controls reachable",
+          "artifact.list_actions confirms client-only with no action worker"
+        ],
+        "summary": "No defect exists in this artifact. There are no hyperlinks to be dead — the page is a self-contained recorder with no links, and its sole external dependency (Google Fonts) loads cleanly."
+      },
+      "direct_observations": [
+        "The page source (index.html, 24,491 bytes) contains no <a> anchor elements at all — there are no hyperlinks in the artifact, dead or otherwise.",
+        "The only external URL on the page is the Google Fonts CSS @import (fonts.googleapis.com); the render capture shows it and its font files (fonts.gstatic.com) fetched successfully with 0 external_fetch_failures.",
+        "Render capture: nav_status 200, ok:true, no console errors, no console warnings, no broken assets, no unreachable controls; desktop and mobile layout verdicts both pass.",
+        "The artifact is client-only (static runtime, no server actions, no data layer); artifact.list_actions confirms it has no action worker."
+      ],
+      "preservation_requirements": [
+        "Do not modify this artifact: there is nothing broken, and the AGENTS.md house rules forbid hand-editing the built bundle under .space-build/."
+      ],
+      "recommended_modification": "No modification needed. If the user is seeing dead links, the fix belongs to whichever other artifact(s) contain them — this one should be excluded from the repair sweep and its build left untouched.",
+      "source_derived_hypotheses": [
+        "The user's 'dead hyperlinks' report most likely originates from a different artifact among the set they asked to be updated — this artifact was probably swept into the blanket request but has no links of its own.",
+        "It is possible the user perceived a non-working control (e.g. the record button failing without microphone permission) as a 'dead' element, but the audit shows all controls reachable and functional; the microphone permission path simply cannot be exercised in the isolated harness."
+      ],
+      "summary": "The \"dead hyperlinks\" complaint does not apply to the Voice Recorder artifact: the page contains zero hyperlinks. It is a fully self-contained static page whose only external reference (the Google Fonts stylesheet) loads successfully. The render capture shows a clean load with no failures, and there is no defect to fix.",
+      "unavailable_evidence": [
+        "The microphone-permission recording path (getUserMedia + MediaRecorder + SpeechRecognition) cannot be exercised in the isolated audit harness, so live recording was not end-to-end verified.",
+        "Evidence about hyperlinks in the user's other artifacts was not in scope for this per-artifact inspection."
+      ]
+    },
+    "inspection_id": "c8c65c24-5643-4e63-9e30-31f4964c5fb7",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "3985d2a6-9d58-43ec-ab98-5b3d2ef62829",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "ee54e13de9b1d7385e78f6622f4832e09d2ce1c4051dc8104929230b40b0d9a4"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "842ae8970e7c542e637269bdb84d1ab62714ed45abf9df2d26dca74b3d7018a9"
+        }
+      ],
+      "slug": "voice-recorder",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "cf91075bf20a93a7f90767477a52379b201363382dbca83401de8d332dedc079"
+    },
+    "space_slug": "voice-recorder",
+    "status": "success",
+    "summary": "The \"dead hyperlinks\" complaint does not apply to the Voice Recorder artifact: the page contains zero hyperlinks. It is a fully self-contained static page whose only external reference (the Google Fonts stylesheet) loads successfully. The render capture shows a clean load with no failures, and there is no defect to fix."
+  }
+}

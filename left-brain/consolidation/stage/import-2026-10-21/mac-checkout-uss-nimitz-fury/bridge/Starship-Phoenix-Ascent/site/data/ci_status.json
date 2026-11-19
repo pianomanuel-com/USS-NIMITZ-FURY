@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-10-11T14:28:58Z",
+  "repo": "pianomanuel/Starship-Poenix-Ascent",
+  "open_prs": [
+    {
+      "number": 64,
+      "title": "PMC-351: private Memory recall page with parallel-life view (stacked on #62)",
+      "head": "feature/memory-recall",
+      "base": "feat/nimitz-fury-auth-captains-chair",
+      "url": "https://github.com/pianomanuel/Starship-Poenix-Ascent/pull/64",
+      "checks": {
+        "conclusion": null,
+        "completed_at": null,
+        "count": 0
+      }
+    },
+    {
+      "number": 63,
+      "title": "feat(hub): two-factor gate wired into hub_server behind NIMITZ_AUTH_ENABLED (default off)",
+      "head": "feat/hub-nimitz-auth-wiring",
+      "base": "feat/nimitz-fury-auth-captains-chair",
+      "url": "https://github.com/pianomanuel/Starship-Poenix-Ascent/pull/63",
+      "checks": {
+        "conclusion": null,
+        "completed_at": null,
+        "count": 0
+      }
+    },
+    {
+      "number": 62,
+      "title": "feat: USS-NIMITZ-FURY two-step AAL2 sign-in + Captain's Chair start page (PMC-336)",
+      "head": "feat/nimitz-fury-auth-captains-chair",
+      "base": "main",
+      "url": "https://github.com/pianomanuel/Starship-Poenix-Ascent/pull/62",
+      "checks": {
+        "conclusion": "success",
+        "completed_at": "2026-10-10T15:51:32Z",
+        "count": 1
+      }
+    },
+    {
+      "number": 59,
+      "title": "chore: repo cleanup 2026-10-09 + approved decisions (archive, schema/mssql, migrate guard)",
+      "head": "chore/repo-cleanup-2026-10-09",
+      "base": "main",
+      "url": "https://github.com/pianomanuel/Starship-Poenix-Ascent/pull/59",
+      "checks": {
+        "conclusion": "success",
+        "completed_at": "2026-10-09T16:21:34Z",
+        "count": 1
+      }
+    }
+  ],
+  "latest_run": {
+    "name": "Python SQA",
+    "status": "completed",
+    "conclusion": "success",
+    "updated_at": "2026-10-09T17:40:30Z",
+    "html_url": "https://github.com/pianomanuel/Starship-Poenix-Ascent/actions/runs/37967916202"
+  }
+}

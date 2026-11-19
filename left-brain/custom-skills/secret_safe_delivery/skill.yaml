@@ -1,0 +1,23 @@
+name: secret_safe_delivery
+title: Deliver code without exposing secrets
+description: Deliver code, HTML or config that contains a secret without ever showing the secret value in chat, and use it whenever a reply would quote or paste such material.
+category: Privacy
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-017d2a94
+  - assistant-msg-8bc2a888
+  - 2652b0f5
+  - 8f4f76f1
+  - d8078dde
+  measurement:
+    proxy_metric_id: secret_values_shown_in_chat
+    success_criterion: Zero secret values appear in chat text, including inside pasted code or HTML, during the window, and every delivery of material containing a secret is redacted in chat with the real file delivered by workspace file link.
+    window_days: 14
+  needs_review: false
+  rationale: 'The standing lesson in AGENTS.md dated 2026-11-04 already states that secrets must never appear in chat text, even inside pasted code or HTML, yet the assistant pasted the full Ani site HTML in chat containing the literal passphrase (assistant-msg-017d2a94 and assistant-msg-8bc2a888) and the user corrected it three times on Nov 5 00:05 to 00:06 UTC (2652b0f5, 8f4f76f1, d8078dde). A buried standing note did not stop the repeat, so the fix is a reusable method listed in every conversation through include_in_prompt true: scan before pasting, redact every secret value, and deliver the real file by workspace link instead of quoting it. Skill search found no skill covering secret handling in chat; the only near match, nightly_encrypted_mirror, covers mirror archives only. Other candidates were rejected: the hourly cron failures carry only the bare terminal detail that the work is not finished with no legible mechanism, the redundant-question pattern is a prompt and policy matter outside this loop, and no Jira or Confluence connector exists to document because connector search returned no matches and no verified API route was in evidence.'
+  review_after: 2026-11-19T13:32:26.228196+00:00
+  reviewed_at: 2026-11-05T13:32:26.228196+00:00
+  run_id: sirun_295a1269211f4bd8af4e034aab47b78a

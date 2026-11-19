@@ -1,0 +1,14 @@
+Beat: web
+Angle: Classical piano concerts, recitals, and livestreams happening this weekend, September 19–20, 2026. The paper already showed the Dynasty Battles recital in Philadelphia on Sep 19 — exclude it and file only other listings the reader has not seen. Stake: the reader is a pianist; this is his weekend listening.
+
+## Finding 1
+San Francisco Symphony, conducted by David Afkham, performs Brahms's Piano Concerto No. 1 in D minor, Opus 15, with Garrick Ohlsson as soloist on Saturday, September 19, 2026 at 7:30pm (a repeat performance also takes place Friday, September 18, 2026 at 7:30pm). Ohlsson, winner of the 1970 Chopin International Piano Competition, made his SF Symphony debut in May 1972 and lives in San Francisco, where he serves on the piano faculty of the San Francisco Conservatory of Music. The program opens with Unsuk Chin's subito con forza (2020) and Robert Schumann's Symphony No. 4 in D minor, Opus 120, followed after intermission by the Brahms concerto (Maestoso, Adagio, Rondo: Allegro non troppo). A pre-concert Inside Music talk with Benjamin Pesetsky begins on stage at 6:30pm before each performance.
+- https://www.encoreplus.app/sfsymphony/garrick-ohlsson-plays-brahms-2026-sfs/ (undated)
+
+## Finding 2
+Musicians of the San Francisco Symphony join Garrick Ohlsson for a chamber program on Sunday, September 20, 2026 at 2:00pm. The program features Brahms's Piano Trio No. 2 in C major, Opus 87, with Melissa Kleinbart (violin), Amos Yang (cello), and Ohlsson at the piano; Ramiro Boero's Impulso Suite (2009) and two Astor Piazzolla works, La muerte del ángel (1965) and Decarísimo (1961), played by Ramiro Boero (bandoneón), Sumi Lee (piano), Polina Sedukh (violin), and Scott Pingel (bass); and, after intermission, Amy Beach's Piano Quintet in F-sharp minor, Opus 67, with Florin Parvulescu and Dan Carlson (violins), Jonathan Vinocour (viola), David Goldblatt (cello), and Ohlsson at the piano. Ohlsson is the weekend's featured pianist in both programs.
+- https://www.encoreplus.app/sfsymphony/sf-symphony-musicians-and-garrick-ohlsson-2026-sfs/ (undated)
+
+## Finding 3
+Cleveland Classical's weekend diary for September 18-20, 2026 lists two Sunday, September 20 piano performances at 4:00pm in the Cleveland area: the St. Noel Concert Series presents the Clay and Jay Piano Duo at St. Noel Church in Willoughby Hills, and the CWR Concert Series presents cellist Ruth Ann Scanzillo with Christopher Petit on piano and organ at the Church of the Western Reserve in Cleveland. The same day's lineup also includes the Cleveland Orchestra at 3:00pm at Severance Music Center with Franz Welser-Möst conducting and Golda Schultz, soprano. The diary was published by Daniel Hathaway, founder of ClevelandClassical.com.
+- https://clevelandclassical.com/diary-weekend-friday-sunday-september-18-20-2026/ (undated)

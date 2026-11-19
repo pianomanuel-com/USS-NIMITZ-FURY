@@ -1,0 +1,14 @@
+For Copilot — iOS bundleStem fix (Issue #23):
+
+In NimitzFuryApp/Models/ShipContent.swift, replace all 15 occurrences:
+
+FIND: bundleStem: "USS-Surrender-
+REPLACE: bundleStem: "USS-NIMITZ-FURY-
+
+Example:
+  BEFORE: SecretTrack(number: 1, title: "First Light — Eve Takes Her Post", bundleStem: "USS-Surrender-01", duration: 1110),
+  AFTER:  SecretTrack(number: 1, title: "First Light — Eve Takes Her Post", bundleStem: "USS-NIMITZ-FURY-01", duration: 1110),
+
+Do this for all 15 tracks (01 through 15). Also update the comments referencing "USS-Surrender" to "USS-NIMITZ-FURY".
+
+Alternatively, use the API's `url` field from GET /api/tracks instead of bundleStem — the API already returns the correct USS-NIMITZ-FURY-NN filenames.

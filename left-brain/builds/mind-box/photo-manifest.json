@@ -1,0 +1,205 @@
+{
+ "room": "mind-box",
+ "generated": "2026-09-20T16:35:00-04:00",
+ "catalog_db": "workspace/game-data/photos/photos.sqlite3",
+ "source_note": "user_media_library (11 files; 1 near-duplicate removed by owner tap 2026-09-20). Mac camera roll blocked on Robert's approval tap; iPhone/iPad offline; uploaded library index empty.",
+ "rules": [
+  "originals preserved except owner-authorized duplicate removal",
+  "nothing published",
+  "encrypted before transit"
+ ],
+ "groups": [
+  {
+   "name": "drawing-reference-sketches",
+   "count": 4,
+   "files": [
+    {
+     "rel_path": "workspace/user/media_library/image/11/11b0e2515b74ac75ca8c39c826804334f13597b0626c7964da8ad9521223b413.jpg",
+     "sha256": "11b0e2515b74ac75ca8c39c826804334f13597b0626c7964da8ad9521223b413",
+     "size_bytes": 563255,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 1608,
+     "date_taken": "2026:08:22 15:49:02",
+     "camera_model": "iPhone 17 Pro",
+     "gps_lat": 40.53191111111111,
+     "gps_lon": -80.194175,
+     "tags": "camera-photo,sketches,drawing-reference",
+     "description": "Camera photo (2026-08-22 15:49, iPhone 17 Pro, GPS near home): sheet of pencil face/head sketch studies (Rodgon drawing reference)."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/24/2437b0b2f7b54e460f4bf7944b69d36663578308016f06f08536be4454f3841c.jpg",
+     "sha256": "2437b0b2f7b54e460f4bf7944b69d36663578308016f06f08536be4454f3841c",
+     "size_bytes": 800266,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 1608,
+     "date_taken": "2026:08:22 15:52:42",
+     "camera_model": "iPhone 17 Pro",
+     "gps_lat": 40.53192222222222,
+     "gps_lon": -80.19419722222223,
+     "tags": "camera-photo,sketches,drawing-reference",
+     "description": "Camera photo (2026-08-22 15:52, iPhone 17 Pro, GPS near home): sheet of many face sketches; 'live stream' text visible at bottom."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/85/8552edf5afbc00b8d733a929451597fc294d382905b6cbeca2dc09896c2821f5.jpg",
+     "sha256": "8552edf5afbc00b8d733a929451597fc294d382905b6cbeca2dc09896c2821f5",
+     "size_bytes": 579528,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 2144,
+     "date_taken": "2026:08:22 15:50:20",
+     "camera_model": "iPhone 17 Pro",
+     "gps_lat": 40.53191944444444,
+     "gps_lon": -80.19419722222223,
+     "tags": "camera-photo,sketches,drawing-reference",
+     "description": "Camera photo (2026-08-22 15:50, iPhone 17 Pro, GPS near home): single profile head sketch study."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/e4/e45c156d61600f3cabdf24687201f1680d1b7bdc817e04ad6b02b55be9432248.jpg",
+     "sha256": "e45c156d61600f3cabdf24687201f1680d1b7bdc817e04ad6b02b55be9432248",
+     "size_bytes": 773752,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 1608,
+     "date_taken": "2026:08:22 15:52:55",
+     "camera_model": "iPhone 17 Pro",
+     "gps_lat": 40.53192222222222,
+     "gps_lon": -80.19419722222223,
+     "tags": "camera-photo,sketches,drawing-reference",
+     "description": "Camera photo (2026-08-22 15:52, iPhone 17 Pro, GPS near home): sheet of head/face sketch studies."
+    }
+   ]
+  },
+  {
+   "name": "selfie-sep-2026",
+   "count": 1,
+   "files": [
+    {
+     "rel_path": "workspace/user/media_library/image/2f/2f2a17470ef8bf483e00fe2566d3b932f14d42dc22bf31f1b5c85575a9587375.jpg",
+     "sha256": "2f2a17470ef8bf483e00fe2566d3b932f14d42dc22bf31f1b5c85575a9587375",
+     "size_bytes": 519255,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 1608,
+     "date_taken": "2026:09:18 20:54:02",
+     "camera_model": "iPhone 17 Pro",
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "camera-photo,selfie,person",
+     "description": "Selfie (2026-09-18 20:54, iPhone 17 Pro): blond hair, glasses, gold chain, brick wall background."
+    }
+   ]
+  },
+  {
+   "name": "settings-and-auth-screenshots",
+   "count": 5,
+   "files": [
+    {
+     "rel_path": "workspace/user/media_library/image/0d/0d39c9433b2ba5b31d89d2d0445a0179d19bdc5caadd1a432371ec32686d90ff.jpg",
+     "sha256": "0d39c9433b2ba5b31d89d2d0445a0179d19bdc5caadd1a432371ec32686d90ff",
+     "size_bytes": 295549,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 2622,
+     "date_taken": null,
+     "camera_model": null,
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "screenshot,settings,storage",
+     "description": "Screenshot: iPhone Storage settings screen (258.22 GB of 512 GB used; Photos 68.1 GB)."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/52/52ede05d40c2e55adc918585c334cd5a24983b1740f93f139bf4ac7ffd37883c.jpg",
+     "sha256": "52ede05d40c2e55adc918585c334cd5a24983b1740f93f139bf4ac7ffd37883c",
+     "size_bytes": 433374,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 2622,
+     "date_taken": null,
+     "camera_model": null,
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "screenshot,auth,gmail",
+     "description": "Screenshot: Gmail authorization dialog 'Eve to send email to Gmail for Daily Sync Report' (send as pianomanuel@gmail.com)."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/8d/8d77fe80a0bcacbce29a4fe0c596963b0063a5ba2a28c4399120d5d3172bce2c.jpg",
+     "sha256": "8d77fe80a0bcacbce29a4fe0c596963b0063a5ba2a28c4399120d5d3172bce2c",
+     "size_bytes": 323584,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 2622,
+     "date_taken": null,
+     "camera_model": null,
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "screenshot,settings,icloud",
+     "description": "Screenshot: iCloud Photos settings (Sync this iPhone on, status 'Syncing'). Near-duplicate of 987980 (visual)."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/ec/ec46a80abcb31d0f76dddc10b49cc863f08f941e8055958e2ba3e2a938dd5a19.jpg",
+     "sha256": "ec46a80abcb31d0f76dddc10b49cc863f08f941e8055958e2ba3e2a938dd5a19",
+     "size_bytes": 350070,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 2622,
+     "date_taken": null,
+     "camera_model": null,
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "screenshot,auth,gmail",
+     "description": "Screenshot: Gmail authorization dialog 'Allow Eve to read email in Gmail for Daily Sync Report'."
+    },
+    {
+     "rel_path": "workspace/user/media_library/image/ee/eed14ee4902775b5107387d6c2732f406c9b574ccefae1d59987fc9ae51cb355.jpg",
+     "sha256": "eed14ee4902775b5107387d6c2732f406c9b574ccefae1d59987fc9ae51cb355",
+     "size_bytes": 521422,
+     "mime": "image/jpeg",
+     "width": 1206,
+     "height": 2622,
+     "date_taken": null,
+     "camera_model": null,
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "screenshot,photo-library,icloud",
+     "description": "Screenshot: Photos app library view '188,960 Photos, 15,989 Videos, 34 Other'; iCloud disabled warning (Aug 21 - Sep 1, 2026)."
+    }
+   ]
+  },
+  {
+   "name": "video-unclassified",
+   "count": 1,
+   "files": [
+    {
+     "rel_path": "workspace/user/media_library/video/7a/7a21d616bd55e6c1c00db7ff7f4ff21ee2c0c8e18e0c6e4f7291dc8174290882.mp4",
+     "sha256": "7a21d616bd55e6c1c00db7ff7f4ff21ee2c0c8e18e0c6e4f7291dc8174290882",
+     "size_bytes": 3167218,
+     "mime": "video/mp4",
+     "width": 720,
+     "height": 1280,
+     "date_taken": null,
+     "camera_model": null,
+     "gps_lat": null,
+     "gps_lon": null,
+     "tags": "video",
+     "description": "Video (HEVC 720x1280, 12.1s, 3.2 MB). Content not reviewed."
+    }
+   ]
+  }
+ ],
+ "duplicate_flags": [
+  {
+   "group_id": "dup-001",
+   "rel_path": "workspace/user/media_library/image/8d/8d77fe80a0bcacbce29a4fe0c596963b0063a5ba2a28c4399120d5d3172bce2c.jpg",
+   "basis": "visual near-duplicate: identical iCloud Photos settings screen, different bytes (hashes differ); deletion needs Robert's tap",
+   "status": "flagged"
+  },
+  {
+   "group_id": "dup-001",
+   "rel_path": "workspace/user/media_library/image/98/987980235098754eaeabdde6c4b4b0929807dd49e514595869930c9e976cdc77.jpg",
+   "basis": "visual near-duplicate: identical iCloud Photos settings screen, different bytes (hashes differ); deletion needs Robert's tap",
+   "status": "flagged"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Demo Approvals — one by one</title><style>
+body{background:#0a0e1a;color:#ebe1c8;font-family:Georgia,serif;margin:0;padding:0}
+header{background:#181e30;border-bottom:3px solid #d4af37;padding:28px 40px}
+h1{color:#d4af37;margin:0;font-size:40px}
+.sub{color:#8c8773;font-size:18px;margin-top:8px}
+nav{background:#141a2c;padding:14px 40px;border-bottom:1px solid #d4af37}
+nav a{color:#d4af37;margin-right:26px;text-decoration:none;font-size:18px}
+nav a:hover{text-decoration:underline}
+section{padding:30px 40px;border-bottom:1px solid #2a2f45;max-width:1200px}
+h2{color:#d4af37;font-size:30px}
+h3{color:#d4af37}
+.card{border:2px solid #d4af37;border-radius:14px;padding:20px;margin:16px 0;background:#101527}
+pre{background:#0d1220;border:1px solid #2a2f45;border-radius:10px;padding:18px;overflow-x:auto;white-space:pre-wrap;color:#e8e0c8;font-size:15px}
+video{width:100%;max-width:960px;border:2px solid #d4af37;border-radius:12px}
+iframe.today{width:100%;height:640px;border:2px solid #d4af37;border-radius:12px;background:#0a0e1a}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{border:1px solid #2a2f45;padding:10px 14px;text-align:left;font-size:16px}
+th{color:#d4af37;background:#141a2c}
+.badge{display:inline-block;border:2px solid #c83c3c;color:#c83c3c;border-radius:8px;padding:6px 14px;font-weight:bold;margin:10px 0}
+.btn{display:inline-block;background:#d4af37;color:#0a0e1a;border:none;border-radius:10px;padding:12px 26px;font-size:18px;margin:8px 12px 8px 0;text-decoration:none;font-weight:bold}
+.btn.ghost{background:transparent;color:#d4af37;border:2px solid #d4af37}
+footer{padding:30px 40px;color:#8c8773;font-size:15px}
+code{background:#0d1220;padding:2px 8px;border-radius:6px;color:#e8e0c8}
+</style></head>
+<body>
+<header><h1>DEMO APPROVALS</h1>
+<div class="sub">One-by-one approval by the Captain only. Unrecognized sources are auto-gated to pending.</div>
+<div class="badge">STAGED &ndash; NOT PUBLISHED</div></header>
+<nav><a href="index.html">Ship build</a></nav>
+<section><h2>Pending &amp; decided requests</h2>
+<div class="card">
+<table><tr><th>ID</th><th>Requester</th><th>Source</th><th>Requested demo</th><th>Status</th><th>Captain's action (run in terminal)</th></tr>
+<tr><td>#1</td><td>Example Colleague</td><td>recognized</td><td>intro-demo.mp4 (screen-window background + narration)</td>
+<td><strong>pending</strong></td>
+<td><code>python3 approve_demo.py --approve 1</code><br>
+<code>python3 approve_demo.py --deny 1</code></td></tr><tr><td>#2</td><td>Unknown Web Visitor</td><td>unrecognized</td><td>patient-walkthrough-demo.mp4</td>
+<td><strong>pending</strong></td>
+<td><code>python3 approve_demo.py --approve 2</code><br>
+<code>python3 approve_demo.py --deny 2</code></td></tr><tr><td>#3</td><td>Family Friend</td><td>recognized</td><td>investor one-pager walkthrough</td>
+<td><strong>pending</strong></td>
+<td><code>python3 approve_demo.py --approve 3</code><br>
+<code>python3 approve_demo.py --deny 3</code></td></tr></table>
+<h3>How approving works (honest local prototype)</h3>
+<p>This page cannot write to the database by itself — browsers can't do that from a file. To approve or deny, the Captain runs the command shown in the last column, e.g.:</p>
+<p><code>python3 approve_demo.py --approve 2</code></p>
+<p>The helper records <code>status</code>, <code>decided_by='robert'</code>, and the timestamp in <code>mission_ops.sqlite3</code>. Only the Captain decides — the helper refuses any other decider. Re-run this page's builder (or re-open it) to see updated statuses.</p>
+<p>Rule: <strong>unrecognized</strong> sources stay <strong>pending</strong> until the Captain taps. No auto-approvals. No bulk approvals — one by one.</p>
+</div></section>
+<footer>Full workflow: DEMO-APPROVAL-WORKFLOW.md</footer>
+</body></html>

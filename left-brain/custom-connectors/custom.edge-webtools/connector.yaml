@@ -1,0 +1,6 @@
+id: "custom.edge-webtools"
+title: "Edge Web Tools"
+description: "Drive Microsoft Edge browser automation via the Chrome DevTools MCP server pointed at Edge, using the shared DevTools Protocol."
+include_in_prompt: false
+require_auth: false
+aliases: ["Edge DevTools", "Microsoft Edge MCP"]

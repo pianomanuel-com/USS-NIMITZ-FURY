@@ -1,0 +1,32 @@
+[
+ {
+  "patient_token": "P-0001",
+  "data_class": "SYNTHETIC",
+  "dob_year": "1958",
+  "age_band": "60-69",
+  "encounter_day_index": 37,
+  "encounter_type": "check-in",
+  "notes_masked": "SYNTHETIC note: patient called from [PHONE-REDACTED] about appointment.",
+  "masked_at": "2026-09-19T02:15:27.216091+00:00"
+ },
+ {
+  "patient_token": "P-0002",
+  "data_class": "SYNTHETIC",
+  "dob_year": "1971",
+  "age_band": "50-59",
+  "encounter_day_index": 74,
+  "encounter_type": "portal-visit",
+  "notes_masked": "SYNTHETIC note: email [EMAIL-REDACTED] confirmed.",
+  "masked_at": "2026-09-19T02:15:27.216124+00:00"
+ },
+ {
+  "patient_token": "P-0003",
+  "data_class": "SYNTHETIC",
+  "dob_year": "1935",
+  "age_band": "90+",
+  "encounter_day_index": 111,
+  "encounter_type": "check-in",
+  "notes_masked": "SYNTHETIC note: SSN [SSN-REDACTED] on file, verified.",
+  "masked_at": "2026-09-19T02:15:27.216145+00:00"
+ }
+]

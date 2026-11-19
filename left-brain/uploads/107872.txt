@@ -1,0 +1,1804 @@
+---
+pid: 5428
+cwd: "/Users/pianomanuel"
+command: "DEST=\"/Volumes/1TB EXT USB/OneDrive-Backup-2026-09-03\"\nSRC=\"/Users/pianomanuel/Library/CloudStorage/OneDrive-Personal\"\nmkdir -p \"$DEST\" && rsync -a --progress --exclude='.Trash' --exclude='.DS_Store' --exclude='Icon?' \"$SRC/\" \"$DEST/\" && echo 'RSYNC_OK' && du -sh \"$DEST\" && ls -la \"$DEST\""
+title: "Rsync OneDrive to USB with macOS flags"
+status: failed   
+started_at: 2026-09-03T23:52:45.865Z
+running_for_ms: 388382   
+---
+./
+.849C9593-D756-4E56-8D6E-42412F2A707B
+             63 100%  260.65KB/s   00:00:00 (xfer#1, to-check=1/19392)
+Save tts copy 2.zip
+             63   0%   13042:02:59       41680896   5%   79.49MB/s   00:00:09       91979776  12%   95.77MB/s   00:00:07      142409728  18%   96.18MB/s   00:00:06      194183168  24%   98.73MB/s   00:00:05      249856000  31%  105.22MB/s   00:00:04      310018048  39%  114.75MB/s   00:00:04      367591424  46%  109.81MB/s   00:00:03      427196416  53%  112.89MB/s   00:00:03      485588992  61%  110.17MB/s   00:00:02      543981568  68%  110.71MB/s   00:00:02      601292800  75%  108.38MB/s   00:00:01      664010752  83%  118.80MB/s   00:00:01      723484672  91%  113.26MB/s   00:00:00      785121280  98%  116.80MB/s   00:00:00      799189355 100%   64.12MB/s   00:00:11 (xfer#2, to-check=2/19392)
+Pdfss/
+Pdfss/561a Stand Up Stand Up for Jesus 3 (1).pdf
+      799189355 3286681%  116.88MB/s   596523:14:07          24316 100%    3.64KB/s   00:00:06 (xfer#3, to-check=4/19392)
+Pdfss/Et_resurrexit-a4 3 (1).pdf
+          24316  31%   11.07KB/s   00:00:04          78081 100%   35.53KB/s   00:00:02 (xfer#4, to-check=5/19392)
+Pdfss/Find an Auto Repair Location Near You  Meineke Car Care (3).pdf
+          78081   8%   28.13KB/s   00:00:30         963443 100%  346.21KB/s   00:00:02 (xfer#5, to-check=6/19392)
+Pdfss/How sweet its to be loved by you 4 (1).pdf
+         963443 16187%  914.15KB/s   596523:14:07           5952 100%    5.64KB/s   00:00:01 (xfer#6, to-check=7/19392)
+Pdfss/IMG_0226 (3).pdf
+           5952   4%    6.12KB/s   00:00:20         136832 100%  140.57KB/s   00:00:00 (xfer#7, to-check=8/19392)
+Pdfss/IMG_0233 (1).pdf
+         136832 132%   42.88KB/s   596523:14:07         103326 100%   32.36KB/s   00:00:03 (xfer#8, to-check=9/19392)
+Pdfss/IMG_0233 (2).pdf
+         103326 100%   67.25KB/s   00:00:00         103326 100%   67.20KB/s   00:00:01 (xfer#9, to-check=10/19392)
+Pdfss/IMG_1377 (1).pdf
+         103326   8%   92.62KB/s   00:00:11        1239204 100%    1.07MB/s   00:00:01 (xfer#10, to-check=11/19392)
+Pdfss/IMG_1387 (3).pdf
+        1239204  63%    1.15MB/s   00:00:00        1976042 100%    1.80MB/s   00:00:01 (xfer#11, to-check=12/19392)
+Pdfss/IMG_1388 (1).pdf
+        1976042 140%  640.64KB/s   596523:14:07        1413624 100%  456.10KB/s   00:00:03 (xfer#12, to-check=13/19392)
+Pdfss/IMG_1555 (1).pdf
+        1413624 597%    1.68MB/s   596523:14:07         236594 100%  286.70KB/s   00:00:00 (xfer#13, to-check=14/19392)
+Pdfss/IMG_1610Muppets  (1).pdf
+         236594  11%  184.56KB/s   00:00:10        2153008 100%    1.62MB/s   00:00:01 (xfer#14, to-check=15/19392)
+Pdfss/IMG_1644 (1).pdf
+        2153008  49%  774.24KB/s   00:00:02        4391627 100%    1.52MB/s   00:00:02 (xfer#15, to-check=16/19392)
+Pdfss/IMG_1651 (3).pdf
+        4391627 1645%    4.85MB/s   596523:14:07         266991 100%  300.77KB/s   00:00:00 (xfer#16, to-check=17/19392)
+Pdfss/IMG_1651 (4).pdf
+         266991 100%  291.74KB/s   00:00:00         266991 100%  291.29KB/s   00:00:00 (xfer#17, to-check=18/19392)
+Pdfss/IMG_1651 (5).pdf
+         266991 100%  291.60KB/s   00:00:00         266991 100%  290.99KB/s   00:00:00 (xfer#18, to-check=19/19392)
+Pdfss/IMG_1653 (1).pdf
+         266991 214%  262.09KB/s   596523:14:07         125051 100%  122.46KB/s   00:00:00 (xfer#19, to-check=20/19392)
+Pdfss/IMG_1654 (2).pdf
+         125051  39%  167.90KB/s   00:00:01         321102 100%  427.71KB/s   00:00:00 (xfer#20, to-check=21/19392)
+Pdfss/IMG_1661 (1).pdf
+         321102 205%  222.93KB/s   596523:14:07         156335 100%  108.40KB/s   00:00:01 (xfer#21, to-check=22/19392)
+Pdfss/IMG_1671 (2).pdf
+         156335  74%  168.84KB/s   00:00:00         210581 100%  227.06KB/s   00:00:00 (xfer#22, to-check=23/19392)
+Pdfss/IMG_1671 (3).pdf
+         210581 100%   50.46KB/s   00:00:00         210581 100%   50.44KB/s   00:00:04 (xfer#23, to-check=24/19392)
+Pdfss/IMG_1671 (5).pdf
+         210581 100%  229.91KB/s   00:00:00         210581 100%  228.45KB/s   00:00:00 (xfer#24, to-check=25/19392)
+Pdfss/IMG_1671 (6).pdf
+         210581 100%  226.06KB/s   00:00:00         210581 100%  225.60KB/s   00:00:00 (xfer#25, to-check=26/19392)
+Pdfss/IMG_1671 (7).pdf
+         210581 100%   98.63KB/s   00:00:00         210581 100%   98.54KB/s   00:00:02 (xfer#26, to-check=27/19392)
+Pdfss/IMG_1672 (3).pdf
+         210581 116%  236.80KB/s   596523:14:07         182257 100%  204.57KB/s   00:00:00 (xfer#27, to-check=28/19392)
+Pdfss/IMG_1688 (1).pdf
+         182257 228%   60.96KB/s   596523:14:07          79807 100%   26.68KB/s   00:00:02 (xfer#28, to-check=29/19392)
+Pdfss/RightNow Media (1).pdf
+          79807 106%   60.75KB/s   596523:14:07          75366 100%   57.32KB/s   00:00:01 (xfer#29, to-check=30/19392)
+Pdfss/Rocket Man 5 (1).pdf
+          75366 532%   94.80KB/s   596523:14:07          14159 100%   17.80KB/s   00:00:00 (xfer#30, to-check=31/19392)
+Pdfss/apprightnowmediaorg2 1 (1).pdf
+          14159   5%    5.95KB/s   00:00:41         264494 100%  111.02KB/s   00:00:02 (xfer#31, to-check=32/19392)
+Pdfss/how to draw comics - the marvel way - by stan lee & john buscema (3).pdf
+         264494   1%   94.89KB/s   00:03:21       19855706 100%    6.50MB/s   00:00:02 (xfer#32, to-check=33/19392)
+Pictures(1)/
+Pictures(1)/Camera Roll/
+Pictures(1)/Camera Roll/2026(1)/
+Pictures(1)/Camera Roll/2026(1)/06/
+Pictures(1)/Camera Roll/2026(1)/07/
+Pictures(1)/Camera Roll/2026/
+Pictures(1)/Camera Roll/2026/01/
+Pictures(1)/Camera Roll/2026/02/
+Pictures(1)/Camera Roll/2026/03/
+Pictures(1)/Camera Roll/2026/04/
+Pictures(1)/Camera Roll/2026/04/20260422_132942760_iOS.heic
+       19855706 1650%    8.46MB/s   596523:14:07        1203289 100%  520.95KB/s   00:00:02 (xfer#33, to-check=44/19392)
+Pictures(1)/Camera Roll/2026/04/20260422_192130253_iOS.heic
+        1203289  74%  624.75KB/s   00:00:00        1629039 100%  838.49KB/s   00:00:01 (xfer#34, to-check=45/19392)
+Pictures(1)/Camera Roll/2026/04/20260423_031658000_iOS.jpg
+        1629039 84934%  674.20KB/s   596523:14:07           1918 100%   00:00:02 (xfer#35, to-check=46/19392)
+Pictures(1)/Camera Roll/2026/04/20260423_134941561_iOS.heic
+           1918   0%   00:24:33        1449861 100%  719.88KB/s   00:00:01 (xfer#36, to-check=47/19392)
+Pictures(1)/Camera Roll/2026/04/20260423_135020328_iOS.heic
+        1449861 103%    1.02MB/s   596523:14:07        1408513 100% 1008.68KB/s   00:00:01 (xfer#37, to-check=48/19392)
+Pictures(1)/Camera Roll/2026/04/20260424_182716119_iOS.png
+        1408513  35%  645.62KB/s   00:00:03        3990860 100%    1.76MB/s   00:00:02 (xfer#38, to-check=49/19392)
+Pictures(1)/Camera Roll/2026/04/20260424_182728128_iOS.png
+        3990860 231%    4.17MB/s   596523:14:07        1727057 100%    1.77MB/s   00:00:00 (xfer#39, to-check=50/19392)
+Pictures(1)/Camera Roll/2026/04/20260424_182730070_iOS.png
+        1727057  63%    1.37MB/s   00:00:00        2756737 100%    2.14MB/s   00:00:01 (xfer#40, to-check=51/19392)
+Pictures(1)/Camera Roll/2026/04/20260424_182734171_iOS.png
+        2756737  83%    3.10MB/s   00:00:00        3301729 100%    3.56MB/s   00:00:00 (xfer#41, to-check=52/19392)
+Pictures(1)/Camera Roll/2026/04/20260425_010437000_iOS.jpg
+        3301729 22550%    3.31MB/s   596523:14:07          14642 100%   15.02KB/s   00:00:00 (xfer#42, to-check=53/19392)
+Pictures(1)/Camera Roll/2026/04/20260425_042321653_iOS.heic
+          14642   5%   13.40KB/s   00:00:18         267944 100%  244.85KB/s   00:00:01 (xfer#43, to-check=54/19392)
+Pictures(1)/Camera Roll/2026/04/20260425_133527000_iOS.heic
+         267944  15%  132.71KB/s   00:00:11        1805309 100%  886.74KB/s   00:00:01 (xfer#44, to-check=55/19392)
+Pictures(1)/Camera Roll/2026/04/20260425_140827295_iOS.png
+        1805309 204%    1.94MB/s   596523:14:07         885636 100%  967.91KB/s   00:00:00 (xfer#45, to-check=56/19392)
+Pictures(1)/Camera Roll/2026/04/20260426_145942122_iOS.heic
+         885636 132%  508.56KB/s   596523:14:07         673304 100%  385.79KB/s   00:00:01 (xfer#46, to-check=57/19392)
+Pictures(1)/Camera Roll/2026/04/20260426_151532174_iOS.heic
+         673304  87%  660.78KB/s   00:00:00         773191 100%  753.33KB/s   00:00:01 (xfer#47, to-check=58/19392)
+Pictures(1)/Camera Roll/2026/04/20260426_155252706_iOS.heic
+         773191  55%  416.30KB/s   00:00:01        1409849 100%  752.95KB/s   00:00:01 (xfer#48, to-check=59/19392)
+Pictures(1)/Camera Roll/2026/04/20260428_124356147_iOS.heic
+        1409849  77%  770.22KB/s   00:00:00        1830889 100%  991.07KB/s   00:00:01 (xfer#49, to-check=60/19392)
+Pictures(1)/Camera Roll/2026/04/20260428_221809615_iOS.jpg
+        1830889 184%    1.41MB/s   596523:14:07         992388 100%  779.02KB/s   00:00:01 (xfer#50, to-check=61/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_001313304_iOS.heic
+         992388  98%  349.95KB/s   00:00:00        1008133 100%  354.83KB/s   00:00:02 (xfer#51, to-check=62/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_002928769_iOS.heic
+        1008133  95%  811.58KB/s   00:00:00        1066545 100%  852.87KB/s   00:00:01 (xfer#52, to-check=63/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_002931130_iOS.heic
+        1066545  73%    1.19MB/s   00:00:00        1456082 100%    1.60MB/s   00:00:00 (xfer#53, to-check=64/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_002940269_iOS.heic
+        1456082 168%  704.04KB/s   596523:14:07         865314 100%  417.53KB/s   00:00:02 (xfer#54, to-check=65/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_002953173_iOS.heic
+         865314  67%  405.54KB/s   00:00:01        1287335 100%  599.58KB/s   00:00:02 (xfer#55, to-check=66/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_003002161_iOS.heic
+        1287335 146%  653.10KB/s   596523:14:07         882812 100%  445.93KB/s   00:00:01 (xfer#56, to-check=67/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010145000_iOS.png
+         882812  33%    1.01MB/s   00:00:01        2648367 100%    2.93MB/s   00:00:00 (xfer#57, to-check=68/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010221000_iOS.png
+        2648367  68%    2.31MB/s   00:00:00        3871306 100%    3.28MB/s   00:00:01 (xfer#58, to-check=69/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010352000_iOS.jpg
+        3871306 13990%  600.91KB/s   596523:14:07          27671 100%    4.29KB/s   00:00:06 (xfer#59, to-check=70/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010428000_iOS 1.jpg
+          27671 604%   26.40KB/s   596523:14:07           4585 100%    4.37KB/s   00:00:01 (xfer#60, to-check=71/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010428000_iOS.jpg
+           4585  79%   00:00:01           5824 100%    1.01KB/s   00:00:05 (xfer#61, to-check=72/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010503000_iOS 1.jpg
+           5824  44%    1.87KB/s   00:00:03          13203 100%    4.25KB/s   00:00:03 (xfer#62, to-check=73/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010503000_iOS 2.jpg
+          13203 164%    3.80KB/s   596523:14:07           8049 100%    2.32KB/s   00:00:03 (xfer#63, to-check=74/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010503000_iOS.jpg
+           8049  20%   10.35KB/s   00:00:03          41133 100%   52.83KB/s   00:00:00 (xfer#64, to-check=75/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010538000_iOS 1.jpg
+          41133 453%   40.73KB/s   596523:14:07           9077 100%    8.98KB/s   00:00:00 (xfer#65, to-check=76/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010538000_iOS.jpg
+           9077  19%    3.95KB/s   00:00:09          48497 100%   21.09KB/s   00:00:02 (xfer#66, to-check=77/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010613000_iOS.jpg
+          48497 1971%   58.49KB/s   596523:14:07           2460 100%    2.97KB/s   00:00:00 (xfer#67, to-check=78/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010650000_iOS 1.jpg
+           2460  99%    1.72KB/s   00:00:00           2497 100%    1.74KB/s   00:00:01 (xfer#68, to-check=79/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010650000_iOS.jpg
+           2497  28%    1.84KB/s   00:00:03           8830 100%    6.49KB/s   00:00:01 (xfer#69, to-check=80/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010651000_iOS.jpg
+           8830  61%    4.45KB/s   00:00:01          14558 100%    7.34KB/s   00:00:01 (xfer#70, to-check=81/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010727000_iOS.jpg
+          14558  70%    5.81KB/s   00:00:01          20899 100%    8.34KB/s   00:00:02 (xfer#71, to-check=82/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS 1.jpg
+          20899 390%   20.48KB/s   596523:14:07           5362 100%    5.25KB/s   00:00:00 (xfer#72, to-check=83/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS 2.jpg
+           5362  82%    4.48KB/s   00:00:00           6573 100%    5.49KB/s   00:00:01 (xfer#73, to-check=84/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS 3.jpg
+           6573 594%    5.47KB/s   596523:14:07           1106 100%   00:00:01 (xfer#74, to-check=85/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS 4.jpg
+           1106   9%    1.22KB/s   00:00:08          12303 100%   13.58KB/s   00:00:00 (xfer#75, to-check=86/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS 5.jpg
+          12303 274%    7.41KB/s   596523:14:07           4483 100%    2.70KB/s   00:00:01 (xfer#76, to-check=87/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS 6.jpg
+           4483  10%    3.82KB/s   00:00:10          44212 100%   37.66KB/s   00:00:01 (xfer#77, to-check=88/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010805000_iOS.jpg
+          44212 149%   45.49KB/s   596523:14:07          29720 100%   30.57KB/s   00:00:00 (xfer#78, to-check=89/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010840000_iOS.jpg
+          29720  98%   28.78KB/s   00:00:00          30408 100%   29.43KB/s   00:00:01 (xfer#79, to-check=90/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010911000_iOS.jpg
+          30408  53%   28.75KB/s   00:00:00          57005 100%   53.86KB/s   00:00:01 (xfer#80, to-check=91/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010949000_iOS 1.jpg
+          57005 564%   66.11KB/s   596523:14:07          10112 100%   11.72KB/s   00:00:00 (xfer#81, to-check=92/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_010949000_iOS.jpg
+          10112 167%    9.16KB/s   596523:14:07           6042 100%    5.47KB/s   00:00:01 (xfer#82, to-check=93/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011140000_iOS 1.jpg
+           6042 436%    1.85KB/s   596523:14:07           1387 100%   00:00:03 (xfer#83, to-check=94/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011140000_iOS 2.jpg
+           1387   9%   00:00:18          15206 100%    8.20KB/s   00:00:01 (xfer#84, to-check=95/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011140000_iOS.jpg
+          15206 130%   13.47KB/s   596523:14:07          11687 100%   10.34KB/s   00:00:01 (xfer#85, to-check=96/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011220000_iOS 1.jpg
+          11687 142%    4.41KB/s   596523:14:07           8239 100%    3.11KB/s   00:00:02 (xfer#86, to-check=97/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011220000_iOS 2.jpg
+          10549 100%   12.45MB/s   00:00:00 (xfer#87, to-check=98/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011220000_iOS 3.jpg
+          10549 601%   15.29KB/s   596523:14:07           1755 100%    2.54KB/s   00:00:00 (xfer#88, to-check=99/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011220000_iOS 4.jpg
+           1755 152%    1.49KB/s   596523:14:07           1152 100%   00:00:01 (xfer#89, to-check=100/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011220000_iOS.jpg
+           1152  49%    1.09KB/s   00:00:01           2344 100%    2.22KB/s   00:00:01 (xfer#90, to-check=101/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011256000_iOS 1.jpg
+           2344  16%    2.74KB/s   00:00:04          14323 100%   16.73KB/s   00:00:00 (xfer#91, to-check=102/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011256000_iOS 2.jpg
+          14323  22%    5.29KB/s   00:00:09          66458 100%   24.55KB/s   00:00:02 (xfer#92, to-check=103/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011256000_iOS 3.jpg
+          66458 264%   45.33KB/s   596523:14:07          25216 100%   17.19KB/s   00:00:01 (xfer#93, to-check=104/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011256000_iOS 4.jpg
+          25216  88%   17.64KB/s   00:00:00          28517 100%   19.92KB/s   00:00:01 (xfer#94, to-check=105/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011256000_iOS.jpg
+          28517 604%   23.10KB/s   596523:14:07           4721 100%    3.82KB/s   00:00:01 (xfer#95, to-check=106/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011329000_iOS 1.jpg
+           4721 207%    2.75KB/s   596523:14:07           2285 100%    1.33KB/s   00:00:01 (xfer#96, to-check=107/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011329000_iOS 2.jpg
+           2285  31%    1.68KB/s   00:00:02           7426 100%    5.44KB/s   00:00:01 (xfer#97, to-check=108/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011329000_iOS.jpg
+           7426  90%    6.28KB/s   00:00:00           8236 100%    6.96KB/s   00:00:01 (xfer#98, to-check=109/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011408000_iOS 1.jpg
+           8236   3%    7.32KB/s   00:00:33         259154 100%  230.01KB/s   00:00:01 (xfer#99, to-check=110/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011408000_iOS 2.jpg
+         259154 3713%  155.22KB/s   596523:14:07           6980 100%    4.18KB/s   00:00:01 (xfer#100, to-check=111/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011408000_iOS 3.jpg
+           6980   9%    1.53KB/s   00:00:46          80393 100%   17.61KB/s   00:00:04 (xfer#101, to-check=112/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011408000_iOS.jpg
+          80393 1749%   20.26KB/s   596523:14:07           4597 100%    1.16KB/s   00:00:03 (xfer#102, to-check=113/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011445000_iOS 1.jpg
+           4597  53%    3.97KB/s   00:00:01           8732 100%    7.53KB/s   00:00:01 (xfer#103, to-check=114/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011445000_iOS 2.jpg
+           8732 163%    6.77KB/s   596523:14:07           5352 100%    4.15KB/s   00:00:01 (xfer#104, to-check=115/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011445000_iOS 3.jpg
+           5352  13%    2.49KB/s   00:00:14          42571 100%   19.76KB/s   00:00:02 (xfer#105, to-check=116/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011445000_iOS 4.jpg
+           4439 100%    1.17MB/s   00:00:00 (xfer#106, to-check=117/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011445000_iOS.jpg
+           4439 105%    5.98KB/s   596523:14:07           4226 100%    5.69KB/s   00:00:00 (xfer#107, to-check=118/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011521000_iOS.jpg
+           4226 143%    6.65KB/s   596523:14:07           2958 100%    4.65KB/s   00:00:00 (xfer#108, to-check=119/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011559000_iOS.jpg
+           2958  57%   00:00:03           5172 100%    1.01KB/s   00:00:04 (xfer#109, to-check=120/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011637000_iOS 1.jpg
+           8740 100%    1.10MB/s   00:00:00 (xfer#110, to-check=121/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011637000_iOS 2.jpg
+           8740  89%    7.07KB/s   00:00:00           9815 100%    7.93KB/s   00:00:01 (xfer#111, to-check=122/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011637000_iOS 3.jpg
+           9815  42%    5.96KB/s   00:00:02          23622 100%   14.32KB/s   00:00:01 (xfer#112, to-check=123/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011637000_iOS 4.jpg
+          23622 1667%    8.24KB/s   596523:14:07           1417 100%   00:00:02 (xfer#113, to-check=124/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011637000_iOS 5.jpg
+           8541 100%    2.50MB/s   00:00:00 (xfer#114, to-check=125/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011637000_iOS.jpg
+          62085 100%  130.81KB/s   00:00:00 (xfer#115, to-check=126/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011710000_iOS 1.jpg
+          14891 100%  235.23KB/s   00:00:00 (xfer#116, to-check=127/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011710000_iOS 2.jpg
+          14891   6%   18.09KB/s   00:00:12         252629 100%  305.52KB/s   00:00:00 (xfer#117, to-check=128/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011710000_iOS 3.jpg
+         252629 5866%  308.07KB/s   596523:14:07           4307 100%    5.25KB/s   00:00:00 (xfer#118, to-check=129/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011710000_iOS.jpg
+           4307  13%    1.51KB/s   00:00:18          33630 100%   11.82KB/s   00:00:02 (xfer#119, to-check=130/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011711000_iOS 1.jpg
+          33630 514%   32.41KB/s   596523:14:07           6545 100%    6.30KB/s   00:00:01 (xfer#120, to-check=131/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011711000_iOS.jpg
+           6545 115%    3.35KB/s   596523:14:07           5677 100%    2.90KB/s   00:00:01 (xfer#121, to-check=132/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011750000_iOS.jpg
+          15650 100%   13.96MB/s   00:00:00 (xfer#122, to-check=133/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011828000_iOS 1.jpg
+          15650 141%    9.12KB/s   596523:14:07          11090 100%    6.46KB/s   00:00:01 (xfer#123, to-check=134/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011828000_iOS.jpg
+          11090 159%    4.43KB/s   596523:14:07           6993 100%    2.79KB/s   00:00:02 (xfer#124, to-check=135/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011939000_iOS 1.jpg
+           6993  61%    5.48KB/s   00:00:00          11555 100%    9.04KB/s   00:00:01 (xfer#125, to-check=136/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_011939000_iOS.jpg
+          11555  35%    9.10KB/s   00:00:02          32685 100%   25.71KB/s   00:00:01 (xfer#126, to-check=137/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012052000_iOS.jpg
+          32685 190%   25.00KB/s   596523:14:07          17199 100%   13.15KB/s   00:00:01 (xfer#127, to-check=138/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012053000_iOS 1.jpg
+          17199 250%   18.10KB/s   596523:14:07           6887 100%    7.24KB/s   00:00:00 (xfer#128, to-check=139/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012053000_iOS 2.jpg
+           6887  51%    6.81KB/s   00:00:00          13549 100%   13.38KB/s   00:00:00 (xfer#129, to-check=140/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012053000_iOS.jpg
+          13549 397%   14.70KB/s   596523:14:07           3412 100%    3.70KB/s   00:00:00 (xfer#130, to-check=141/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012131000_iOS 1.jpg
+           3412 291%    2.70KB/s   596523:14:07           1171 100%   00:00:01 (xfer#131, to-check=142/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012131000_iOS 2.jpg
+           1171   3%    1.31KB/s   00:00:33          46261 100%   51.84KB/s   00:00:00 (xfer#132, to-check=143/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012131000_iOS 3.jpg
+          46261 300%   41.55KB/s   596523:14:07          15411 100%   13.83KB/s   00:00:01 (xfer#133, to-check=144/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012131000_iOS.jpg
+           8353 100%    4.37MB/s   00:00:00 (xfer#134, to-check=145/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012207000_iOS 1.jpg
+           8353  45%    5.97KB/s   00:00:01          18685 100%   13.34KB/s   00:00:01 (xfer#135, to-check=146/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012207000_iOS.jpg
+          18685 274%   10.42KB/s   596523:14:07           6813 100%    3.79KB/s   00:00:01 (xfer#136, to-check=147/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012244000_iOS 1.jpg
+           6813 150%    6.26KB/s   596523:14:07           4533 100%    4.16KB/s   00:00:01 (xfer#137, to-check=148/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012244000_iOS 2.jpg
+           4533  65%    4.13KB/s   00:00:00           7023 100%    6.39KB/s   00:00:01 (xfer#138, to-check=149/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012244000_iOS 3.jpg
+          32912 100%  128.25KB/s   00:00:00 (xfer#139, to-check=150/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012244000_iOS.jpg
+          32912  79%    6.23KB/s   00:00:01          41785 100%    7.90KB/s   00:00:05 (xfer#140, to-check=151/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012321000_iOS 1.jpg
+          13374 100%    5.27MB/s   00:00:00 (xfer#141, to-check=152/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012321000_iOS 2.jpg
+          13374  95%   11.28KB/s   00:00:00          14134 100%   11.91KB/s   00:00:01 (xfer#142, to-check=153/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012321000_iOS 3.jpg
+          14134 1085%    5.09KB/s   596523:14:07           1303 100%   00:00:02 (xfer#143, to-check=154/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012321000_iOS.jpg
+           1303   5%   00:02:07          25511 100%    3.64KB/s   00:00:06 (xfer#144, to-check=155/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012438000_iOS 1.jpg
+          25511 221%    5.17KB/s   596523:14:07          11565 100%    2.34KB/s   00:00:04 (xfer#145, to-check=156/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012438000_iOS.jpg
+          11565  35%    9.91KB/s   00:00:02          33040 100%   28.29KB/s   00:00:01 (xfer#146, to-check=157/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012505000_iOS.jpg
+          33040  43%    8.64KB/s   00:00:04          76259 100%   19.94KB/s   00:00:03 (xfer#147, to-check=158/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012733000_iOS 1.jpg
+           9527 100%   25.40KB/s   00:00:00 (xfer#148, to-check=159/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012733000_iOS.jpg
+           9527   8%    3.58KB/s   00:00:30         121928 100%   45.76KB/s   00:00:02 (xfer#149, to-check=160/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012843000_iOS.jpg
+         121928 3878%   80.06KB/s   596523:14:07           3144 100%    2.06KB/s   00:00:01 (xfer#150, to-check=161/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012922000_iOS 1.jpg
+           3144   5%    2.99KB/s   00:00:19          63637 100%   60.33KB/s   00:00:01 (xfer#151, to-check=162/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_012922000_iOS.jpg
+           4011 100%    2.50MB/s   00:00:00 (xfer#152, to-check=163/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013151000_iOS.jpg
+           4011   0%    3.98KB/s   00:10:59        2688774 100%    2.54MB/s   00:00:01 (xfer#153, to-check=164/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013157000_iOS.jpg
+        2688774 15058%    2.99MB/s   596523:14:07          17856 100%   20.28KB/s   00:00:00 (xfer#154, to-check=165/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013231000_iOS 1.jpg
+          17856 411%   10.86KB/s   596523:14:07           4341 100%    2.64KB/s   00:00:01 (xfer#155, to-check=166/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013231000_iOS 2.jpg
+           4341  50%    3.60KB/s   00:00:01           8720 100%    7.22KB/s   00:00:01 (xfer#156, to-check=167/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013231000_iOS.jpg
+           8720 235%    7.50KB/s   596523:14:07           3713 100%    3.19KB/s   00:00:01 (xfer#157, to-check=168/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 1.jpg
+           3713  64%    3.95KB/s   00:00:00           5783 100%    6.15KB/s   00:00:00 (xfer#158, to-check=169/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 10.jpg
+           5783 588%    4.41KB/s   596523:14:07            984 100%   00:00:01 (xfer#159, to-check=170/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 2.jpg
+            984   1%   00:02:58         131071 100%   94.66KB/s   00:00:01 (xfer#160, to-check=171/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 3.jpg
+         131071 3822%  121.03KB/s   596523:14:07           3429 100%    3.16KB/s   00:00:01 (xfer#161, to-check=172/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 5.jpg
+           3429  85%    2.52KB/s   00:00:00           4017 100%    2.95KB/s   00:00:01 (xfer#162, to-check=173/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 6.jpg
+           4017  13%    2.64KB/s   00:00:09          29804 100%   19.60KB/s   00:00:01 (xfer#163, to-check=174/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 7.jpg
+          29804 2187%   36.75KB/s   596523:14:07           1363 100%    1.68KB/s   00:00:00 (xfer#164, to-check=175/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 8.jpg
+           1363 112%   596523:14:07           1218 100%   00:00:05 (xfer#165, to-check=176/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS 9.jpg
+           1218  34%   00:00:08           3576 100%   00:00:04 (xfer#166, to-check=177/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013310000_iOS.jpg
+           3576  82%    4.03KB/s   00:00:00           4340 100%    4.88KB/s   00:00:00 (xfer#167, to-check=178/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013350000_iOS 1.jpg
+           4340 349%    3.22KB/s   596523:14:07           1244 100%   00:00:01 (xfer#168, to-check=179/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013350000_iOS 2.jpg
+           1244  19%    1.37KB/s   00:00:03           6411 100%    7.00KB/s   00:00:00 (xfer#169, to-check=180/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013350000_iOS 3.jpg
+           6411  21%    7.82KB/s   00:00:02          30180 100%   36.77KB/s   00:00:00 (xfer#170, to-check=181/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013350000_iOS 4.jpg
+          30180 105%   25.77KB/s   596523:14:07          28631 100%   24.42KB/s   00:00:01 (xfer#171, to-check=182/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013350000_iOS 5.jpg
+          28631 1904%   24.48KB/s   596523:14:07           1504 100%    1.29KB/s   00:00:01 (xfer#172, to-check=183/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013350000_iOS.jpg
+           3657 100%    2.90MB/s   00:00:00 (xfer#173, to-check=184/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013506000_iOS.jpg
+           3657 117%    4.36KB/s   596523:14:07           3132 100%    3.73KB/s   00:00:00 (xfer#174, to-check=185/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013507000_iOS 1.jpg
+           3132 280%    2.66KB/s   596523:14:07           1117 100%   00:00:01 (xfer#175, to-check=186/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013507000_iOS 2.jpg
+           1117  11%   00:00:09           9854 100%    8.24KB/s   00:00:01 (xfer#176, to-check=187/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013507000_iOS 3.jpg
+           9854   7%   10.12KB/s   00:00:12         141040 100%  144.10KB/s   00:00:00 (xfer#177, to-check=188/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013507000_iOS 4.jpg
+         141040 671%  101.75KB/s   596523:14:07          21009 100%   15.14KB/s   00:00:01 (xfer#178, to-check=189/19392)
+Pictures(1)/Camera Roll/2026/04/20260501_013507000_iOS.jpg
+          15703 100%    8.37MB/s   00:00:00 (xfer#179, to-check=190/19392)
+Pictures(1)/Camera Roll/2026/05/
+Pictures(1)/Camera Roll/2026/05/20260501_044125872_iOS.heic
+         996712 100%  105.06MB/s   00:00:00 (xfer#180, to-check=192/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_190357000_iOS.jpg
+          73877 100%   31.14MB/s   00:00:00 (xfer#181, to-check=193/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 1.jpg
+           6136 100%   25.88KB/s   00:00:00 (xfer#182, to-check=194/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 2.jpg
+           2000 100%   11.92MB/s   00:00:00 (xfer#183, to-check=195/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 3.jpg
+           1354 100%   12.28MB/s   00:00:00 (xfer#184, to-check=196/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 4.jpg
+          19515 100%    3.18MB/s   00:00:00 (xfer#185, to-check=197/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 5.jpg
+          59333 100%   19.00MB/s   00:00:00 (xfer#186, to-check=198/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 6.jpg
+          95786 100%   30.76MB/s   00:00:00 (xfer#187, to-check=199/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS 7.jpg
+           7306 100%  294.92KB/s   00:00:00 (xfer#188, to-check=200/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214355000_iOS.jpg
+          48849 100%   44.08MB/s   00:00:00 (xfer#189, to-check=201/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 1.jpg
+           1685 100%   29.18MB/s   00:00:00 (xfer#190, to-check=202/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 2.jpg
+           9850 100%    3.81MB/s   00:00:00 (xfer#191, to-check=203/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 3.jpg
+           1119 100%   21.31MB/s   00:00:00 (xfer#192, to-check=204/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 4.jpg
+           1333 100%   28.21MB/s   00:00:00 (xfer#193, to-check=205/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 5.jpg
+            974 100%   23.19MB/s   00:00:00 (xfer#194, to-check=206/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 6.jpg
+         413666 100%   28.72MB/s   00:00:00 (xfer#195, to-check=207/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS 7.jpg
+           6984 100%    7.19MB/s   00:00:00 (xfer#196, to-check=208/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214545000_iOS.jpg
+          35690 100%   18.53MB/s   00:00:00 (xfer#197, to-check=209/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214709000_iOS 1.jpg
+         225443 100%  133.62MB/s   00:00:00 (xfer#198, to-check=210/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214709000_iOS 2.jpg
+           9768 100%  540.27KB/s   00:00:00 (xfer#199, to-check=211/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214709000_iOS 3.jpg
+         152080 100%   13.81MB/s   00:00:00 (xfer#200, to-check=212/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214709000_iOS.jpg
+        2785992 100%   78.70MB/s   00:00:00 (xfer#201, to-check=213/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214710000_iOS 1.jpg
+        2502643 100%    7.81MB/s   00:00:00 (xfer#202, to-check=214/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214710000_iOS.jpg
+          81510 100%    3.36MB/s   00:00:00 (xfer#203, to-check=215/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_214815000_iOS.jpg
+           9720 100%    5.60MB/s   00:00:00 (xfer#204, to-check=216/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_215111000_iOS 1.jpg
+           8370 100%    5.81MB/s   00:00:00 (xfer#205, to-check=217/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_215111000_iOS.jpg
+          30821 100%   35.28MB/s   00:00:00 (xfer#206, to-check=218/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_215155000_iOS.jpg
+          48347 100%   17.53MB/s   00:00:00 (xfer#207, to-check=219/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_220357000_iOS.jpg
+          48347  11%   41.54KB/s   00:00:09         441987 100%  378.20KB/s   00:00:01 (xfer#208, to-check=220/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_220911000_iOS.jpg
+         584229 100%  172.29MB/s   00:00:00 (xfer#209, to-check=221/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221141000_iOS 1.jpg
+           5088 100%    4.68MB/s   00:00:00 (xfer#210, to-check=222/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221141000_iOS.jpg
+          12009 100%   14.72MB/s   00:00:00 (xfer#211, to-check=223/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 1.jpg
+          12009  52%   10.41KB/s   00:00:01          22944 100%   19.89KB/s   00:00:01 (xfer#212, to-check=224/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 10.jpg
+           1185 100%   19.51MB/s   00:00:00 (xfer#213, to-check=225/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 12.jpg
+         184469 100%   72.28MB/s   00:00:00 (xfer#214, to-check=226/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 13.jpg
+           4084 100%   62.83MB/s   00:00:00 (xfer#215, to-check=227/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 14.jpg
+           5460 100%    6.24MB/s   00:00:00 (xfer#216, to-check=228/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 15.jpg
+           1036 100%  839.62KB/s   00:00:00 (xfer#217, to-check=229/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 16.jpg
+           3159 100%   48.60MB/s   00:00:00 (xfer#218, to-check=230/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 17.jpg
+          19458 100%    7.62MB/s   00:00:00 (xfer#219, to-check=231/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 18.jpg
+          15760 100%   20.04MB/s   00:00:00 (xfer#220, to-check=232/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 19.jpg
+           2273 100%   40.95MB/s   00:00:00 (xfer#221, to-check=233/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 2.jpg
+          70465 100%   32.17MB/s   00:00:00 (xfer#222, to-check=234/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 20.jpg
+           1178 100%   21.61MB/s   00:00:00 (xfer#223, to-check=235/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 21.jpg
+          12647 100%    3.37MB/s   00:00:00 (xfer#224, to-check=236/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 22.jpg
+          15848 100%    9.09MB/s   00:00:00 (xfer#225, to-check=237/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 24.jpg
+          36371 100%   52.54MB/s   00:00:00 (xfer#226, to-check=238/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 25.jpg
+           1596 100%   30.99MB/s   00:00:00 (xfer#227, to-check=239/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 26.jpg
+           5134 100%    6.51MB/s   00:00:00 (xfer#228, to-check=240/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 27.jpg
+          18758 100%   14.03MB/s   00:00:00 (xfer#229, to-check=241/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 28.jpg
+           4423 100%   84.25MB/s   00:00:00 (xfer#230, to-check=242/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 29.jpg
+           3215 100%    4.31MB/s   00:00:00 (xfer#231, to-check=243/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 3.jpg
+           3215  71%    3.25KB/s   00:00:00           4540 100%    4.58KB/s   00:00:00 (xfer#232, to-check=244/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 30.jpg
+           1378 100%    3.70MB/s   00:00:00 (xfer#233, to-check=245/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 4.jpg
+           1180 100%  424.61KB/s   00:00:00 (xfer#234, to-check=246/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 5.jpg
+           1731 100%    5.34MB/s   00:00:00 (xfer#235, to-check=247/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 7.jpg
+           2179 100%  520.90KB/s   00:00:00 (xfer#236, to-check=248/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 8.jpg
+           5723 100%  319.49KB/s   00:00:00 (xfer#237, to-check=249/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS 9.jpg
+           1205 100%  297.99KB/s   00:00:00 (xfer#238, to-check=250/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221142000_iOS.jpg
+           5204 100%    2.00MB/s   00:00:00 (xfer#239, to-check=251/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 1.jpg
+          13282 100%    3.08MB/s   00:00:00 (xfer#240, to-check=252/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 10.jpg
+           4121 100%    3.75MB/s   00:00:00 (xfer#241, to-check=253/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 2.jpg
+           8561 100%    2.45MB/s   00:00:00 (xfer#242, to-check=254/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 3.jpg
+          13085 100%    7.93MB/s   00:00:00 (xfer#243, to-check=255/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 4.jpg
+           5533 100%   31.44MB/s   00:00:00 (xfer#244, to-check=256/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 5.jpg
+           5395 100%    5.96MB/s   00:00:00 (xfer#245, to-check=257/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 6.jpg
+          14301 100%    7.32MB/s   00:00:00 (xfer#246, to-check=258/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 7.jpg
+           9559 100%   10.64MB/s   00:00:00 (xfer#247, to-check=259/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 8.jpg
+           8701 100%    6.70MB/s   00:00:00 (xfer#248, to-check=260/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS 9.jpg
+           5993 100%   68.10MB/s   00:00:00 (xfer#249, to-check=261/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221148000_iOS.jpg
+           1120 100%    1.72MB/s   00:00:00 (xfer#250, to-check=262/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS 1.jpg
+          16258 100%   10.36MB/s   00:00:00 (xfer#251, to-check=263/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS 2.jpg
+           6134 100%   20.03MB/s   00:00:00 (xfer#252, to-check=264/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS 3.jpg
+           5111 100%   81.45MB/s   00:00:00 (xfer#253, to-check=265/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS 4.jpg
+           4024 100%    6.13MB/s   00:00:00 (xfer#254, to-check=266/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS 5.jpg
+           7008 100%    5.79MB/s   00:00:00 (xfer#255, to-check=267/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS 6.jpg
+           3415 100%   58.13MB/s   00:00:00 (xfer#256, to-check=268/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221149000_iOS.jpg
+           5151 100%   10.26MB/s   00:00:00 (xfer#257, to-check=269/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221216000_iOS.jpg
+          55870 100%   38.64MB/s   00:00:00 (xfer#258, to-check=270/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 1.jpg
+           4827 100%   74.26MB/s   00:00:00 (xfer#259, to-check=271/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 10.jpg
+          18979 100%    8.79MB/s   00:00:00 (xfer#260, to-check=272/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 11.jpg
+          81471 100%   87.79MB/s   00:00:00 (xfer#261, to-check=273/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 2.jpg
+           1390 100%   18.41MB/s   00:00:00 (xfer#262, to-check=274/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 3.jpg
+           1485 100%   18.17MB/s   00:00:00 (xfer#263, to-check=275/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 4.jpg
+           3346 100%    2.91MB/s   00:00:00 (xfer#264, to-check=276/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 5.jpg
+           1456 100%    2.21MB/s   00:00:00 (xfer#265, to-check=277/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 6.jpg
+          20512 100%    7.59MB/s   00:00:00 (xfer#266, to-check=278/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 7.jpg
+          22277 100%   11.82MB/s   00:00:00 (xfer#267, to-check=279/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 8.jpg
+           6745 100%    8.80MB/s   00:00:00 (xfer#268, to-check=280/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS 9.jpg
+          20157 100%   32.30MB/s   00:00:00 (xfer#269, to-check=281/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS.gif
+          64390 100%   90.06MB/s   00:00:00 (xfer#270, to-check=282/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221224000_iOS.jpg
+           6502 100%   10.47MB/s   00:00:00 (xfer#271, to-check=283/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221226000_iOS 1.jpg
+           6752 100%   11.42MB/s   00:00:00 (xfer#272, to-check=284/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221226000_iOS 2.jpg
+           4674 100%   68.74MB/s   00:00:00 (xfer#273, to-check=285/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221226000_iOS 3.jpg
+           4316 100%    8.38MB/s   00:00:00 (xfer#274, to-check=286/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221226000_iOS.jpg
+           2336 100%    4.52MB/s   00:00:00 (xfer#275, to-check=287/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 1.jpg
+         137747 100%   83.09MB/s   00:00:00 (xfer#276, to-check=288/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 10.jpg
+          20068 100%   32.67MB/s   00:00:00 (xfer#277, to-check=289/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 11.jpg
+         291391 100%   51.79MB/s   00:00:00 (xfer#278, to-check=290/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 12.jpg
+           4318 100%   69.93MB/s   00:00:00 (xfer#279, to-check=291/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 13.jpg
+          55922 100%   39.95MB/s   00:00:00 (xfer#280, to-check=292/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 14.jpg
+           2204 100%   37.51MB/s   00:00:00 (xfer#281, to-check=293/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 15.jpg
+          14830 100%   10.37MB/s   00:00:00 (xfer#282, to-check=294/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 16.jpg
+          14154 100%   19.50MB/s   00:00:00 (xfer#283, to-check=295/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 17.jpg
+           2032 100%   34.01MB/s   00:00:00 (xfer#284, to-check=296/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 18.jpg
+          35957 100%   19.85MB/s   00:00:00 (xfer#285, to-check=297/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 19.jpg
+           4344 100%   54.47MB/s   00:00:00 (xfer#286, to-check=298/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 2.jpg
+           2488 100%    2.74MB/s   00:00:00 (xfer#287, to-check=299/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 20.jpg
+           4967 100%    7.57MB/s   00:00:00 (xfer#288, to-check=300/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 21.jpg
+           4967  19%    4.36KB/s   00:00:04          25758 100%   22.57KB/s   00:00:01 (xfer#289, to-check=301/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 22.jpg
+         194938 100%   30.08MB/s   00:00:00 (xfer#290, to-check=302/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 23.jpg
+          10698 100%    6.28MB/s   00:00:00 (xfer#291, to-check=303/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 24.jpg
+           1105 100%  823.82KB/s   00:00:00 (xfer#292, to-check=304/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 25.jpg
+           2645 100%    2.88MB/s   00:00:00 (xfer#293, to-check=305/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 26.jpg
+          22419 100%   16.37MB/s   00:00:00 (xfer#294, to-check=306/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 27.jpg
+           8562 100%    5.45MB/s   00:00:00 (xfer#295, to-check=307/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 28.jpg
+           6774 100%    5.06MB/s   00:00:00 (xfer#296, to-check=308/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 29.jpg
+           2371 100%    1.89MB/s   00:00:00 (xfer#297, to-check=309/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 3.jpg
+           2371   6%    2.91KB/s   00:00:12          40508 100%   49.67KB/s   00:00:00 (xfer#298, to-check=310/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 30.jpg
+           5963 100%   62.44MB/s   00:00:00 (xfer#299, to-check=311/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 31.jpg
+          97223 100%   40.30MB/s   00:00:00 (xfer#300, to-check=312/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 32.jpg
+           8260 100%    9.98MB/s   00:00:00 (xfer#301, to-check=313/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 33.jpg
+           7986 100%    7.37MB/s   00:00:00 (xfer#302, to-check=314/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 34.jpg
+           7986  83%    9.10KB/s   00:00:00           9675 100%   11.02KB/s   00:00:00 (xfer#303, to-check=315/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 35.jpg
+           9675 338%   10.47KB/s   596523:14:07           2859 100%    3.09KB/s   00:00:00 (xfer#304, to-check=316/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 36.jpg
+          12029 100%    8.25MB/s   00:00:00 (xfer#305, to-check=317/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 37.jpg
+           5462 100%    6.64MB/s   00:00:00 (xfer#306, to-check=318/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 38.jpg
+          15767 100%    8.37MB/s   00:00:00 (xfer#307, to-check=319/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 39.jpg
+          12410 100%   21.43MB/s   00:00:00 (xfer#308, to-check=320/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 4.jpg
+          93878 100%   74.61MB/s   00:00:00 (xfer#309, to-check=321/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 40.jpg
+           8104 100%   11.07MB/s   00:00:00 (xfer#310, to-check=322/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 41.jpg
+           3340 100%    8.21MB/s   00:00:00 (xfer#311, to-check=323/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 43.jpg
+          16027 100%   12.90MB/s   00:00:00 (xfer#312, to-check=324/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 44.jpg
+          10237 100%   19.41MB/s   00:00:00 (xfer#313, to-check=325/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 45.jpg
+           9872 100%   11.27MB/s   00:00:00 (xfer#314, to-check=326/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 46.jpg
+           1358 100%    2.91MB/s   00:00:00 (xfer#315, to-check=327/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 47.jpg
+           3056 100%    8.83MB/s   00:00:00 (xfer#316, to-check=328/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 48.jpg
+           4181 100%    5.31MB/s   00:00:00 (xfer#317, to-check=329/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 49.jpg
+          13345 100%   11.19MB/s   00:00:00 (xfer#318, to-check=330/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 5.jpg
+          10238 100%   19.68MB/s   00:00:00 (xfer#319, to-check=331/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 50.jpg
+           8644 100%   17.03MB/s   00:00:00 (xfer#320, to-check=332/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 51.jpg
+           2607 100%    6.72MB/s   00:00:00 (xfer#321, to-check=333/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 52.jpg
+           5688 100%   14.91MB/s   00:00:00 (xfer#322, to-check=334/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 53.jpg
+           3360 100%    4.40MB/s   00:00:00 (xfer#323, to-check=335/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 54.jpg
+          17600 100%   23.78MB/s   00:00:00 (xfer#324, to-check=336/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 55.jpg
+           9962 100%   21.69MB/s   00:00:00 (xfer#325, to-check=337/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 56.jpg
+           4925 100%    9.97MB/s   00:00:00 (xfer#326, to-check=338/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 57.jpg
+          53805 100%   44.47MB/s   00:00:00 (xfer#327, to-check=339/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 6.jpg
+           4501 100%    8.92MB/s   00:00:00 (xfer#328, to-check=340/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 7.jpg
+           1167 100%    1.29MB/s   00:00:00 (xfer#329, to-check=341/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 8.jpg
+           5541 100%   19.30KB/s   00:00:00 (xfer#330, to-check=342/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS 9.jpg
+           4469 100%    8.95MB/s   00:00:00 (xfer#331, to-check=343/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221227000_iOS.jpg
+           5951 100%    5.88MB/s   00:00:00 (xfer#332, to-check=344/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 1.jpg
+         109267 100%   43.40MB/s   00:00:00 (xfer#333, to-check=345/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 2.jpg
+           5276 100%   86.85MB/s   00:00:00 (xfer#334, to-check=346/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 3.jpg
+           4192 100%  767.91KB/s   00:00:00 (xfer#335, to-check=347/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 4.jpg
+          10952 100%    3.54MB/s   00:00:00 (xfer#336, to-check=348/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 5.jpg
+          66392 100%   68.68MB/s   00:00:00 (xfer#337, to-check=349/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 6.jpg
+           2586 100%   46.39MB/s   00:00:00 (xfer#338, to-check=350/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 7.jpg
+           3320 100%   63.24MB/s   00:00:00 (xfer#339, to-check=351/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 8.jpg
+           3320  12%    4.33KB/s   00:00:05          27113 100%   35.35KB/s   00:00:00 (xfer#340, to-check=352/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS 9.jpg
+          27113 498%   29.04KB/s   596523:14:07           5441 100%    5.83KB/s   00:00:00 (xfer#341, to-check=353/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221229000_iOS.jpg
+           1357 100%    2.60MB/s   00:00:00 (xfer#342, to-check=354/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221300000_iOS.jp2
+          91622 100%   37.04MB/s   00:00:00 (xfer#343, to-check=355/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 1.jpg
+          91622 442%   75.64KB/s   596523:14:07          20706 100%   17.07KB/s   00:00:01 (xfer#344, to-check=356/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 10.jpg
+          12411 100%    3.33MB/s   00:00:00 (xfer#345, to-check=357/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 11.jpg
+           9802 100%    1.56MB/s   00:00:00 (xfer#346, to-check=358/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 12.jpg
+          80530 100%   34.64MB/s   00:00:00 (xfer#347, to-check=359/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 13.jpg
+          10076 100%    3.78MB/s   00:00:00 (xfer#348, to-check=360/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 14.jpg
+          21445 100%   14.44MB/s   00:00:00 (xfer#349, to-check=361/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 15.jpg
+           4569 100%   59.73MB/s   00:00:00 (xfer#350, to-check=362/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 16.jpg
+          35844 100%   16.63MB/s   00:00:00 (xfer#351, to-check=363/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 17.jpg
+           7360 100%    8.15MB/s   00:00:00 (xfer#352, to-check=364/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 19.jpg
+          11013 100%    5.95MB/s   00:00:00 (xfer#353, to-check=365/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 2.jpg
+          12632 100%    6.17MB/s   00:00:00 (xfer#354, to-check=366/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 3.jpg
+          12861 100%   14.72MB/s   00:00:00 (xfer#355, to-check=367/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 5.jpg
+           8627 100%   14.08MB/s   00:00:00 (xfer#356, to-check=368/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 6.jpg
+          10296 100%    9.46MB/s   00:00:00 (xfer#357, to-check=369/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 7.jpg
+          65170 100%   47.52MB/s   00:00:00 (xfer#358, to-check=370/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 8.jpg
+          11985 100%   15.40MB/s   00:00:00 (xfer#359, to-check=371/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS 9.jpg
+           7908 100%   12.53MB/s   00:00:00 (xfer#360, to-check=372/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221313000_iOS.jpg
+          22741 100%   28.06MB/s   00:00:00 (xfer#361, to-check=373/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221344000_iOS 1.jpg
+          19617 100%   31.65MB/s   00:00:00 (xfer#362, to-check=374/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221344000_iOS 2.jpg
+          20999 100%   16.16MB/s   00:00:00 (xfer#363, to-check=375/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221344000_iOS.jpg
+         382605 100%  183.00MB/s   00:00:00 (xfer#364, to-check=376/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 1.jpg
+          17038 100%   19.92MB/s   00:00:00 (xfer#365, to-check=377/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 10.jpg
+          35367 100%   49.74MB/s   00:00:00 (xfer#366, to-check=378/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 11.jpg
+           6317 100%   12.53MB/s   00:00:00 (xfer#367, to-check=379/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 12.jpg
+          11917 100%    9.56MB/s   00:00:00 (xfer#368, to-check=380/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 13.jpg
+          10851 100%   17.54MB/s   00:00:00 (xfer#369, to-check=381/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 14.jpg
+          99507 100%  112.85MB/s   00:00:00 (xfer#370, to-check=382/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 15.jpg
+           7704 100%    8.95MB/s   00:00:00 (xfer#371, to-check=383/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 16.jpg
+           9561 100%   17.01MB/s   00:00:00 (xfer#372, to-check=384/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 2.jpg
+          16409 100%   16.63MB/s   00:00:00 (xfer#373, to-check=385/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 3.jpg
+          12529 100%   20.79MB/s   00:00:00 (xfer#374, to-check=386/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 4.jpg
+          28238 100%   49.50MB/s   00:00:00 (xfer#375, to-check=387/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 5.jpg
+           5387 100%   93.28MB/s   00:00:00 (xfer#376, to-check=388/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 6.jpg
+           5945 100%   10.02MB/s   00:00:00 (xfer#377, to-check=389/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 7.jpg
+          27457 100%   18.88MB/s   00:00:00 (xfer#378, to-check=390/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 8.jpg
+           9749 100%   16.11MB/s   00:00:00 (xfer#379, to-check=391/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS 9.jpg
+           4546 100%   69.94MB/s   00:00:00 (xfer#380, to-check=392/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221356000_iOS.jpg
+           1829 100%    3.63MB/s   00:00:00 (xfer#381, to-check=393/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221435000_iOS.jpg
+         129011 100%   77.62MB/s   00:00:00 (xfer#382, to-check=394/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221436000_iOS 1.jpg
+         143829 100%   99.33MB/s   00:00:00 (xfer#383, to-check=395/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221436000_iOS.jpg
+          93245 100%   79.75MB/s   00:00:00 (xfer#384, to-check=396/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221534000_iOS.jpg
+         271141 100%  160.23MB/s   00:00:00 (xfer#385, to-check=397/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221534000_iOS.png
+        2605498 100%  120.72MB/s   00:00:00 (xfer#386, to-check=398/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221535000_iOS 1.jpg
+          70676 100%   48.67MB/s   00:00:00 (xfer#387, to-check=399/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221535000_iOS 2.jpg
+          59879 100%   42.05MB/s   00:00:00 (xfer#388, to-check=400/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221535000_iOS.jpg
+          94640 100%   67.50MB/s   00:00:00 (xfer#389, to-check=401/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221619000_iOS.jpg
+          87395 100%   50.70MB/s   00:00:00 (xfer#390, to-check=402/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221619000_iOS.png
+        1270493 100%  115.70MB/s   00:00:00 (xfer#391, to-check=403/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221623000_iOS 1.jpg
+         112565 100%   78.06MB/s   00:00:00 (xfer#392, to-check=404/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221623000_iOS.jpg
+         127086 100%   89.51MB/s   00:00:00 (xfer#393, to-check=405/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221715000_iOS.jpg
+          43147 100%   20.89MB/s   00:00:00 (xfer#394, to-check=406/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221801000_iOS 1.jpg
+          12660 100%    2.02MB/s   00:00:00 (xfer#395, to-check=407/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221801000_iOS.jpg
+          17475 100%   12.73MB/s   00:00:00 (xfer#396, to-check=408/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_221847000_iOS.jpg
+           6485 100%   13.13MB/s   00:00:00 (xfer#397, to-check=409/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223159000_iOS 1.jpg
+          57422 100%   38.29MB/s   00:00:00 (xfer#398, to-check=410/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223159000_iOS.jpg
+          82930 100%   50.06MB/s   00:00:00 (xfer#399, to-check=411/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223248000_iOS 1.jpg
+          18276 100%   25.37MB/s   00:00:00 (xfer#400, to-check=412/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223248000_iOS 2.jpg
+          15076 100%   25.59MB/s   00:00:00 (xfer#401, to-check=413/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223248000_iOS 3.jpg
+          70139 100%   79.25MB/s   00:00:00 (xfer#402, to-check=414/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223248000_iOS 4.jpg
+          48726 100%   68.82MB/s   00:00:00 (xfer#403, to-check=415/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223248000_iOS 5.jpg
+          46349 100%   64.71MB/s   00:00:00 (xfer#404, to-check=416/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223248000_iOS.jpg
+         105141 100%   60.51MB/s   00:00:00 (xfer#405, to-check=417/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223429000_iOS 1.jpg
+         215928 100%  108.32MB/s   00:00:00 (xfer#406, to-check=418/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223429000_iOS 2.jpg
+          21009 100%   29.29MB/s   00:00:00 (xfer#407, to-check=419/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223429000_iOS.jpg
+           7776 100%   17.82MB/s   00:00:00 (xfer#408, to-check=420/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223515000_iOS 1.jpg
+          38377 100%   37.04MB/s   00:00:00 (xfer#409, to-check=421/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223515000_iOS 2.jpg
+          38384 100%   41.22MB/s   00:00:00 (xfer#410, to-check=422/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223515000_iOS.jpg
+          37841 100%   22.87MB/s   00:00:00 (xfer#411, to-check=423/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223804000_iOS 1.jpg
+         103370 100%   66.56MB/s   00:00:00 (xfer#412, to-check=424/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223804000_iOS 2.jpg
+          47564 100%   59.45MB/s   00:00:00 (xfer#413, to-check=425/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223804000_iOS 3.jpg
+         104030 100%   73.49MB/s   00:00:00 (xfer#414, to-check=426/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223804000_iOS.jpg
+          36557 100%   43.35MB/s   00:00:00 (xfer#415, to-check=427/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223804000_iOS.png
+          10073 100%   19.81MB/s   00:00:00 (xfer#416, to-check=428/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS 1.jpg
+          60242 100%   48.82MB/s   00:00:00 (xfer#417, to-check=429/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS 2.jpg
+          41972 100%   38.19MB/s   00:00:00 (xfer#418, to-check=430/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS 3.jpg
+          62661 100%   58.48MB/s   00:00:00 (xfer#419, to-check=431/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS 4.jpg
+          57606 100%   59.07MB/s   00:00:00 (xfer#420, to-check=432/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS 5.jpg
+         186069 100%  149.48MB/s   00:00:00 (xfer#421, to-check=433/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS 6.jpg
+          17621 100%   29.89MB/s   00:00:00 (xfer#422, to-check=434/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_223945000_iOS.jpg
+         384998 100%  145.46MB/s   00:00:00 (xfer#423, to-check=435/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224145000_iOS.jpg
+         307815 100%    1.36MB/s   00:00:00 (xfer#424, to-check=436/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224146000_iOS 1.jpg
+         205973 100%  116.22MB/s   00:00:00 (xfer#425, to-check=437/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224146000_iOS 2.jpg
+          35384 100%   22.92MB/s   00:00:00 (xfer#426, to-check=438/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224146000_iOS 3.jpg
+          32629 100%   26.24MB/s   00:00:00 (xfer#427, to-check=439/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224146000_iOS 4.jpg
+         221994 100%    5.49MB/s   00:00:00 (xfer#428, to-check=440/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224146000_iOS.jpg
+         431618 100%    8.64MB/s   00:00:00 (xfer#429, to-check=441/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224151000_iOS 1.jpg
+          52469 100%   58.94MB/s   00:00:00 (xfer#430, to-check=442/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224151000_iOS.jpg
+         332171 100%  142.38MB/s   00:00:00 (xfer#431, to-check=443/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224155000_iOS 1.jpg
+         794296 100%  165.79MB/s   00:00:00 (xfer#432, to-check=444/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224155000_iOS.jpg
+          59018 100%  237.12KB/s   00:00:00 (xfer#433, to-check=445/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224205000_iOS.jpg
+          59018  17%   89.33KB/s   00:00:03         351322 100%  529.26KB/s   00:00:00 (xfer#434, to-check=446/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224332000_iOS.jpg
+          55924 100%   32.48MB/s   00:00:00 (xfer#435, to-check=447/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224333000_iOS.jpg
+          29618 100%   33.79MB/s   00:00:00 (xfer#436, to-check=448/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224804000_iOS.jpg
+          28313 100%   34.27MB/s   00:00:00 (xfer#437, to-check=449/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_224929000_iOS.jpg
+           5900 100%    7.02MB/s   00:00:00 (xfer#438, to-check=450/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231623000_iOS.jpg
+         151001 100%   55.58MB/s   00:00:00 (xfer#439, to-check=451/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231705000_iOS 1.jpg
+        2350660 100%  109.04MB/s   00:00:00 (xfer#440, to-check=452/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231705000_iOS.jpg
+         524847 100%  153.96MB/s   00:00:00 (xfer#441, to-check=453/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231705000_iOS.tiff
+        2038852 100%  143.82MB/s   00:00:00 (xfer#442, to-check=454/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 1.jpg
+          46731 100%    2.97MB/s   00:00:00 (xfer#443, to-check=455/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 2.jpg
+           6953 100%  410.37KB/s   00:00:00 (xfer#444, to-check=456/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 3.jpg
+          10171 100%   23.59KB/s   00:00:00 (xfer#445, to-check=457/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 4.jpg
+           5051 100%   56.59MB/s   00:00:00 (xfer#446, to-check=458/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 5.jpg
+          13619 100%    9.24MB/s   00:00:00 (xfer#447, to-check=459/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 6.jpg
+        2382668 100%  109.76MB/s   00:00:00 (xfer#448, to-check=460/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 7.jpg
+          45470 100%   38.54MB/s   00:00:00 (xfer#449, to-check=461/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 8.jpg
+          16509 100%   19.46MB/s   00:00:00 (xfer#450, to-check=462/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS 9.jpg
+         243926 100%  112.16MB/s   00:00:00 (xfer#451, to-check=463/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231706000_iOS.jpg
+           9959 100%   11.29MB/s   00:00:00 (xfer#452, to-check=464/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231708000_iOS 1.jpg
+        2234193 100%  105.90MB/s   00:00:00 (xfer#453, to-check=465/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231708000_iOS.jpg
+           3100 100%   23.48MB/s   00:00:00 (xfer#454, to-check=466/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231708000_iOS.png
+          49017 100%   29.38MB/s   00:00:00 (xfer#455, to-check=467/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231714000_iOS 1.jpg
+         318227 100%  127.73MB/s   00:00:00 (xfer#456, to-check=468/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231714000_iOS.jpg
+        1741434 100%  136.62MB/s   00:00:00 (xfer#457, to-check=469/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231749000_iOS.jpg
+           7723 100%    8.60MB/s   00:00:00 (xfer#458, to-check=470/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231846000_iOS.jpg
+          23994 100%   14.16MB/s   00:00:00 (xfer#459, to-check=471/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231906000_iOS.jpg
+         290916 100%  103.52MB/s   00:00:00 (xfer#460, to-check=472/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_231926000_iOS.jpg
+          21829 100%   25.76MB/s   00:00:00 (xfer#461, to-check=473/19392)
+Pictures(1)/Camera Roll/2026/05/20260501_232541649_iOS.jpg
+        5810342 100%  123.76MB/s   00:00:00 (xfer#462, to-check=474/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_150215000_iOS.heic
+        2119014 100%  156.96MB/s   00:00:00 (xfer#463, to-check=475/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_152759073_iOS.heic
+         716986 100%  217.68MB/s   00:00:00 (xfer#464, to-check=476/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_152800929_iOS.heic
+         564817 100%  217.36MB/s   00:00:00 (xfer#465, to-check=477/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153004074_iOS.heic
+         701285 100%  139.36MB/s   00:00:00 (xfer#466, to-check=478/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153006656_iOS.heic
+         673601 100%  176.82MB/s   00:00:00 (xfer#467, to-check=479/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153049001_iOS.heic
+         635466 100%  144.08MB/s   00:00:00 (xfer#468, to-check=480/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153100796_iOS.heic
+         657986 100%  182.25MB/s   00:00:00 (xfer#469, to-check=481/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153114681_iOS.heic
+        1059972 100%  236.13MB/s   00:00:00 (xfer#470, to-check=482/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153116222_iOS.heic
+         623535 100%   93.24MB/s   00:00:00 (xfer#471, to-check=483/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153118047_iOS.heic
+         681860 100%   38.00MB/s   00:00:00 (xfer#472, to-check=484/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153123807_iOS.heic
+         732587 100%  164.77MB/s   00:00:00 (xfer#473, to-check=485/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153133778_iOS.heic
+         924685 100%   46.60MB/s   00:00:00 (xfer#474, to-check=486/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153137587_iOS.heic
+         642858 100%  157.44MB/s   00:00:00 (xfer#475, to-check=487/19392)
+Pictures(1)/Camera Roll/2026/05/20260502_153150347_iOS.heic
+         804533 100%  166.90MB/s   00:00:00 (xfer#476, to-check=488/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_171857000_iOS.jpg
+          35972 100%    2.38MB/s   00:00:00 (xfer#477, to-check=489/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_183656416_iOS.heic
+         844670 100%  184.72MB/s   00:00:00 (xfer#478, to-check=490/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_183700842_iOS.heic
+         994058 100%  158.29MB/s   00:00:00 (xfer#479, to-check=491/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_184604033_iOS.heic
+         730194 100%  160.02MB/s   00:00:00 (xfer#480, to-check=492/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185246486_iOS.heic
+         545027 100%  192.79MB/s   00:00:00 (xfer#481, to-check=493/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185400051_iOS.heic
+         766106 100%  202.27MB/s   00:00:00 (xfer#482, to-check=494/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185416648_iOS.heic
+         736618 100%    1.50MB/s   00:00:00 (xfer#483, to-check=495/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185511064_iOS.heic
+         956197 100%  131.86MB/s   00:00:00 (xfer#484, to-check=496/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185840834_iOS.heic
+        2032019 100%  113.81MB/s   00:00:00 (xfer#485, to-check=497/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185854175_iOS.heic
+        1465400 100%  112.34MB/s   00:00:00 (xfer#486, to-check=498/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185901545_iOS.heic
+        1719652 100%  112.99MB/s   00:00:00 (xfer#487, to-check=499/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185906512_iOS.heic
+        2321332 100%   98.12MB/s   00:00:00 (xfer#488, to-check=500/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185914658_iOS.heic
+        1410399 100%  102.49MB/s   00:00:00 (xfer#489, to-check=501/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_185939014_iOS.heic
+        1959578 100%  133.10MB/s   00:00:00 (xfer#490, to-check=502/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_190908451_iOS.heic
+         545527 100%   73.47MB/s   00:00:00 (xfer#491, to-check=503/19392)
+Pictures(1)/Camera Roll/2026/05/20260503_191101219_iOS.heic
+         525641 100%  148.22MB/s   00:00:00 (xfer#492, to-check=504/19392)
+Pictures(1)/Camera Roll/2026/05/20260504_191107000_iOS.jpg
+          34233 100%    6.13MB/s   00:00:00 (xfer#493, to-check=505/19392)
+Pictures(1)/Camera Roll/2026/05/20260505_183902104_iOS.tiff
+        9256726 100%  103.96MB/s   00:00:00 (xfer#494, to-check=506/19392)
+Pictures(1)/Camera Roll/2026/05/20260505_183902468_iOS.png
+        8399498 100%  109.20MB/s   00:00:00 (xfer#495, to-check=507/19392)
+Pictures(1)/Camera Roll/2026/05/20260505_184110395_iOS.tiff
+        2146548 100%  123.24MB/s   00:00:00 (xfer#496, to-check=508/19392)
+Pictures(1)/Camera Roll/2026/05/20260505_190735000_iOS.heic
+        1957758 100%    4.46MB/s   00:00:00 (xfer#497, to-check=509/19392)
+Pictures(1)/Camera Roll/2026/05/20260505_194038000_iOS.jpg
+          17977 100%  781.50KB/s   00:00:00 (xfer#498, to-check=510/19392)
+Pictures(1)/Camera Roll/2026/05/20260507_040505708_iOS.heic
+        2543481 100%   49.18MB/s   00:00:00 (xfer#499, to-check=511/19392)
+Pictures(1)/Camera Roll/2026/05/20260507_040518168_iOS.heic
+        1933239 100%   43.27MB/s   00:00:00 (xfer#500, to-check=512/19392)
+Pictures(1)/Camera Roll/2026/05/20260507_040557900_iOS.heic
+        1903904 100%   54.35MB/s   00:00:00 (xfer#501, to-check=513/19392)
+Pictures(1)/Camera Roll/2026/05/20260507_042117197_iOS.heic
+        3570416 100%  109.93MB/s   00:00:00 (xfer#502, to-check=514/19392)
+Pictures(1)/Camera Roll/2026/05/20260507_142934893_iOS.heic
+        1310052 100%   66.89MB/s   00:00:00 (xfer#503, to-check=515/19392)
+Pictures(1)/Camera Roll/2026/05/20260507_193509000_iOS.jpg
+          82258 100%   59.83MB/s   00:00:00 (xfer#504, to-check=516/19392)
+Pictures(1)/Camera Roll/2026/05/20260508_042832613_iOS.heic
+        1695303 100%  127.55MB/s   00:00:00 (xfer#505, to-check=517/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_043219270_iOS.heic
+         800192 100%  170.98MB/s   00:00:00 (xfer#506, to-check=518/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_184543793_iOS.heic
+        1361445 100%   71.63MB/s   00:00:00 (xfer#507, to-check=519/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_184554833_iOS.heic
+        1000455 100%  196.24MB/s   00:00:00 (xfer#508, to-check=520/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_184609163_iOS.heic
+        1019332 100%  196.74MB/s   00:00:00 (xfer#509, to-check=521/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_184658640_iOS.heic
+         848494 100%  184.63MB/s   00:00:00 (xfer#510, to-check=522/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_184726637_iOS.heic
+        1181114 100%  103.26MB/s   00:00:00 (xfer#511, to-check=523/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_184733761_iOS.heic
+        1307469 100%  112.87MB/s   00:00:00 (xfer#512, to-check=524/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_192758464_iOS.heic
+        1920583 100%  123.75MB/s   00:00:00 (xfer#513, to-check=525/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_193521636_iOS.heic
+        1225483 100%   98.88MB/s   00:00:00 (xfer#514, to-check=526/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_193617852_iOS.heic
+        1054272 100%  176.40MB/s   00:00:00 (xfer#515, to-check=527/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_193621736_iOS.heic
+         871676 100%  110.31MB/s   00:00:00 (xfer#516, to-check=528/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_193654411_iOS.heic
+        1209234 100%    3.19MB/s   00:00:00 (xfer#517, to-check=529/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_211044133_iOS.heic
+         607767 100%  153.99MB/s   00:00:00 (xfer#518, to-check=530/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_211059478_iOS.heic
+        1248455 100%  102.88MB/s   00:00:00 (xfer#519, to-check=531/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_212128683_iOS.heic
+         698239 100%  211.19MB/s   00:00:00 (xfer#520, to-check=532/19392)
+Pictures(1)/Camera Roll/2026/05/20260509_212328905_iOS.heic
+         680830 100%  174.45MB/s   00:00:00 (xfer#521, to-check=533/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_024427452_iOS.heic
+        1063069 100%  207.63MB/s   00:00:00 (xfer#522, to-check=534/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_141640962_iOS.heic
+        1040990 100%  123.97MB/s   00:00:00 (xfer#523, to-check=535/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_155813512_iOS.heic
+        1906159 100%  133.09MB/s   00:00:00 (xfer#524, to-check=536/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_165147954_iOS.heic
+        1622274 100%  122.44MB/s   00:00:00 (xfer#525, to-check=537/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_165208758_iOS.heic
+        1689149 100%  138.30MB/s   00:00:00 (xfer#526, to-check=538/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_165215166_iOS.heic
+        2127233 100%  152.63MB/s   00:00:00 (xfer#527, to-check=539/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_170851017_iOS.heic
+        1510604 100%  116.98MB/s   00:00:00 (xfer#528, to-check=540/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_171325168_iOS.heic
+         737323 100%  164.21MB/s   00:00:00 (xfer#529, to-check=541/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_171713634_iOS.heic
+        1215450 100%   88.67MB/s   00:00:00 (xfer#530, to-check=542/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_171717817_iOS.heic
+        1128398 100%   97.27MB/s   00:00:00 (xfer#531, to-check=543/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_175136299_iOS.heic
+        1810792 100%  127.24MB/s   00:00:00 (xfer#532, to-check=544/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_175144008_iOS.heic
+        1804557 100%  122.77MB/s   00:00:00 (xfer#533, to-check=545/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_175145585_iOS.heic
+        2459006 100%  104.53MB/s   00:00:00 (xfer#534, to-check=546/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_182059630_iOS.heic
+        1087120 100%  165.06MB/s   00:00:00 (xfer#535, to-check=547/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_182351878_iOS.heic
+        1766864 100%   95.45MB/s   00:00:00 (xfer#536, to-check=548/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_182353106_iOS.heic
+        1830541 100%  129.21MB/s   00:00:00 (xfer#537, to-check=549/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_182529167_iOS.heic
+        2561536 100%  113.97MB/s   00:00:00 (xfer#538, to-check=550/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183153555_iOS.heic
+        4260563 100%  114.85MB/s   00:00:00 (xfer#539, to-check=551/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183154431_iOS.heic
+        4235127 100%  114.86MB/s   00:00:00 (xfer#540, to-check=552/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183159794_iOS.heic
+        3835024 100%  101.60MB/s   00:00:00 (xfer#541, to-check=553/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183202065_iOS.heic
+        4726124 100%   95.65MB/s   00:00:00 (xfer#542, to-check=554/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183206495_iOS.heic
+        5732376 100%  111.39MB/s   00:00:00 (xfer#543, to-check=555/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183218792_iOS.heic
+        3435077 100%  104.91MB/s   00:00:00 (xfer#544, to-check=556/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183329769_iOS.heic
+        2063453 100%  133.85MB/s   00:00:00 (xfer#545, to-check=557/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183443701_iOS.heic
+        3351362 100%   99.15MB/s   00:00:00 (xfer#546, to-check=558/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183445414_iOS.heic
+        4123778 100%  115.14MB/s   00:00:00 (xfer#547, to-check=559/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183447743_iOS.heic
+        3261528 100%   83.42MB/s   00:00:00 (xfer#548, to-check=560/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_183457411_iOS.heic
+        1101935 100%  100.67MB/s   00:00:00 (xfer#549, to-check=561/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_192322017_iOS.heic
+        1116955 100%  101.09MB/s   00:00:00 (xfer#550, to-check=562/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_194349560_iOS.heic
+        1325645 100%  118.11MB/s   00:00:00 (xfer#551, to-check=563/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_194353152_iOS.heic
+        1331706 100%  113.26MB/s   00:00:00 (xfer#552, to-check=564/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_200739365_iOS.heic
+        1493467 100%  118.54MB/s   00:00:00 (xfer#553, to-check=565/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_200742759_iOS.heic
+         855001 100%  181.89MB/s   00:00:00 (xfer#554, to-check=566/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_224147161_iOS.heic
+         755350 100%  177.99MB/s   00:00:00 (xfer#555, to-check=567/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_224444000_iOS.MOV
+         755350 128%  253.23KB/s   596523:14:07         589751 100%  197.48KB/s   00:00:02 (xfer#556, to-check=568/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_224450927_iOS.heic
+         589751  25%    1.10MB/s   00:00:01        2390495 100%    4.30MB/s   00:00:00 (xfer#557, to-check=569/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_224627860_iOS.heic
+        1896743 100%  127.21MB/s   00:00:00 (xfer#558, to-check=570/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_224633280_iOS.heic
+        2506601 100%  112.79MB/s   00:00:00 (xfer#559, to-check=571/19392)
+Pictures(1)/Camera Roll/2026/05/20260510_224647558_iOS.heic
+        1390637 100%  104.62MB/s   00:00:00 (xfer#560, to-check=572/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_005126021_iOS.heic
+        1388642 100%  116.75MB/s   00:00:00 (xfer#561, to-check=573/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_014717794_iOS.heic
+        1066686 100%  184.45MB/s   00:00:00 (xfer#562, to-check=574/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_014722952_iOS.heic
+        1036589 100%  108.28MB/s   00:00:00 (xfer#563, to-check=575/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_014723580_iOS.heic
+        1620800 100%  113.46MB/s   00:00:00 (xfer#564, to-check=576/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_014725279_iOS.heic
+        1717094 100%  120.59MB/s   00:00:00 (xfer#565, to-check=577/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_014912535_iOS.heic
+        3949649 100%  115.38MB/s   00:00:00 (xfer#566, to-check=578/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_015420105_iOS.heic
+         749639 100%  121.83MB/s   00:00:00 (xfer#567, to-check=579/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_015525515_iOS.heic
+        1119486 100%   91.86MB/s   00:00:00 (xfer#568, to-check=580/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_020613081_iOS.heic
+        1096510 100%  103.14MB/s   00:00:00 (xfer#569, to-check=581/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_030656840_iOS.heic
+         721593 100%  166.58MB/s   00:00:00 (xfer#570, to-check=582/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_171234935_iOS.heic
+         872977 100%  143.39MB/s   00:00:00 (xfer#571, to-check=583/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193500000_iOS.MOV
+        7225030 100%  102.90MB/s   00:00:00 (xfer#572, to-check=584/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193501000_iOS.MOV
+        8698644 100%   99.83MB/s   00:00:00 (xfer#573, to-check=585/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193501025_iOS.heic
+        2930371 100%  121.21MB/s   00:00:00 (xfer#574, to-check=586/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193501946_iOS.heic
+        2080446 100%  134.61MB/s   00:00:00 (xfer#575, to-check=587/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193502285_iOS.heic
+        2237113 100%  103.33MB/s   00:00:00 (xfer#576, to-check=588/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193502668_iOS.heic
+        2082429 100%  129.56MB/s   00:00:00 (xfer#577, to-check=589/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193503000_iOS.MOV
+        4961273 100%  115.28MB/s   00:00:00 (xfer#578, to-check=590/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193503074_iOS.heic
+        4961273 247%    2.98MB/s   596523:14:07        2008565 100%    1.19MB/s   00:00:01 (xfer#579, to-check=591/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193503819_iOS.heic
+        2862251 100%  111.54MB/s   00:00:00 (xfer#580, to-check=592/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193507000_iOS.MOV
+        4417685 100%  107.10MB/s   00:00:00 (xfer#581, to-check=593/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193508021_iOS.heic
+        3448562 100%  102.69MB/s   00:00:00 (xfer#582, to-check=594/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193508554_iOS.heic
+        3410513 100%  117.67MB/s   00:00:00 (xfer#583, to-check=595/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193509000_iOS.MOV
+        8626313 100%  121.18MB/s   00:00:00 (xfer#584, to-check=596/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193510000_iOS.MOV
+       10884549 100%  120.82MB/s   00:00:00 (xfer#585, to-check=597/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193510408_iOS.heic
+        3154146 100%  137.23MB/s   00:00:00 (xfer#586, to-check=598/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193510764_iOS.heic
+        3060860 100%  132.47MB/s   00:00:00 (xfer#587, to-check=599/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193511770_iOS.heic
+        2841125 100%  128.95MB/s   00:00:00 (xfer#588, to-check=600/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193512000_iOS.MOV
+        6606127 100%  104.79MB/s   00:00:00 (xfer#589, to-check=601/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193515000_iOS.MOV
+        1806375 100%  143.21MB/s   00:00:00 (xfer#590, to-check=602/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193515888_iOS.heic
+        1339279 100%  121.09MB/s   00:00:00 (xfer#591, to-check=603/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193516000_iOS.MOV
+        3443470 100%  112.61MB/s   00:00:00 (xfer#592, to-check=604/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193516554_iOS.heic
+        1292649 100%  104.54MB/s   00:00:00 (xfer#593, to-check=605/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193517000_iOS.MOV
+        1339594 100%  112.51MB/s   00:00:00 (xfer#594, to-check=606/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193517120_iOS.heic
+        1162784 100%  107.36MB/s   00:00:00 (xfer#595, to-check=607/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193518000_iOS.MOV
+        6451502 100%   86.58MB/s   00:00:00 (xfer#596, to-check=608/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193518494_iOS.heic
+         904466 100%  175.89MB/s   00:00:00 (xfer#597, to-check=609/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193519000_iOS.MOV
+        6371801 100%   77.64MB/s   00:00:00 (xfer#598, to-check=610/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193519147_iOS.heic
+         967651 100%  196.81MB/s   00:00:00 (xfer#599, to-check=611/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193519664_iOS.heic
+        1051193 100%  182.34MB/s   00:00:00 (xfer#600, to-check=612/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193520205_iOS.heic
+        1340219 100%   70.52MB/s   00:00:00 (xfer#601, to-check=613/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193520746_iOS.heic
+         995750 100%  195.93MB/s   00:00:00 (xfer#602, to-check=614/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193521000_iOS.MOV
+        4638537 100%   71.43MB/s   00:00:00 (xfer#603, to-check=615/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193521205_iOS.heic
+        4638537 349%    4.24MB/s   596523:14:07        1328095 100%    1.20MB/s   00:00:01 (xfer#604, to-check=616/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193522000_iOS.MOV
+        6531097 100%   80.46MB/s   00:00:00 (xfer#605, to-check=617/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193522147_iOS.heic
+        1217155 100%   57.39MB/s   00:00:00 (xfer#606, to-check=618/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193522610_iOS.heic
+         937090 100%  177.60MB/s   00:00:00 (xfer#607, to-check=619/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193523000_iOS.MOV
+        6003370 100%   72.57MB/s   00:00:00 (xfer#608, to-check=620/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193523087_iOS.heic
+         923236 100%  138.07MB/s   00:00:00 (xfer#609, to-check=621/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193523675_iOS.heic
+         897616 100%  125.19MB/s   00:00:00 (xfer#610, to-check=622/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193524000_iOS.MOV
+        5974311 100%   72.73MB/s   00:00:00 (xfer#611, to-check=623/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193524246_iOS.heic
+         956774 100%  125.20MB/s   00:00:00 (xfer#612, to-check=624/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193524862_iOS.heic
+        1095935 100%   58.35MB/s   00:00:00 (xfer#613, to-check=625/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193525362_iOS.heic
+        1115294 100%   72.13MB/s   00:00:00 (xfer#614, to-check=626/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193644000_iOS.MOV
+        3610715 100%   78.88MB/s   00:00:00 (xfer#615, to-check=627/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193645009_iOS.heic
+        1676973 100%   92.40MB/s   00:00:00 (xfer#616, to-check=628/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193649000_iOS.MOV
+        1676973  35%  976.44KB/s   00:00:03        4832902 100%    2.68MB/s   00:00:01 (xfer#617, to-check=629/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193657000_iOS.MOV
+        5359973 100%  120.62MB/s   00:00:00 (xfer#618, to-check=630/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193657360_iOS.heic
+        1382871 100%  111.97MB/s   00:00:00 (xfer#619, to-check=631/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193658000_iOS.MOV
+        5260740 100%   92.39MB/s   00:00:00 (xfer#620, to-check=632/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193658545_iOS.heic
+        1374464 100%   71.64MB/s   00:00:00 (xfer#621, to-check=633/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193659000_iOS.MOV
+        4347617 100%   84.59MB/s   00:00:00 (xfer#622, to-check=634/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193659632_iOS.heic
+        1391059 100%   97.45MB/s   00:00:00 (xfer#623, to-check=635/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193700000_iOS.MOV
+        3238833 100%   91.68MB/s   00:00:00 (xfer#624, to-check=636/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193706000_iOS.MOV
+        5109520 100%   77.05MB/s   00:00:00 (xfer#625, to-check=637/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193706824_iOS.heic
+        1409287 100%   83.84MB/s   00:00:00 (xfer#626, to-check=638/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193708000_iOS.MOV
+        1409287  36%    2.15MB/s   00:00:01        3895034 100%    5.68MB/s   00:00:00 (xfer#627, to-check=639/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_193847000_iOS.MOV
+        8611488 100%  104.63MB/s   00:00:00 (xfer#628, to-check=640/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_211536793_iOS.heic
+         700028 100%  197.58MB/s   00:00:00 (xfer#629, to-check=641/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223419242_iOS.heic
+        2275572 100%  112.72MB/s   00:00:00 (xfer#630, to-check=642/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223421966_iOS.heic
+        2199475 100%  110.45MB/s   00:00:00 (xfer#631, to-check=643/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223424337_iOS.heic
+        3168308 100%  141.82MB/s   00:00:00 (xfer#632, to-check=644/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223438000_iOS.MOV
+        5079104 100%  124.03MB/s   00:00:00 (xfer#633, to-check=645/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223516105_iOS.heic
+        3435500 100%  120.09MB/s   00:00:00 (xfer#634, to-check=646/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223517101_iOS.heic
+        2876938 100%  133.08MB/s   00:00:00 (xfer#635, to-check=647/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223518714_iOS.heic
+        3065429 100%  132.93MB/s   00:00:00 (xfer#636, to-check=648/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223525817_iOS.heic
+        3216886 100%  115.00MB/s   00:00:00 (xfer#637, to-check=649/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223526188_iOS.heic
+        3594216 100%  108.61MB/s   00:00:00 (xfer#638, to-check=650/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223526963_iOS.heic
+        2547277 100%  118.90MB/s   00:00:00 (xfer#639, to-check=651/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223527427_iOS.heic
+        2513620 100%  108.79MB/s   00:00:00 (xfer#640, to-check=652/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223528920_iOS.heic
+        2520034 100%  126.86MB/s   00:00:00 (xfer#641, to-check=653/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223530069_iOS.heic
+        2455185 100%  122.43MB/s   00:00:00 (xfer#642, to-check=654/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223530759_iOS.heic
+        2480610 100%  125.29MB/s   00:00:00 (xfer#643, to-check=655/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223531871_iOS.heic
+        2205680 100%  104.11MB/s   00:00:00 (xfer#644, to-check=656/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223532466_iOS.heic
+        2339021 100%  113.43MB/s   00:00:00 (xfer#645, to-check=657/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223533163_iOS.heic
+        2414203 100%  113.85MB/s   00:00:00 (xfer#646, to-check=658/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223533821_iOS.heic
+        2290191 100%  110.86MB/s   00:00:00 (xfer#647, to-check=659/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223534626_iOS.heic
+        2285784 100%  112.28MB/s   00:00:00 (xfer#648, to-check=660/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223535121_iOS.heic
+        2286855 100%  112.63MB/s   00:00:00 (xfer#649, to-check=661/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223536337_iOS.heic
+        2307665 100%  101.79MB/s   00:00:00 (xfer#650, to-check=662/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223537019_iOS.heic
+        2092780 100%  138.24MB/s   00:00:00 (xfer#651, to-check=663/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223537567_iOS.heic
+        1986406 100%  129.52MB/s   00:00:00 (xfer#652, to-check=664/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223538164_iOS.heic
+        2019397 100%  137.02MB/s   00:00:00 (xfer#653, to-check=665/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223538447_iOS.heic
+        2241993 100%  107.57MB/s   00:00:00 (xfer#654, to-check=666/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223539818_iOS.heic
+        2306890 100%  110.63MB/s   00:00:00 (xfer#655, to-check=667/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223540620_iOS.heic
+        2306890  95%    2.18MB/s   00:00:00        2421701 100%    2.23MB/s   00:00:01 (xfer#656, to-check=668/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223543119_iOS.heic
+        2679996 100%  111.74MB/s   00:00:00 (xfer#657, to-check=669/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223543616_iOS.heic
+        2792113 100%  117.64MB/s   00:00:00 (xfer#658, to-check=670/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223555312_iOS.heic
+        1112463 100%   94.02MB/s   00:00:00 (xfer#659, to-check=671/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223557075_iOS.heic
+         919201 100%  121.68MB/s   00:00:00 (xfer#660, to-check=672/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223557850_iOS.heic
+         951031 100%  148.74MB/s   00:00:00 (xfer#661, to-check=673/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223559295_iOS.heic
+         878375 100%  122.04MB/s   00:00:00 (xfer#662, to-check=674/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223601709_iOS.heic
+         981791 100%   71.99MB/s   00:00:00 (xfer#663, to-check=675/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223612248_iOS.heic
+        2235609 100%    8.17MB/s   00:00:00 (xfer#664, to-check=676/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223613970_iOS.heic
+        2289242 100%   45.54MB/s   00:00:00 (xfer#665, to-check=677/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223615920_iOS.heic
+        1445421 100%  118.95MB/s   00:00:00 (xfer#666, to-check=678/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_223620590_iOS.heic
+        2831161 100%  132.95MB/s   00:00:00 (xfer#667, to-check=679/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_224616328_iOS.heic
+        2000303 100%  133.71MB/s   00:00:00 (xfer#668, to-check=680/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_224619476_iOS.heic
+        1540704 100%   83.76MB/s   00:00:00 (xfer#669, to-check=681/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_224626057_iOS.heic
+         821587 100%  184.63MB/s   00:00:00 (xfer#670, to-check=682/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_224628731_iOS.heic
+         835102 100%  173.66MB/s   00:00:00 (xfer#671, to-check=683/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_230954000_iOS.png
+        5728554 100%  109.62MB/s   00:00:00 (xfer#672, to-check=684/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_233746051_iOS.heic
+        1007681 100%  167.72MB/s   00:00:00 (xfer#673, to-check=685/19392)
+Pictures(1)/Camera Roll/2026/05/20260511_233749178_iOS.heic
+        1068756 100%  147.03MB/s   00:00:00 (xfer#674, to-check=686/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_030226000_iOS.MOV
+        2385518 100%   95.83MB/s   00:00:00 (xfer#675, to-check=687/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_033815000_iOS.png
+         359859 100%  167.34MB/s   00:00:00 (xfer#676, to-check=688/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_040001000_iOS.MOV
+       14895901 100%  114.98MB/s   00:00:00 (xfer#677, to-check=689/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_040423612_iOS.heic
+         337732 100%  144.36MB/s   00:00:00 (xfer#678, to-check=690/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_045230195_iOS.heic
+         981104 100%  199.38MB/s   00:00:00 (xfer#679, to-check=691/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_045233745_iOS.heic
+        1239375 100%  103.68MB/s   00:00:00 (xfer#680, to-check=692/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_052054559_iOS.heic
+        1062740 100%  165.45MB/s   00:00:00 (xfer#681, to-check=693/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_055140833_iOS.heic
+        2688153 100%   97.48MB/s   00:00:00 (xfer#682, to-check=694/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_080201000_iOS.MOV
+       25319172 100%  105.31MB/s   00:00:00 (xfer#683, to-check=695/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_080545000_iOS.MOV
+        4863674 100%  115.84MB/s   00:00:00 (xfer#684, to-check=696/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_140712000_iOS.jpg
+        2177902 100%   99.52MB/s   00:00:00 (xfer#685, to-check=697/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_172801975_iOS.heic
+         853145 100%  155.33MB/s   00:00:00 (xfer#686, to-check=698/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_174800000_iOS.heic
+        1356768 100%   66.27MB/s   00:00:00 (xfer#687, to-check=699/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_180712000_iOS.jpg
+        2110287 100%   91.88MB/s   00:00:00 (xfer#688, to-check=700/19392)
+Pictures(1)/Camera Roll/2026/05/20260512_202757069_iOS.heic
+         862517 100%  156.00MB/s   00:00:00 (xfer#689, to-check=701/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_033334776_iOS.heic
+         477895 100%  160.30MB/s   00:00:00 (xfer#690, to-check=702/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_065744000_iOS.MOV
+       17188642 100%   79.45MB/s   00:00:00 (xfer#691, to-check=703/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_171017595_iOS.heic
+        1872257 100%   79.94MB/s   00:00:00 (xfer#692, to-check=704/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_174626025_iOS.heic
+        1872257 142%    1.92MB/s   596523:14:07        1318303 100%    1.33MB/s   00:00:00 (xfer#693, to-check=705/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_175846000_iOS.MOV
+       50888704  73%   96.13MB/s   00:00:00       69712829 100%   83.74MB/s   00:00:00 (xfer#694, to-check=706/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_175855683_iOS.jpg
+        2056803 100%  113.58MB/s   00:00:00 (xfer#695, to-check=707/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_175902000_iOS.MOV
+       46563328  14%   88.71MB/s   00:00:03       92405760  27%   87.43MB/s   00:00:02      137625600  41%   86.24MB/s   00:00:02      183894016  54%   87.52MB/s   00:00:01      231473152  68%   90.16MB/s   00:00:01      277970944  82%   88.33MB/s   00:00:00      338141575 100%   82.21MB/s   00:00:03 (xfer#696, to-check=708/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_180133790_iOS.heic
+         887972 100%  229.94MB/s   00:00:00 (xfer#697, to-check=709/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_180158156_iOS.heic
+        2016228 100%  100.20MB/s   00:00:00 (xfer#698, to-check=710/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_180238000_iOS.MOV
+       45481984  20%   86.43MB/s   00:00:02       91979776  40%   87.50MB/s   00:00:01      136314880  59%   83.34MB/s   00:00:01      184975360  81%   91.74MB/s   00:00:00      229199082 100%   80.91MB/s   00:00:02 (xfer#699, to-check=711/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_180325313_iOS.heic
+         428390 100%  115.08MB/s   00:00:00 (xfer#700, to-check=712/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_203508397_iOS.heic
+         945879 100%  166.53MB/s   00:00:00 (xfer#701, to-check=713/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204153872_iOS.heic
+         910865 100%   94.09MB/s   00:00:00 (xfer#702, to-check=714/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204204675_iOS.heic
+         898316 100%  173.39MB/s   00:00:00 (xfer#703, to-check=715/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204212661_iOS.heic
+         914503 100%  175.27MB/s   00:00:00 (xfer#704, to-check=716/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204214441_iOS.heic
+        1123451 100%   97.07MB/s   00:00:00 (xfer#705, to-check=717/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204313370_iOS.heic
+        1012247 100%  177.32MB/s   00:00:00 (xfer#706, to-check=718/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204323218_iOS.heic
+        1056399 100%  116.81MB/s   00:00:00 (xfer#707, to-check=719/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204416347_iOS.heic
+         831828 100%  112.44MB/s   00:00:00 (xfer#708, to-check=720/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_204628000_iOS.MOV
+         831828   5%  807.61KB/s   00:00:18       16128040 100%   12.50MB/s   00:00:01 (xfer#709, to-check=721/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_224036682_iOS.heic
+        1195551 100%   59.07MB/s   00:00:00 (xfer#710, to-check=722/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_231637000_iOS.MOV
+        1195551  10%    1.35MB/s   00:00:07       12231859 100%   11.51MB/s   00:00:01 (xfer#711, to-check=723/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_234125000_iOS.MOV
+       40075264  59%   75.59MB/s   00:00:00       68001827 100%   69.18MB/s   00:00:00 (xfer#712, to-check=724/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_234224000_iOS.MOV
+       38993920  88%   73.71MB/s   00:00:00       44132637 100%   68.36MB/s   00:00:00 (xfer#713, to-check=725/19392)
+Pictures(1)/Camera Roll/2026/05/20260513_234447000_iOS.MOV
+       44132637  53%   45.91MB/s   00:00:00       46235648  55%    4.01MB/s   00:00:08       83715026 100%   39.86MB/s   00:00:02 (xfer#714, to-check=726/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032107872_iOS.heic
+        1896019 100%   84.01MB/s   00:00:00 (xfer#715, to-check=727/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032154518_iOS.heic
+         615904 100%   88.07MB/s   00:00:00 (xfer#716, to-check=728/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032210575_iOS.heic
+         909547 100%  111.67MB/s   00:00:00 (xfer#717, to-check=729/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032216560_iOS.heic
+         513679 100%  104.76MB/s   00:00:00 (xfer#718, to-check=730/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032348600_iOS.heic
+         846417 100%  190.46MB/s   00:00:00 (xfer#719, to-check=731/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032353961_iOS.heic
+        1219733 100%   57.61MB/s   00:00:00 (xfer#720, to-check=732/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032447391_iOS.heic
+        1327021 100%   74.06MB/s   00:00:00 (xfer#721, to-check=733/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032451000_iOS.MOV
+        3926631 100%   77.52MB/s   00:00:00 (xfer#722, to-check=734/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032545380_iOS.heic
+         722784 100%  118.09MB/s   00:00:00 (xfer#723, to-check=735/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032559879_iOS.heic
+         722784  55%  739.29KB/s   00:00:00        1307794 100%    1.29MB/s   00:00:00 (xfer#724, to-check=736/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_032728946_iOS.heic
+        1374746 100%   93.08MB/s   00:00:00 (xfer#725, to-check=737/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_033407610_iOS.heic
+         674665 100%  184.00MB/s   00:00:00 (xfer#726, to-check=738/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034013000_iOS.MOV
+       30124176 100%   88.05MB/s   00:00:00 (xfer#727, to-check=739/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034027882_iOS.heic
+        1103156 100%   70.56MB/s   00:00:00 (xfer#728, to-check=740/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034035363_iOS.heic
+         811884 100%  208.54MB/s   00:00:00 (xfer#729, to-check=741/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034122394_iOS.heic
+         797300 100%  222.79MB/s   00:00:00 (xfer#730, to-check=742/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034130854_iOS.heic
+        1117085 100%   65.49MB/s   00:00:00 (xfer#731, to-check=743/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034135829_iOS.heic
+        1980336 100%  115.99MB/s   00:00:00 (xfer#732, to-check=744/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034200680_iOS.heic
+        1098311 100%   60.31MB/s   00:00:00 (xfer#733, to-check=745/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034213676_iOS.heic
+         793757 100%  202.67MB/s   00:00:00 (xfer#734, to-check=746/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034224562_iOS.heic
+        1013333 100%  242.74MB/s   00:00:00 (xfer#735, to-check=747/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034238000_iOS.MOV
+       18827250 100%   85.04MB/s   00:00:00 (xfer#736, to-check=748/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034847000_iOS.MOV
+       46563328  17%   87.48MB/s   00:00:02       93061120  34%   87.41MB/s   00:00:01      139526144  51%   88.61MB/s   00:00:01      183894016  67%   83.85MB/s   00:00:01      229310464  83%   86.59MB/s   00:00:00      274926435 100%   78.55MB/s   00:00:03 (xfer#737, to-check=749/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034905195_iOS.jpg
+      274926435 13668%  273.20MB/s   596523:14:07        2011389 100%    1.96MB/s   00:00:00 (xfer#738, to-check=750/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_034937000_iOS.MOV
+       40075264   6%   75.08MB/s   00:00:07       82247680  13%   79.42MB/s   00:00:06      123338752  20%   77.96MB/s   00:00:06      165511168  27%   79.52MB/s   00:00:05      208109568  34%   81.24MB/s   00:00:04      249167872  40%   78.30MB/s   00:00:04      290357248  47%   78.55MB/s   00:00:03      332038144  54%   79.30MB/s   00:00:03      375291904  61%   81.02MB/s   00:00:02      416382976  67%   78.18MB/s   00:00:02      458555392  74%   79.60MB/s   00:00:01      500727808  81%   79.15MB/s   00:00:01      542408704  88%   79.49MB/s   00:00:00      583991296  94%   77.97MB/s   00:00:00      618390677 100%   71.50MB/s   00:00:08 (xfer#739, to-check=751/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035029451_iOS.heic
+        1383952 100%   79.13MB/s   00:00:00 (xfer#740, to-check=752/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035034682_iOS.heic
+        1177050 100%   75.30MB/s   00:00:00 (xfer#741, to-check=753/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035041000_iOS.MOV
+       42237952  34%   80.10MB/s   00:00:00       84180992  68%   79.99MB/s   00:00:00      123402958 100%   73.38MB/s   00:00:01 (xfer#742, to-check=754/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035047053_iOS.jpg
+      123402958 12451%   38.57MB/s   596523:14:07         991091 100%  316.61KB/s   00:00:03 (xfer#743, to-check=755/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035052000_iOS.MOV
+       33900905 100%   71.07MB/s   00:00:00 (xfer#744, to-check=756/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035054126_iOS.jpg
+        1965548 100%   86.03MB/s   00:00:00 (xfer#745, to-check=757/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035055109_iOS.jpg
+        2241047 100%   60.84MB/s   00:00:00 (xfer#746, to-check=758/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035055856_iOS.jpg
+        2334173 100%   65.85MB/s   00:00:00 (xfer#747, to-check=759/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035100000_iOS.MOV
+        5206298 100%   71.98MB/s   00:00:00 (xfer#748, to-check=760/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035120000_iOS.MOV
+       41156608  46%   78.06MB/s   00:00:00       83329024  94%   79.48MB/s   00:00:00       88843900 100%   71.43MB/s   00:00:01 (xfer#749, to-check=761/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_035140000_iOS.MOV
+       41156608  52%   77.66MB/s   00:00:00       78840422 100%   71.07MB/s   00:00:01 (xfer#750, to-check=762/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_062037000_iOS.MOV
+       44695552  56%   85.23MB/s   00:00:00       80037225 100%   77.13MB/s   00:00:00 (xfer#751, to-check=763/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_062220000_iOS.MOV
+       44102809 100%   79.88MB/s   00:00:00 (xfer#752, to-check=764/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_062358000_iOS.MOV
+       29465704 100%   72.28MB/s   00:00:00 (xfer#753, to-check=765/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_074014000_iOS.MOV
+       41910272  89%   79.92MB/s   00:00:00       47351915 100%   72.59MB/s   00:00:00 (xfer#754, to-check=766/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_074057000_iOS.MOV
+       47351915 203%   43.79MB/s   596523:14:07       23277290 100%   16.97MB/s   00:00:01 (xfer#755, to-check=767/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_074130000_iOS.MOV
+       15036848 100%   83.06MB/s   00:00:00 (xfer#756, to-check=768/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_192411000_iOS.MOV
+       15036848 300%    6.50MB/s   596523:14:07        5014204 100%    2.12MB/s   00:00:02 (xfer#757, to-check=769/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_194041000_iOS.jpg
+          27064 100%   25.18MB/s   00:00:00 (xfer#758, to-check=770/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_194850000_iOS.jpg
+          18462 100%   25.93MB/s   00:00:00 (xfer#759, to-check=771/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200459155_iOS.png
+        3377670 100%    7.08MB/s   00:00:00 (xfer#760, to-check=772/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200501067_iOS.png
+        1268160 100%  105.99MB/s   00:00:00 (xfer#761, to-check=773/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200505550_iOS.png
+        1587461 100%  120.37MB/s   00:00:00 (xfer#762, to-check=774/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200505814_iOS.png
+        1016002 100%  193.75MB/s   00:00:00 (xfer#763, to-check=775/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200510927_iOS.png
+        2028483 100%  127.29MB/s   00:00:00 (xfer#764, to-check=776/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200535964_iOS.png
+        2117573 100%  135.26MB/s   00:00:00 (xfer#765, to-check=777/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200536217_iOS.png
+        2910480 100%  127.05MB/s   00:00:00 (xfer#766, to-check=778/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200536619_iOS.png
+        2289452 100%  118.42MB/s   00:00:00 (xfer#767, to-check=779/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_200536758_iOS.png
+        2013386 100%  107.78MB/s   00:00:00 (xfer#768, to-check=780/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_211843697_iOS.heic
+         549078 100%  152.00MB/s   00:00:00 (xfer#769, to-check=781/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_211848000_iOS.MOV
+        4308184 100%  130.98MB/s   00:00:00 (xfer#770, to-check=782/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_213450125_iOS.heic
+         599058 100%  111.91MB/s   00:00:00 (xfer#771, to-check=783/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_213514330_iOS.heic
+         623055 100%  160.94MB/s   00:00:00 (xfer#772, to-check=784/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_213543000_iOS.MOV
+        4291943 100%  120.91MB/s   00:00:00 (xfer#773, to-check=785/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_213544265_iOS.heic
+         619686 100%  195.56MB/s   00:00:00 (xfer#774, to-check=786/19392)
+Pictures(1)/Camera Roll/2026/05/20260514_213601955_iOS.heic
+         554169 100%  202.20MB/s   00:00:00 (xfer#775, to-check=787/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_011207000_iOS.MOV
+        3405801 100%  117.02MB/s   00:00:00 (xfer#776, to-check=788/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_021556377_iOS.heic
+         705597 100%  164.93MB/s   00:00:00 (xfer#777, to-check=789/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_021618829_iOS.heic
+         610313 100%  205.30MB/s   00:00:00 (xfer#778, to-check=790/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_035814925_iOS.heic
+        1097714 100%  110.86MB/s   00:00:00 (xfer#779, to-check=791/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_035835619_iOS.heic
+        1418984 100%   88.97MB/s   00:00:00 (xfer#780, to-check=792/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_042059102_iOS.heic
+        1701921 100%  141.29MB/s   00:00:00 (xfer#781, to-check=793/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_045211000_iOS.jpg
+          29517 100%   16.82MB/s   00:00:00 (xfer#782, to-check=794/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_054741000_iOS.jpg
+         172786 100%  123.99MB/s   00:00:00 (xfer#783, to-check=795/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_054918000_iOS.jpg
+          26617 100%   28.81MB/s   00:00:00 (xfer#784, to-check=796/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_055026000_iOS.jpg
+          47380 100%   36.18MB/s   00:00:00 (xfer#785, to-check=797/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_060135000_iOS.MP4
+         135648 100%   54.47MB/s   00:00:00 (xfer#786, to-check=798/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_072103000_iOS.MOV
+       49568536 100%  109.86MB/s   00:00:00 (xfer#787, to-check=799/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_072945000_iOS.MOV
+       46563328  87%   88.81MB/s   00:00:00       53232621 100%   81.13MB/s   00:00:00 (xfer#788, to-check=800/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_073016000_iOS.MOV
+        1265523 100%   74.07MB/s   00:00:00 (xfer#789, to-check=801/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_124745000_iOS.jpg
+          34497 100%   31.51MB/s   00:00:00 (xfer#790, to-check=802/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_154726000_iOS.jpg
+          25577 100%   36.04MB/s   00:00:00 (xfer#791, to-check=803/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_154758000_iOS.jpg
+          12912 100%   23.41MB/s   00:00:00 (xfer#792, to-check=804/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_154821000_iOS.jpg
+           3744 100%    7.99KB/s   00:00:00 (xfer#793, to-check=805/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_154834000_iOS.jpg
+          19917 100%    1.18MB/s   00:00:00 (xfer#794, to-check=806/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_154848000_iOS.jpg
+           3935 100%   61.48MB/s   00:00:00 (xfer#795, to-check=807/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_154856000_iOS.jpg
+           9415 100%  284.07KB/s   00:00:00 (xfer#796, to-check=808/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_155940000_iOS.jpg
+         181670 100%   96.63MB/s   00:00:00 (xfer#797, to-check=809/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_190405229_iOS.heic
+        1531010 100%  132.97MB/s   00:00:00 (xfer#798, to-check=810/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_190410016_iOS.heic
+         806720 100%  124.04MB/s   00:00:00 (xfer#799, to-check=811/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_194932891_iOS.heic
+         872715 100%  119.41MB/s   00:00:00 (xfer#800, to-check=812/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_195127842_iOS.heic
+        1007044 100%  109.08MB/s   00:00:00 (xfer#801, to-check=813/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_195619988_iOS.heic
+        1469692 100%  113.75MB/s   00:00:00 (xfer#802, to-check=814/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_195927000_iOS.jpg
+          20838 100%   12.49MB/s   00:00:00 (xfer#803, to-check=815/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_195937000_iOS.jpg
+          17101 100%   18.83MB/s   00:00:00 (xfer#804, to-check=816/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_195945000_iOS.jpg
+          17219 100%    9.16MB/s   00:00:00 (xfer#805, to-check=817/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200001000_iOS.jpg
+          28720 100%   18.06MB/s   00:00:00 (xfer#806, to-check=818/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200004000_iOS.jpg
+          16310 100%   19.40MB/s   00:00:00 (xfer#807, to-check=819/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200008000_iOS.jpg
+          25255 100%   18.04MB/s   00:00:00 (xfer#808, to-check=820/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200010000_iOS.jpg
+          14520 100%   17.27MB/s   00:00:00 (xfer#809, to-check=821/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200019000_iOS.jpg
+          55215 100%   49.44MB/s   00:00:00 (xfer#810, to-check=822/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200020000_iOS.jpg
+          41896 100%   32.38MB/s   00:00:00 (xfer#811, to-check=823/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200027000_iOS.jpg
+          10561 100%    9.60MB/s   00:00:00 (xfer#812, to-check=824/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200042000_iOS.jpg
+          25360 100%   29.00MB/s   00:00:00 (xfer#813, to-check=825/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200141000_iOS.jpg
+          17089 100%   10.62MB/s   00:00:00 (xfer#814, to-check=826/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200142000_iOS.jpg
+          17390 100%   22.15MB/s   00:00:00 (xfer#815, to-check=827/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200150000_iOS.jpg
+          39497 100%   45.00MB/s   00:00:00 (xfer#816, to-check=828/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200214000_iOS.jpg
+          62861 100%   26.91MB/s   00:00:00 (xfer#817, to-check=829/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200223000_iOS.jpg
+          21218 100%   38.04MB/s   00:00:00 (xfer#818, to-check=830/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200246000_iOS.jpg
+         103563 100%   91.37MB/s   00:00:00 (xfer#819, to-check=831/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200254000_iOS.jpg
+          12653 100%   24.47MB/s   00:00:00 (xfer#820, to-check=832/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200313000_iOS.jpg
+          88927 100%   74.00MB/s   00:00:00 (xfer#821, to-check=833/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200323000_iOS.jpg
+          46218 100%   35.66MB/s   00:00:00 (xfer#822, to-check=834/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200730660_iOS.heic
+        1166131 100%  101.64MB/s   00:00:00 (xfer#823, to-check=835/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_200902327_iOS.heic
+        1221569 100%   96.02MB/s   00:00:00 (xfer#824, to-check=836/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_215705325_iOS.heic
+        2149628 100%  125.09MB/s   00:00:00 (xfer#825, to-check=837/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_225341000_iOS.MOV
+       49234465 100%  104.75MB/s   00:00:00 (xfer#826, to-check=838/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_230407000_iOS.MOV
+       51970048  27%   98.32MB/s   00:00:01      100630528  52%   91.40MB/s   00:00:00      146046976  76%   85.82MB/s   00:00:00      191430656  99%   86.54MB/s   00:00:00      192873382 100%   80.66MB/s   00:00:02 (xfer#827, to-check=839/19392)
+Pictures(1)/Camera Roll/2026/05/20260515_230625000_iOS.MOV
+       44400640  26%   83.66MB/s   00:00:01       98467840  57%  102.94MB/s   00:00:00      143884288  83%   86.58MB/s   00:00:00      172877372 100%   81.00MB/s   00:00:02 (xfer#828, to-check=840/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_003431000_iOS.MOV
+       34638539 100%   77.21MB/s   00:00:00 (xfer#829, to-check=841/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_011527000_iOS.heic
+       34638539 1304%   43.80MB/s   596523:14:07        2656186 100%    3.27MB/s   00:00:00 (xfer#830, to-check=842/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012200000_iOS.heic
+        2692972 100%  120.64MB/s   00:00:00 (xfer#831, to-check=843/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012308000_iOS.heic
+        2835192 100%   90.21MB/s   00:00:00 (xfer#832, to-check=844/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012339000_iOS.heic
+        2620400 100%  114.52MB/s   00:00:00 (xfer#833, to-check=845/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012537000_iOS.heic
+        3101475 100%  130.72MB/s   00:00:00 (xfer#834, to-check=846/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012653000_iOS.heic
+        3101475 103%    3.08MB/s   596523:14:07        3022109 100%    2.93MB/s   00:00:00 (xfer#835, to-check=847/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012700000_iOS.heic
+        2660642 100%  100.57MB/s   00:00:00 (xfer#836, to-check=848/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012934000_iOS.heic
+        3688962 100%   87.20MB/s   00:00:00 (xfer#837, to-check=849/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012940000_iOS.heic
+        2607726 100%   96.71MB/s   00:00:00 (xfer#838, to-check=850/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_012958000_iOS.heic
+        3031046 100%  135.78MB/s   00:00:00 (xfer#839, to-check=851/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013210000_iOS.heic
+        2891593 100%  108.62MB/s   00:00:00 (xfer#840, to-check=852/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013301000_iOS.heic
+        3051269 100%  131.14MB/s   00:00:00 (xfer#841, to-check=853/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013535000_iOS.heic
+        2833319 100%  124.48MB/s   00:00:00 (xfer#842, to-check=854/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013625000_iOS.heic
+        3005909 100%  131.56MB/s   00:00:00 (xfer#843, to-check=855/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013729000_iOS.heic
+        3291983 100%  100.11MB/s   00:00:00 (xfer#844, to-check=856/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013824000_iOS.heic
+        4461637 100%   82.30MB/s   00:00:00 (xfer#845, to-check=857/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013900000_iOS.heic
+        3817156 100%  120.25MB/s   00:00:00 (xfer#846, to-check=858/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_013930000_iOS.heic
+        4256812 100%  124.47MB/s   00:00:00 (xfer#847, to-check=859/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_014124000_iOS.heic
+        3249572 100%  126.50MB/s   00:00:00 (xfer#848, to-check=860/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_014221000_iOS.heic
+         370615 100%  115.58MB/s   00:00:00 (xfer#849, to-check=861/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_014413000_iOS.heic
+        3194821 100%  109.55MB/s   00:00:00 (xfer#850, to-check=862/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_014800000_iOS.heic
+        2592428 100%  103.12MB/s   00:00:00 (xfer#851, to-check=863/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_042524401_iOS.heic
+         650946 100%   36.76MB/s   00:00:00 (xfer#852, to-check=864/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_042547491_iOS.heic
+         798123 100%   66.85MB/s   00:00:00 (xfer#853, to-check=865/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_050004918_iOS.heic
+         960388 100%  184.92MB/s   00:00:00 (xfer#854, to-check=866/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_052539000_iOS.MOV
+         960388  16%  218.35KB/s   00:00:22        6000503 100%    1.32MB/s   00:00:04 (xfer#855, to-check=867/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_052550000_iOS.MOV
+       46563328  99%   87.37MB/s   00:00:00       47161667 100%   78.94MB/s   00:00:00 (xfer#856, to-check=868/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_071400000_iOS.heic
+         777350 100%  229.02MB/s   00:00:00 (xfer#857, to-check=869/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_071433000_iOS.heic
+        1083203 100%  217.42MB/s   00:00:00 (xfer#858, to-check=870/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_071615000_iOS.heic
+         885021 100%   61.22MB/s   00:00:00 (xfer#859, to-check=871/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101309000_iOS.heic
+         818796 100%  174.62MB/s   00:00:00 (xfer#860, to-check=872/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101316000_iOS 1.heic
+        1125510 100%   64.99MB/s   00:00:00 (xfer#861, to-check=873/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101316000_iOS.heic
+         908728 100%  199.50MB/s   00:00:00 (xfer#862, to-check=874/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101321000_iOS.heic
+         895688 100%  213.60MB/s   00:00:00 (xfer#863, to-check=875/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101357000_iOS.heic
+         863909 100%  198.00MB/s   00:00:00 (xfer#864, to-check=876/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101400000_iOS.heic
+        1145212 100%   64.90MB/s   00:00:00 (xfer#865, to-check=877/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101431000_iOS 1.heic
+        1212766 100%   87.88MB/s   00:00:00 (xfer#866, to-check=878/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101431000_iOS.heic
+         794889 100%  205.44MB/s   00:00:00 (xfer#867, to-check=879/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101521000_iOS.heic
+         844835 100%  201.22MB/s   00:00:00 (xfer#868, to-check=880/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101537000_iOS.heic
+         515236 100%  195.61MB/s   00:00:00 (xfer#869, to-check=881/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101556000_iOS.heic
+         964610 100%  192.61MB/s   00:00:00 (xfer#870, to-check=882/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101607000_iOS.heic
+         764608 100%  218.91MB/s   00:00:00 (xfer#871, to-check=883/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_101627000_iOS.jpg
+        6085568 100%   85.07MB/s   00:00:00 (xfer#872, to-check=884/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190108026_iOS.heic
+        1016178 100%   49.31MB/s   00:00:00 (xfer#873, to-check=885/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190116601_iOS.heic
+         719022 100%   73.30MB/s   00:00:00 (xfer#874, to-check=886/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190126908_iOS.heic
+         752435 100%  208.42MB/s   00:00:00 (xfer#875, to-check=887/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190152915_iOS.heic
+         747464 100%  207.77MB/s   00:00:00 (xfer#876, to-check=888/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190159000_iOS.MOV
+       45481984  42%   85.61MB/s   00:00:00       91979776  85%   87.95MB/s   00:00:00      107607603 100%   78.23MB/s   00:00:01 (xfer#877, to-check=889/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190313998_iOS.heic
+         694159 100%  218.20MB/s   00:00:00 (xfer#878, to-check=890/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190319708_iOS.heic
+         835243 100%  181.98MB/s   00:00:00 (xfer#879, to-check=891/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190322647_iOS.heic
+         774859 100%  221.51MB/s   00:00:00 (xfer#880, to-check=892/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190422388_iOS.heic
+        1125904 100%   59.17MB/s   00:00:00 (xfer#881, to-check=893/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190435000_iOS.MOV
+       46563328  11%   87.34MB/s   00:00:04       91979776  21%   85.94MB/s   00:00:03      137396224  32%   85.60MB/s   00:00:03      184942592  42%   90.68MB/s   00:00:02      230391808  53%   85.66MB/s   00:00:02      297435136  68%  127.00MB/s   00:00:01      366641152  84%  131.51MB/s   00:00:00      435856485 100%   91.29MB/s   00:00:04 (xfer#882, to-check=894/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190537643_iOS.heic
+         757542 100%   50.40MB/s   00:00:00 (xfer#883, to-check=895/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190550143_iOS.heic
+         741622 100%   46.29MB/s   00:00:00 (xfer#884, to-check=896/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190739683_iOS.heic
+        1186347 100%   98.09MB/s   00:00:00 (xfer#885, to-check=897/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190744798_iOS.heic
+         579277 100%   88.46MB/s   00:00:00 (xfer#886, to-check=898/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190748861_iOS.heic
+         697670 100%   42.09MB/s   00:00:00 (xfer#887, to-check=899/19392)
+Pictures(1)/Camera Roll/2026/05/20260516_190757000_iOS.MOV
+rsync(5435): error: /Users/pianomanuel/Library/CloudStorage/OneDrive-Personal/Pictures(1)/Camera Roll/2026/05/20260516_190757000_iOS.MOV: mmap: Operation timed out
+
+---
+exit_code: 20
+elapsed_ms: 388382
+ended_at: 2026-09-03T23:59:14.247Z
+---

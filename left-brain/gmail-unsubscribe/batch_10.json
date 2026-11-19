@@ -1,0 +1,145 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "199e21ce4cf48dfd",
+      "sender": "Foundation Art School <info@foundationartschool.com>",
+      "status": "unsupported",
+      "reason": "no_aligned_signature_covering_unsubscribe"
+    },
+    {
+      "message_id": "199df36ec06d93ac",
+      "sender": "Patrick Adair Designs <info@patrickadairdesigns.com>",
+      "endpoint_host": "manage.kmail-lists.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199de77198107fed",
+      "sender": "TPR. <hello@events.tprlive.co>",
+      "endpoint_host": "unsubscribe.spmta.com",
+      "status": "request_accepted",
+      "http_status": 204
+    },
+    {
+      "message_id": "199de0188faa8419",
+      "sender": "Delish <delish@eml.hearstmags.com>",
+      "endpoint_host": "l.eml.hearstmags.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199ddca4a4518c73",
+      "sender": "Ray-Ban <news@e.ray-ban.com>",
+      "endpoint_host": "e.ray-ban.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199d93dd5a341220",
+      "sender": "adidas <adidas@us-info.adidas.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    },
+    {
+      "message_id": "199d3cae86c05538",
+      "sender": "Team Cosmo <cosmopolitan@email.cosmopolitan.com>",
+      "endpoint_host": "link.cosmopolitan.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199d3b29f1f89798",
+      "sender": "Cosmopolitan <cosmopolitan@eml.hearstmags.com>",
+      "endpoint_host": "l.eml.hearstmags.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199c558623b05a04",
+      "sender": "Canon U.S.A. <info@email.cusa.canon.com>",
+      "endpoint_host": "email.cusa.canon.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199c4d337bf1ccc6",
+      "sender": "iHeart True Crime Podcasts <newsletters@e.iheart.com>",
+      "endpoint_host": "click1.e.iheart.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199c49dbfaac39ef",
+      "sender": "Roland U.S. <noreply@roland.com>",
+      "endpoint_host": "ac.roland.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "199c48f13b06db0d",
+      "sender": "INPRNT <newsletter@inprnt.com>",
+      "endpoint_host": "link.inprnt.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199ab02a3cb22776",
+      "sender": "Dribbble Pro <no-reply@n.dribbble.com>",
+      "endpoint_host": "dribbble.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199aaadf299887e0",
+      "sender": "Supernote <service@supernote.com>",
+      "endpoint_host": "email.shopifyapps.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "199539c518d33845",
+      "sender": "Flexibits <info@flexibits.com>",
+      "endpoint_host": "unsub.cmail20.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19952eb17b40f603",
+      "sender": "TechSmith <email@techsmith.messages4.com>",
+      "endpoint_host": "links.email.techsmithmail.com",
+      "status": "unknown",
+      "reason": "endpoint_error",
+      "http_status": 503
+    },
+    {
+      "message_id": "1993b3ce2c3cca06",
+      "sender": "LindellTV <no-reply@frankspeech.com>",
+      "endpoint_host": "link.frankspeech.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "197421d2accd1c07",
+      "sender": "RYOBI <ryobi.news@email.ryobitools.com>",
+      "endpoint_host": "list-manager.zaius.com",
+      "status": "not_accepted",
+      "reason": "endpoint_rejected_request",
+      "http_status": 400
+    },
+    {
+      "message_id": "1973b594a4af5986",
+      "sender": "Starbucks <Starbucks@e.starbucks.com>",
+      "endpoint_host": "l.e.starbucks.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "191deb0c017b2a15",
+      "sender": "Pawrade <no-reply@e.nextdaypets.com>",
+      "status": "unsupported",
+      "reason": "missing_required_header"
+    }
+  ]
+}

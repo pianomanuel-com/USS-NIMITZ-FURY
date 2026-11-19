@@ -1,0 +1,21 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - ~/workspace/custom-skills/recovered-skill-notes/SKILL.md
+  - skill-inventory:recovered_skill_notes@67adf91e7d153c68909ad2f7d166c1f6b24a86efdcfe476d9147f95c72298cf2
+  - wake-reason:recovered_notes_await_review
+  measurement:
+    proxy_metric_id: recovered_notes_pending_review
+    success_criterion: Zero audit wake-ups on recovered_notes_await_review and no run cites the retired note as active guidance within the window.
+    window_days: 14
+  needs_review: false
+  rationale: 'The SKILL.md body carries zero substantive methods: it is a generic stub telling a reviewer to compare it with current skills and retire it once incorporated. There is nothing to incorporate, so nothing was lost in review. It is the sole custom learned skill, sits with include_in_prompt:true in every conversation''s skill list, and was one of this run''s audit wake reasons. Retiring removes the dead placeholder from discovery while leaving the file on disk, finishing the recovered-notes review without adding or inventing guidance. All other deterministic candidates were rejected as ungrounded: memory recurring_failure prompt hardening (6), memory/goals/shopping/relationships/alignment/studying/ideas handoff suppression policies, and goals_bookkeeping prompt hardening (5) carry counts but no raw failing prompt text naming an instruction defect; the two disk-full cron failures and the daemon-restart checkpoint losses are platform capacity issues a skill cannot fix; the remaining tool_call failures carry bare terminal_detail with no legible repeatable mechanism. No system-base changes flag any local amendment (none exist), and the learned-skill count (1) is far below the consolidation trigger.'
+  review_after: 2026-10-29T09:20:49.930357+00:00
+  reviewed_at: 2026-10-15T09:20:49.930357+00:00
+  run_id: sirun_0e2d048451b949c9a04f57e600f19968

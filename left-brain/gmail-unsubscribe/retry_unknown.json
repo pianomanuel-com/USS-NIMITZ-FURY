@@ -1,0 +1,137 @@
+{
+  "outcome": "partial",
+  "results": [
+    {
+      "message_id": "199c49dbfaac39ef",
+      "sender": "Roland U.S. <noreply@roland.com>",
+      "endpoint_host": "ac.roland.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19952eb17b40f603",
+      "sender": "TechSmith <email@techsmith.messages4.com>",
+      "endpoint_host": "links.email.techsmithmail.com",
+      "status": "unknown",
+      "reason": "endpoint_error",
+      "http_status": 503
+    },
+    {
+      "message_id": "191c7e06d9c042c1",
+      "sender": "Guitar Center <guitarcenter@notes.guitarcenter.com>",
+      "endpoint_host": "notes.guitarcenter.com",
+      "status": "unknown",
+      "reason": "transport_error"
+    },
+    {
+      "message_id": "1a08d9a7aa12cd28",
+      "sender": "Poshmark Shopping <shop@poshmark.com>",
+      "endpoint_host": "poshmark.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19ffb710947d3800",
+      "sender": "Margaritaville Beach House Key West <margaritavillebeachhousekeywest@travel.margaritavilleresorts.com>",
+      "endpoint_host": "click.travel.margaritavilleresorts.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19ff1fef53099a32",
+      "sender": "Meta <email@marketing.metamail.com>",
+      "endpoint_host": "click.digital.metaquestmail.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19fc89796c5b3435",
+      "sender": "Tombot, Inc. <hello@tombot.com>",
+      "endpoint_host": "unsub.shspma.com",
+      "status": "request_accepted",
+      "http_status": 200
+    },
+    {
+      "message_id": "19fb4c15c78086f",
+      "status": "unknown",
+      "reason": "metadata_unavailable"
+    },
+    {
+      "message_id": "19c8c128de4c6704",
+      "sender": "LELO <newsletter@lelo.com>",
+      "endpoint_host": "ndw.soundestlink.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 307
+    },
+    {
+      "message_id": "19c8bab856be1c74",
+      "sender": "Rocket Loans <support@e.rocketloans.com>",
+      "endpoint_host": "click.e.rocketloans.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19bff9b07ab8d9cf",
+      "sender": "Bose <email@email.bose.com>",
+      "endpoint_host": "click.email.bose.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19bf8af5fe1bf906",
+      "sender": "Gap Factory Email Exclusive <gap@email.gapfactory.com>",
+      "endpoint_host": "click.email.gapfactory.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19bf5f2962a939d9",
+      "sender": "Robert Rodriguez | Composer from OdysseyNotes <robertrodriguezmusic@substack.com>",
+      "endpoint_host": "robertrodriguezmusic.substack.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19bb9363a14e95d0",
+      "sender": "Hallmark+ <hallmark@newsletter.hallmarkplus.com>",
+      "endpoint_host": "link.hmnow.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19b2d1e21f55bd3e",
+      "sender": "Horizon Hobby <horizonhobby@email.horizonhobby.com>",
+      "endpoint_host": "click.email.horizonhobby.com",
+      "status": "request_accepted",
+      "http_status": 202
+    },
+    {
+      "message_id": "19b2c928d2e120a7",
+      "sender": "Steinberg <info@news.steinberg.net>",
+      "endpoint_host": "news.steinberg.net",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19b09cd836afc840",
+      "sender": "Paul The Trombonist <info@paulthetrombonist.com>",
+      "endpoint_host": "paulthetrombonist.activehosted.com",
+      "status": "unknown",
+      "reason": "redirect_not_followed",
+      "http_status": 302
+    },
+    {
+      "message_id": "19b0554628802a3b",
+      "sender": "Live Nation Concerts <reply@email.livenation.com>",
+      "endpoint_host": "click.email.livenation.com",
+      "status": "request_accepted",
+      "http_status": 202
+    }
+  ]
+}
