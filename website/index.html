@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>USS-NIMITZ-FURY — Ship Bridge</title>
+<title>USS-NIMITZ-FURY — Mission (Third Dimension)</title>
 <style>
   :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -16,20 +16,20 @@
   .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
   .bridge-screen { background: var(--panel); border: 1px solid #1e2a3a; border-radius: 8px; padding: 2rem; margin-top: 1rem; }
   h1 { color: var(--accent); margin-bottom: 1rem; }
-  .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-  .menu-card { background: #0f1520; border: 1px solid #1e2a3a; border-radius: 6px; padding: 1.2rem; transition: border-color 0.2s; }
-  .menu-card:hover { border-color: var(--accent); }
-  .menu-card h3 { color: var(--accent); margin-bottom: 0.5rem; }
-  .menu-card p { color: var(--dim); font-size: 0.9rem; }
+  .mission { background: #0f1520; border-left: 4px solid var(--accent); padding: 1.5rem; margin: 1.5rem 0; }
+  .trunks { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+  .trunk { background: #0f1520; border: 1px solid #1e2a3a; border-radius: 6px; padding: 1.2rem; }
+  .trunk h3 { color: var(--accent); margin-bottom: 0.5rem; }
   footer { text-align: center; padding: 2rem; color: var(--dim); font-size: 0.85rem; border-top: 1px solid #1e2a3a; margin-top: 3rem; }
   .status { font-size: 0.8rem; color: #4ade80; }
+  @media (max-width: 700px) { .trunks { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <header>
   <div class="logo">USS-NIMITZ-FURY</div>
   <nav>
-    <a href="index.html" class="active">Bridge</a>
+    <a href="index.html" class="active">Mission</a>
     <a href="captains-log.html">Captain’s Log</a>
     <a href="timeline.html">Timeline</a>
     <a href="repos.html">Repos</a>
@@ -41,21 +41,26 @@
 
 <main class="container">
   <div class="bridge-screen">
-    <h1>Ship Bridge — Main Screen</h1>
-    <p>Private monorepo command center. All sources consolidated under <code>repos/</code>. Only USS-NIMITZ-FURY remains on GitHub.</p>
-    <div class="menu-grid">
-      <a href="captains-log.html" class="menu-card"><h3>Captain’s Log</h3><p>Life resume, eras, tags, dynamic links (DLL)</p></a>
-      <a href="timeline.html" class="menu-card"><h3>Lifetime Timeline</h3><p>Matched photos, contacts, ID3, events</p></a>
-      <a href="database.html" class="menu-card"><h3>CaptainsLog DB</h3><p>Full SQL Server schema, tuning, testable</p></a>
-      <a href="repos.html" class="menu-card"><h3>Imported Repos</h3><p>All sources under repos/ — sources deleted</p></a>
-      <a href="systems.html" class="menu-card"><h3>Systems</h3><p>CI, Bridge, pigeon, publish status</p></a>
-      <a href="https://uss-nimitz-fury.atlassian.net/jira/software/projects/KAN" class="menu-card" target="_blank"><h3>Jira KAN</h3><p>Open board — Database Tuning Epic KAN-118</p></a>
+    <h1>Mission — Third Dimension View</h1>
+    <div class="mission">
+      <p><strong>Mission:</strong> Maintain a private, dual-trunk starship system for continuity of one life. Engineering discipline and creative memory run in parallel. As vision fades, audio and a few words can still reach the onboard database. Unattended. Scalable. Inside the ship only.</p>
     </div>
+    <div class="trunks">
+      <div class="trunk">
+        <h3>Trunk A — Left Brain</h3>
+        <p>SQA process, red-alert protocol, KAN three-way stubs, standing orders, monorepo discipline, passkey security. PUBLIC_DNS off.</p>
+      </div>
+      <div class="trunk">
+        <h3>Trunk B — Right Brain</h3>
+        <p>Music (piano, organ, accordion, Gloria), Living Book, private TTS, spatial memory, Joy Markers, audio for low-vision access.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem; color: var(--dim);">Bridge is the single entry point. Nested hierarchy applies the same dual-trunk rule to every sub-branch. Digital signatures on all pages. Never post or email outside the ship.</p>
   </div>
 </main>
 
 <footer>
-  Digitally signed by Captain Robert Manuel · USS-NIMITZ-FURY · 2026
+  Digitally signed by Captain Robert Manuel · USS-NIMITZ-FURY · 2026-11-19
 </footer>
 </body>
 </html>
