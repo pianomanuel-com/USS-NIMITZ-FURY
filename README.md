@@ -2,10 +2,23 @@
 
 Top-level home of the USS-NIMITZ-FURY ship. This repository is the source of truth.
 
+## Codespaces
+
+A lean config lives in `.devcontainer/devcontainer.json` (KAN-123, KAN-124). It uses the default Codespaces image so the base container does not count against storage. Features add git and the GitHub CLI. After create it syntax-checks the Bridge scripts and runs the offline tests.
+
+Free use on a personal Free account is two meters, and either one can stop you:
+
+- Compute: 120 core-hours a month. A 2-core machine (this config) is about 60 hours of wall time.
+- Storage: 15 GB-month. A stopped codespace still counts. Delete it when the session is done.
+
+Start: Code → Codespaces → Create codespace on `feature/KAN-123-devcontainer` (or on `main` after merge). Stop it when you leave the Bridge. Set the idle timeout under 30 minutes in your Codespaces settings. Watch both meters at https://github.com/settings/billing. No secrets. No public DNS.
+
 ## Three-way links
 
 - Jira: [KAN-105](https://uss-nimitz-fury.atlassian.net/browse/KAN-105) — Create top repo USS-NIMITZ-FURY
 - Jira: [KAN-106](https://uss-nimitz-fury.atlassian.net/browse/KAN-106) — Import other repos into top repo USS-NIMITZ-FURY
+- Jira: [KAN-123](https://uss-nimitz-fury.atlassian.net/browse/KAN-123) — Codespaces devcontainer
+- Jira: [KAN-124](https://uss-nimitz-fury.atlassian.net/browse/KAN-124) — P1 free-hour note and default image
 - Confluence parent: [Backlog 2026-11-16 Dev Lifecycle](https://uss-nimitz-fury.atlassian.net/wiki/spaces/USSDOCS/pages/6914049/Backlog+2026-11-16+Dev+Lifecycle)
 - Confluence: [KAN-105 Top repo USS-NIMITZ-FURY](https://uss-nimitz-fury.atlassian.net/wiki/spaces/USSDOCS/pages/7372802/KAN-105+Top+repo+USS-NIMITZ-FURY)
 - Existing docs repo (source, to be archived after verified import): [pianomanuel/uss-nimitz-fury-docs](https://github.com/pianomanuel/uss-nimitz-fury-docs)
