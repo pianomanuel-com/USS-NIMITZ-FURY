@@ -1,0 +1,7 @@
+{
+  "name": "USS-NIMITZ-FURY codespace gate",
+  "mode": "hash-confirm",
+  "algo": "sha256",
+  "passHash": "3ab8fa69d3458631d1a2727253a277c0145f8554e2d82082fa2b5972e9a15576",
+  "note": "Confirm-only. The passphrase is not stored. Compare SHA-256 of the typed phrase to passHash."
+}
