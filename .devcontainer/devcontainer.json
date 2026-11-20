@@ -5,7 +5,7 @@
     "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends curl ca-certificates && bash -n bridge/verify_bridge.sh && bash -n bridge/verify_bridge_test.sh",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends curl ca-certificates && bash -n bridge/verify_bridge.sh && bash -n bridge/verify_bridge_test.sh && bash bridge/verify_bridge_test.sh",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -21,6 +21,5 @@
     "cpus": 2,
     "memory": "4gb",
     "storage": "16gb"
-  },
-  "updateContentCommand": "bash bridge/verify_bridge_test.sh || true"
+  }
 }
