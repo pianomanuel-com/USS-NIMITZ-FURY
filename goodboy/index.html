@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Goodboy private SQA control-room prototype.">
+  <title>GOODBOY | Private SQA Control Room</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail" aria-label="Primary navigation">
+      <div class="brand-mark">G</div>
+      <div class="rail-label">GOODBOY</div>
+      <nav>
+        <a class="active" href="#overview" aria-current="page">Overview</a>
+        <a href="#swimlanes">Swim lanes</a>
+        <a href="#access">Access policy</a>
+        <a href="#sqa">SQA evidence</a>
+      </nav>
+      <div class="rail-foot">PRIVATE BUILD<br><span>PUBLIC DNS: OFF</span></div>
+    </aside>
+
+    <main id="overview">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">USS-NIMITZ-FURY / ENGINEERING</p>
+          <h1>Goodboy control room</h1>
+        </div>
+        <div class="top-meta"><span class="private-dot"></span> PRIVATE PROTOTYPE <span class="divider">|</span> SQA BUILD 0.1</div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow light">QUALITY GATE / ACCESS CONTROL</p>
+          <h2>Build carefully.<br>Prove every gate.</h2>
+          <p class="hero-copy">A private control surface for the Microsoft-native application build, security policy validation, and normal SQA flow.</p>
+        </div>
+        <div class="hero-status">
+          <span class="status-label">LIVE ENFORCEMENT</span>
+          <strong>NOT CONNECTED</strong>
+          <small>UI prototype only — no production identity or SQL connection</small>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Build summary">
+        <article class="metric"><span>BUILD TRACK</span><strong>Microsoft native</strong><small>ASP.NET Core · Entra ID · SQL Server</small></article>
+        <article class="metric"><span>ACCESS MODE</span><strong>Fail closed</strong><small>Identity bindings pending verification</small></article>
+        <article class="metric"><span>SQA STATE</span><strong>Not run</strong><small>Automated prototype tests only</small></article>
+        <article class="metric"><span>DEPLOYMENT</span><strong>Private only</strong><small>Preview authorization required</small></article>
+      </section>
+
+      <section class="grid">
+        <article class="panel lock-panel" id="access">
+          <div class="panel-head">
+            <div><p class="eyebrow">SECURITY SIMULATOR</p><h3>Three-failure lockout</h3></div>
+            <span id="lock-badge" class="pill neutral">DEMO READY</span>
+          </div>
+          <p class="muted">This local simulator demonstrates the requested global lockout rule. It does not authenticate users or enforce access on a server.</p>
+          <div class="attempt-row">
+            <div><span class="micro">FAILED ATTEMPTS</span><strong id="attempt-count">0 / 3</strong></div>
+            <div class="attempt-track" aria-label="Failed attempt progress"><span id="attempt-fill"></span></div>
+          </div>
+          <div id="lock-message" class="notice" role="status" aria-live="polite">System open in demo mode. Record three failed attempts to demonstrate the lockout state.</div>
+          <div class="actions">
+            <button id="fail-button" class="primary">Simulate failed sign-in</button>
+            <button id="reset-button" class="secondary">Reset demo</button>
+          </div>
+          <div class="allow-list">
+            <div class="allow-item"><span class="allow-icon">RM</span><div><strong>Captain / owner</strong><small>Allow only after Entra object ID is verified and pinned</small></div><span class="pending">NOT BOUND</span></div>
+            <div class="allow-item"><span class="allow-icon">SQL</span><div><strong>Trusted SQL server identity</strong><small>Allow only after managed identity and server resource are verified</small></div><span class="pending">NOT BOUND</span></div>
+          </div>
+          <p class="warning-note">No email address, display name, client-side flag, or SQL password is an acceptable identity binding. Do not activate the global lockout in production until the owner and server identities are verified and recovery is tested.</p>
+        </article>
+
+        <article class="panel" id="sqa">
+          <div class="panel-head"><div><p class="eyebrow">QUALITY ASSURANCE</p><h3>Evidence dashboard</h3></div><span class="pill neutral">NOT RUN</span></div>
+          <div class="evidence-list">
+            <div><span class="check muted-check">1</span><div><strong>Static UI checks</strong><small>Markup, labels, keyboard access</small></div><em>Pending CI</em></div>
+            <div><span class="check muted-check">2</span><div><strong>Lockout policy tests</strong><small>Threshold, exceptions, reset behavior</small></div><em>Pending CI</em></div>
+            <div><span class="check muted-check">3</span><div><strong>Entra ID integration</strong><small>Object ID and role claim validation</small></div><em>Not configured</em></div>
+            <div><span class="check muted-check">4</span><div><strong>SQL server integration</strong><small>Managed identity, least privilege, TLS</small></div><em>Not configured</em></div>
+            <div><span class="check muted-check">5</span><div><strong>Private deployment gate</strong><small>Authentication wall and no public alias</small></div><em>Blocked</em></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel lanes-panel" id="swimlanes">
+        <div class="panel-head"><div><p class="eyebrow">NORMAL DELIVERY FLOW</p><h3>SQA swim lanes</h3></div><span class="pill blue">STANDARD PATH</span></div>
+        <div class="lanes">
+          <article class="lane"><div class="lane-top"><span>01</span><h4>Intake</h4></div><p>Requirements, scope, owner, acceptance criteria.</p><ul><li>Capture request</li><li>Threat-model review</li><li>Baseline + provenance</li></ul><span class="lane-state">READY FOR REVIEW</span></article>
+          <article class="lane"><div class="lane-top"><span>02</span><h4>Build</h4></div><p>Microsoft-native application and isolated SQL adapter.</p><ul><li>ASP.NET Core / Blazor</li><li>Entra ID integration</li><li>SQL Server managed identity</li></ul><span class="lane-state">SCAFFOLD ONLY</span></article>
+          <article class="lane"><div class="lane-top"><span>03</span><h4>Verify</h4></div><p>Automated, security, integration, and regression evidence.</p><ul><li>Unit + component tests</li><li>Auth + lockout tests</li><li>DB integrity on test copy</li></ul><span class="lane-state">TESTS NOT RUN</span></article>
+          <article class="lane"><div class="lane-top"><span>04</span><h4>Release</h4></div><p>Captain approval, private preview, rollback proof.</p><ul><li>Review evidence</li><li>Private-only deploy</li><li>Manual release gate</li></ul><span class="lane-state">HOLD</span></article>
+        </div>
+      </section>
+
+      <footer>GOODBOY · PRIVATE ENGINEERING PROTOTYPE · NO PRODUCTION ACCESS ENABLED</footer>
+    </main>
+  </div>
+</body>
+</html>
