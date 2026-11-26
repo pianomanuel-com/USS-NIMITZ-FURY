@@ -1,0 +1,23 @@
+name: phone_side_setup
+title: Phone side setup
+description: Guide a setup the user does by hand on their phone, one tap at a time, and pause cleanly on Hold or Stop.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 7a1c0914
+  - b7a4b664
+  - eedfcc6f
+  - 54c43710
+  - repair/8b9993f7-505f-4e84-86ec-6d4d6dad6fe5
+  measurement:
+    proxy_metric_id: phone_setup_pause_violation_rate
+    success_criterion: In the next 14 days, zero timed nudges after a Hold, zero follow-on replies after a Stop, and zero setups where the user reports the steps came too fast to follow.
+    window_days: 14
+  needs_review: false
+  rationale: 'On Nov 25 the Janitor phone setup stalled: config was repeated across several messages, the user said Hold on, and the assistant then sent a timed nudge saying it would let them go soon (7a1c0914). The user then said it was too hard and they could not do it now (b7a4b664), and the assistant had to state it cannot tap the screen (eedfcc6f). The same follow-on pattern appeared on Nov 19, when a Stop received a two-word reply plus a follow-on question instead of one word and silence (repair/8b9993f7-505f-4e84-86ec-6d4d6dad6fe5). No existing skill covers this: voice_call_page_audio covers page audio only, and skill_search found no phone-setup or Hold handling skill. The new skill teaches one tap at a time, config in one copy-paste block, and clean pauses on Hold and Stop. Other evidence was checked and rejected for a proposal: the PopRouter doc already records the www host trap and the working base URL, the OpenRouter doc is complete, the 79 tool failures carry bare terminal detail with no repeatable instruction mechanism, zero cron runs failed, and voice_call_page_audio is still inside its measurement window so it was not touched.'
+  review_after: 2026-12-09T13:39:04.148493+00:00
+  reviewed_at: 2026-11-25T13:39:04.148493+00:00
+  run_id: sirun_fafde991f7d94b018e8793f48b64d3d8

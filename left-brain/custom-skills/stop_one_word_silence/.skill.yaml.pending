@@ -1,0 +1,21 @@
+name: stop_one_word_silence
+title: Stop with one word and silence
+description: Reply to a Stop message with one word and silence, and use it whenever the user says Stop.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:8b9993f7-505f-4e84-86ec-6d4d6dad6fe5
+  - assistant-msg-aff2772e-a342-4d0a-a71f-48209a0a4c93
+  - repair/8b9993f7-505f-4e84-86ec-6d4d6dad6fe5
+  measurement:
+    proxy_metric_id: stop_reply_follow_on_rate
+    success_criterion: Zero Stop replies in the window contain extra words, a question, an explanation, or a follow-on nudge, and every Stop reply is the single word Stopped.
+    window_days: 14
+  rationale: 'The standing rule is that when Robert says Stop, the reply is one word and silence. On 2026-11-20T00:15:54Z he sent Stop (message:8b9993f7-505f-4e84-86ec-6d4d6dad6fe5) and the assistant replied ''Stopped. What''s next?'' (assistant-msg-aff2772e-a342-4d0a-a71f-48209a0a4c93), adding a follow-on question. This broke the rule again after the earlier repair thread repair/4d5bd75c-7264-451a-ae3a-851b6c9a746b, and opened the still-paused repair thread repair/8b9993f7-505f-4e84-86ec-6d4d6dad6fe5. Skill search found no skill covering Stop handling. The rule lives in MEMORY.md and alignment notes, not in a skill listed in every conversation, so it was not in front of the agent at reply time. The new skill uses include_in_prompt true, the same mechanism as secret_safe_delivery, which was created because a buried standing note did not stop a repeated violation. Other candidates were rejected: the nightly mirror failures are disk-capacity failures already covered by nightly_encrypted_mirror (pre-run free-space check, leave failed archives for his explicit tap), with the blocker being his tap to free space; the deterministic recurring-failure and handoff-suppression candidates propose objective-loop prompt and policy changes outside this loop, which never changes system prompts; and the browser.act and bot_challenge.recover failures carry no legible repeatable instruction defect and trace to site bot checks.'
+  needs_review: false
+  review_after: 2026-12-06T16:24:31.643710+00:00
+  reviewed_at: 2026-11-22T16:24:31.643710+00:00
+  run_id: sirun_89efeff8496c4d43861d0bd205c5117c

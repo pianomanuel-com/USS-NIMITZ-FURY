@@ -1,0 +1,14 @@
+Recent (2023-2026) PPA / FTD / communication — read 2026-11-22
+- Rogalski et al. 2025, Alzheimers Dement 21(3):e70088 — Communication Bridge-2, FIRST Phase 2 Stage II parallel-group RCT of speech-language intervention for PPA, via video chat, global, 95 dyads, ~12 mo: experimental (person-centred, participation-focused, dyadic, personalised stimuli) vs impairment-focused active control; goal-attainment superiority 66.7% vs 49.1%, p=0.006. https://pmc.ncbi.nlm.nih.gov/articles/PMC11947768/ (browser_open verified)
+- Communication Bridge-3, NCT06191198, Univ of Chicago, started Aug 2024, recruiting, 200 participants, randomised triple-masked, ~17 mo, Communication Bridge vs impairment-focused; implementation step. https://www.guidelinecentral.com/clinical-trial/?id=NCT06191198
+- NCT06649084, Univ Texas Austin (Henry), multicomponent telerehabilitation PPA trial, started 2023-05-02, est completion 2025-12-31, n=21, Multi-LRT / Multi-VISTA / Multi-CPT. https://clinicaltrials.gov/study/NCT06649084
+- NCT07219680 (Henry), Intervention for Communication Quality of Life in PPA, start Apr 2026, completion Aug 2027, n=30, randomised telerehabilitation.
+- Volkmer et al. 2023, Pilot Feasibility Stud 9:87 — BCPPA randomised controlled pilot, 18 PPA dyads, 11 NHS Trusts, BCPPA vs no treatment; fidelity 87.2%, 29/30 goals achieved/over-achieved, Aphasia Impact Questionnaire preferred outcome; full RCT feasible. https://pmc.ncbi.nlm.nih.gov/articles/PMC10203671/
+- Wauters et al. 2024, Neuropsychol Rev 34:882-923 — systematic review behavioural treatment PPA/PPAOS (see treatment note).
+- Watanabe et al. 2024, Int J Lang Commun Disord 59:1832-1849 — group SLT systematic review.
+- 2025 systematic review, J Clin Med 14(9):3063 — safety/efficacy of PPA therapeutic interventions, 57 studies/655 patients. https://pmc.ncbi.nlm.nih.gov/articles/PMC12072502/
+- Macoir et al. 2025, Front Aging Neurosci 17:1736855 — Rethinking diagnosis of PPA: challenges/future directions (classification limits, cross-linguistic tools, biomarker specificity). https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2025.1736855/full
+- DETeCD-ADRD Clinical Practice Guideline, Alzheimers Dement 2025;21(2):e14483 — diagnostic evaluation, testing, counselling and disclosure for AD/ADRD incl FTLD; person-centred 3-step formulation (functional status, syndrome, likely aetiology). https://pmc.ncbi.nlm.nih.gov/articles/PMC11848391/
+- SPASCA 2025 AAAI (see voice note); Noa ECA 2025; Chan et al. 2026 Healthcare conversational-AI systematic review; Gou et al. 2026 BMC Geriatr meta-analysis.
+- Communication strategies in PPA scoping review, 2025, Dementia (Sage) DOI 10.1177/14713012251356588, 26 studies.
+No PPA-specific guideline found 2023-2026 that recommends a voice companion/avatar; no disease-modifying drug for FTLD PPA; lvPPA is AD-pathology in most cases, so AD DMT literature is relevant only with that caveat.

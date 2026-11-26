@@ -1,0 +1,6 @@
+# Source 04 — Leadership
+- Founder / Medical Director (network): Daniel G. Amen, MD — double board-certified child and adult psychiatrist, brain imaging specialist. Sources: https://amenuniversity.mykajabi.com/oadtg-comp-lp-2a ; https://stg.additudemag.com/author/daniel-amen-m-d/ (index only, search snippets).
+- NY Clinic Director: Jennifer Nieves — verified LIVE on official NY page 2026-11-22 (also TheOrg lists Jennifer Nieves, Clinical Director | New York Metro Area; and Kathleen Inoa, NY Clinic Director — TheOrg appears outdated/conflicting; prefer live official page).
+- Associate Medical Director / NY: Rishi Sood, MD, ABPN — https://www.amenclinics.com/team/rishi-sood-m-d/ read 2026-11-22. Worked at Amen Clinics New York since 2014; board-certified Adult Psychiatry, Child/Adolescent Psychiatry, and Pediatrics; Medical Director of Conscious Sedation Program at Amen Clinics New York. Note: page header now says "Washington D.C., Metro Area" — possible move/dual role; his NY history is as stated. Flag uncertainty about current NY presence.
+- NY geriatric psychiatrist: Michael Grin, MD, Adult & Geriatric Psychiatrist — live NY page list.
+- Network Medical Director per TheOrg: Dr. Robert Johnson — secondary only, not verified on official site.

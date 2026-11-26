@@ -1,0 +1,5 @@
+Correction to report.md §6 and Sources item 20 (2026-11-23):
+- The ERN-RND expert consensus (Eur J Neurol 2024) and the NIC-FTD survey (Eur J Neurol 2025, e16537) are two different papers. In report.md they were both linked to https://pmc.ncbi.nlm.nih.gov/articles/PMC11625954/ — that PMC link is the NIC-FTD survey only.
+- Correct ERN-RND source: https://pub.dzne.de/record/275844/files/DZNE-2025-00079.pdf (also summarised at https://www.med.muni.cz/neurosciencehub/news/pharmacotherapy-for-behavioural-manifestations-in-frontotemporal-dementia-an-expert-consensus-from-the-european-reference-network-for-rare-neurological-diseases-ern-rnd )
+- Correct NIC-FTD source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11625954/
+- The substantive claims attributed to ERN-RND in §6 (quetiapine for aggression, SSRIs for hyperphagia/loss of empathy/impulsivity, trazodone for motor unrest, mirtazapine for nightly unrest, bupropion/methylphenidate for apathy, bupropion advised against for most symptoms) are from the ERN-RND paper as summarised in the search results; only the URL was duplicated. Readers should use the DZNE PDF link for ERN-RND.

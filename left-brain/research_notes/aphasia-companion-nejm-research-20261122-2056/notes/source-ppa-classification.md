@@ -1,0 +1,7 @@
+Source: Gorno-Tempini et al. 2011 consensus criteria, via PMC review
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6602793/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8740567/
+Read: 2026-11-22, index
+- PPA: language most prominent feature at onset/initial phase, principal cause of ADL impairment; exclusions: other nondegenerative cause, psychiatric, prominent initial episodic memory/visuospatial/behavioural disturbance.
+- Three variants: svPPA (impaired confrontation naming + single-word comprehension; spared repetition/grammar/motor speech; anterior temporal atrophy; TDP-43 type C), nfvPPA (agrammatism and/or effortful halting speech/apraxia of speech; spared single-word comprehension/object knowledge; left posterior fronto-insular atrophy; FTLD-tau), lvPPA (impaired single-word retrieval + sentence repetition; spared single-word comprehension/motor speech, no frank agrammatism; left posterior perisylvian/parietal atrophy; usually Alzheimer pathology).
+- Note nuance: PPA is a syndrome, not itself FTD; svPPA/nfvPPA usually FTLD, lvPPA usually AD. So "language variant of FTD" is imprecise for lvPPA.
+- Progression: PsychDB summary (secondary): onset 50s-early 60s, progresses to near-complete inability to speak/mutism in most, loss of independence ~7y in ~50%, average survival 7-10y; other review: average survival ~8y (range 3-17). Treat survival figures as approximate/secondary.
