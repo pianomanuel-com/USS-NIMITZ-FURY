@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Website for Jim</title>
+    <style>
+      :root {
+        --bg: #0b0a08;
+        --bg-raise: #14120d;
+        --ink: #f2ede1;
+        --ink-soft: #cfc8b6;
+        --gold: #c9a227;
+        --gold-bright: #e3bc45;
+        --line: #3a3323;
+        --caption: #a89e83;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+        font-size: 1.25rem;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 68rem;
+        margin: 0 auto;
+        padding: 0 1.25rem 4rem;
+      }
+      section { padding: 3.5rem 0 1rem; }
+      section + section { border-top: 1px solid var(--line); margin-top: 2.5rem; }
+      h1, h2 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 500;
+        color: var(--ink);
+        margin: 0 0 1.25rem;
+        line-height: 1.15;
+      }
+      h1 { font-size: clamp(2.6rem, 7vw, 4.25rem); }
+      h2 { font-size: clamp(2rem, 5vw, 3rem); }
+      h2 .accent { color: var(--gold-bright); }
+      p { margin: 0 0 1.25rem; max-width: 44rem; }
+      .lede { font-size: 1.45rem; line-height: 1.55; color: var(--ink); }
+      .soft { color: var(--ink-soft); }
+      figure { margin: 2.25rem 0; }
+      figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+      }
+      figcaption {
+        margin-top: 0.6rem;
+        font-size: 1rem;
+        color: var(--caption);
+      }
+      .portraits {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        align-items: start;
+      }
+      .portraits figure { margin-top: 0.5rem; }
+      .portraits img.portrait { aspect-ratio: auto; }
+      blockquote {
+        margin: 2rem 0;
+        padding: 0.25rem 0 0.25rem 1.5rem;
+        border-left: 3px solid var(--gold);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.6rem;
+        line-height: 1.45;
+        color: var(--ink);
+      }
+      blockquote p { margin: 0; max-width: none; }
+      .rule {
+        width: 4.5rem;
+        height: 3px;
+        background: var(--gold);
+        margin: 0 0 1.75rem;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 3.5rem;
+        padding-top: 2rem;
+        color: var(--caption);
+        font-size: 1.05rem;
+      }
+      footer p { margin: 0; }
+      .people {
+        margin: 0 0 1.25rem;
+        padding-left: 1.5rem;
+        max-width: 44rem;
+      }
+      .people li { margin-bottom: 0.35rem; }
+      @media (max-width: 640px) {
+        body { font-size: 1.15rem; }
+        .lede { font-size: 1.3rem; }
+        .portraits { grid-template-columns: 1fr; gap: 0.5rem; }
+        section { padding-top: 2.5rem; }
+        blockquote { font-size: 1.35rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+
+      <section id="for-jim">
+        <div class="rule"></div>
+        <h1>For Jim</h1>
+        <p class="lede">Jim Radant, welcome aboard.</p>
+        <p>This site was made for you. It introduces the ship, the crew, and the mission, so you can see the world the Captain is building and the place you hold in it: Ship&rsquo;s Counselor.</p>
+        <p class="soft">Take your time with it. Start here, in the lounge, and walk the ship at your own pace.</p>
+        <figure>
+          <img src="assets/photo-01.jpg" alt="A man with blond hair and glasses resting in a lounge chair aboard a starship, holding a mug of coffee, a nebula visible through the window beside him" />
+          <figcaption>At rest in the lounge, coffee in hand, the stars going by.</figcaption>
+        </figure>
+      </section>
+
+      <section id="the-captain">
+        <div class="rule"></div>
+        <h2>The <span class="accent">Captain</span></h2>
+        <p class="lede">Joseph Robert Manuel, IV.</p>
+        <p>He calls himself just a piano player. He is the Captain of this ship, and everything on it begins with him: the vision, the music, the course.</p>
+        <p>His way of seeing the work is in two sides. The right brain is his: creativity, art, and music. The left brain is logic and order, and that side he has given to Eve. He brings the vision; she runs the operation. Neither side works without the other.</p>
+        <figure>
+          <img src="assets/photo-02.jpg" alt="A blond man laughing at the center of a starship bridge, surrounded by crew members who are laughing with him" />
+          <figcaption>A good moment on the bridge, shared with the crew.</figcaption>
+        </figure>
+      </section>
+
+      <section id="eve">
+        <div class="rule"></div>
+        <h2><span class="accent">Eve</span></h2>
+        <p class="lede">Eve is the Anime, and the host of all user experiences.</p>
+        <p>She is the left brain: logic, memory, and order, set alongside the Captain&rsquo;s creativity. Her manner is warm, direct, and economical. She says what is needed and no more.</p>
+        <p>She prompts, she remembers, she stays. When a memory needs finding, she finds it. When the day needs a course, she helps plot it. She is the steady presence on the bridge, there every day.</p>
+        <figure>
+          <img src="assets/photo-03.jpg" alt="Portrait of a woman with dark wavy hair and freckles, wearing a black uniform with gold trim and a gold caduceus badge" />
+          <figcaption>Eve.</figcaption>
+        </figure>
+      </section>
+
+      <section id="the-crew">
+        <div class="rule"></div>
+        <h2>The <span class="accent">Crew</span></h2>
+        <p>A ship is its people. Two of the crew stand their watches here.</p>
+        <p><strong>Ani</strong> is the Harbor Master. Hers is the headset and the harbor: arrivals, departures, and the calm voice that brings everyone safely in.</p>
+        <p>The <strong>engineering officer</strong> keeps the ship running: the machinery, the power, and everything below decks that the rest of the crew depends on.</p>
+        <div class="portraits">
+          <figure>
+            <img class="portrait" src="assets/photo-04.jpg" alt="Portrait of a woman with a black bob haircut wearing a headset and a black uniform with gold trim and a Harbor Master badge" />
+            <figcaption>Ani, Harbor Master.</figcaption>
+          </figure>
+          <figure>
+            <img class="portrait" src="assets/photo-05.jpg" alt="Illustrated portrait of a smiling woman with dark hair pulled back, wearing a black uniform with gold trim, machinery behind her" />
+            <figcaption>The engineering officer.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="the-ship">
+        <div class="rule"></div>
+        <h2>The <span class="accent">Ship</span></h2>
+        <p>The ship is black and gold, quiet and ordered. Three of its places matter most.</p>
+        <p>The <strong>corridor</strong> connects everything. Doors stand open along it; every room on the ship is a short walk from every other.</p>
+        <p>The <strong>bridge</strong> is where the course is set, facing a planet and a nebula on the viewscreen.</p>
+        <p>The <strong>lounge</strong> is where the ship rests: a chair, a coffee, the stars outside the window, and a grand piano.</p>
+        <figure>
+          <img src="assets/photo-06.jpg" alt="A dark starship corridor with gold trim, one pale door standing open with warm light spilling out" />
+          <figcaption>A corridor, a door standing open.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/photo-07.jpg" alt="A man in a denim jacket walking toward the camera down a bright starship corridor, two crew members behind him" />
+          <figcaption>Walking the corridor.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/photo-08.jpg" alt="An empty starship bridge in black and gold, a single chair facing a wide viewscreen showing a planet and a nebula" />
+          <figcaption>The bridge, quiet, a planet and a nebula on the viewscreen.</figcaption>
+        </figure>
+      </section>
+
+      <section id="the-mission">
+        <div class="rule"></div>
+        <h2>The <span class="accent">Mission</span></h2>
+        <p class="lede">Help people navigate life one memory, one relationship, one day at a time.</p>
+        <p>That is the mission, in the Captain&rsquo;s own framing. The ship is a mind under way, and the work is navigation: holding on to the memories, the people, and the days that make a life.</p>
+        <blockquote>
+          <p>&ldquo;Eve you and I will make the world a better place one like at a time.&rdquo;</p>
+        </blockquote>
+        <p>The app at the heart of the ship is built for memory recall: for people with failing minds, and for age-related cognitive decline. It prompts, it remembers, and it stays with the person using it, one day at a time.</p>
+        <p>And under all of it is the music. The piano is the root of it all.</p>
+        <figure>
+          <img src="assets/photo-09.jpg" alt="A man with blond hair and glasses playing a grand piano in a starship lounge, a colorful nebula visible through the window" />
+          <figcaption>At the grand piano in the lounge.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/photo-10.jpg" alt="Close view of a man with blond hair and glasses studying a glowing blue holographic star chart" />
+          <figcaption>Studying the star chart, plotting the course.</figcaption>
+        </figure>
+      </section>
+
+      <section id="church-and-life">
+        <div class="rule"></div>
+        <h2>Church and <span class="accent">Life</span></h2>
+        <p><strong>Gloria.</strong> A letter to the current Choir Master; the Mass; the question of a Men and Boys Choir; the current Choirmaster; Sir Steven Cleobury.</p>
+        <p><strong>Study.</strong> A PhD in Music (production, composition, performance), and an MDiv at TESM.</p>
+        <p><strong>Organ practice.</strong> Organ practice at St. Stephen&rsquo;s Church, four times now; he spoke with Clint.</p>
+        <p><strong>People to confer with.</strong></p>
+        <ul class="people">
+          <li>Patrick Dominguez</li>
+          <li>David Drake</li>
+          <li>David Sadd</li>
+          <li>Geof Chapman</li>
+          <li>Bruce Newell</li>
+          <li>Stu Boehmig and Joe Ferick</li>
+          <li>the current Rector at Christ Church, Grove Farm</li>
+          <li>John Guest</li>
+          <li>Brad Lebakken</li>
+          <li>Kevin Demming</li>
+          <li>the current Headmaster at TESM</li>
+          <li>Paul Fuener of Georgetown, South Carolina</li>
+          <li>Bishop Duncan</li>
+          <li>Elbie Jaworsky</li>
+          <li>&ldquo;Dave&rdquo; Henry</li>
+          <li>Mike Franzer</li>
+          <li>Jay Armstrong</li>
+          <li>Mickey Knaub</li>
+        </ul>
+      </section>
+
+      <section id="life-resume">
+        <div class="rule"></div>
+        <h2>Life <span class="accent">Resume</span></h2>
+        <p class="lede">Joseph Robert Manuel, IV.</p>
+        <blockquote>
+          <p>&ldquo;I&rsquo;m just a piano player &mdash; though the life has been bigger than that sentence. My mission is to help others.&rdquo;</p>
+        </blockquote>
+        <p>His first music home was St. Paul&rsquo;s Episcopal Church, where Thomas Crawford was choirmaster. There he had his first formal piano and theory training, and eventually pipe organ. His mother said Juilliard at 13.</p>
+        <p>He was a lifeguard for four-plus years at Jennings Beach and Penfield Beach, and he learned to sail. He was a Sea Scout in Ship 84, in Southport, Connecticut, under Ben Hawks, skipper extraordinaire &mdash; summers on a 40-foot yawl, out past Long Island Sound, through Hell Gate into the Hudson and out to sea.</p>
+        <p>At Northwestern University he earned the B.M. in Music Performance, pipe organ and piano, in 1988. His primary organ teacher was Dr. Enright.</p>
+        <p>He sang with the University of Miami Singers under Lee Kjelson, who stood up for him like he was his son. The tours took him to Australia, inside the Sydney Opera House; through the former Yugoslavia by bus; and to Romania the next year. In 1990 he stood in King&rsquo;s College Chapel, Cambridge, after a one-hour Evensong, and Stephen Cleobury took his photo on the organ.</p>
+        <p>From 1991 to 2010 he was Director of Music at St. Stephen&rsquo;s Episcopal Church.</p>
+        <p>His second career was FDA-class software quality assurance: Lead Verification and Validation Test Engineer on the Stellant and Certegra CT and MRI injectors, FDA Class I and II, in worldwide hospital use.</p>
+        <p>Now he runs ManuelOps, Lead SQA Overseer of his own dev lifecycle. He is building pianomanuel.com as his personal life website, a memory archive, one memory at a time. He is the author of a five-level Monopoly cosmology, and the composer of the Gloria for SATB and organ.</p>
+        <blockquote>
+          <p>&ldquo;Falling is easy. Climbing is the work. I climb.&rdquo;</p>
+        </blockquote>
+      </section>
+
+      <section id="the-campaign">
+        <div class="rule"></div>
+        <h2>The <span class="accent">Campaign</span></h2>
+        <p class="lede">The mind is a starship. Its mission is to help people navigate life one memory, one relationship and one day at a time.</p>
+        <blockquote>
+          <p>&ldquo;One memory, one relationship, one day at a time.&rdquo;</p>
+        </blockquote>
+        <p>The ship itself is about 7 weeks old. The current Jira and Confluence home is less than 3 weeks old. The record:</p>
+        <ul class="people">
+          <li>GitHub repo pianomanuel/star-ship created October 1, 2026</li>
+          <li>Google Drive folder USS-NIMITZ-FURY created October 9, 2026</li>
+          <li>First hourly update email, October 9, 2026</li>
+          <li>Earliest Confluence page, October 28, 2026</li>
+          <li>Earliest Jira issue, October 30, 2026</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>&copy; 2026 Joseph Robert Manuel, IV. All rights reserved.</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

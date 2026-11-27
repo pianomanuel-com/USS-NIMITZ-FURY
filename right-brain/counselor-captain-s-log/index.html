@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Counselor Captain's Log — Stardate 146026.11.24</title>
+<style>
+  :root{
+    --bg:#0c0b09;
+    --surface:#161410;
+    --surface-2:#1e1b16;
+    --line:#3a3325;
+    --gold:#c9a227;
+    --gold-bright:#e8c547;
+    --gold-dim:#8a7420;
+    --text:#f2ead8;
+    --muted:#b8ad94;
+    --faint:#8f866f;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#faf7ef;
+      --surface:#ffffff;
+      --surface-2:#f3edda;
+      --line:#ddd3b3;
+      --gold:#8a6d00;
+      --gold-bright:#6d5600;
+      --gold-dim:#a68a1f;
+      --text:#1c1912;
+      --muted:#5c5542;
+      --faint:#7a735f;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--gold-bright)}
+  button,[role="button"],summary{ min-height:2.25rem; }
+
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 48px}
+
+  /* Header */
+  .masthead{
+    border-bottom:3px solid var(--gold);
+    padding:28px 0 20px;
+    margin-bottom:8px;
+  }
+  .stardate{
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0 0 10px;
+  }
+  h1{
+    font-size:34px;
+    line-height:1.05;
+    margin:0 0 8px;
+    font-weight:700;
+    letter-spacing:-.01em;
+  }
+  .subtitle{
+    font-size:18px;
+    color:var(--muted);
+    margin:0;
+    font-style:italic;
+  }
+  .meeting-card{
+    margin-top:20px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-top:4px solid var(--gold);
+    padding:16px 18px;
+  }
+  .meeting-card dl{margin:0;display:grid;grid-template-columns:92px 1fr;gap:6px 12px;font-size:16px}
+  .meeting-card dt{color:var(--faint);font-family: ui-sans-system, system-ui, sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
+  .meeting-card dd{margin:0}
+  .meeting-card dd strong{font-weight:700}
+
+  /* Nav chips */
+  .toc{
+    display:flex;flex-wrap:wrap;gap:8px;
+    padding:16px 0 4px;
+  }
+  .toc a{
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size:14px;
+    text-decoration:none;
+    color:var(--text);
+    border:1px solid var(--line);
+    background:var(--surface);
+    padding:10px 14px;
+    min-height:44px;
+    display:inline-flex;align-items:center;
+  }
+  .toc a:active{background:var(--surface-2)}
+
+  section{padding:26px 0 6px;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:none}
+  .kicker{
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold);margin:0 0 6px;font-weight:700;
+  }
+  h2{font-size:26px;line-height:1.15;margin:0 0 6px}
+  h3{font-size:19px;margin:20px 0 8px}
+  .lede{color:var(--muted);font-size:16.5px;margin:0 0 14px}
+  p{font-size:16.5px}
+  .note-small{font-size:14px;color:var(--faint);font-family: system-ui, -apple-system, sans-serif;line-height:1.5}
+
+  /* Talking points lists */
+  ol.points, ul.plain{margin:0;padding:0;list-style:none;counter-reset:pt}
+  ol.points li{
+    counter-increment:pt;
+    display:flex;gap:14px;
+    padding:13px 0;
+    border-top:1px solid var(--line);
+    font-size:17px;
+  }
+  ol.points li:first-child{border-top:none}
+  ol.points li::before{
+    content:counter(pt);
+    flex:0 0 34px;height:34px;
+    background:var(--gold);color:#141100;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight:800;font-size:16px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:50%;
+    margin-top:1px;
+  }
+  @media (prefers-color-scheme: light){
+    ol.points li::before{color:#fff}
+  }
+  ol.points li span{display:block}
+  ol.points li small{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+  .uncertain{color:var(--faint);font-size:.92em}
+
+  .confided{
+    display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px;
+  }
+  @media(min-width:560px){.confided{grid-template-columns:1fr 1fr 1fr}}
+  .person{
+    background:var(--surface);border:1px solid var(--line);
+    padding:14px 16px;text-align:center;
+  }
+  .person strong{display:block;font-size:18px}
+  .person span{font-size:13px;color:var(--muted);font-family:system-ui,sans-serif}
+
+  /* Timeline */
+  .timeline{margin:0;padding:0;list-style:none}
+  .timeline li{
+    display:grid;grid-template-columns:86px 1fr;gap:14px;
+    padding:14px 0;border-top:1px solid var(--line);
+  }
+  .timeline li:first-child{border-top:none}
+  .timeline time{
+    font-family: ui-monospace, Menlo, monospace;
+    font-size:13px;color:var(--gold);padding-top:3px;white-space:nowrap;
+  }
+  .timeline strong{display:block;font-size:16.5px}
+  .timeline p{margin:2px 0 0;color:var(--muted);font-size:15.5px}
+  .badge{
+    display:inline-block;font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+    border:1px solid var(--gold-dim);color:var(--gold);padding:2px 7px;margin-left:6px;vertical-align:2px;
+  }
+  .badge.unsent{border-color:#9a4a2a;color:#d98a5a}
+  @media (prefers-color-scheme: light){ .badge.unsent{color:#8a3d1f;border-color:#b06a45} }
+
+  /* Resume */
+  .resume-head{border-left:4px solid var(--gold);padding-left:14px;margin-bottom:14px}
+  .resume-head strong{font-size:20px;letter-spacing:.02em}
+  .resume-head span{display:block;color:var(--muted);font-size:15px}
+  .resume-block{margin-bottom:16px}
+  .resume-block h3{margin-top:16px}
+  .resume-block p, .resume-block li{font-size:16px}
+  .resume-block ul{margin:6px 0 0;padding-left:20px}
+  .resume-block li{margin-bottom:5px}
+  .sqa-table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+  .sqa-table th,.sqa-table td{text-align:left;padding:9px 8px;border-top:1px solid var(--line);vertical-align:top}
+  .sqa-table th{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);border-top:none}
+  .sqa-table td:first-child{white-space:nowrap;color:var(--muted);font-size:14px}
+  @media(max-width:560px){
+    .sqa-table thead{display:none}
+    .sqa-table tr{display:block;padding:10px 0;border-top:1px solid var(--line)}
+    .sqa-table td{display:block;border-top:none;padding:2px 0}
+    .sqa-table td:first-child{white-space:normal}
+  }
+
+  .draft-box{
+    background:var(--surface-2);border:1px dashed var(--gold-dim);padding:16px 18px;margin-top:12px;
+  }
+  .draft-box .status{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:.08em;font-size:13px;text-transform:uppercase;color:var(--gold)}
+  .draft-box blockquote{margin:12px 0;font-size:18px;line-height:1.45;font-style:italic}
+  .draft-box p{font-size:15.5px;color:var(--muted)}
+
+  footer{
+    margin-top:28px;padding-top:18px;border-top:3px solid var(--gold);
+    font-family:system-ui,sans-serif;font-size:13.5px;color:var(--faint);line-height:1.6;
+  }
+  footer strong{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="stardate">Stardate 146026.11.24 &nbsp;·&nbsp; Tuesday, November 24, 2026</p>
+    <h1>Counselor Captain&rsquo;s Log</h1>
+    <p class="subtitle">Talking points for today&rsquo;s visit with Jim — from your handwritten notes of November 17.</p>
+
+    <div class="meeting-card">
+      <dl>
+        <dt>With</dt><dd><strong>Jim Radant</strong> — weekly counselor, on staff at Impact Christian Church · Ship&rsquo;s Counselor</dd>
+        <dt>When</dt><dd>Tuesdays, <strong>9:30&ndash;11:15 AM</strong></dd>
+        <dt>Where</dt><dd>Impact Christian Church, 330 Hookstown Grade Rd, Moon Township</dd>
+        <dt>Rhythm</dt><dd>Weekly until Christmas Week — Bible Study on Monday, Jim on Tuesday</dd>
+      </dl>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+      <a href="#priorities">Priorities</a>
+      <a href="#confer">To confer with</a>
+      <a href="#resume-names">Life Resume names</a>
+      <a href="#lookback">Look-back</a>
+      <a href="#resume">Resume</a>
+      <a href="#campaign">Campaign draft</a>
+    </nav>
+  </header>
+
+  <!-- TALKING POINTS -->
+  <section id="priorities">
+    <p class="kicker">Talking points &mdash; from your notes</p>
+    <h2>Today&rsquo;s priorities</h2>
+    <p class="lede">Your handwritten list, November 17, 2026, 10:11 AM — in your order, in your words.</p>
+
+    <ol class="points">
+      <li><span>App<small>App (Memory Box) = USS-NIMITZ-FURY</small></span></li>
+      <li><span>Maggie&rsquo;s Birthday</span></li>
+      <li><span>Exploratory Committee</span></li>
+      <li><span>Gloria &mdash; letter to current Choir Master<small>Mass &mdash; Men + Boys Choir question &middot; Current Choirmaster &rarr; Sir Steven Cleobury</small></span></li>
+      <li><span>PhD in Music / MDiv at TESM<small>PhD in Music — production, composition, performance</small></span></li>
+      <li><span>Organ practice at St. Stephen&rsquo;s Church<small>4&times; now &middot; Spoke with Clint</small></span></li>
+    </ol>
+
+    <h3>People I have confided in</h3>
+    <p class="lede" style="margin-bottom:0">As you wrote it on page 1 of your notes.</p>
+    <div class="confided">
+      <div class="person"><strong>Maggie Manuel</strong><span>Wife</span></div>
+      <div class="person"><strong>Clint</strong><span>Confided in</span></div>
+      <div class="person"><strong>Jim Radant</strong><span>Counselor</span></div>
+    </div>
+  </section>
+
+  <section id="confer">
+    <p class="kicker">Talking points &mdash; continued</p>
+    <h2>To confer with</h2>
+    <p class="lede">Your list, numbers 1&ndash;8. Spellings marked <span class="uncertain">[?]</span> were read from handwriting and are not yet confirmed.</p>
+    <ol class="points">
+      <li><span>Patrick Dominguez</span></li>
+      <li><span>David Drake</span></li>
+      <li><span>David Sadd <span class="uncertain">[?]</span></span></li>
+      <li><span>Geof Chapman</span></li>
+      <li><span>Bruce Newell</span></li>
+      <li><span>Stu Boehmig &rarr; Joe Ferick <span class="uncertain">[?]</span></span></li>
+      <li><span>Current Rector at Christ Church, Grove Farm</span></li>
+      <li><span>John Guest</span></li>
+    </ol>
+  </section>
+
+  <section id="resume-names">
+    <p class="kicker">For discussion today</p>
+    <h2>Names to talk through for the Life Resume</h2>
+    <p class="lede">Numbers 9&ndash;18 from your notes, marked by you &ldquo;Add to Life Resume.&rdquo; <strong>These have not been added yet.</strong> Today is for deciding together how each name should go in — role, dates, and wording — before anything is changed.</p>
+    <ol class="points" start="9" style="counter-reset:pt 8">
+      <li><span>Brad Lebakken <span class="uncertain">[?]</span></span></li>
+      <li><span>Kevin Demming</span></li>
+      <li><span>TESM — Trinity Episcopal School <span class="uncertain">[?]</span><small>Current Headmaster &rarr; Look at Board Members</small></span></li>
+      <li><span>Paul Fuener <span class="uncertain">[?]</span><small>Georgetown, S.C.</small></span></li>
+      <li><span>Sports <span class="uncertain">[unclear]</span>, in Myrtle <span class="uncertain">[Myrtle Beach?]</span></span></li>
+      <li><span>Bishop Duncan</span></li>
+      <li><span>Elbie <span class="uncertain">[?]</span> Jaworsky <span class="uncertain">[?]</span><small>&rarr; Pastor of Trophimus <span class="uncertain">[?]</span> &middot; &ldquo;Dave&rdquo; Henry</small></span></li>
+      <li><span>Mike Franzer <span class="uncertain">[?]</span></span></li>
+      <li><span>Call Jay Armstrong</span></li>
+      <li><span>Mickey Knaub <span class="uncertain">[?]</span></span></li>
+    </ol>
+    <p class="note-small">Bring this list to Jim and walk it name by name: who they are in your story, and where they belong in the Life Resume.</p>
+  </section>
+
+  <!-- LOOK-BACK -->
+  <section id="lookback">
+    <p class="kicker">Last week &amp; before</p>
+    <h2>Follow-up &amp; look-back</h2>
+    <p class="lede">Where things stand with Jim, so you don&rsquo;t have to re-explain it. Last week&rsquo;s meeting was Tuesday, November 17.</p>
+    <ul class="timeline">
+      <li>
+        <time>Sep 29</time>
+        <div><strong>Prep built for the first meeting</strong><p>Meeting brief prepared, with your left-brain / right-brain idea — you as the creative right brain, Eve as the left brain — and the website explained plainly.</p></div>
+      </li>
+      <li>
+        <time>Sep 30</time>
+        <div><strong>Resume sent to Jim</strong><p>Sent that afternoon as the &ldquo;Agenda and Resume&rdquo; email. Jim named by you that day as &ldquo;my weekly counselor on Impact&rsquo;s staff.&rdquo;</p></div>
+      </li>
+      <li>
+        <time>Oct 7</time>
+        <div><strong>Follow-up draft restaged <span class="badge unsent">Still unsent</span></strong><p>&ldquo;A thought I wanted to share&rdquo; — sits in Gmail Drafts, waiting for your tap. Nothing has been sent.</p></div>
+      </li>
+      <li>
+        <time>Oct 14</time>
+        <div><strong>Early session</strong><p>You reported &ldquo;I have Jim Radant early&rdquo; the night before, and asked for an agenda including your vision description.</p></div>
+      </li>
+      <li>
+        <time>Nov 17</time>
+        <div><strong>Last week&rsquo;s meeting <span class="badge">Look-back on file</span></strong><p>Meeting with Jim that morning. You named Jim the Ship&rsquo;s Counselor, and a Ship&rsquo;s Log entry naming him was published. Look-back recorded as Confluence page 13860865, Jira USS-1766.</p></div>
+      </li>
+      <li>
+        <time>Nov 24</time>
+        <div><strong>Today</strong><p>This log — your November 17 handwritten notes as today&rsquo;s talking points.</p></div>
+      </li>
+    </ul>
+    <p class="note-small">No counseling session content is recorded on this page or anywhere in the look-back — by your rule, nothing from a session is written down or shared without your word, and nothing is sent to Jim without your tap.</p>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <p class="kicker">Imported &mdash; Draft v2</p>
+    <h2>Resume</h2>
+    <p class="lede">The resume you sent Jim on September 30, in brief — so it&rsquo;s in front of you both. Full draft on file; this is the same Draft v2, shortened for the meeting.</p>
+
+    <div class="resume-head">
+      <strong>J. ROBERT MANUEL</strong>
+      <span>Organist &middot; Pianist &middot; Composer &middot; Teacher &middot; Lead SQA</span>
+    </div>
+
+    <div class="resume-block">
+      <p>Organist, pianist, composer, and teacher with a parallel career in FDA-class software quality assurance. Eighteen years as full-time Director of Music; Lead Verification &amp; Validation Test Engineer on FDA Class I/II medical devices. Leads by natural, empathetic servant leadership. Mission: to help others.</p>
+    </div>
+
+    <div class="resume-block">
+      <h3>Music — leadership &amp; performance</h3>
+      <ul>
+        <li><strong>Director of Music, St. Stephen&rsquo;s Episcopal Church</strong> (Sewickley area) — 1991&ndash;2010. Full liturgy, choir, organ, and public performance.</li>
+        <li><strong>Worship Team / Mentoring, Impact Christian Church</strong> (Moon Twp) — present. Play/sing on worship team; mentoring worship leaders.</li>
+        <li><strong>Grace Church</strong> (Edgeworth) — Director of Music &middot; <strong>Christ Church Grove Farm</strong> (Sewickley) — Music Ministry, Worship Leader/Director.</li>
+        <li><strong>Outdoor tour work with John Guest</strong> — three-city parking-lot / aggregate programs.</li>
+        <li><strong>University of Miami Singers</strong> — world tours (Australia; Romania&ndash;Yugoslavia&ndash;Austria) with live band and 16 singers.</li>
+      </ul>
+      <h3>Teaching</h3>
+      <ul>
+        <li><strong>Adjunct Faculty, Geneva College</strong> (Beaver Falls, PA), ~2010&ndash;2011 — ear training, music theory, organ studio, keyboard classes.</li>
+      </ul>
+      <h3>Composition</h3>
+      <ul>
+        <li><strong>Gloria</strong> (SATB + organ) — first engraved score; BCP 1979 Rite II text; dedicated in memory of Sir Stephen Cleobury.</li>
+        <li><strong>Magnificat</strong> — written/performed at University of Miami; in active revision.</li>
+      </ul>
+    </div>
+
+    <div class="resume-block">
+      <h3>Software Quality Assurance</h3>
+      <table class="sqa-table">
+        <thead><tr><th>Period</th><th>Role / Organization</th><th>Focus</th></tr></thead>
+        <tbody>
+          <tr><td>2011&ndash;2013</td><td>K&amp;L Gates, Pittsburgh</td><td>QA chain; application support</td></tr>
+          <tr><td>2013&ndash;2014</td><td>Philips Respironics, Monroeville</td><td>SQA V&amp;V — medical device software</td></tr>
+          <tr><td>2014&ndash;2016</td><td>Bayer / Medrad via PTS, Indianola</td><td>Lead V&amp;V Test Engineer — Stellant/Certegra CT/MRI injectors, FDA Class I/II</td></tr>
+          <tr><td>2016</td><td>Ciber, Pittsburgh</td><td>Sr. SQA — clinical trial document systems</td></tr>
+          <tr><td>2016&ndash;2017</td><td>Celtic Healthcare (via Oxford), Mars</td><td>SQA Engineer — healthcare web applications</td></tr>
+          <tr><td>2017&ndash;2018</td><td>Software Design Solutions, Murrysville</td><td>Sr. SQA Analyst — embedded IoT</td></tr>
+          <tr><td>2018&ndash;2019</td><td>Management Science Associates, Pittsburgh</td><td>SQA Analyst — organ transplant enterprise web application (HIPAA-regulated)</td></tr>
+        </tbody>
+      </table>
+      <p style="color:var(--muted);font-size:15.5px">Methods &amp; tools: traceability matrices, acceptance criteria, boundary testing, requirements analysis, defect tracking; HP QTP / Quality Center / ALM, IBM DOORS, TestRail, JIRA, TFS, SQL; FDA QSR 21 CFR 820 / ISO 13485 / ISO 14971 fluency.</p>
+    </div>
+
+    <div class="resume-block">
+      <h3>Current work</h3>
+      <ul>
+        <li><strong>Owner / Lead SQA Overseer — ManuelOps</strong>: dev-lifecycle administration, automation, encrypted backups, release discipline.</li>
+        <li><strong>pianomanuel.com</strong> — personal life website / memory archive, one memory at a time.</li>
+        <li><strong>Author — Five-Level Monopoly Cosmology</strong>: five-board game design, rules, and documentation. &copy; 2026 Joseph Robert Manuel, IV. All rights reserved. Never for sale.</li>
+      </ul>
+      <h3>Education</h3>
+      <ul>
+        <li><strong>Northwestern University</strong> — B.M. Music Performance (pipe organ &amp; piano), 1988; K&ndash;12 teaching certification.</li>
+        <li><strong>University of Miami</strong> — Master&rsquo;s studies, Music Education with Information Technology (full teaching assistantship), ~1996.</li>
+        <li><strong>Community College of Allegheny County</strong> — Certificate in Information Technology (networking).</li>
+      </ul>
+      <h3>Affiliations</h3>
+      <ul>
+        <li>Sea Scout Ship 84, Southport, CT (lifeguard &amp; sailing director, youth).</li>
+      </ul>
+    </div>
+    <p class="note-small">Resume source: Draft v2, September 18, 2026 — for your review, not final. Home address and phone are left off this page on purpose.</p>
+  </section>
+
+  <!-- CAMPAIGN -->
+  <section id="campaign">
+    <p class="kicker">Page 4 of your notes</p>
+    <h2>USS-NIMITZ-FURY Marketing Campaign — Draft 1</h2>
+    <div class="draft-box">
+      <p class="status">Draft only — nothing posted or sent</p>
+      <blockquote>&ldquo;The mind is a starship. Its mission is to help people navigate life one memory, one relationship and one day at a time.&rdquo;</blockquote>
+      <p><strong style="color:var(--text)">One line to repeat everywhere:</strong> &ldquo;One memory, one relationship, one day at a time.&rdquo;</p>
+      <p>Printed draft dated November 16, 2026 (prepared about 10:30 PM ET). Jira KAN-107, linked to KAN-95. <strong style="color:var(--text)">Author unknown</strong> — not prepared by Eve, and no authorship is claimed here. Nothing from this draft has been posted, sent, scheduled, or paid for, and no one has been contacted. Worth a minute with Jim today if you want his read on the idea — as a draft, not a launch.</p>
+    </div>
+  </section>
+
+  <footer>
+    <strong>Counselor Captain&rsquo;s Log</strong> &middot; Stardate 146026.11.24 &middot; Tuesday, November 24, 2026<br>
+    Built from your November 17, 2026 handwritten notes, last week&rsquo;s follow-up (Confluence 13860865 &middot; Jira USS-1766), and Resume Draft v2.<br>
+    &copy; 2026 Joseph Robert Manuel, IV. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>

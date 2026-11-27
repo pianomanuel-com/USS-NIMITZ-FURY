@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>The Chosen — Season 6, Episode 1: “Dawning” — Bible Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f7f5ef;
+    --ink:#141414;
+    --ink-soft:#3d3a33;
+    --muted:#6b665c;
+    --gold:#8a6d1b;
+    --gold-bright:#b8912a;
+    --gold-line:#d9c27a;
+    --card:#fbfaf6;
+    --card-border:#e6ddc3;
+    --verse-bg:#111111;
+    --verse-ink:#f3ead3;
+    --verse-ref:#e8c766;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b0b0b;
+      --bg-soft:#121110;
+      --ink:#f2eee3;
+      --ink-soft:#d8d2c2;
+      --muted:#a39c8a;
+      --gold:#d4af37;
+      --gold-bright:#e8c766;
+      --gold-line:#5c4d1f;
+      --card:#141311;
+      --card-border:#2e2a1e;
+      --verse-bg:#161410;
+      --verse-ink:#f3ead3;
+      --verse-ref:#e8c766;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Source Serif 4", Georgia, "Times New Roman", serif;
+    font-size:19px;
+    line-height:1.65;
+  }
+  a{color:var(--gold)}
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 20px 56px;
+  }
+
+  /* Header */
+  header{
+    text-align:center;
+    padding:44px 8px 32px;
+    border-bottom:1px solid var(--gold-line);
+  }
+  .series{
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0 0 14px;
+  }
+  h1{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-weight:700;
+    font-size:clamp(34px, 8vw, 52px);
+    line-height:1.08;
+    margin:0 0 6px;
+    letter-spacing:-.01em;
+  }
+  h1 .ep{
+    display:block;
+    font-size:.62em;
+    font-weight:600;
+    color:var(--ink-soft);
+    margin-top:8px;
+  }
+  h1 .title-word{
+    color:var(--gold);
+    font-style:italic;
+  }
+  .subtitle{
+    margin:18px auto 0;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    color:var(--ink-soft);
+    max-width:520px;
+  }
+  .subtitle strong{color:var(--ink); font-weight:700}
+  .when{
+    display:inline-block;
+    margin-top:16px;
+    padding:8px 16px;
+    border:1px solid var(--gold-line);
+    border-radius:999px;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.02em;
+    color:var(--ink);
+    background:var(--bg-soft);
+  }
+  .question-banner{
+    margin:28px 0 0;
+    padding:22px 20px;
+    background:var(--verse-bg);
+    color:var(--verse-ink);
+    border-radius:6px;
+    text-align:center;
+  }
+  .question-banner p{
+    margin:0;
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:clamp(22px, 5.5vw, 28px);
+    line-height:1.3;
+    font-weight:600;
+  }
+  .question-banner p em{color:var(--verse-ref); font-style:italic}
+  .question-banner span{
+    display:block;
+    margin-top:8px;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--verse-ref);
+    opacity:.9;
+  }
+
+  /* Choice menu */
+  .choice-nav{
+    position:sticky;
+    top:0;
+    z-index:10;
+    margin:24px -20px 0;
+    padding:10px 20px;
+    background:var(--bg);
+    border-bottom:1px solid var(--gold-line);
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:8px;
+  }
+  .choice-nav button{
+    appearance:none;
+    -webkit-appearance:none;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:.02em;
+    min-height:52px;
+    padding:12px 6px;
+    border-radius:8px;
+    border:1.5px solid var(--gold-line);
+    background:var(--bg-soft);
+    color:var(--ink-soft);
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .choice-nav button:active{transform:scale(.98)}
+  .choice-nav button.active{
+    background:var(--gold);
+    border-color:var(--gold);
+    color:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    .choice-nav button.active{color:#111111}
+  }
+  @media (max-width:380px){
+    .choice-nav{grid-template-columns:repeat(2, 1fr)}
+  }
+
+  /* Sections */
+  section{padding:28px 0 4px}
+  section[hidden]{display:none}
+  .sec-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin-bottom:18px;
+  }
+  .sec-num{
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.18em;
+    color:var(--gold);
+    white-space:nowrap;
+    padding-top:4px;
+  }
+  h2{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:clamp(28px, 6vw, 34px);
+    line-height:1.1;
+    margin:0;
+    font-weight:700;
+  }
+  .sec-rule{
+    height:2px;
+    background:var(--gold);
+    width:56px;
+    margin:12px 0 20px 0;
+    border-radius:2px;
+  }
+  p{margin:0 0 16px}
+  .lead{font-size:20px}
+
+  /* Scripture list */
+  .open-note{
+    background:var(--card);
+    border:1px solid var(--card-border);
+    border-radius:6px;
+    padding:14px 16px;
+    font-size:17px;
+    color:var(--ink-soft);
+    margin-bottom:20px;
+  }
+  .open-note strong{color:var(--ink)}
+  ul.passages{
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  ul.passages li{
+    display:flex;
+    gap:14px;
+    padding:14px 0;
+    border-bottom:1px solid var(--card-border);
+    align-items:baseline;
+  }
+  ul.passages li:last-child{border-bottom:none}
+  .ref{
+    font-weight:700;
+    color:var(--ink);
+    min-width:168px;
+    flex-shrink:0;
+  }
+  .desc{color:var(--ink-soft)}
+  @media (max-width:560px){
+    ul.passages li{flex-direction:column; gap:2px; padding:12px 0}
+    .ref{min-width:0}
+  }
+
+  /* Key verses */
+  .verse{
+    background:var(--verse-bg);
+    color:var(--verse-ink);
+    border-radius:6px;
+    padding:22px 22px 18px;
+    margin:0 0 16px;
+  }
+  .verse blockquote{
+    margin:0;
+    font-size:20px;
+    line-height:1.55;
+    font-style:italic;
+  }
+  .verse cite{
+    display:block;
+    margin-top:12px;
+    font-style:normal;
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--verse-ref);
+  }
+
+  /* Insight + Discuss numbered lists */
+  ol.notes, ol.questions{
+    margin:0;
+    padding:0;
+    list-style:none;
+    counter-reset:item;
+  }
+  ol.notes li, ol.questions li{
+    counter-increment:item;
+    display:flex;
+    gap:16px;
+    padding:16px 0;
+    border-bottom:1px solid var(--card-border);
+  }
+  ol.notes li:last-child, ol.questions li:last-child{border-bottom:none}
+  ol.notes li::before, ol.questions li::before{
+    content:counter(item);
+    flex-shrink:0;
+    width:36px; height:36px;
+    border-radius:50%;
+    border:1.5px solid var(--gold);
+    color:var(--gold);
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight:800;
+    font-size:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:2px;
+  }
+  .note-body strong{
+    display:block;
+    font-size:19px;
+    color:var(--ink);
+    margin-bottom:2px;
+  }
+  .note-body p{margin:0; color:var(--ink-soft); font-size:18px}
+  .q-body{font-size:19px; padding-top:4px}
+  .q-body p{margin:0}
+
+  /* Discuss outline groups */
+  .discuss-group{padding:6px 0 10px; border-bottom:1px solid var(--card-border)}
+  .discuss-group:last-of-type{border-bottom:none}
+  .discuss-group h3{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:24px;
+    font-weight:700;
+    margin:14px 0 2px;
+    color:var(--ink);
+  }
+  .discuss-group .refs{
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:15px;
+    font-weight:600;
+    color:var(--gold);
+    margin:0 0 10px;
+  }
+  ul.d-questions{list-style:none; margin:0; padding:0}
+  ul.d-questions li{
+    position:relative;
+    padding:8px 0 8px 22px;
+    font-size:19px;
+  }
+  ul.d-questions li::before{
+    content:"";
+    position:absolute;
+    left:2px; top:20px;
+    width:9px; height:2px;
+    background:var(--gold);
+  }
+  .discuss-close{
+    margin-top:22px;
+    background:var(--verse-bg);
+    color:var(--verse-ink);
+    border-radius:6px;
+    padding:20px 22px;
+  }
+  .discuss-close h3{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:24px;
+    font-weight:700;
+    margin:0 0 8px;
+    color:var(--verse-ref);
+  }
+  .discuss-close p{margin:0; font-size:19px}
+
+  /* Sources */
+  ul.sources{
+    list-style:none;
+    margin:0; padding:0;
+  }
+  ul.sources li{border-bottom:1px solid var(--card-border)}
+  ul.sources li:last-child{border-bottom:none}
+  ul.sources a{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    padding:14px 4px;
+    min-height:44px;
+    justify-content:center;
+    text-decoration:none;
+  }
+  ul.sources a:hover{text-decoration:underline}
+  .src-label{
+    font-weight:700;
+    color:var(--ink);
+    font-size:18px;
+  }
+  .src-host{
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:14px;
+    color:var(--muted);
+    word-break:break-all;
+  }
+
+  footer{
+    margin-top:40px;
+    padding-top:24px;
+    border-top:1px solid var(--gold-line);
+    text-align:center;
+    color:var(--muted);
+    font-size:16px;
+    line-height:1.6;
+  }
+  footer .gold{color:var(--gold); font-size:20px; letter-spacing:.3em; display:block; margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="series">The Chosen &nbsp;·&nbsp; Season 6</p>
+    <h1>The Chosen <span class="ep">Season 6, Episode 1: <span class="title-word">“Dawning”</span></span></h1>
+    <p class="subtitle"><strong>Monday Men’s Bible Study</strong></p>
+    <div class="when">Monday, November 16, 2026 &nbsp;·&nbsp; 5:00 PM</div>
+
+    <div class="question-banner">
+      <p>After the arrest: <em>fight back</em>, or <em>follow Jesus and pray for enemies?</em></p>
+      <span>The question at the center of the episode</span>
+    </div>
+  </header>
+
+  <nav class="choice-nav" aria-label="Choose a section">
+    <button type="button" class="active" data-target="sec-episode">Episode</button>
+    <button type="button" data-target="sec-passages">Passages</button>
+    <button type="button" data-target="sec-verses">Key Verses</button>
+    <button type="button" data-target="sec-insight">Insight</button>
+    <button type="button" data-target="sec-discuss">Discuss</button>
+    <button type="button" data-target="sec-sources">Sources</button>
+  </nav>
+
+  <!-- 1 -->
+  <section id="sec-episode" aria-labelledby="s1">
+    <div class="sec-head"><span class="sec-num">01</span><h2 id="s1">The Episode</h2></div>
+    <div class="sec-rule"></div>
+    <p class="lead">Season 6 captures Jesus’ final day. Episode 1, “Dawning,” premiered November 15, 2026. Fear and confusion reign as the disciples struggle to make sense of Jesus’ arrest and Judas’ betrayal.</p>
+    <p>While they fight to stay together, Nicodemus stands alone against the High Priest in a heated showdown that throws the council into disorder. The episode centers on one hard question after the arrest: fight back, or follow Jesus’ teaching and pray for enemies.</p>
+    <p>It opens in the dark hours after the arrest in the Garden of Gethsemane, shows angels standing ready to defend Jesus, and follows the disciples arguing over what to do next, with Matthew returning to the Beatitudes as the group looks for something to hold onto.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="sec-passages" aria-labelledby="s2" hidden>
+    <div class="sec-head"><span class="sec-num">02</span><h2 id="s2">Scripture Passages</h2></div>
+    <div class="sec-rule"></div>
+    <div class="open-note"><strong>Open these in your own Bible or Bible app</strong> as we go through them together tonight.</div>
+    <ul class="passages">
+      <li><span class="ref">Matthew 26:47–56</span><span class="desc">the arrest in Gethsemane</span></li>
+      <li><span class="ref">Mark 14:43–52</span><span class="desc">the arrest</span></li>
+      <li><span class="ref">Luke 22:47–53</span><span class="desc">the arrest, the ear healed</span></li>
+      <li><span class="ref">John 18:1–12</span><span class="desc">the arrest, “I am he”</span></li>
+      <li><span class="ref">Matthew 26:52–54</span><span class="desc">the sword, twelve legions of angels</span></li>
+      <li><span class="ref">John 18:4–8</span><span class="desc">“I am he,” the soldiers draw back</span></li>
+      <li><span class="ref">Luke 22:51</span><span class="desc">“No more of this,” the ear healed</span></li>
+      <li><span class="ref">Matthew 5:3–12</span><span class="desc">the Beatitudes</span></li>
+      <li><span class="ref">John 7:51 &amp; Deut. 1:16–17</span><span class="desc">no condemnation without a fair hearing</span></li>
+      <li><span class="ref">Luke 22:35–38</span><span class="desc">“It is enough”</span></li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section id="sec-verses" aria-labelledby="s3" hidden>
+    <div class="sec-head"><span class="sec-num">03</span><h2 id="s3">Key Verses</h2></div>
+    <div class="sec-rule"></div>
+
+    <div class="verse">
+      <blockquote>“Put your sword back in its place,” Jesus said to him, “for all who draw the sword will die by the sword. Do you think I cannot call on my Father, and he will at once put at my disposal more than twelve legions of angels? But how then would the Scriptures be fulfilled that say it must happen in this way?”</blockquote>
+      <cite>Matthew 26:52–54 · NIV</cite>
+    </div>
+
+    <div class="verse">
+      <blockquote>“When Jesus said, ‘I am he,’ they drew back and fell to the ground.”</blockquote>
+      <cite>John 18:6 · NIV</cite>
+    </div>
+
+    <div class="verse">
+      <blockquote>“But I tell you, love your enemies and pray for those who persecute you.”</blockquote>
+      <cite>Matthew 5:44 · NIV</cite>
+    </div>
+
+    <div class="verse">
+      <blockquote>“But Jesus answered, ‘No more of this!’ And he touched the man’s ear and healed him.”</blockquote>
+      <cite>Luke 22:51 · NIV</cite>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="sec-insight" aria-labelledby="s4" hidden>
+    <div class="sec-head"><span class="sec-num">04</span><h2 id="s4">Insight</h2></div>
+    <div class="sec-rule"></div>
+    <ol class="notes">
+      <li><div class="note-body"><strong>The sword or the prayer</strong><p>Peter reaches for the sword; Jesus heals the man Peter struck. The episode makes the disciples live inside that choice.</p></div></li>
+      <li><div class="note-body"><strong>“I AM.”</strong><p>In John 18 the arresting party falls back when Jesus identifies himself. Power is present the whole time — and held back.</p></div></li>
+      <li><div class="note-body"><strong>Twelve legions</strong><p>The angels are real in the text (Matthew 26:53). Their visible warrior appearance on screen is the show’s dramatization, not a detail Matthew gives.</p></div></li>
+      <li><div class="note-body"><strong>Nicodemus and a fair hearing</strong><p>His challenge rests on the law itself: no one is condemned without being heard (John 7:51; Deuteronomy 1:16–17).</p></div></li>
+      <li><div class="note-body"><strong>What the show imagines</strong><p>The disciples’ gathering at Lazarus’s house and the detailed council confrontation are dramatization, not Gospel text. The show is open about that.</p></div></li>
+      <li><div class="note-body"><strong>The Beatitudes as anchor</strong><p>When the group has no plan, Matthew recites what Jesus taught. The teaching becomes the roadmap.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- 5 -->
+  <section id="sec-discuss" aria-labelledby="s5" hidden>
+    <div class="sec-head"><span class="sec-num">05</span><h2 id="s5">Reflect and Discuss</h2></div>
+    <div class="sec-rule"></div>
+    <div class="discuss-group">
+      <h3>1. The arrest</h3>
+      <p class="refs">(Matthew 26:47-56, Mark 14:43-52, Luke 22:47-53, John 18:1-12)</p>
+      <ul class="d-questions">
+        <li>Judas betrays Jesus with a kiss, a sign of friendship. When has trust been broken close to home for you, and how did you respond?</li>
+        <li>Mark is the only one who tells of the young man who ran off naked (14:51-52). What does it say that every follower ran?</li>
+      </ul>
+    </div>
+
+    <div class="discuss-group">
+      <h3>2. "I am he"</h3>
+      <p class="refs">(John 18:4-8)</p>
+      <ul class="d-questions">
+        <li>Jesus steps forward, the soldiers fall back, and he asks that his disciples be let go. What does it show you that he gives himself up willingly?</li>
+      </ul>
+    </div>
+
+    <div class="discuss-group">
+      <h3>3. The sword or the prayer</h3>
+      <p class="refs">(Luke 22:35-38, Matthew 26:52-54, Luke 22:51)</p>
+      <ul class="d-questions">
+        <li>In the upper room Jesus mentions swords and says "It is enough." In the garden he tells Peter to put his sword away, and he heals the servant's ear. How do these fit together?</li>
+        <li>Jesus could have called twelve legions of angels but didn't. Where are you tempted to fight back when God is asking you to trust him?</li>
+      </ul>
+    </div>
+
+    <div class="discuss-group">
+      <h3>4. Blessed are...</h3>
+      <p class="refs">(Matthew 5:3-12)</p>
+      <ul class="d-questions">
+        <li>Hold the Beatitudes up against the garden scene. Which ones does Jesus live out there, especially the meek, the peacemakers and the persecuted?</li>
+      </ul>
+    </div>
+
+    <div class="discuss-group">
+      <h3>5. Nicodemus takes a stand</h3>
+      <p class="refs">(John 7:51, Deuteronomy 1:16-17)</p>
+      <ul class="d-questions">
+        <li>"Does our law condemn a man without first hearing him?" Moses told judges to show no partiality and to fear no man. What does it cost Nicodemus to speak up?</li>
+        <li>Where might God be asking you to stand up for what's right, even against people in power?</li>
+      </ul>
+    </div>
+
+    <div class="discuss-close">
+      <h3>To close</h3>
+      <p>The episode is called Dawning: light breaking after the darkest night. What's one fear you'll hand over to Christ this week?</p>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="sec-sources" aria-labelledby="s6" hidden>
+    <div class="sec-head"><span class="sec-num">06</span><h2 id="s6">Sources</h2></div>
+    <div class="sec-rule"></div>
+    <ul class="sources">
+      <li><a href="https://www.thebibleartist.com/post/the-chosen-season-6-episode-1-recap-review-analysis" target="_blank" rel="noopener"><span class="src-label">Episode recap, review, and analysis</span><span class="src-host">thebibleartist.com</span></a></li>
+      <li><a href="https://thefilmbandit.com/the-chosen-season-6-episode-1-faith-on-trial/" target="_blank" rel="noopener"><span class="src-label">Review — Faith on Trial</span><span class="src-host">thefilmbandit.com</span></a></li>
+      <li><a href="https://www.movieguide.org/reviews/the-chosen-epsiode-6-1.html" target="_blank" rel="noopener"><span class="src-label">Movieguide review</span><span class="src-host">movieguide.org</span></a></li>
+      <li><a href="https://www.justwatch.com/us/tv-show/the-chosen-0/season-6" target="_blank" rel="noopener"><span class="src-label">Where to watch</span><span class="src-host">justwatch.com</span></a></li>
+      <li><a href="https://tv.apple.com/us/episode/dawning/umc.cmc.4l9fdm2jg7sk5riqyhbwm25j8?showId=umc.cmc.3uvdj53zyopw8voaf9lh2twh" target="_blank" rel="noopener"><span class="src-label">Apple TV episode page — “Dawning”</span><span class="src-host">tv.apple.com</span></a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span class="gold">✦ &nbsp; ✦ &nbsp; ✦</span>
+    Prepared for tonight’s study. Scripture quotations NIV.<br>
+    Episode: <em>The Chosen</em>, 5&amp;2 Studios.
+  </footer>
+
+</div>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.choice-nav button');
+    var sections = document.querySelectorAll('section[id^="sec-"]');
+    function show(targetId, btn) {
+      sections.forEach(function (s) { s.hidden = s.id !== targetId; });
+      buttons.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () { show(btn.dataset.target, btn); });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,469 @@
+.CFUserTextEncoding
+.DS_Store
+.Trash
+.agents
+.azuredatastudio
+.cache
+.cargo
+.claude
+.codex
+.config
+.copilot
+.cups
+.cursor
+.git
+.gitconfig
+.github-copilot-cli
+.glean
+.gnupg
+.gradle
+.grokbot
+.grokbot-tts-stage.tgz
+.javacpp
+.local
+.my.cnf.example
+.npm
+.overture
+.passphrase
+.pymobiledevice3
+.python_history
+.sentry
+.ssh
+.swiftpm
+.txid
+.viminfo
+.vscode
+.vscode-react-native
+.vscode-shared
+.zprofile
+.zsh_sessions
+.zshrc
+AEInteraction.h
+AEMach 2.h
+ARCoachingOverlayView.h
+AVCaptureSessionPreset.h
+Applications
+Backups-Private
+Bookmarks copy 4 2.html
+CHHapticPatternPlayer.h
+CLLocationManager+CLVisitExtensions.h
+CLLocationManagerDelegate.h
+CLLocationUpdater 2.h
+CLLocationUpdater.h
+CMStepCounter.h
+CPPlaybackConfiguration.h
+CSSearchableIndex 2.h
+Chrome Passwords.csv
+CopilotProjects
+DVDPlayback 2.h
+DVDPlayback.h
+Desktop
+Developer
+Doctor Sponsor Letter Draft.docx
+Documents
+Downloads
+EYI Package_10-08-2026_1791420390.zip
+EYI Package_10-11-2026_1791750410.zip
+Events.h
+Expanded Life Resume - Joseph Robert Manuel IV.docx
+ExtendedAudioFile.h
+FSEvents.h
+Fabulous. Make it like the first two seconds. And eliminate any distractions no music score and notes. It should be 1. S 2.md
+Fabulous. Make it like the first two seconds. And eliminate any distractions no music score and notes. It should be 1. S.md
+Favorites Cleanup Log.rtf
+GCController 2.h
+GCController.h
+GKGameActivity.h
+GSSyncedDirectory.h
+Gemini CLI Public Roadmap - Quarterly Roadmap.tsv
+Gloria-Old-Dupes-Deleted-2026-09-18 2.txt
+HIView.h
+HKHealthStore 2.h
+HKHealthStore.h
+HKWorkout 2.h
+HKWorkout.h
+HKWorkoutBuilder.h
+HKWorkoutSession.h
+HansZimmerPianoUserManual.pdf
+Health Records - Joseph Robert Manuel - 2026-10-12 at 21.00.47 copy.pdf
+History 2.json
+History copy 2 copy.json
+History copy 2.json
+History.json
+Homebrew-Governance.md
+ICDeviceBrowser.h
+INDomainHandling.h
+INIntentIdentifiers.h
+INIntentResponses.h
+INIntents.h
+INPlayMediaIntent.h
+INPlayMediaIntent_Deprecated.h
+INResumeWorkoutIntent.h
+INResumeWorkoutIntentResponse.h
+IOAudioDevice.h
+IOAudioEngine.h
+IOAudioTypes.h
+IODispatchQueue 2.h
+IODispatchQueue 3.h
+IODispatchQueue 4.h
+IODispatchQueue.h
+IOFWDCLProgram.h
+IOFireWireAVCConsts.h
+IOFireWireDevice.h
+IOFireWireSBP2LUN.h
+IOFireWireSBP2Login.h
+IOFireWireSerialBusProtocolTransport.h
+IOForceFeedbackLib.h
+IOHIDKeys.h
+IOMacOSTypes.h
+IOMessage.h
+IOPMLib.h
+IOSCSIBlockCommandsDevice 2.h
+IOSCSIBlockCommandsDevice.h
+IOSCSIMultimediaCommandsDevice 2.h
+IOSCSIMultimediaCommandsDevice.h
+IOSCSIParallelInterfaceController.h
+IOSCSIPrimaryCommandsDevice 2.h
+IOSCSIPrimaryCommandsDevice.h
+IOSCSIReducedBlockCommandsDevice 2.h
+IOSCSIReducedBlockCommandsDevice.h
+IOUSBHostControllerInterfaceDefinitions.h
+IOUSBHostFamily 2.h
+IOUSBHostFamily.h
+IOUSBHostFamilyDefinitions 3.h
+IOUSBHostFamilyDefinitions.h
+IOUSBLib.h
+J. Robert Manuel — Curriculum Vitae (2026-09-26).html
+J. Robert Manuel — Curriculum Vitae (2026-09-26).pdf
+JRM-Starship-LifeResume-PrintGuide-2026-09-22 2.pdf
+Joseph Robert Manuel IV - Combined Resume.docx
+Joseph Robert Manuel IV - Combined Resume.pdf
+Joseph Robert Manuel IV - Evidence-Based Job Portfolio.docx
+LETTER_x5f_TO_x5f_JOSH_x5f_AND_x5f_BILL_x5f_CC_x5f_2026-10-19.txt
+Letter_to_Jeff_Jaworowski_2026-09-14.docx
+Library
+Life-Resume-COMPLETE-J-Robert-Manuel-2026-09-06.pdf
+Life-Resume-J-Robert-Manuel-2026-09-06.docx
+Life-Resume-J-Robert-Manuel-2026-09-06.md
+Lost-Screenshots-Recovery-2026-09-19.md
+MANIFEST.md
+MEMORY.md
+MEMORY.pdf
+MIDICIDeviceManager.h
+MIDIThruConnection.h
+MLTask.h
+MLUpdateTask.h
+MPNowPlayingInfoCenter 3.h
+MPNowPlayingInfoCenter.h
+MTL4CommandQueue 2.h
+MTL4CommandQueue.h
+MTL4RenderCommandEncoder 2.h
+MTL4RenderCommandEncoder.h
+MTRBaseClusters 2.h
+MTRBaseClusters.h
+MTRClusterConstants 2.h
+MTRClusterConstants.h
+MTRClusters 2.h
+MTRClusters.h
+MTRCommandPayloadsObjc 2.h
+MTRCommandPayloadsObjc.h
+MTRDeviceController.h
+MTROperationalCertificateIssuer.h
+MTRStructsObjc 2.h
+MTRStructsObjc.h
+MXAppLaunchMetric 2.h
+MXAppLaunchMetric.h
+MY FAVS RRRRRRR 2.docx
+MY FAVS RRRRRRR.docx
+MacErrors.h
+MacTextEditor.h
+MacWindows.h
+MainDB-Index-Rebuild-2026-09-18.md
+MainDB-RO-Integrity-2026-09-19-resume.md
+Manuel-Status-2026-09-28 2.xlsx
+ManuelOps
+ManuelOps-1
+ManuelOps-Release-Documentation-2026-09-20 2.docx
+ManuelOps-Release-Documentation-2026-10-04-r2.docx
+ManuelOps-Release-Documentation-2026-10-04-r2.mht
+ManuelOps-Release-Documentation-2026-10-04-r2.pdf
+ManuelOps_Health_Living_Database_2026-09-11.xlsx
+ManuelOps_Music_Library_Database_2026-09-11.xlsx
+ManuelOps_Music_Library_Database_2026-09-11_23223.xlsx
+ManuelOps_Seed_Database_2026-09-11(1).xlsx
+ManuelOps_Seed_Database_2026-09-11(2).xlsx
+ManuelOps_Seed_Database_2026-09-11.2.xlsx
+ManuelOps_Seed_Database_2026-09-11_15566.xlsx
+ManuelOps_TTS_Library_Database_2026-09-11.2.xlsx
+ManuelOps_TTS_Library_Database_2026-09-11.xlsx
+Manuel_Memory_Export_2026-09-26 2.txt
+Memory 7.md
+Ml350 Operators Manual.pdf
+Movies
+Multiprocessing 2.h
+Multiprocessing.h
+Music
+MusicPlayer 2.h
+MusicPlayer.h
+My ResumeCoded.html
+MyActivity copy 190.html
+NEFilterDataProvider.h
+NEFilterProvider.h
+NISession 2.h
+NISession.h
+NSAppleEventManager 2.h
+NSAppleEventManager.h
+NSBackgroundActivityScheduler.h
+NSDistributedNotificationCenter 2.h
+NSDistributedNotificationCenter.h
+NSDocument.h
+NSExceptionHandler.h
+NSFileManager.h
+NSFileProviderEnumerating.h
+NSFileProviderSearch.h
+NSFileVersion.h
+NSProcessInfo.h
+NSProgress 2.h
+NSProgress.h
+NSScriptCommand 2.h
+NSScriptCommand.h
+NSSound.h
+NSTask 2.h
+NSTask.h
+NSThread.h
+NSURLConnection 2.h
+NSURLConnection.h
+NSURLDownload 2.h
+NSURLDownload.h
+NSURLSession 2.h
+NSURLSession.h
+NSXPCConnection 2.h
+NSXPCConnection.h
+OBEX.h
+OSA.h
+OneDrive
+OneDrive-Index-Update-2026-09-12.txt
+OneDrive-Pull-Push-2026-09-12.txt
+Overnight-Build-Away-2026-09-20 copy 2 2.md
+Overnight-Build-Away-2026-09-20.md
+PASTE-INTO-GROK-GEMINI-META copy.txt
+PASTE-INTO-GROK-GEMINI-META.txt
+PGDevice 2.h
+PGDevice.h
+PHASEEngine.h
+PHASESoundEvent.h
+PHProjectChangeRequest.h
+PHProjectExtensionController.h
+Piano-Gig-Target-List-Sewickley-2026-09-12 2.md
+Pictures
+Processes.h
+Public
+QCView.h
+Quarantine-2026-09-20
+Quarantine-2026-10-10
+Quarantine-2026-10-11-fileserver
+README copy 14.md
+README.txt
+RESTORE-LOG-2026-10-08.txt
+RPBroadcast 3.h
+RPBroadcast.h
+RPBroadcastExtension 3.h
+RPBroadcastExtension.h
+RestoreLog-9ed61455-3ae2-492c-bc60-7282f1422dcf.log
+Resume 154
+Resume 155
+Resume 156
+Resume-J-Robert-Manuel-EXTENDED-2026-09-26 copy 4.docx
+Resume-J-Robert-Manuel-EXTENDED-2026-09-26-WITH-PMC.docx
+Resume-J-Robert-Manuel-INTERVIEW-music-2026-09-26-WITH-PMC.docx
+Resume-J-Robert-Manuel-INTERVIEW-sqa-vv-2026-09-26-WITH-PMC.docx
+Resume-J-Robert-Manuel-INTERVIEW-teaching-2026-09-26-WITH-PMC.docx
+Resume-J-Robert-Manuel-QA-vA.docx
+Resume-J-Robert-Manuel-QA-vB.docx
+Resume-Piano-424-Walnut-Roppa-2026-09-12 2.docx
+Resume-Piano-424-Walnut-Roppa-2026-09-12 2.pdf
+Resume-Piano-424-Walnut-Roppa-2026-09-12 copy.docx
+Resume-Piano-Cocktail-Hour-Generic-2026-09-12 2.docx
+Resume-Shantharam%20Balasubramanian.pdf
+Resume-Timeline-Robert-Manuel.html
+Resume-UPDATED-WITH-PMC-Board-37-Link-2026-10-03.docx
+Resume-Web-2026-09-26
+Resume_Robert_Manuel_59_Final_Updated.docx
+Robert-Manuel-Resume-Two-Column.pdf
+Robert_Manuel_Resume_Protected.pdf
+SCNAnimation.h
+SCSICommandOperationCodes.h
+SCVideoStreamAnalyzer.h
+SHA256SUMS
+SKPaymentQueue.h
+STANDUP copy 2.md
+STANDUP copy 3.md
+STANDUP(1).md
+STANDUP.md
+Safari-Bookmarks-Clean-2026-10-09.html
+Safari-Import-Unique-2026-09-12.html
+SecureTransport.h
+SentryProfilingConditionals.h
+Sheet-Newzik-Overnight-2026-09-12 copy.md
+Sheet-Newzik-Overnight-2026-09-12.md
+Sheet-Overnight-LaunchAgent-NOTE.md
+Social-AutoAuth-Notes-2026-09-11.md
+Spitfire
+Stamped_Facts_Book_2026-09-14.docx
+StandardUSB.h
+Standup Report Draft - 2026-09-17 - Linked to 10am Standup.docx
+Starship-Poenix-Ascent
+Swift Package Dependency Update.rtf
+TTS RM !!!!.docx
+Tags-Sort-2026-09-18 2.md
+Tags-Sort-2026-09-18.md
+Thank you email for Tuesday.md
+UAD Plug-Ins Manual.pdf
+UIAccessibilityConstants.h
+UIApplication 2.h
+UIApplication.h
+UIDynamicAnimator.h
+UIPageControlProgress.h
+UNDO_LOG_2026-09-12.md
+UNDO_LOG_2026-09-19.md
+UNDO_LOG_2026-09-19_unnecessary.md
+UNIFIED-AI-MEMORY.md
+URGENT-FIX-2026-09-19 2.md
+URLAccess.h
+USB.h
+VZCustomVirtioDeviceDelegate.h
+VZVirtualMachine 2.h
+VZVirtualMachine.h
+WKDownload.h
+WKDownloadDelegate.h
+WKNavigationDelegate 3.h
+WKNavigationDelegate.h
+WKUIDelegate 3.h
+WKUIDelegate.h
+WKWebView 2.h
+WKWebView.h
+agent-tools
+b8b4250e-9019-4939-8095-33b127840c52.txt
+backtrace.h
+bin
+copilot-worktrees
+curl.rb
+daily_tasks.sqlite
+default_pager_types.h
+device_transport.h
+drive-download-20261007T182358Z-1-001.zip
+editor.main.js
+eflags.h
+exc_guard 2.h
+exc_guard.h
+expanded-life-resume-pdf.pdf
+fav_clean.py
+formula_versions.rb
+formulary_spec.rb
+gl3.h
+gliDispatch.h
+grokbot-backup-2026-09-26 2 2.sh
+grokbot-backup-2026-09-26.nohup.log
+grokbot-manifest-2026-09-26 2.py
+grokbot-verify-2026-09-26 2.sh
+help.html
+homebrew
+hub_server copy.py
+hub_server.py.bak-ui-20260919-185034
+hv_support_kext.h
+iTunes Music Library.xml
+ignorable.rb
+ignorable_spec.rb
+index-D6vVaLK6.js
+intern.h
+interrupt 2.h
+interrupt.h
+ios-build-plan-2026-10-14.md
+ios-test-cases-2026-10-14.csv
+ipc_info.h
+jira-search-21691cd1-7f7c-46fd-a025-b3970a6d1466.xlsx
+jira-search-264addc5-978f-4808-a68d-b73c000a1598.xlsx
+jira-search-347f7128-3952-4492-8ed6-0e8d075b0ccf.xlsx
+jira-search-9b73708a-4da2-4546-b4a8-28b1280aa89e.xlsx
+jira-search-bdb284ca-ef39-4989-a86d-68b1d6558e65.xlsx
+jira-search-d078d382-76cc-4fb8-95af-897c57caa773.xlsx
+jira-search-d0df0861-7d56-4830-a2cb-308a1c468d23.xlsx
+junk-removed-from-All-from-OneDrive.txt
+kdebug 2.h
+kdebug.h
+listdata.json
+local_files_report.html
+lock_local_var.rb
+m=kix_core
+mac-fileserver.log
+mac_fileserver_8445.py
+machine_routines 2.h
+machine_routines.h
+manifest.prev
+memory_object_types 2.h
+memory_object_types.h
+messages copy.html
+messages.html
+monitor.h
+musclecard.h
+needed.zip
+nimitz-fury-dev.tgz
+object.h
+pal_hibernate.h
+pcsclite.h
+piano-man
+pianomanuel
+pianomanuel-com_Starship-Poenix-Ascent
+pianomanuel.worktrees
+pianomanuel_ManuelOps
+pipeline.log
+pmc-sprint-rebuild.md
+pmc-sprint-rebuild.md.bak-2026-09-26-1850
+prod-pages.patch
+progress.log
+pull.txt
+rc.txt
+report.embed copy 3.js
+report.embed copy.js
+report.embed.js
+resolutions-log-2026-09-20.md
+resource_private 2.h
+resource_private.h
+resume
+resume 57
+resume-100page-2026-09-20.pdf
+resume-WITH-PMC.html
+resume-picture-2026-09-20.pdf
+resume-protected.docx
+resume-protected.pdf
+resume-two-section-2026-09-20.pdf
+retryable_download.rb
+ruby-progressbar@1.13.0.rbi
+safari-bookmarks.html
+sequence
+sheet_overnight_pipeline.py
+sheet_overnight_pipeline.py.bak-2026-09-19
+socket 2.h
+socket.h
+sptm_common 2.h
+sptm_common.h
+sptm_xnu 2.h
+sptm_xnu.h
+stories.png
+summary.txt
+syscall 2.h
+syscall.h
+sysproto 2.h
+sysproto.h
+tag_and_directory.py
+tailscale_status.json
+task.h
+terminals
+thread_act.h
+uss-nimitz-fury
+vnode_if.h
+web-app.html
+wwdc2019-410.txt
+wwdc2020-10081.txt
+zlib.h
+~

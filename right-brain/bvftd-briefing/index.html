@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>bvFTD Briefing</title>
+<style>
+  :root{
+    --bg:#faf8f3; --surface:#ffffff; --surface2:#f3eee3; --ink:#1a1812; --muted:#5c5648;
+    --line:#ddd3bd; --gold:#8a6d2b; --gold-soft:#f0e6cf; --accent-bg:#1a1812; --accent-ink:#f5edd8;
+    --warn-bg:#fdf3e3; --warn-line:#d9a441; --good:#3d6b4f;
+    --radius:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#11100d; --surface:#1c1a15; --surface2:#24211a; --ink:#f0ead9; --muted:#b8ae96;
+      --line:#3a3527; --gold:#c9a86a; --gold-soft:#2c2718; --accent-bg:#c9a86a; --accent-ink:#171510;
+      --warn-bg:#2b2110; --warn-line:#c9a86a; --good:#8fc7a5;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  body.large{font-size:19px}
+  h1,h2,h3{font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;font-weight:600;line-height:1.2;margin:0}
+  a{color:var(--gold);text-underline-offset:2px}
+  button,[role="button"],summary,input:not([type="checkbox"]){min-height:44px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 18px 64px}
+
+  /* Lead */
+  .lead{padding:28px 0 8px;border-bottom:2px solid var(--gold)}
+  .lead .kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0 0 10px}
+  .lead h1{font-size:2rem}
+  @media(min-width:640px){.lead h1{font-size:2.6rem}}
+  .lead p.sub{color:var(--muted);font-size:1.02rem;margin:12px 0 18px;max-width:42em}
+  .disclaimer{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--radius);padding:14px 16px;font-size:.92rem;margin:18px 0}
+  .disclaimer strong{color:var(--ink)}
+
+  /* Quick look */
+  .quick{background:var(--accent-bg);color:var(--accent-ink);border-radius:14px;padding:18px;margin:20px 0}
+  .quick h2{font-size:1.15rem;color:var(--accent-ink);margin-bottom:10px}
+  .quick ul{margin:0;padding-left:1.15em}
+  .quick li{margin:6px 0}
+  .quick a{color:inherit;font-weight:700}
+  .helpline{margin-top:14px;padding-top:12px;border-top:1px solid rgba(128,128,128,.4);font-size:.95rem}
+  .helpline b{font-size:1.15rem;letter-spacing:.02em}
+
+  /* Tools */
+  .tools{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+  .searchrow{display:flex;gap:8px}
+  .searchrow input{flex:1;min-width:0;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:1rem}
+  .searchrow button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:0 16px;font-size:.9rem;cursor:pointer;white-space:nowrap}
+  .navchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .navchips a{font-size:.82rem;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 12px;min-height:36px;display:inline-flex;align-items:center}
+  .navchips a:active{background:var(--gold-soft)}
+  #searchStatus{font-size:.85rem;color:var(--muted);margin:8px 2px 0;min-height:1.2em}
+  .noresults{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:18px;text-align:center;color:var(--muted)}
+  .noresults.show{display:block}
+
+  section{padding:30px 0 6px}
+  section>h2{font-size:1.55rem;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:6px}
+  section>.intro{color:var(--muted);margin:10px 0 16px;max-width:44em}
+  h3{font-size:1.12rem;margin:22px 0 8px}
+  p{margin:10px 0}
+  .src{font-size:.8rem;color:var(--muted)}
+  .src a{color:var(--muted)}
+
+  .grid{display:grid;gap:12px}
+  @media(min-width:640px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:1fr 1fr 1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .card h3{margin-top:0}
+  .card p:last-child{margin-bottom:0}
+  .card .num{font-family:Georgia,serif;font-size:1.6rem;color:var(--gold);line-height:1}
+  .stat{font-family:Georgia,serif;font-size:1.7rem;color:var(--ink);line-height:1.1}
+  .statlabel{font-size:.85rem;color:var(--muted);margin-top:4px}
+
+  /* Comparison */
+  .compare{display:grid;gap:12px}
+  @media(min-width:680px){.compare{grid-template-columns:1fr 1fr}}
+  .compare .col{border-radius:var(--radius);padding:18px;border:1px solid var(--line);background:var(--surface)}
+  .compare .col.bv{background:var(--gold-soft);border-color:var(--gold)}
+  .compare h3{margin-top:0;font-size:1.2rem}
+  .compare dl{margin:0}
+  .compare dt{font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-top:14px}
+  .compare dt:first-child{margin-top:0}
+  .compare dd{margin:2px 0 0}
+
+  /* Criteria ladder */
+  .ladder{display:grid;gap:10px}
+  .rung{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;align-items:flex-start}
+  .rung .badge{flex:none;background:var(--accent-bg);color:var(--accent-ink);font-weight:700;font-size:.8rem;border-radius:999px;padding:6px 12px;margin-top:2px}
+  .rung h3{margin:0 0 4px}
+  .rung p{margin:0;font-size:.95rem}
+  ol.six{counter-reset:six;list-style:none;padding:0;margin:14px 0;display:grid;gap:10px}
+  @media(min-width:640px){ol.six{grid-template-columns:1fr 1fr}}
+  ol.six li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 14px 52px;position:relative}
+  ol.six li::before{counter-increment:six;content:counter(six,upper-alpha);position:absolute;left:14px;top:12px;font-family:Georgia,serif;font-size:1.3rem;color:var(--gold);font-weight:700}
+  ol.six b{display:block;margin-bottom:2px}
+  ol.six span{font-size:.92rem;color:var(--muted)}
+
+  /* Steps */
+  ol.steps{list-style:none;counter-reset:st;padding:0;margin:14px 0}
+  ol.steps li{counter-increment:st;position:relative;padding:10px 0 10px 46px;border-bottom:1px solid var(--line)}
+  ol.steps li:last-child{border-bottom:none}
+  ol.steps li::before{content:counter(st);position:absolute;left:0;top:8px;width:32px;height:32px;border-radius:50%;background:var(--gold-soft);color:var(--gold);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+
+  /* Gene cards */
+  .gene{border-top:4px solid var(--gold)}
+  .gene .big{font-family:Georgia,serif;font-style:italic;font-size:1.35rem}
+  .gene dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:.93rem}
+  .gene dt{font-weight:700;color:var(--muted)}
+  .gene dd{margin:0}
+
+  /* Prognosis rows */
+  .prog{display:grid;gap:10px;margin:14px 0}
+  .prog .row{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;display:grid;gap:4px}
+  @media(min-width:640px){.prog .row{grid-template-columns:1fr auto;align-items:center}}
+  .prog .fig{font-family:Georgia,serif;font-size:1.25rem;color:var(--gold);white-space:nowrap}
+  .prog .who{font-size:.88rem;color:var(--muted)}
+
+  /* Checklist styled (not interactive checkboxes) */
+  ul.check{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+  ul.check li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px 12px 42px;position:relative;font-size:.97rem}
+  ul.check li::before{content:"—";position:absolute;left:16px;color:var(--gold);font-weight:700}
+  ul.check b{display:block}
+  ul.plain{margin:10px 0;padding-left:1.2em}
+  ul.plain li{margin:6px 0}
+
+  details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:10px 0}
+  summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.3rem;color:var(--gold);flex:none}
+  details[open ] summary::after{content:"–"}
+  details .body{padding:0 16px 16px}
+
+  table.med{width:100%;border-collapse:collapse;font-size:.93rem;margin:12px 0}
+  table.med th,table.med td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.med th{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+  @media(max-width:560px){
+    table.med thead{display:none}
+    table.med tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+    table.med td{display:block;border:none;padding:3px 8px}
+    table.med td:first-child{font-weight:700}
+  }
+  .callout{background:var(--surface2);border-radius:var(--radius);padding:16px 18px;margin:16px 0}
+  .callout h3{margin-top:0}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:.85rem;color:var(--muted)}
+  footer li{margin:6px 0;overflow-wrap:anywhere}
+  .hidden-by-search{display:none !important}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="lead">
+    <p class="kicker">Reference briefing · Built 23 November 2026</p>
+    <h1>Behavioral variant frontotemporal dementia (bvFTD)</h1>
+    <p class="sub">What it is, how it is diagnosed, what the behaviours mean, how it tends to progress, and what actually helps day to day — gathered in one place so it can be found fast and read on a phone.</p>
+    <div class="disclaimer"><strong>General information only — not medical advice for any individual.</strong> This page explains bvFTD in general terms. It does not diagnose, stage, treat, or predict the course for any particular person. Diagnosis, treatment, and any reading of a test score, scan, or genetic result belong with the person's own clinicians. If a symptom is new, worsening, or unsafe, seek medical advice promptly.</div>
+  </div>
+
+  <div class="quick" data-search>
+    <h2>If you only have a minute</h2>
+    <ul>
+      <li><strong>bvFTD affects behaviour first</strong> — personality, judgment, empathy, and planning — not memory. Memory is usually relatively spared early on.</li>
+      <li><strong>It is the most common form of FTD</strong>, about half of all FTD cases, and typically starts in the 50s–60s.</li>
+      <li><strong>The behaviours are the illness, not a choice.</strong> The person typically cannot control them and often does not recognise the change. Redirect; don't argue.</li>
+      <li><strong>There is no cure and no FDA-approved drug for FTD.</strong> Day-to-day structure, routine, and environment are the most effective tools.</li>
+      <li><strong>A normal screening score does not rule it out</strong> — a MoCA of 29/30 sits in the normal range, yet behaviour can still be profoundly affected (see §4).</li>
+    </ul>
+    <div class="helpline">AFTD HelpLine — for questions, support, and resources: <b>1-866-507-7222</b> · <a href="https://www.theaftd.org/">theaftd.org</a></div>
+  </div>
+
+  <div class="tools">
+    <div class="searchrow">
+      <input id="search" type="search" placeholder="Search this briefing — try “MoCA”, “empathy”, “music”…" aria-label="Search this briefing" />
+      <button id="textSize" type="button" aria-label="Toggle larger text">A+ Text</button>
+    </div>
+    <nav class="navchips" aria-label="Jump to a section">
+      <a href="#what">What it is</a><a href="#vs">vs Alzheimer's</a><a href="#diagnosis">Diagnosis</a><a href="#moca">MoCA 29/30</a><a href="#genes">Genes</a><a href="#symptoms">Symptoms</a><a href="#course">Course &amp; prognosis</a><a href="#helps">What helps</a><a href="#music">Music</a><a href="#treatment">Treatment &amp; research</a><a href="#family">Family &amp; planning</a><a href="#unknown">Open questions</a><a href="#sources">Sources</a>
+    </nav>
+    <p id="searchStatus" role="status"></p>
+  </div>
+  <div class="noresults" id="noResults">Nothing in the briefing matches that search. Try a shorter word — for example “sleep”, “gene”, or “driving”.</div>
+
+  <!-- 1 WHAT -->
+  <section id="what">
+    <h2>1 · What bvFTD is</h2>
+    <p class="intro">Frontotemporal dementia (FTD) is a family of diseases in which nerve cells in the frontal and/or anterior temporal lobes die and those lobes shrink (atrophy). The frontal lobes direct planning, judgment, emotional regulation, social behaviour, and decision-making; the temporal lobes are central to language, recognition, and linking emotions to people and events. Which part is affected first decides which symptoms appear first.</p>
+    <div class="grid three">
+      <div class="card" data-search><div class="stat">~½</div><div class="statlabel">of all FTD cases are the behavioural variant — the most common form of FTD</div></div>
+      <div class="card" data-search><div class="stat">50s–60s</div><div class="statlabel">typical age of onset (range 20s–80s). About 60% of people with FTD are 45–64; it is the most common cause of dementia under 60</div></div>
+      <div class="card" data-search><div class="stat">15–22</div><div class="statlabel">per 100,000 people aged 45–64 — rare overall, but the second most common early-onset neurodegenerative dementia</div></div>
+    </div>
+    <div class="grid two" style="margin-top:12px">
+      <div class="card" data-search>
+        <h3>The three presentations</h3>
+        <p><strong>Behavioural variant (bvFTD)</strong> — personality, behaviour, empathy, judgment, executive function lead.</p>
+        <p><strong>Primary progressive aphasia (PPA)</strong> — language leads: speaking, understanding, reading, writing. Semantic variant loses word meaning; nonfluent variant has hesitant, laboured, ungrammatical speech.</p>
+        <p><strong>Movement-led</strong> — corticobasal syndrome, progressive supranuclear palsy, and FTD with motor neuron disease / ALS.</p>
+      </div>
+      <div class="card" data-search>
+        <h3>What's happening in the brain</h3>
+        <p>Two main pathologies: abnormal accumulation of <strong>tau</strong> protein or of <strong>TDP-43</strong> in nerve cells; a smaller proportion involve FUS protein. The clinical picture alone cannot tell which protein is involved — one reason research is pushing toward biomarkers. More than one dementia pathology can also be present at once.</p>
+        <p>Terms: <em>FTD</em> is the clinical syndrome; <em>FTLD</em> (frontotemporal lobar degeneration) is the underlying pathology family. “Pick's disease” is now reserved for a specific tau subtype.</p>
+      </div>
+    </div>
+    <p class="src">Sources: <a href="https://www.nia.nih.gov/health/what-causes-frontotemporal-disorders">National Institute on Aging — Frontotemporal Disorders</a> · <a href="https://www.theaftd.org/what-is-ftd/behavioral-variant-ftd-bvftd/">AFTD — What is bvFTD?</a> · <a href="https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/frontotemporal-dementia">Alzheimer's Association — Frontotemporal Dementia</a></p>
+
+    <div class="callout" data-search>
+      <h3>“Non-aphasia form” — what that phrase means here</h3>
+      <p>It is not a formal diagnostic label. It means the presentation is <strong>behavioural (bvFTD) rather than language-led (PPA)</strong>: behaviour, personality, empathy, and executive function lead, and language is usually relatively preserved early. The boundary is not permanent — many people with bvFTD develop word-finding difficulty as the disease advances, and many with PPA develop behavioural changes. The label describes the <em>onset</em> pattern. In one survival study, language impairment at diagnosis was the only factor linked to shorter survival in pathologically confirmed bvFTD — a group-level association, not a prediction for an individual.</p>
+    </div>
+  </section>
+
+  <!-- 2 VS -->
+  <section id="vs">
+    <h2>2 · bvFTD vs Alzheimer's disease</h2>
+    <p class="intro">The contrast is clearest early; late in any dementia, the pictures converge. One 2024 study of biomarker-confirmed cases found more overlap than the textbook contrast suggests — the distinction is one of pattern and predominance, not an absolute divide.</p>
+    <div class="compare">
+      <div class="col bv" data-search>
+        <h3>bvFTD — early</h3>
+        <dl>
+          <dt>First symptom</dt><dd>Behaviour, personality, social conduct — loss of empathy, disinhibition, apathy</dd>
+          <dt>Memory</dt><dd>Usually relatively spared; orientation often preserved</dd>
+          <dt>Executive function</dt><dd>Prominent early difficulty: planning, judgment, multitasking</dd>
+          <dt>Language</dt><dd>Usually relatively preserved (language-led forms are PPA, a separate presentation)</dd>
+          <dt>Brain change</dt><dd>Frontal and anterior temporal lobes, insula, anterior cingulate; posterior cortex relatively spared early</dd>
+          <dt>Pathology</dt><dd>Tau or TDP-43 (FTLD)</dd>
+        </dl>
+      </div>
+      <div class="col" data-search>
+        <h3>Alzheimer's disease — early</h3>
+        <dl>
+          <dt>First symptom</dt><dd>Memory loss (especially new memories), getting lost, visuospatial difficulty</dd>
+          <dt>Memory</dt><dd>Prominent early impairment</dd>
+          <dt>Executive function</dt><dd>Impaired later; less prominent at onset</dd>
+          <dt>Language</dt><dd>Word-finding difficulty, but speech usually remains coherent early</dd>
+          <dt>Brain change</dt><dd>Posterior cortex, temporoparietal regions, hippocampus</dd>
+          <dt>Pathology</dt><dd>Amyloid-β plaques + tau tangles</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px" data-search>
+      <h3>Why misdiagnosis is common</h3>
+      <p>bvFTD is commonly mistaken for depression or another psychiatric disorder (about 50% receive an initial psychiatric misdiagnosis in some series), Alzheimer's, vascular dementia, Parkinson's, or alcohol/drug dependence. Late-onset psychiatric illness is the hardest differential — there is no definitive biomarker and the behavioural overlap is real.</p>
+      <p><strong>The phenocopy caution:</strong> some people meet criteria for <em>possible</em> bvFTD but have normal imaging and little or no progression over years, with psychological or psychiatric factors thought to underlie it. In one classic series only 1 of 24 phenocopy cases had died after years of follow-up, versus a median survival of 7.6 years from onset in pathologically confirmed cases. That is why imaging-supported “probable” status carries more weight than “possible” alone.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/frontotemporal-dementia">Alzheimer's Association — FTD</a> · <a href="https://www.theaftd.org/what-is-ftd/behavioral-variant-ftd-bvftd/">AFTD — What is bvFTD?</a></p>
+  </section>
+
+  <!-- 3 DIAGNOSIS -->
+  <section id="diagnosis">
+    <h2>3 · How diagnosis is made</h2>
+    <p class="intro">There is no single test. Diagnosis is clinical — history (crucially from a knowledgeable family member or informant, since the person often lacks insight), examination, cognitive testing, blood tests, imaging, and, where appropriate, genetics. A definitive diagnosis in life is only possible through genetics; otherwise it is confirmed at autopsy.</p>
+    <h3>The certainty ladder — Rascovsky / FTDC criteria (2011)</h3>
+    <div class="ladder">
+      <div class="rung" data-search><span class="badge">STEP 0</span><div><h3>Neurodegenerative disease</h3><p>Progressive deterioration of behaviour and/or cognition, by observation or informant history. Required before any bvFTD diagnosis.</p></div></div>
+      <div class="rung" data-search><span class="badge">POSSIBLE</span><div><h3>≥ 3 of the 6 core features below</h3><p>Persistent or recurrent, and early — within the first 3 years for most features.</p></div></div>
+      <div class="rung" data-search><span class="badge">PROBABLE</span><div><h3>Possible + functional decline + imaging</h3><p>Significant decline in daily function, <em>and</em> frontal and/or anterior temporal atrophy on MRI/CT, or reduced blood flow/metabolism on SPECT/FDG-PET. A high-confidence clinical diagnosis — but it does not identify the underlying protein or gene.</p></div></div>
+      <div class="rung" data-search><span class="badge">DEFINITE</span><div><h3>Syndrome + proof</h3><p>FTLD pathology on biopsy or autopsy, <em>or</em> a known pathogenic genetic mutation.</p></div></div>
+    </div>
+    <h3>The six core features</h3>
+    <ol class="six">
+      <li data-search><b>Behavioural disinhibition</b><span>Socially inappropriate behaviour; loss of manners; impulsive, rash, or careless actions</span></li>
+      <li data-search><b>Apathy or inertia</b><span>Loss of interest and of initiation — needing prompting to start anything</span></li>
+      <li data-search><b>Loss of sympathy or empathy</b><span>Diminished response to others' needs and feelings; less social warmth</span></li>
+      <li data-search><b>Perseverative / compulsive behaviour</b><span>Repetitive movements, rituals, stereotyped speech</span></li>
+      <li data-search><b>Hyperorality &amp; dietary change</b><span>Binge eating, sweet/carbohydrate craving, eating inedible objects, increased alcohol or tobacco</span></li>
+      <li data-search><b>Neuropsychological profile</b><span>Executive dysfunction with relative sparing of memory and visuospatial function</span></li>
+    </ol>
+    <p class="src">The 2011 criteria were significantly more sensitive than the 1998 criteria in pathologically confirmed cases (86% vs 53%) — a deliberate trade-off to allow earlier diagnosis. Exclusions: the pattern must not be better explained by another condition.</p>
+
+    <h3>The work-up, step by step</h3>
+    <ol class="steps">
+      <li data-search><strong>History &amp; examination</strong> — from the person <em>and</em> an informant; family history of dementia, ALS, or parkinsonism; screen for sleep apnoea, which can mimic executive problems.</li>
+      <li data-search><strong>Blood tests</strong> — to exclude mimics: metabolic panel, blood count, B12, thyroid, ESR, syphilis serology, and as indicated HIV and immune/inflammatory work-up.</li>
+      <li data-search><strong>Neuropsychological testing</strong> — the key cognitive tool (see §4).</li>
+      <li data-search><strong>Brain imaging</strong> — MRI first; FDG-PET or SPECT if needed (see below).</li>
+      <li data-search><strong>Genetic counselling &amp; testing</strong> — offered to anyone diagnosed, regardless of family history (see §5).</li>
+      <li data-search><strong>Other tests as indicated</strong> — lumbar puncture (CSF Alzheimer markers can support FTD over Alzheimer's), EEG, EMG if motor neuron disease is suspected, psychiatric evaluation.</li>
+      <li data-search><strong>Specialist referral</strong> — cognitive/behavioural neurologist, geriatric neuropsychiatrist, or neuropsychologist if the picture is uncertain.</li>
+    </ol>
+
+    <details data-search>
+      <summary>MRI, FDG-PET, and other imaging — what each adds</summary>
+      <div class="body">
+        <p><strong>Structural MRI</strong> is indicated for everyone with suspected FTD. It excludes stroke, tumour, and hydrocephalus, and can show frontal/anterior temporal atrophy — sometimes severe (“knife-edge”), often asymmetrical. <strong>Early MRI may be normal.</strong></p>
+        <p><strong>FDG-PET</strong> measures glucose metabolism; it is often positive <em>earlier</em> than MRI and shows frontal/anterior temporal hypometabolism. Typical practice: MRI first, then FDG-PET if uncertainty remains. It is costly and not universally available.</p>
+        <p><strong>SPECT</strong> reflects blood flow; cheaper, but felt to be less sensitive. <strong>Amyloid PET</strong> is valuable mainly as a negative test — a negative scan helps rule out Alzheimer's.</p>
+        <p>Reported accuracy ranges: clinical criteria + full neuropsychology, sensitivity ~75–95%, specificity ~82–95%; structural MRI ~70–94% / ~89–99%; FDG-PET ~47–90% / ~68–98%. Accuracy rises when methods are combined.</p>
+      </div>
+    </details>
+    <p class="src">Sources: <a href="https://www.theaftd.org/for-health-professionals/diagnosing-ftd/?campaign=488718">AFTD — Diagnosing FTD</a> · <a href="https://www.nia.nih.gov/health/what-causes-frontotemporal-disorders">NIA — Causes, Symptoms, and Diagnosis</a></p>
+  </section>
+
+  <!-- 4 MOCA -->
+  <section id="moca">
+    <h2>4 · Testing — and what a MoCA of 29/30 means</h2>
+    <div class="grid two">
+      <div class="card" data-search>
+        <h3>Full neuropsychological evaluation</h3>
+        <p>Several hours with a neuropsychologist. It maps the <em>pattern</em>: executive dysfunction (planning, set-shifting, inhibition, fluency, abstract reasoning) and social cognition (recognising emotions, theory of mind), with relative sparing of memory and visuospatial function — and helps rule out a primary psychiatric cause. AFTD notes explicitly that <strong>some patients perform within normal limits when features are mild</strong>.</p>
+      </div>
+      <div class="card" data-search>
+        <h3>The MoCA — a screen, not a diagnosis</h3>
+        <p>The Montreal Cognitive Assessment is a ~10-minute, 30-point screen. <strong>26–30 is the conventional normal range</strong> (with a 1-point correction for ≤12 years of education). It is more sensitive than the MMSE in FTD because it includes executive tasks — but it <strong>cannot diagnose FTD, cannot distinguish dementia types, and a normal score does not exclude disease</strong>.</p>
+        <p>What it barely measures: social cognition, empathy, disinhibition, apathy, and real-world judgment — the very domains that define bvFTD.</p>
+      </div>
+    </div>
+    <div class="callout" data-search>
+      <h3>Reading 29/30 — in general terms</h3>
+      <p>29/30 sits at the top of the normal range: the brief screen detected no global cognitive impairment on the day. That is consistent with the known bvFTD pattern — memory, orientation, naming, and visuospatial performance can remain intact, even strong, while behaviour, empathy, and executive control are impaired. Two cautions from the literature:</p>
+      <ul class="plain">
+        <li><strong>Ceiling effect:</strong> people with high premorbid ability can score in the normal range despite measurable decline on detailed testing — the screen is too easy at the top end to catch subtle executive and social-cognitive loss.</li>
+        <li><strong>Scores spread widely:</strong> in a genetic-FTD study, median MoCA was 28.5 in healthy controls, 28 in presymptomatic carriers, 26 in prodromal carriers, and 20.5 in symptomatic carriers. A single number is hard to interpret alone; the MoCA is most useful as a baseline for tracking change, alongside history, informant report, full neuropsychology, and imaging.</li>
+      </ul>
+      <p>A 29/30 does not by itself mean the disease is absent, stable, or reversed — and a later fall does not by itself prove a particular rate of progression. <em>This is a general reading of the score, not an interpretation of any individual's result.</em></p>
+    </div>
+    <p class="src">Sources: <a href="https://www.theaftd.org/for-health-professionals/diagnosing-ftd/?campaign=488718">AFTD — Diagnosing FTD</a> · MoCA vs MMSE in genetic FTD (PMC11837847)</p>
+  </section>
+
+  <!-- 5 GENES -->
+  <section id="genes">
+    <h2>5 · Genetics — C9orf72, MAPT, GRN</h2>
+    <p class="intro">About one-third of all FTD is inherited; ~40% of people with FTD have a family history of a neurodegenerative disease, and at least half of cases are sporadic. For bvFTD specifically, 10–30% is genetic. All three main genes are autosomal dominant — each child of a carrier has a 50% chance of inheriting the variant. A family history can be hidden: earlier generations may have been labelled “dementia,” “psychiatric illness,” or ALS.</p>
+    <div class="grid three">
+      <div class="card gene" data-search>
+        <div class="big">C9orf72</div>
+        <p style="font-size:.93rem">The most common genetic cause of familial FTD and familial ALS. Can cause bvFTD, ALS, or both.</p>
+        <dl><dt>Share</dt><dd>20–30% of familial FTD</dd><dt>Mean onset</dt><dd>~58</dd><dt>Pathology</dt><dd>TDP-43</dd><dt>Penetrance</dt><dd>Variable, but &gt;80% lifetime in familial cases</dd></dl>
+      </div>
+      <div class="card gene" data-search>
+        <div class="big">MAPT</div>
+        <p style="font-size:.93rem">Tau gene — variants produce abnormal tau and tangles. Usually bvFTD; also linked to PSP/CBS presentations.</p>
+        <dl><dt>Share</dt><dd>5–20% of familial FTD</dd><dt>Mean onset</dt><dd>~49</dd><dt>Pathology</dt><dd>Tau</dd><dt>Penetrance</dt><dd>Fully penetrant — but age and symptoms cannot be predicted</dd></dl>
+      </div>
+      <div class="card gene" data-search>
+        <div class="big">GRN</div>
+        <p style="font-size:.93rem">Progranulin gene — variants reduce progranulin, and TDP-43 goes awry. bvFTD most common; also PPA and CBS, sometimes in the same family.</p>
+        <dl><dt>Share</dt><dd>5–25% of familial FTD</dd><dt>Mean onset</dt><dd>~60</dd><dt>Pathology</dt><dd>TDP-43</dd><dt>Penetrance</dt><dd>~90% by age 75</dd></dl>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px" data-search>
+      <h3>What testing does — and doesn't do</h3>
+      <p>A positive result in someone with the syndrome can <strong>confirm FTD during life</strong> (making it “definite” bvFTD) and can open eligibility for gene-specific trials. A negative result does <strong>not</strong> exclude sporadic FTD. <strong>Predictive testing</strong> of healthy relatives is a separate, intensely personal decision — psychological, family, insurance, and reproductive implications — and should always involve genetic counselling before and after, over months, not as a single blood draw. AFTD strongly recommends that anyone diagnosed consider genetic counselling with the option to test, regardless of family history.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.nia.nih.gov/health/what-causes-frontotemporal-disorders">NIA</a> · <a href="https://www.theaftd.org/what-is-ftd/behavioral-variant-ftd-bvftd/">AFTD — What is bvFTD?</a> · NHS Genomics Education — FTD Knowledge Hub</p>
+  </section>
+
+  <!-- 6 SYMPTOMS -->
+  <section id="symptoms">
+    <h2>6 · The symptoms, as they actually appear</h2>
+    <p class="intro">The hallmark is progressive loss of the ability to adjust behaviour to the social situation — with loss of insight: the person typically does not recognise the change or its effect on others. Not every symptom occurs in every person, and there is no fixed sequence. Early on there may be just one; disinhibition and apathy can even coexist in the same person.</p>
+    <div class="grid two">
+      <div class="card" data-search><h3>Disinhibition</h3><p>Uncharacteristic rude or offensive comments; ignoring personal space; shoplifting or reckless spending; touching strangers; inappropriate sexual behaviour; aggressive outbursts. Poor judgment can trigger major financial or personal crises and uncharacteristic mistakes at work.</p></div>
+      <div class="card" data-search><h3>Apathy / inertia</h3><p>Loss of interest in work, hobbies, and relationships; neglect of hygiene; needing prompting to start anything. The most common behavioural symptom in many cohorts — and often mistaken for depression. In bvFTD it is a loss of motivation from frontal damage, not low mood, and it does not reliably respond to antidepressants given for depression.</p></div>
+      <div class="card" data-search><h3>Loss of empathy</h3><p>Indifference to important events, even a death in the family; not noticing that loved ones are upset; flat or situationally wrong emotions; difficulty reading faces and voices. Families often call this the most painful change. It reflects damage to social-cognition networks — not a decision to be cold.</p></div>
+      <div class="card" data-search><h3>Perseverative &amp; compulsive behaviour</h3><p>Repeating words or phrases; hand-rubbing or clapping; re-reading the same book; hoarding; walking the same route at the same time daily; rigid rituals; difficulty shifting between activities. The overlap with OCD is one reason bvFTD is misdiagnosed psychiatrically.</p></div>
+      <div class="card" data-search><h3>Hyperorality &amp; eating changes</h3><p>Binge eating; craving sweets and carbohydrates; eating only specific foods; eating rapidly or stuffing the mouth; taking food from others' plates; new or increased tobacco, alcohol, or water use; trying to eat inedible objects. Weight gain is common early — the reverse of the typical Alzheimer's pattern.</p></div>
+      <div class="card" data-search><h3>Executive dysfunction</h3><p>Trouble planning the day, prioritising, sequencing, multitasking, and catching one's own errors; questionable financial decisions; distractibility; difficulty with abstract thinking. Measurable executive deficits may not be present very early — social-cognitive change can come first — and visuospatial skills are often fairly normal at first.</p></div>
+    </div>
+    <div class="callout" data-search>
+      <h3>Also seen</h3>
+      <p>Agitation and abrupt mood changes; loss of insight (blaming others for consequences such as job loss); reduced sensitivity to pain in some people; sleep disturbance (insomnia in ~48% in one summary; sleep-disordered breathing is common); and, as the disease spreads, language and movement problems. Decreased insight is a core feature, not denial — the person cannot see the change.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.theaftd.org/what-is-ftd/behavioral-variant-ftd-bvftd/">AFTD — What is bvFTD?</a> · <a href="https://www.nia.nih.gov/health/what-causes-frontotemporal-disorders">NIA — Frontotemporal Disorders</a></p>
+  </section>
+
+  <!-- 7 COURSE -->
+  <section id="course">
+    <h2>7 · Course &amp; prognosis — honestly, in ranges</h2>
+    <p class="intro">There is no fixed stage model for FTD and no reliable way to predict an individual's course. The NIA states it directly: some people live more than 10 years after diagnosis, others less than two. The broad pattern below is a planning aid, not a timetable.</p>
+    <div class="grid three">
+      <div class="card" data-search><h3>Early</h3><p>Subtle personality or behaviour change, often a single symptom type. Memory may be entirely normal. Psychiatric misdiagnosis is common. The person may still work, drive, and manage daily tasks — with uncharacteristic errors in judgment, finances, or social conduct.</p></div>
+      <div class="card" data-search><h3>Middle</h3><p>Behaviour and language problems become more frequent and consistent. Help is needed with dressing, grooming, cooking, finances, and medication. Apathy, compulsions, and eating changes intensify; some develop stiffness, gait change, or falls.</p></div>
+      <div class="card" data-search><h3>Late</h3><p>Combined behaviour, language, cognitive, and motor problems; memory now usually deteriorates. Speech may become sparse or lost; swallowing difficulty, incontinence, and immobility develop; 24-hour care is often needed. Death is usually from complications — skin, urinary, or lung infections including aspiration pneumonia — rather than the brain disease directly.</p></div>
+    </div>
+    <h3>Where “around 8 years” comes from</h3>
+    <p data-search>It is a <strong>population average from symptom onset</strong> — close to the mean survival for bvFTD in meta-analytic summaries and to the 7.6–9.0-year medians from onset in major cohorts. It is not measured from diagnosis (diagnosis typically lags onset by years), and it is not a deadline for any individual. Published figures:</p>
+    <div class="prog">
+      <div class="row" data-search><div><strong>9.0 years from onset · 5.4 years from diagnosis</strong><div class="who">Median survival — Hodges et al., Neurology 2009, n=91. Pathologically confirmed subgroup: 7.6 years from onset, 4.2 from diagnosis</div></div><span class="fig">9.0 / 5.4 yrs</span></div>
+      <div class="row" data-search><div><strong>10.8 years from onset</strong><div class="who">Median survival — prospective probable-bvFTD cohort, Eur J Neurol 2019, n=75; 8.9 years before transition to a nursing home</div></div><span class="fig">10.8 yrs</span></div>
+      <div class="row" data-search><div><strong>7–13 years from diagnosis (clinic cohorts); 6–8 (neuropathology series)</strong><div class="who">BMJ Best Practice prognosis summary. Mean survival longest in bvFTD: 8 years; FTD-ALS: 2.5 years</div></div><span class="fig">7–13 yrs</span></div>
+      <div class="row" data-search><div><strong>Full reported range: about 2 to over 20 years</strong><div class="who">General summaries derived from AFTD / Alzheimer's Association</div></div><span class="fig">2–20+ yrs</span></div>
+    </div>
+    <div class="card" data-search>
+      <h3>Linked to a faster course (group level — not individual predictions)</h3>
+      <p>Language impairment at diagnosis; a known pathogenic mutation (the strongest predictor of faster <em>progression</em> in the prospective study); greater frontal atrophy at baseline; motor symptoms and higher parkinsonism scores; apathy and inattention; older age at onset — and, most markedly, <strong>FTD with motor neuron disease/ALS, which typically declines over 2–3 years</strong>. FTD generally progresses faster than Alzheimer's. The phenocopy syndrome, by contrast, has an excellent prognosis.</p>
+      <p><strong>A note on timelines:</strong> because survival is counted from symptom onset — which is gradual and often recognised only in retrospect — and because a screening score does not measure behaviour or function, no survival estimate can be read off a diagnosis date plus a MoCA score. Planning should assume change over time while recognising the pace is genuinely uncertain.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.nia.nih.gov/health/what-causes-frontotemporal-disorders">NIA</a> · BMJ Best Practice — FTD Prognosis · Hodges et al., Neurology 2009 · Eur J Neurol 2019</p>
+  </section>
+
+  <!-- 8 HELPS -->
+  <section id="helps">
+    <h2>8 · What helps day to day</h2>
+    <p class="intro">With no drug that slows bvFTD, behavioural and environmental strategies are considered the most effective management (AFTD). The principle, from both NIA and AFTD: the behaviours are the illness, the person cannot control them — so change the situation, not the person. Arguing, reasoning, and correcting do not help and often escalate distress.</p>
+    <div class="grid two">
+      <div class="card" data-search>
+        <h3>Structure &amp; routine — the highest-yield strategy</h3>
+        <ul class="plain">
+          <li>Same times for meals, bathing, sleep, and activities — predictability reduces anxiety.</li>
+          <li>Reduce overstimulation: less background TV/radio, less clutter, fewer people at once, avoid crowds.</li>
+          <li><strong>Reduce choices:</strong> two specific options (“the blue shirt or the red one?”) instead of open questions (“what do you want to do today?”).</li>
+          <li>Signs, labels, picture schedules, and a consistent place for things.</li>
+        </ul>
+      </div>
+      <div class="card" data-search>
+        <h3>Communication</h3>
+        <ul class="plain">
+          <li>Slow, clear, short simple sentences — one idea at a time. Pause; allow time to respond. Approach from the front, at eye level, calm tone; use gestures and pointing.</li>
+          <li>Don't argue, correct, or reorient by memory (“Remember, it's Tuesday”). Guide in the present: “It's time for lunch — let's walk to the kitchen.”</li>
+          <li>Validate the feeling, not the facts: “I see you're upset.”</li>
+          <li>For language decline: a communication notebook with labelled photos; stored word/phrase lists on a phone; a speech-language pathologist familiar with PPA.</li>
+        </ul>
+      </div>
+      <div class="card" data-search>
+        <h3>Responding to specific behaviours</h3>
+        <ul class="plain">
+          <li><strong>Stay calm, avoid power struggles.</strong> Redirect and distract — a snack, a walk, towels to fold — rather than confronting or scolding.</li>
+          <li><strong>Apathy:</strong> offer specific options, prompt initiation, build in a structured activity rather than waiting for the person to start.</li>
+          <li><strong>Compulsive eating:</strong> supervise eating, limit choices, lock cabinets and refrigerator, offer small frequent meals, distract with another activity.</li>
+          <li><strong>Track triggers</strong> (time of day, noise, hunger, fatigue) with AFTD's Behavior Tracker — then change the trigger, not the person.</li>
+        </ul>
+      </div>
+      <div class="card" data-search>
+        <h3>Safety — early, because judgment fails before memory</h3>
+        <ul class="plain">
+          <li>Limit access to dangerous items: knives, car keys, credit cards, firearms, medications.</li>
+          <li>Lock exterior doors or use alarms if wandering is an issue.</li>
+          <li>Review driving, cooking, finances, and getting lost with a qualified professional early — these decisions cannot wait for memory loss.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout" id="music" data-search>
+      <h3>Music &amp; familiar activities</h3>
+      <p><strong>Familiar, personalised music</strong> is one of the best-supported non-drug tools for quality of life in dementia: it can lift mood, spark engagement, eye contact, talk, and joy in the moment, ease anxiety, and comfort during transitions. Music is processed across many brain regions, and musical memory sits in networks that are relatively preserved — songs loved in the teenage and young-adult years can remain accessible when other memories and language have faded. The Alzheimer's Association illustrates this with a woman with FTD for whom show tunes instantly unlocked detailed memories of live performances.</p>
+      <p>The honest limits: a 2025 Cochrane update (30 studies, 1,720 participants, mostly care homes, mostly dementia in general rather than bvFTD specifically) found music-based therapy <em>probably improves depressive symptoms and may improve overall behaviour</em>, with little evidence it changes cognition or agitation long-term, and effects may fade after sessions stop. <strong>Music cannot slow or prevent cognitive decline</strong> — it is a tool for living with the disease. Practical use: build it in regularly, even twice a day as a routine for connection; invite humming, clapping, or simple percussion; never quiz or pressure the person to remember.</p>
+      <p>More broadly: keep the person engaged in familiar, achievable activities matched to current abilities — walks, folding, sorting, gardening. The occupational-therapy Tailored Activity Program (TAP) is an evidence-based example.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.nia.nih.gov/health/frontotemporal-disorders/how-are-frontotemporal-disorders-treated-and-managed">NIA — How FTD is Treated &amp; Managed</a> · <a href="https://www.theaftd.org/aftd-partners-in-ftd-care/pic-ftd-behaviors/">AFTD — Understanding &amp; Responding to FTD Behaviors</a></p>
+  </section>
+
+  <!-- 9 TREATMENT -->
+  <section id="treatment">
+    <h2>9 · Treatment &amp; research</h2>
+    <p class="intro">No cure exists, no way to slow or prevent FTD, and <strong>no drug is FDA-approved for any FTD syndrome</strong>. Everything below is off-label, decided with the person's own doctor. Non-drug management comes first in every guideline; medicines are considered only when those strategies are not enough. Evidence is thin — mostly small open-label studies, case reports, one small randomised trial, and expert consensus.</p>
+    <table class="med">
+      <thead><tr><th>Target</th><th>Used in expert guidance</th><th>Evidence &amp; cautions</th></tr></thead>
+      <tbody>
+        <tr data-search><td>Disinhibition, irritability, compulsions, abnormal eating, loss of empathy</td><td><strong>SSRIs first-line</strong> (sertraline, citalopram, paroxetine, fluoxetine)</td><td>Small trials show benefit; 2024 ERN-RND consensus recommends them for these symptoms. Full effect takes 4–6 weeks.</td></tr>
+        <tr data-search><td>Agitation, irritability, depression, eating, sleep</td><td><strong>Trazodone</strong></td><td>Strongest trial evidence in bvFTD: one randomised trial (n=26) showed improvement in irritability, agitation, depression, and eating. Sedation may limit daytime use.</td></tr>
+        <tr data-search><td>Severe aggression, psychosis, dangerous behaviour</td><td><strong>Atypical antipsychotics — extreme caution only</strong> (mainly quetiapine)</td><td>Lowest dose, shortest time, only when the person is a danger or non-drug strategies have failed. High sensitivity to movement side effects; FDA black-box warning for increased mortality in older people with dementia-related psychosis.</td></tr>
+        <tr data-search><td>Apathy</td><td>Bupropion or methylphenidate (consensus); SSRIs sometimes</td><td>Weak, mixed evidence. Apathy remains one of the hardest symptoms to treat with drugs.</td></tr>
+        <tr data-search><td>Nightly unrest</td><td>Mirtazapine (consensus)</td><td>Expert consensus, not trial evidence.</td></tr>
+        <tr data-search><td><strong>Avoid</strong></td><td>Cholinesterase inhibitors (donepezil, rivastigmine, galantamine) and memantine</td><td>Alzheimer's drugs. Cholinergic function is relatively preserved in FTD; these are not recommended and may worsen behaviour and cognition.</td></tr>
+      </tbody>
+    </table>
+    <div class="grid two">
+      <div class="card" data-search>
+        <h3>The team around the person</h3>
+        <p>Doctors and nurses plus speech therapy (language, and later swallowing), physical therapy (mobility, balance, falls), and occupational therapy (daily tasks, tailored activities). For FTD-ALS, walkers, wheelchairs, and speech aids help for a time.</p>
+      </div>
+      <div class="card" data-search>
+        <h3>Research directions (2025–2026)</h3>
+        <ul class="plain">
+          <li><strong>Progranulin restoration for <em>GRN</em>-FTD leads the field:</strong> gene-replacement trials (PROCLAIM, ASPIRE-FTD, upliFTD) and the antibody latozinemab (INFRONT, now Phase 3) restored progranulin levels in early trials. Long-term benefit is not yet proven.</li>
+          <li><strong>Tau- and TDP-43-targeted</strong> approaches are in early phases, including antisense programmes aimed at TDP-43-related splicing.</li>
+          <li><strong>Pipeline count:</strong> a 2026 mapping to 31 May 2026 found 38 active FTLD trials — 19 drug, 19 neuromodulation; 7 Phase 1, 11 Phase 2, 1 Phase 3. Biomarkers (MRI, neurofilament light chain) were used in 65.8%.</li>
+          <li><strong>Finding trials:</strong> ask the clinician; the FTD Disorders Registry; Alzheimers.gov Clinical Trials Finder; the ALLFTD observational study. Registering does not oblige participation.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">Sources: <a href="https://www.nia.nih.gov/health/frontotemporal-disorders/how-are-frontotemporal-disorders-treated-and-managed">NIA — Treatment &amp; Management</a> · ERN-RND expert consensus, Eur J Neurol 2024 · FTLD therapeutic pipeline 2026 (PMC13655215)</p>
+  </section>
+
+  <!-- 10 FAMILY -->
+  <section id="family">
+    <h2>10 · For family &amp; caregivers</h2>
+    <div class="callout" data-search>
+      <h3>The single most important reframe</h3>
+      <p><strong>It is the disease, not the person.</strong> People with FTD cannot control these behaviours and typically lack awareness of them. Families often first read the change as misbehaviour, which breeds anger and conflict. Holding the reframe is what makes compassion — and redirection instead of argument — possible.</p>
+      <p>Expect a particular grief: FTD strikes in the prime of life — work, income, parenting, partnership — and changes personality and empathy before memory. Caregivers describe losing the relationship while the person is still physically present. That, plus public embarrassment and the strain of apathy, drives high caregiver stress. FTD-specific support matters — generic Alzheimer's support is organised around memory loss. <strong>AFTD HelpLine: 1-866-507-7222</strong>; AFTD support groups run in person and online.</p>
+    </div>
+    <h3>Plan early — while the person can still take part</h3>
+    <p data-search>AFTD's advice: address legal, financial, and insurance questions as quickly as possible after diagnosis, so the person's wishes are known and they can participate. (US-focused general information below — forms and laws vary by state; not legal advice.)</p>
+    <ul class="check">
+      <li data-search><b>Power of attorney</b>Durable (applies even after capacity is lost) or springing (takes effect when capacity is lost) — financial and healthcare. Only enforceable if signed while the person is legally competent.</li>
+      <li data-search><b>Advance directive / living will</b>Wishes for medical and life-sustaining treatment at end of life. There is no stage at which advance care planning is “too early.”</li>
+      <li data-search><b>Guardianship / conservatorship</b>A court-appointed decision-maker — an extreme, often contentious and expensive step, only after other options are exhausted.</li>
+      <li data-search><b>Work &amp; benefits</b>FTD is a disability under the ADA; FMLA allows eligible caregivers up to 12 weeks' unpaid leave; SSDI before retirement age, Medicare after 24 months on SSDI; Compassionate Allowances can expedite FTD applications; Medicaid (unlike Medicare) can cover long-term residential care. Long-term care insurance cannot be bought after an FTD diagnosis.</li>
+      <li data-search><b>Money — watch it closely</b>In an AFTD-cited survey of 674 FTD caregivers, 58% reported poor financial decisions by the person with the disease. Estimated average cost: $119,654 per patient per year (2016 dollars) — nearly twice the reported annual cost of Alzheimer's, mostly lost wages and caregiving. An elder-law attorney and financial planner familiar with FTD help.</li>
+      <li data-search><b>Safety plan — and revisit it</b>Driving, cooking, finances, medication management, wandering, access to firearms, credit cards, and car keys.</li>
+    </ul>
+    <div class="grid two">
+      <div class="card" data-search>
+        <h3>Caregiver health is part of the plan</h3>
+        <p>Use respite care and support groups; ask friends for <em>specific</em> help (“sit with him Tuesday 2–4pm”); keep communication open among family, facility staff, and the medical team; document triggers and what calms the person so any new caregiver can use it. Many care settings familiar with Alzheimer's feel unprepared for FTD — families may need to educate staff. If aggression becomes dangerous, seek professional guidance promptly; safety comes first.</p>
+      </div>
+      <div class="card" data-search>
+        <h3>Watch for — and call the care team, don't wait</h3>
+        <ul class="plain">
+          <li>New movement symptoms: stiffness, falls, slowness, swallowing difficulty — or muscle weakness/twitching, which may signal FTD-ALS overlap</li>
+          <li>Rapidly worsening agitation or psychosis</li>
+          <li>Weight loss or choking; infections</li>
+          <li>Caregiver exhaustion</li>
+        </ul>
+        <p>Late-stage care shifts toward comfort and dignity: feeding support, skin care, familiar calm routines, and palliative care discussed well before the end stage. Brain donation — the only route to a definitive pathological diagnosis — can also be discussed with AFTD or a specialist centre if the family wishes.</p>
+      </div>
+    </div>
+    <p class="src">Source: <a href="https://www.theaftd.org/living-with-ftd/legal-financial-planning/?campaign=488718">AFTD — Planning for Legal, Financial, and Health Insurance Issues</a></p>
+  </section>
+
+  <!-- 11 OPEN QUESTIONS -->
+  <section id="unknown">
+    <h2>11 · What is not known — open questions</h2>
+    <p class="intro">Stated plainly, so nothing on this page is read as more certain than it is.</p>
+    <ul class="check">
+      <li data-search><b>Nothing here assesses any individual</b>No medical records, imaging, or genetic results inform this briefing. What “probable bvFTD,” “non-aphasia form,” and a MoCA of 29/30 mean <em>in general</em> is explained above; interpreting any one person's results belongs to their own clinicians.</li>
+      <li data-search><b>There is no validated staging system for bvFTD</b>The early/middle/late picture in §7 is a planning synthesis. Popular “7 stages” guides are explicitly non-standard.</li>
+      <li data-search><b>Prognosis figures differ by design</b>Counted from onset vs diagnosis, in clinic vs autopsy cohorts, with or without phenocopy and FTD-ALS cases. They are given as ranges, not reconciled into one number.</li>
+      <li data-search><b>Treatment evidence is weak by the field's own account</b>SSRI/trazodone evidence rests on small trials and open-label studies; much guidance is expert consensus, not randomised-trial proof.</li>
+      <li data-search><b>Music evidence is mostly for dementia in general</b>bvFTD-specific music trials are lacking; the benefit described is for mood, engagement, and quality of life in the moment.</li>
+      <li data-search><b>Research numbers are time-sensitive</b>The 38-trial count runs to 31 May 2026. Trial status changes frequently — check ClinicalTrials.gov or the FTD Disorders Registry for current status.</li>
+      <li data-search><b>Legal and financial detail is US-focused</b>It varies by state and country and is general information, not legal advice.</li>
+    </ul>
+  </section>
+
+  <footer id="sources">
+    <h2 style="font-size:1.15rem;color:var(--ink)">Sources</h2>
+    <p>Verified live 23 November 2026 unless marked as an index source. This briefing was compiled from these sources only.</p>
+    <ul class="plain">
+      <li>National Institute on Aging — <a href="https://www.nia.nih.gov/health/what-causes-frontotemporal-disorders">Frontotemporal Disorders: Causes, Symptoms, and Diagnosis</a> (reviewed 22 Jan 2025)</li>
+      <li>National Institute on Aging — <a href="https://www.nia.nih.gov/health/frontotemporal-disorders/how-are-frontotemporal-disorders-treated-and-managed">How Are Frontotemporal Disorders Treated and Managed?</a></li>
+      <li>AFTD — <a href="https://www.theaftd.org/what-is-ftd/behavioral-variant-ftd-bvftd/">What is bvFTD?</a> (updated 14 Jul 2026)</li>
+      <li>AFTD — <a href="https://www.theaftd.org/for-health-professionals/diagnosing-ftd/?campaign=488718">Diagnosing FTD</a></li>
+      <li>AFTD — <a href="https://www.theaftd.org/aftd-partners-in-ftd-care/pic-ftd-behaviors/">Understanding and Responding to FTD Behaviors</a></li>
+      <li>AFTD — <a href="https://www.theaftd.org/living-with-ftd/legal-financial-planning/?campaign=488718">Planning for Legal, Financial, and Health Insurance Issues</a></li>
+      <li>Alzheimer's Association — <a href="https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/frontotemporal-dementia">Frontotemporal Dementia</a></li>
+      <li>Index sources: Rascovsky criteria reviews (PMC12207340, PMC4824317, PMC3906583) · Pressman &amp; Miller, Biol Psychiatry 2014 (PMC4194080) · BMJ Best Practice, FTD Prognosis · Hodges et al., Neurology 2009 · Eur J Neurol 2019 (PMID 30565360) · MoCA vs MMSE in genetic FTD (PMC11837847) · NHS Genomics Education, FTD Knowledge Hub · ERN-RND consensus 2024 (PMC11625954) · FTLD pipeline 2026 (PMC13655215)</li>
+    </ul>
+    <p>Compiled 23 November 2026. General information only — not medical advice.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var input=document.getElementById('search');
+  var status=document.getElementById('searchStatus');
+  var noRes=document.getElementById('noResults');
+  var items=Array.prototype.slice.call(document.querySelectorAll('[data-search]'));
+  var sections=Array.prototype.slice.call(document.querySelectorAll('section'));
+  function norm(s){return (s||'').toLowerCase();}
+  input.addEventListener('input',function(){
+    var q=norm(input.value).trim();
+    if(!q){items.forEach(function(el){el.classList.remove('hidden-by-search')});sections.forEach(function(s){s.classList.remove('hidden-by-search')});status.textContent='';noRes.classList.remove('show');return;}
+    var terms=q.split(/\s+/),shown=0;
+    items.forEach(function(el){
+      var t=norm(el.textContent);
+      var hit=terms.every(function(w){return t.indexOf(w)>-1});
+      el.classList.toggle('hidden-by-search',!hit);
+      if(hit)shown++;
+    });
+    sections.forEach(function(s){
+      var any=s.querySelector('[data-search]:not(.hidden-by-search)');
+      var ownHit=norm(s.querySelector('h2')?s.querySelector('h2').textContent:'').indexOf(q)>-1;
+      s.classList.toggle('hidden-by-search',!(any||ownHit));
+    });
+    status.textContent=shown?('Showing '+shown+' matching block'+(shown===1?'':'s')+' — clear the search to see the full briefing.'):'';
+    noRes.classList.toggle('show',shown===0);
+  });
+  var btn=document.getElementById('textSize');
+  btn.addEventListener('click',function(){
+    var large=document.body.classList.toggle('large');
+    btn.textContent=large?'A− Text':'A+ Text';
+  });
+})();
+</script>
+</body>
+</html>

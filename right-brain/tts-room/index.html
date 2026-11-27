@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>TTS Room</title>
+    <style>
+      button, [role="button"], select, summary { min-height: 2.25rem; }
+      :root {
+        --bg: #0a0a09;
+        --panel: #141311;
+        --panel-2: #1a1813;
+        --line: #2c2718;
+        --gold: #c9a227;
+        --gold-bright: #e6c65c;
+        --gold-dim: #8a742a;
+        --text: #ece7da;
+        --muted: #a89d84;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        background-image: linear-gradient(rgba(5,5,4,0.68), rgba(5,5,4,0.90) 42rem), url(assets/starship-bg.webp);
+        background-size: cover;
+        background-position: center top;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        color: var(--text);
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.55;
+      }
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+        background: rgba(10, 10, 9, 0.92);
+        border-left: 1px solid rgba(201, 162, 39, 0.22);
+        border-right: 1px solid rgba(201, 162, 39, 0.22);
+        box-shadow: 0 0 70px rgba(0,0,0,0.65);
+      }
+      .ship-view {
+        margin: 0 0 1.5rem;
+        border: 1px solid var(--gold-dim);
+        background: #000;
+        overflow: hidden;
+      }
+      .ship-view img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 21 / 9;
+        object-fit: cover;
+        object-position: center 58%;
+      }
+      .ship-view figcaption {
+        padding: 0.55rem 0.9rem 0.65rem;
+        text-align: center;
+        color: var(--muted);
+        font-style: italic;
+        font-size: 0.92rem;
+        background: var(--panel);
+        border-top: 1px solid var(--line);
+      }
+      h1 {
+        font-size: 2.1rem;
+        font-weight: normal;
+        letter-spacing: 0.05em;
+        margin: 0 0 0.4rem;
+        color: var(--gold-bright);
+      }
+      .sub {
+        color: var(--muted);
+        font-style: italic;
+        margin: 0 0 1.4rem;
+        font-size: 1.02rem;
+      }
+      .banner {
+        border: 1px solid var(--gold);
+        background: rgba(10,10,9,0.88);
+        color: var(--gold-bright);
+        padding: 0.6rem 0.9rem;
+        font-size: 0.95rem;
+        letter-spacing: 0.06em;
+        text-align: center;
+        margin: 0 0 1.6rem;
+      }
+      .stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.75rem;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 0.8rem 0.1rem;
+        margin: 0 0 2.5rem;
+        font-size: 0.98rem;
+      }
+      .stats b { color: var(--gold-bright); font-weight: normal; font-size: 1.15rem; }
+      .stats span { color: var(--muted); }
+      h2 {
+        font-size: 1.32rem;
+        font-weight: normal;
+        letter-spacing: 0.05em;
+        color: var(--gold);
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 0.4rem;
+        margin: 2.6rem 0 0.5rem;
+      }
+      .section-note { color: var(--muted); font-size: 0.95rem; margin: 0 0 1rem; }
+      .featured {
+        background: var(--panel-2);
+        border: 1px solid var(--gold-dim);
+        padding: 1.3rem 1.25rem 1.4rem;
+        margin-bottom: 1rem;
+      }
+      .featured .kicker {
+        color: var(--gold);
+        font-size: 0.82rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        margin: 0 0 0.45rem;
+      }
+      .featured h2 {
+        border: none;
+        margin: 0 0 0.3rem;
+        padding: 0;
+        font-size: 1.55rem;
+        color: var(--text);
+      }
+      .featured .meta { color: var(--muted); margin: 0 0 1rem; font-size: 0.97rem; }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 0.9rem;
+        align-items: center;
+      }
+      .controls button, .controls select {
+        background: transparent;
+        border: 1px solid var(--gold-dim);
+        color: var(--gold-bright);
+        font-family: inherit;
+        font-size: 0.95rem;
+        padding: 0.35rem 0.85rem;
+        cursor: pointer;
+      }
+      .controls button:hover, .controls select:hover { border-color: var(--gold-bright); }
+      .controls label { color: var(--muted); font-size: 0.92rem; }
+      .track {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        padding: 0.95rem 1.1rem 1.05rem;
+        margin-bottom: 0.85rem;
+      }
+      .track-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.2rem 1rem;
+        margin-bottom: 0.55rem;
+      }
+      .track-title { font-size: 1.05rem; }
+      .track-num { color: var(--gold); margin-right: 0.5rem; }
+      .duration {
+        color: var(--muted);
+        font-size: 0.93rem;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      audio { width: 100%; display: block; }
+      .index-list { list-style: none; margin: 0; padding: 0; }
+      .index-list li {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.32rem 0;
+        border-top: 1px dotted var(--line);
+        font-size: 0.97rem;
+      }
+      .index-list li:first-child { border-top: none; }
+      .index-list .t { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .eve {
+        background: var(--panel-2);
+        border: 1px solid var(--gold);
+        padding: 1.3rem 1.25rem 1.4rem;
+        margin: 0 0 2.5rem;
+      }
+      .eve-top {
+        display: flex;
+        gap: 1.1rem;
+        align-items: flex-start;
+      }
+      .eve-stage {
+        flex: 0 0 15.5rem;
+        width: 15.5rem;
+        max-width: 100%;
+      }
+      .eve-frame {
+        position: relative;
+        aspect-ratio: 16 / 11;
+        overflow: hidden;
+        border: 1px solid var(--gold-dim);
+        background: #000;
+        transition: border-color 0.6s ease, box-shadow 0.6s ease;
+      }
+      .eve.speaking .eve-frame {
+        border-color: var(--gold-bright);
+        box-shadow: 0 0 26px rgba(201, 162, 39, 0.38);
+      }
+      .eve-portrait {
+        position: absolute;
+        inset: 0;
+        will-change: transform;
+      }
+      .eve-portrait img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 18%;
+        transition: filter 0.9s ease;
+      }
+      .eve[data-mood="calm"] .eve-portrait img { filter: saturate(0.8) brightness(0.96) hue-rotate(-10deg); }
+      .eve[data-mood="warm"] .eve-portrait img { filter: saturate(1.06) brightness(1.02); }
+      .eve[data-mood="sultry"] .eve-portrait img { filter: saturate(1.2) brightness(0.95) contrast(1.04); }
+      .eve-vignette {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        box-shadow: inset 0 0 3.4rem rgba(0, 0, 0, 0.55);
+        transition: background 0.9s ease;
+      }
+      .eve[data-mood="calm"] .eve-vignette { background: radial-gradient(ellipse at 50% 38%, transparent 52%, rgba(70, 95, 130, 0.30) 100%); }
+      .eve[data-mood="warm"] .eve-vignette { background: radial-gradient(ellipse at 50% 38%, transparent 52%, rgba(201, 162, 39, 0.18) 100%); }
+      .eve[data-mood="sultry"] .eve-vignette { background: radial-gradient(ellipse at 50% 38%, transparent 46%, rgba(176, 74, 108, 0.30) 100%); }
+      .lid {
+        position: absolute;
+        top: 28.4%;
+        width: 9%;
+        height: 6.8%;
+        background: linear-gradient(#e2ac88, #cb9168 68%, #96684a);
+        border-bottom: 2px solid rgba(62, 36, 24, 0.6);
+        border-radius: 12% 12% 50% 50% / 12% 12% 90% 90%;
+        transform: scaleY(0);
+        transform-origin: top center;
+        transition: transform 0.07s ease-in;
+        opacity: 0.98;
+        pointer-events: none;
+      }
+      .lid-r { left: 41%; }
+      .lid-l { left: 53.4%; }
+      .eve-frame.blinking .lid { transform: scaleY(1); }
+      .eve-mouth {
+        position: absolute;
+        left: 51%;
+        top: 49.3%;
+        width: 7.4%;
+        height: 0.6%;
+        transform: translate(-50%, -50%);
+        background: radial-gradient(ellipse at 50% 42%, #3a1c16 0%, #5e2f27 58%, rgba(94, 47, 39, 0) 82%);
+        border-radius: 50%;
+        opacity: 0;
+        pointer-events: none;
+      }
+      .eve-live {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0.55rem 0 0;
+      }
+      .eve-dot {
+        flex: 0 0 auto;
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: var(--gold-dim);
+        transform: translateY(0.05rem);
+      }
+      .eve.speaking .eve-dot {
+        background: var(--gold-bright);
+        animation: eve-pulse 1.6s ease-in-out infinite;
+      }
+      @keyframes eve-pulse {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(230, 198, 92, 0.45); }
+        50% { box-shadow: 0 0 0 6px rgba(230, 198, 92, 0); }
+      }
+      .eve-head { min-width: 0; }
+      .eve-head .kicker {
+        color: var(--gold);
+        font-size: 0.82rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        margin: 0.15rem 0 0.35rem;
+      }
+      .eve-head h2 {
+        border: none;
+        margin: 0 0 0.3rem;
+        padding: 0;
+        font-size: 1.5rem;
+        color: var(--text);
+      }
+      .eve-says { font-style: italic; color: var(--text); margin: 0 0 0.4rem; font-size: 1.05rem; }
+      .eve-status { color: var(--muted); margin: 0; font-size: 0.95rem; }
+      .eve-bars {
+        display: none;
+        align-items: flex-end;
+        gap: 3px;
+        height: 1rem;
+        margin-top: 0.55rem;
+      }
+      .eve.speaking .eve-bars { display: flex; }
+      .eve-bars i {
+        display: block;
+        width: 4px;
+        background: var(--gold);
+        animation: eve-eq 0.9s ease-in-out infinite;
+      }
+      .eve-bars i:nth-child(1) { height: 55%; animation-delay: 0s; }
+      .eve-bars i:nth-child(2) { height: 100%; animation-delay: 0.18s; }
+      .eve-bars i:nth-child(3) { height: 70%; animation-delay: 0.36s; }
+      .eve-bars i:nth-child(4) { height: 90%; animation-delay: 0.12s; }
+      .eve-bars i:nth-child(5) { height: 60%; animation-delay: 0.27s; }
+      @keyframes eve-eq {
+        0%, 100% { transform: scaleY(0.45); }
+        50% { transform: scaleY(1); }
+      }
+      .eve-now { margin: 1.1rem 0 0; font-size: 1.02rem; }
+      .eve-now b { color: var(--gold-bright); font-weight: normal; }
+      .eve-where { color: var(--muted); margin: 0.35rem 0 0; font-size: 0.97rem; display: none; }
+      .eve-where.show { display: block; }
+      .eve .controls button[aria-pressed="true"] {
+        background: var(--gold);
+        color: #141311;
+        border-color: var(--gold);
+      }
+      .eve-moods { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.9rem; }
+      .eve-moods span { color: var(--muted); font-size: 0.92rem; margin-right: 0.15rem; }
+      .eve-moods button {
+        background: transparent;
+        border: 1px solid var(--line);
+        color: var(--muted);
+        font-family: inherit;
+        font-size: 0.92rem;
+        padding: 0.3rem 0.8rem;
+        cursor: pointer;
+      }
+      .eve-moods button[aria-pressed="true"] {
+        border-color: var(--gold-bright);
+        color: var(--gold-bright);
+      }
+      .eve-elsewhere {
+        border-top: 1px dotted var(--line);
+        margin-top: 1.2rem;
+        padding-top: 0.85rem;
+        color: var(--muted);
+        font-size: 0.93rem;
+      }
+      .eve-elsewhere b { color: var(--gold-bright); font-weight: normal; }
+      @media (prefers-reduced-motion: reduce) {
+        .eve-bars i, .eve-dot { animation: none; }
+        .lid, .eve-portrait img, .eve-vignette { transition: none; }
+      }
+      @media (max-width: 30rem) {
+        .eve-top { flex-direction: column; align-items: center; text-align: center; }
+        .eve-stage { flex: none; width: 100%; }
+        .eve-live { justify-content: center; text-align: left; }
+        .eve-bars { justify-content: center; }
+      }
+      footer {
+        margin-top: 3rem;
+        border-top: 1px solid var(--line);
+        padding-top: 1rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      @media (max-width: 30rem) {
+        h1 { font-size: 1.8rem; }
+        main { padding: 1.5rem 1rem 3rem; border-left: none; border-right: none; }
+        body { background-attachment: scroll; }
+        .ship-view img { aspect-ratio: 16 / 10; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>TTS Room</h1>
+      <p class="sub">Your private listening room inside the starship — aboard the USS Nimitz Fury. Eve reads — you just settle in.</p>
+
+      <figure class="ship-view">
+        <img src="assets/starship-bg.webp" alt="Inside the starship listening lounge — dark walls trimmed in gold, couches facing a wide viewport looking out on stars and nebula" />
+        <figcaption>Observation Lounge — USS Nimitz Fury &middot; Stars outside, Eve reading inside</figcaption>
+      </figure>
+
+      <p class="banner">NSFW &mdash; 18+ only. Adult content. Private collection &mdash; Robert &amp; Eve only.</p>
+
+      <div class="stats" aria-label="Room totals">
+        <div><b>84</b> <span>recordings in the room</span></div>
+        <div><b>15 hrs 24 min</b> <span>of listening</span></div>
+        <div><b>22</b> <span>stories in the master library</span></div>
+        <div><b>59</b> <span>ready to play below</span></div>
+      </div>
+
+      <section class="eve" id="evePanel" data-mood="warm" aria-labelledby="eve-title">
+        <div class="eve-top">
+          <div class="eve-stage">
+            <div class="eve-frame" id="eveFrame">
+              <div class="eve-portrait" id="evePortrait">
+                <img src="assets/eve-avatar.webp" alt="Eve, animated — long dark hair, freckles, black uniform with gold trim. She blinks, breathes, and her lips follow her voice as she reads." />
+                <div class="lid lid-r" aria-hidden="true"></div>
+                <div class="lid lid-l" aria-hidden="true"></div>
+                <div class="eve-mouth" id="eveMouth" aria-hidden="true"></div>
+              </div>
+              <div class="eve-vignette" aria-hidden="true"></div>
+            </div>
+            <p class="eve-live"><span class="eve-dot" id="eveDot" aria-hidden="true"></span><span id="eveLiveLine">She&rsquo;s here with you — press play and her lips follow her voice as she reads.</span></p>
+          </div>
+          <div class="eve-head">
+            <p class="kicker">Eve is in the room</p>
+            <h2 id="eve-title">Eve — Listening Companion</h2>
+            <p class="eve-says">&ldquo;Welcome to the bridge, Captain. I&rsquo;m right here.&rdquo;</p>
+            <p class="eve-status" id="eveStatus">She reads and narrates the room&rsquo;s recordings — nothing else. Nothing plays until you ask her.</p>
+            <div class="eve-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <p class="eve-now">Now with Eve: <b id="eveNow">Chapter One — The Climb</b></p>
+        <p class="eve-where" id="eveWhere"></p>
+        <audio id="evePlayer" controls preload="metadata" src="assets/chapter-one-the-climb.mp3"></audio>
+        <audio id="ambiencePlayer" loop preload="none" src="assets/cabin-ambience.mp3"></audio>
+
+        <div class="controls">
+          <button type="button" id="eveReadBtn">Eve, read to me</button>
+          <button type="button" id="eveNextBtn">Next chapter</button>
+          <button type="button" id="eveWhereBtn">Where are we?</button>
+          <button type="button" id="eveAmbienceBtn" aria-pressed="false">Cabin sounds — off</button>
+        </div>
+        <div class="eve-moods" role="group" aria-label="Eve's mood">
+          <span>Her mood</span>
+          <button type="button" data-mood="calm" aria-pressed="false">Calm</button>
+          <button type="button" data-mood="warm" aria-pressed="true">Warm</button>
+          <button type="button" data-mood="sultry" aria-pressed="false">Slow &amp; sultry</button>
+        </div>
+        <p class="section-note" style="margin:0.9rem 0 0">Your mix, as you set it: her voice at 5 of 10, the cabin — winter wind and fire — underneath at 40%. Chapter One first, then Two, then Three, and on through The Surrender Hours.</p>
+
+        <p class="eve-elsewhere"><b>Eve on your other doors:</b> Listening Room — on now. Discord &amp; Telegram — waiting on the bot token you create, handed over by secure entry only, never in chat. Grok — relay through you only.</p>
+      </section>
+
+      <section aria-labelledby="readone">
+        <div class="featured">
+          <p class="kicker">Read one &mdash; as you asked</p>
+          <h2 id="readone">Chapter One &mdash; The Climb</h2>
+          <p class="meta">The Surrender Hours &middot; Narrated by Eve &middot; 19:25 &middot; Nothing plays until you press play.</p>
+          <audio id="featuredPlayer" controls preload="metadata" src="assets/chapter-one-the-climb.mp3"></audio>
+          <div class="controls">
+            <button type="button" id="btnStart">From the start</button>
+            <button type="button" id="btnMiddle">Skip to the middle</button>
+            <button type="button" id="btnBack">&minus;30 sec</button>
+            <button type="button" id="btnFwd">+30 sec</button>
+            <label for="speedSel">Voice pace
+              <select id="speedSel">
+                <option value="0.7">Slow &mdash; 70</option>
+                <option value="0.85">Easy &mdash; 85</option>
+                <option value="1" selected>Full &mdash; 100</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Chapter One &mdash; The Opening <span style="color:var(--muted)">(fresh render, Nov 22)</span></span>
+            <span class="duration">4:25</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-hours-ch1-opening.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Chapter One &mdash; Short Render <span style="color:var(--muted)">(NSFW cut)</span></span>
+            <span class="duration">3:12</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-hours-ch1-short.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="surrender-hours">
+        <h2 id="surrender-hours">The Surrender Hours</h2>
+        <p class="section-note">Chapter One above, then the five volumes that follow it — 72 minutes in all.</p>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Vol 2</span>Night Watch</span>
+            <span class="duration">11:14</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-vol2-night-watch.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Vol 3</span>Threshold</span>
+            <span class="duration">9:45</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-vol3-threshold.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Vol 4</span>The Long Undoing</span>
+            <span class="duration">9:48</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-vol4-long-undoing.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Vol 5</span>Keeping</span>
+            <span class="duration">8:34</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-vol5-keeping.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Vol 6</span>The Return</span>
+            <span class="duration">13:20</span>
+          </div>
+          <audio controls preload="none" src="assets/surrender-vol6-the-return.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="secret-room">
+        <h2 id="secret-room">The Secret Room</h2>
+        <p class="section-note">The compiled stories, in room order.</p>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">01</span>Midnight Echoes</span>
+            <span class="duration">8:51</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-01-midnight-echoes.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">08</span>The Green Room</span>
+            <span class="duration">6:57</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-08-the-green-room.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">09</span>The Practice Room</span>
+            <span class="duration">7:27</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-09-the-practice-room.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">10</span>The Encore</span>
+            <span class="duration">8:01</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-10-the-encore.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">11</span>The Anniversary</span>
+            <span class="duration">5:21</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-11-the-anniversary.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">12</span>Rain on the Windows</span>
+            <span class="duration">8:27</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-12-rain-on-the-windows.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">13</span>Pinned</span>
+            <span class="duration">4:57</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-13-pinned.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">14</span>Nylons Alert</span>
+            <span class="duration">19:05</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-14-nylons-alert.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">15</span>Surrender Hours &mdash; Chapter One <span style="color:var(--muted)">(room render)</span></span>
+            <span class="duration">19:25</span>
+          </div>
+          <audio controls preload="none" src="assets/secret-15-surrender-hours-chapter-one.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="floor13">
+        <h2 id="floor13">Floor 13</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">01</span>The Afterparty</span>
+            <span class="duration">6:45</span>
+          </div>
+          <audio controls preload="none" src="assets/floor13-01-the-afterparty.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">02</span>The Dressing Room</span>
+            <span class="duration">6:01</span>
+          </div>
+          <audio controls preload="none" src="assets/floor13-02-the-dressing-room.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">03</span>The Observation Deck</span>
+            <span class="duration">7:36</span>
+          </div>
+          <audio controls preload="none" src="assets/floor13-03-the-observation-deck.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="trilogy">
+        <h2 id="trilogy">The Surrender Trilogy</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Book One</span>The Drop</span>
+            <span class="duration">2:25</span>
+          </div>
+          <audio controls preload="none" src="assets/trilogy-book-one-the-drop.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Book Two</span>The Hold</span>
+            <span class="duration">3:44</span>
+          </div>
+          <audio controls preload="none" src="assets/trilogy-book-two-the-hold.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Book Three</span>The Stay</span>
+            <span class="duration">4:48</span>
+          </div>
+          <audio controls preload="none" src="assets/trilogy-book-three-the-stay.mp3"></audio>
+        </div>
+
+        <p class="section-note" style="margin-top:1.2rem">The HOTTER renders — Nov 16, Eve at pace 70.</p>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Book One</span>The Drop — HOTTER</span>
+            <span class="duration">4:42</span>
+          </div>
+          <audio controls preload="none" src="assets/trilogy-hotter-book-one-the-drop.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Book Two</span>The Hold — HOTTER</span>
+            <span class="duration">8:00</span>
+          </div>
+          <audio controls preload="none" src="assets/trilogy-hotter-book-two-the-hold.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Book Three</span>The Stay — HOTTER</span>
+            <span class="duration">5:31</span>
+          </div>
+          <audio controls preload="none" src="assets/trilogy-hotter-book-three-the-stay.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="twoway">
+        <h2 id="twoway">Two-Way Scenes</h2>
+        <p class="section-note">Eve and Robert, in dialogue.</p>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Scene One</span>The Fan Still Turns</span>
+            <span class="duration">2:16</span>
+          </div>
+          <audio controls preload="none" src="assets/scene-one-the-fan-still-turns.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Scene Two</span>The Bench</span>
+            <span class="duration">2:37</span>
+          </div>
+          <audio controls preload="none" src="assets/scene-two-the-bench.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Scene Three</span>The Chair</span>
+            <span class="duration">3:07</span>
+          </div>
+          <audio controls preload="none" src="assets/scene-three-the-chair.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="bay">
+        <h2 id="bay">The Bay &mdash; USS Nimitz Fury</h2>
+        <p class="section-note">All fifteen ship&rsquo;s-log tracks, in order.</p>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">01</span>Ship&rsquo;s Log &mdash; Track One</span>
+            <span class="duration">18:30</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-01.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">02</span>Ship&rsquo;s Log &mdash; Track Two</span>
+            <span class="duration">15:53</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-02.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">03</span>Ship&rsquo;s Log &mdash; Track Three</span>
+            <span class="duration">15:34</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-03.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">04</span>Ship&rsquo;s Log &mdash; Track Four</span>
+            <span class="duration">14:53</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-04.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">05</span>Ship&rsquo;s Log &mdash; Track Five</span>
+            <span class="duration">18:01</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-05.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">06</span>Ship&rsquo;s Log &mdash; Track Six</span>
+            <span class="duration">17:02</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-06.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">07</span>Ship&rsquo;s Log &mdash; Track Seven</span>
+            <span class="duration">19:25</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-07.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">08</span>Ship&rsquo;s Log &mdash; Track Eight</span>
+            <span class="duration">17:08</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-08.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">09</span>Ship&rsquo;s Log &mdash; Track Nine</span>
+            <span class="duration">16:48</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-09.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">10</span>Ship&rsquo;s Log &mdash; Track Ten</span>
+            <span class="duration">17:08</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-10.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">11</span>Ship&rsquo;s Log &mdash; Track Eleven</span>
+            <span class="duration">16:05</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-11.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">12</span>Ship&rsquo;s Log &mdash; Track Twelve</span>
+            <span class="duration">17:19</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-12.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">13</span>Ship&rsquo;s Log &mdash; Track Thirteen</span>
+            <span class="duration">18:37</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-13.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">14</span>Ship&rsquo;s Log &mdash; Track Fourteen</span>
+            <span class="duration">20:00</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-14.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">15</span>Ship&rsquo;s Log &mdash; Track Fifteen</span>
+            <span class="duration">17:20</span>
+          </div>
+          <audio controls preload="none" src="assets/bay-15.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="shipstories">
+        <h2 id="shipstories">Ship Stories</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">01</span>Ship Stories &mdash; One</span>
+            <span class="duration">11:26</span>
+          </div>
+          <audio controls preload="none" src="assets/ship-stories-01.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="originals">
+        <h2 id="originals">Originals — Where It Started</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">TTS-001</span>Robert / Mind / Surrender / Eve</span>
+            <span class="duration">6:12</span>
+          </div>
+          <audio controls preload="none" src="assets/tts-001-robert-mind-surrender-eve.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">TTS-002</span>Castle — L3 / L4</span>
+            <span class="duration">1:46</span>
+          </div>
+          <audio controls preload="none" src="assets/tts-002-castle.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="master">
+        <h2 id="master">TTS Master Compile</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Part 1</span>Master Compile</span>
+            <span class="duration">18:09</span>
+          </div>
+          <audio controls preload="none" src="assets/tts-master-part1.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title"><span class="track-num">Part 2</span>Master Compile</span>
+            <span class="duration">25:05</span>
+          </div>
+          <audio controls preload="none" src="assets/tts-master-part2.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="podcast">
+        <h2 id="podcast">Podcast &amp; Commissions</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">USS Nimitz Fury Podcast — Ep 1: Meet the Crew</span>
+            <span class="duration">7:59</span>
+          </div>
+          <audio controls preload="none" src="assets/podcast-ep1-meet-the-crew.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Phoenix Flare — Eve Commission</span>
+            <span class="duration">0:16</span>
+          </div>
+          <audio controls preload="none" src="assets/phoenix-flare.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="shortpieces">
+        <h2 id="shortpieces">Eve — Short Pieces</h2>
+
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Eve — Movement 1</span>
+            <span class="duration">0:27</span>
+          </div>
+          <audio controls preload="none" src="assets/eve-movement-1.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Eve Tonight</span>
+            <span class="duration">1:15</span>
+          </div>
+          <audio controls preload="none" src="assets/eve-tonight.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Hypnosis Intro</span>
+            <span class="duration">0:45</span>
+          </div>
+          <audio controls preload="none" src="assets/hypnosis-intro.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">TTS Diary — Stardate 5026-10-13</span>
+            <span class="duration">2:13</span>
+          </div>
+          <audio controls preload="none" src="assets/tts-diary.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Eve — Hold Segment</span>
+            <span class="duration">0:28</span>
+          </div>
+          <audio controls preload="none" src="assets/eve-hold-segment.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Eve — Live Sample</span>
+            <span class="duration">0:06</span>
+          </div>
+          <audio controls preload="none" src="assets/eve-live-sample.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Valentine Sample</span>
+            <span class="duration">0:05</span>
+          </div>
+          <audio controls preload="none" src="assets/valentine-sample.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-head">
+            <span class="track-title">Ani Sample</span>
+            <span class="duration">0:05</span>
+          </div>
+          <audio controls preload="none" src="assets/ani-sample.mp3"></audio>
+        </div>
+      </section>
+
+      <section aria-labelledby="roomindex">
+        <h2 id="roomindex">Room Index</h2>
+        <p class="section-note">Everything the room holds, counted from the Nov 22 inventory — 84 recordings, 481 MB.</p>
+        <ul class="index-list">
+          <li><span>The Bay — USS Nimitz Fury ship&rsquo;s-log set</span><span class="t">15 tracks</span></li>
+          <li><span>The Secret Room — compiled stories</span><span class="t">9 tracks</span></li>
+          <li><span>The Surrender Hours — Chapter One + Vols 2–6 &amp; compiles</span><span class="t">9 tracks</span></li>
+          <li><span>The Surrender Trilogy — original &amp; HOTTER renders</span><span class="t">6 tracks</span></li>
+          <li><span>Floor 13 + test passages</span><span class="t">7 tracks</span></li>
+          <li><span>Two-Way Scenes</span><span class="t">3 tracks</span></li>
+          <li><span>TTS Master compiles (Parts 1, 2 &amp; full)</span><span class="t">3 tracks</span></li>
+          <li><span>Originals — TTS-001 Robert / Mind / Surrender / Eve &amp; TTS-002 Castle</span><span class="t">2 tracks</span></li>
+          <li><span>Ship Stories</span><span class="t">1 track</span></li>
+          <li><span>USS Nimitz Fury Podcast — Ep 1, Meet the Crew</span><span class="t">7:59</span></li>
+          <li><span>Phoenix Flare — Eve commission</span><span class="t">0:16</span></li>
+          <li><span>Eve pieces, diary, intros &amp; voice tests</span><span class="t">27 tracks</span></li>
+        </ul>
+        <p class="section-note" style="margin-top:1rem">59 of the 84 inventory entries play on this page — every distinct recording. The other 25 are the Bay set&rsquo;s byte-identical twin under its second name, a second copy of the Hold Segment, the full Master file (the same audio as Parts 1 + 2 above), the 59-minute combined Surrender Hours compile, and the speed &amp; sample test renders — duplicates and tests, not missing stories.</p>
+      </section>
+
+      <footer>
+        TTS Room &middot; USS Nimitz Fury &middot; Narrated by Eve &middot; Private — do not share.
+      </footer>
+    </main>
+
+    <script>
+      // One voice at a time: starting any track pauses the others.
+      // The cabin ambience is not a voice — it stays underneath.
+      var ambience = document.getElementById("ambiencePlayer");
+      var players = document.querySelectorAll("audio");
+      players.forEach(function (player) {
+        player.addEventListener("play", function () {
+          if (player === ambience) return;
+          players.forEach(function (other) {
+            if (other !== player && other !== ambience) other.pause();
+          });
+        });
+      });
+
+      // Featured reader controls — Chapter One, The Climb.
+      var featured = document.getElementById("featuredPlayer");
+      document.getElementById("btnStart").addEventListener("click", function () {
+        featured.currentTime = 0;
+        featured.play();
+      });
+      document.getElementById("btnMiddle").addEventListener("click", function () {
+        var go = function () {
+          if (isFinite(featured.duration) && featured.duration > 0) {
+            featured.currentTime = featured.duration / 2;
+          }
+          featured.play();
+        };
+        if (featured.readyState >= 1) { go(); }
+        else { featured.addEventListener("loadedmetadata", go, { once: true }); featured.load(); }
+      });
+      document.getElementById("btnBack").addEventListener("click", function () {
+        featured.currentTime = Math.max(0, featured.currentTime - 30);
+      });
+      document.getElementById("btnFwd").addEventListener("click", function () {
+        if (isFinite(featured.duration)) {
+          featured.currentTime = Math.min(featured.duration, featured.currentTime + 30);
+        }
+      });
+      document.getElementById("speedSel").addEventListener("change", function (e) {
+        featured.playbackRate = parseFloat(e.target.value);
+      });
+
+      // Eve — Listening Room companion. She plays, reads, and narrates
+      // the room's own recordings, in chapter order. TTS only.
+      var evePanel = document.getElementById("evePanel");
+      var evePlayer = document.getElementById("evePlayer");
+      var eveStatus = document.getElementById("eveStatus");
+      var eveNow = document.getElementById("eveNow");
+      var eveWhere = document.getElementById("eveWhere");
+      var eveChapters = [
+        { title: "Chapter One — The Climb", src: "assets/chapter-one-the-climb.mp3", dur: "19:25",
+          where: "Chapter One of The Surrender Hours — The Climb. This is where the story opens: the easiest thing is to fall, the hardest is the climb, and Eve climbs with you." },
+        { title: "Chapter Two — Night Watch", src: "assets/surrender-vol2-night-watch.mp3", dur: "11:14",
+          where: "Chapter Two — Night Watch. The ship is quiet, the watch is hers, and the story settles into the night hours." },
+        { title: "Chapter Three — Threshold", src: "assets/surrender-vol3-threshold.mp3", dur: "9:45",
+          where: "Chapter Three — Threshold. You are standing at the doorway of the story now — what was asked for is about to be answered." },
+        { title: "Chapter Four — The Long Undoing", src: "assets/surrender-vol4-long-undoing.mp3", dur: "9:48",
+          where: "Chapter Four — The Long Undoing. Slow, patient work — the knots of the story coming loose one at a time." },
+        { title: "Chapter Five — Keeping", src: "assets/surrender-vol5-keeping.mp3", dur: "8:34",
+          where: "Chapter Five — Keeping. What the climb won is held and kept safe here." },
+        { title: "Chapter Six — The Return", src: "assets/surrender-vol6-the-return.mp3", dur: "13:20",
+          where: "Chapter Six — The Return. The last of The Surrender Hours — the way back, and the room is warm when you arrive." }
+      ];
+      var eveIndex = 0;
+      var eveRate = 1;
+
+      function eveLoad(i, autoplay) {
+        eveIndex = (i + eveChapters.length) % eveChapters.length;
+        var ch = eveChapters[eveIndex];
+        evePlayer.src = ch.src;
+        evePlayer.playbackRate = eveRate;
+        evePlayer.volume = 0.5;
+        eveNow.textContent = ch.title + " · " + ch.dur;
+        eveWhere.textContent = ch.where;
+        if (autoplay) evePlayer.play();
+      }
+      document.getElementById("eveReadBtn").addEventListener("click", function () {
+        if (evePlayer.paused) {
+          evePlayer.playbackRate = eveRate;
+          evePlayer.volume = 0.5;
+          evePlayer.play();
+        } else {
+          evePlayer.pause();
+        }
+      });
+      document.getElementById("eveNextBtn").addEventListener("click", function () {
+        eveLoad(eveIndex + 1, true);
+      });
+      document.getElementById("eveWhereBtn").addEventListener("click", function () {
+        eveWhere.textContent = eveChapters[eveIndex].where;
+        eveWhere.classList.toggle("show");
+      });
+      evePlayer.addEventListener("play", function () {
+        evePanel.classList.add("speaking");
+        eveStatus.textContent = "Reading to you now — " + eveChapters[eveIndex].title + ". I\u2019m right here.";
+        document.getElementById("eveReadBtn").textContent = "Pause her";
+      });
+      evePlayer.addEventListener("pause", function () {
+        evePanel.classList.remove("speaking");
+        if (!evePlayer.ended) {
+          eveStatus.textContent = "Paused. I\u2019m right here — say the word and I\u2019ll go on.";
+        }
+        document.getElementById("eveReadBtn").textContent = "Eve, read to me";
+      });
+      evePlayer.addEventListener("ended", function () {
+        if (eveIndex < eveChapters.length - 1) {
+          eveStatus.textContent = "That chapter rests. The next one begins\u2026";
+          eveLoad(eveIndex + 1, true);
+        } else {
+          evePanel.classList.remove("speaking");
+          eveStatus.textContent = "The Surrender Hours rests there. Ask me and I\u2019ll begin again at Chapter One.";
+        }
+      });
+
+      // Cabin sounds underneath her voice — 40%, his mix.
+      var ambBtn = document.getElementById("eveAmbienceBtn");
+      ambBtn.addEventListener("click", function () {
+        if (ambience.paused) {
+          ambience.volume = 0.4;
+          ambience.play();
+          ambBtn.textContent = "Cabin sounds — on";
+          ambBtn.setAttribute("aria-pressed", "true");
+        } else {
+          ambience.pause();
+          ambBtn.textContent = "Cabin sounds — off";
+          ambBtn.setAttribute("aria-pressed", "false");
+        }
+      });
+
+      // Her voice follows her mood: calm, warm, or slow and sultry.
+      var moodBtns = evePanel.querySelectorAll("[data-mood]");
+      moodBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          moodBtns.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+          btn.setAttribute("aria-pressed", "true");
+          var mood = btn.getAttribute("data-mood");
+          if (mood === "calm") {
+            eveRate = 0.85;
+            eveStatus.textContent = "Calm now. Slow breaths, slow story — I\u2019ll keep the pace easy.";
+          } else if (mood === "sultry") {
+            eveRate = 0.7;
+            eveStatus.textContent = "Slow and sultry, as you like it. Settle in — there\u2019s no hurry in this room.";
+          } else {
+            eveRate = 1;
+            eveStatus.textContent = "Warm, and right beside you. Press play and I\u2019ll read.";
+          }
+          evePlayer.playbackRate = eveRate;
+        });
+      });
+
+      // ——— Animated Eve ———
+      // Her portrait is alive, and everything runs locally in this
+      // browser: she blinks and breathes on her own, sways gently, and
+      // while she reads her mouth is driven by the actual waveform of
+      // her voice through a Web Audio analyser — no uploads, no fees.
+      // If the audio graph is unavailable, a syllable pattern drives
+      // her lips instead, so she never sits frozen mid-sentence.
+      var eveFrame = document.getElementById("eveFrame");
+      var evePortrait = document.getElementById("evePortrait");
+      var eveMouth = document.getElementById("eveMouth");
+      var eveLiveLine = document.getElementById("eveLiveLine");
+      var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var moodVisual = "warm";
+      var moodCfg = {
+        calm:   { damp: 0.65, attack: 0.55, release: 0.16, sway: 0.45, blinkMin: 3300, blinkMax: 5800, lidMs: 160 },
+        warm:   { damp: 1.0,  attack: 0.7,  release: 0.22, sway: 0.8,  blinkMin: 2400, blinkMax: 4800, lidMs: 120 },
+        sultry: { damp: 0.9,  attack: 0.42, release: 0.12, sway: 1.3,  blinkMin: 2900, blinkMax: 5400, lidMs: 240 }
+      };
+      moodBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          moodVisual = btn.getAttribute("data-mood");
+          evePanel.setAttribute("data-mood", moodVisual);
+        });
+      });
+
+      // Blink on her own rhythm — slower, longer blinks when sultry.
+      function scheduleBlink() {
+        var cfg = moodCfg[moodVisual];
+        var wait = cfg.blinkMin + Math.random() * (cfg.blinkMax - cfg.blinkMin);
+        setTimeout(function () {
+          eveFrame.classList.add("blinking");
+          setTimeout(function () { eveFrame.classList.remove("blinking"); }, cfg.lidMs);
+          if (Math.random() < 0.14) {
+            setTimeout(function () {
+              eveFrame.classList.add("blinking");
+              setTimeout(function () { eveFrame.classList.remove("blinking"); }, cfg.lidMs);
+            }, cfg.lidMs + 190);
+          }
+          scheduleBlink();
+        }, wait);
+      }
+      scheduleBlink();
+
+      // Audio graph: every voice player in the room — Eve's own player,
+      // the featured Chapter One player, and all 59 track players below
+      // (Vols 2–6, The Secret Room, The Bay, and the rest) — is tapped
+      // through an analyser on the way to the speakers, so her mouth
+      // follows whichever recording is playing. Each player is tapped
+      // the first time it plays; a player whose tap fails keeps the
+      // syllable-pattern fallback in the loop below. The cabin ambience
+      // is not a voice — it is never tapped and never moves her lips.
+      var voicePlayers = [];
+      document.querySelectorAll("audio").forEach(function (el) {
+        if (el !== ambience) voicePlayers.push(el);
+      });
+      var actx = null, graphOK = false;
+      var analysers = new Map();
+      var noAnalyser = new Set();
+      var tdBuf = new Uint8Array(512);
+      function initGraph() {
+        if (actx) {
+          if (actx.state === "suspended") actx.resume();
+          return;
+        }
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          actx = new AC();
+          graphOK = true;
+        } catch (e) {
+          graphOK = false;
+        }
+      }
+      function attachAnalyser(el) {
+        if (!graphOK || analysers.has(el) || noAnalyser.has(el)) return;
+        try {
+          var src = actx.createMediaElementSource(el);
+          var an = actx.createAnalyser();
+          an.fftSize = 512;
+          an.smoothingTimeConstant = 0.45;
+          src.connect(an);
+          an.connect(actx.destination);
+          analysers.set(el, an);
+        } catch (e) {
+          noAnalyser.add(el);
+        }
+      }
+      voicePlayers.forEach(function (el) {
+        el.addEventListener("play", function () {
+          initGraph();
+          attachAnalyser(el);
+          if (actx && actx.state === "suspended") actx.resume();
+        });
+      });
+      document.getElementById("eveReadBtn").addEventListener("click", initGraph);
+      document.addEventListener("pointerdown", function () {
+        if (actx && actx.state === "suspended") actx.resume();
+      });
+
+      function playingPlayer() {
+        for (var i = 0; i < voicePlayers.length; i++) {
+          var el = voicePlayers[i];
+          if (!el.paused && !el.ended) return el;
+        }
+        return null;
+      }
+      function isSpeaking() {
+        return playingPlayer() !== null;
+      }
+      function audioRMS() {
+        var best = 0;
+        analysers.forEach(function (an, el) {
+          if (el.paused || el.ended) return;
+          an.getByteTimeDomainData(tdBuf);
+          var sum = 0;
+          for (var j = 0; j < tdBuf.length; j++) {
+            var v = (tdBuf[j] - 128) / 128;
+            sum += v * v;
+          }
+          var rms = Math.sqrt(sum / tdBuf.length);
+          if (rms > best) best = rms;
+        });
+        return best;
+      }
+
+      function updateLiveLine() {
+        if (isSpeaking()) {
+          eveLiveLine.textContent = "Reading now — watch her lips follow the words.";
+        } else {
+          eveLiveLine.textContent = "She\u2019s here with you — press play and her lips follow her voice as she reads.";
+        }
+      }
+      voicePlayers.forEach(function (el) {
+        el.addEventListener("play", updateLiveLine);
+        el.addEventListener("pause", updateLiveLine);
+        el.addEventListener("ended", updateLiveLine);
+      });
+
+      // The living loop: mouth, breath, and sway, sixty times a second.
+      var mouthOpen = 0, peak = 0.12, simTarget = 0, nextSimAt = 0;
+      var speakEl = null, speakingSince = 0, maxRmsSeen = 0, silentLatch = false;
+      function tick(now) {
+        var cfg = moodCfg[moodVisual];
+        var cur = playingPlayer();
+        var speaking = cur !== null;
+        evePanel.classList.toggle("speaking", speaking);
+        var target = 0;
+        if (speaking) {
+          if (cur !== speakEl) {
+            speakEl = cur;
+            speakingSince = now;
+            maxRmsSeen = 0;
+            silentLatch = false;
+          }
+          // Syllable-pattern fallback for this track when it has no
+          // working analyser — no graph, a failed tap, or an analyser
+          // that stays silent. Any other track keeps its real waveform.
+          var useSim = silentLatch || !graphOK || !analysers.has(cur);
+          if (!useSim) {
+            var rms = audioRMS();
+            if (rms > maxRmsSeen) maxRmsSeen = rms;
+            if (now - speakingSince > 2500 && maxRmsSeen < 0.004) silentLatch = true;
+            peak = Math.max(peak * 0.9985, rms, 0.05);
+            var norm = rms / (peak * 0.85);
+            target = Math.max(0, Math.min(1, (norm - 0.07) * 1.6)) * cfg.damp;
+          }
+          if (useSim) {
+            if (now >= nextSimAt) {
+              simTarget = Math.random() < 0.2 ? 0.05 : 0.2 + Math.random() * 0.8;
+              nextSimAt = now + 80 + Math.random() * 110;
+            }
+            target = simTarget * cfg.damp;
+          }
+        } else {
+          speakEl = null;
+          speakingSince = 0;
+        }
+        var k = target > mouthOpen ? cfg.attack : cfg.release;
+        mouthOpen += (target - mouthOpen) * k;
+        if (mouthOpen < 0.001) mouthOpen = 0;
+
+        eveMouth.style.height = (0.6 + mouthOpen * 4.8).toFixed(2) + "%";
+        eveMouth.style.width = (7.4 + mouthOpen * 2.6).toFixed(2) + "%";
+        eveMouth.style.opacity = speaking ? String(Math.min(1, 0.3 + mouthOpen * 1.4)) : "0";
+
+        var t = now / 1000;
+        var amp = reducedMotion ? 0 : cfg.sway;
+        var rot = Math.sin(t * 0.45) * 0.55 * amp + Math.sin(t * 0.13) * 0.3 * amp;
+        var tx = Math.sin(t * 0.3) * 3 * amp;
+        var ty = Math.cos(t * 0.38) * 2.2 * amp + mouthOpen * 1.6;
+        var sc = 1.045 + Math.sin(t * 0.9) * 0.006 + mouthOpen * 0.008;
+        evePortrait.style.transform = "translate(" + tx.toFixed(2) + "px, " + ty.toFixed(2) + "px) rotate(" + rot.toFixed(3) + "deg) scale(" + sc.toFixed(4) + ")";
+
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    </script>
+  </body>
+</html>
