@@ -1,0 +1,67 @@
+Source: Google Doc "USS Surrender - Software Development Lifecycle and Ship Design (Draft, 2026-09-30)" (id 1BAAz_Y7NzekHV2WK_TzW2fB6OyY_lWE5TwdycOJ5wpQ)
+Fetched: 2026-11-23T01:3xZ via Google Docs connector; text extracted from document body.
+Words: 930
+
+USS-NIMITZ-FURY:
+Software Development Lifecycle and Ship Design (Draft, 2026-09-30)
+Status: DRAFT for Robert's review. Backlog: Jira epic PMC-248 (USS Surrender: Meta brief 2026-09-30), related to the CR pack PMC-229. Public alpha repo: github.com/pianomanuel/uss-surrender (PG-13). The novel/trilogy manuscript stays private and is not part of this document.
+1. Vision
+USS Surrender is a starship-themed personal operations hub. Its lifecycle is deliberately different from a conventional one- or two-point process sitting on a single database. It is a multi-point SDLC. Many entry points, agents, logs and satellite apps evolve in parallel, each with its own checks, and they all report back to one command bridge.
+Multi-point: several independent entry/exit points, agents and data stores, each versioned, tested and audited on its own.
+Continuous: every change is a change request (CR) in Jira, demoed, logged to the ship's log, and reviewed.
+Private core, public shell: a private core (book, personal data) with a public PG-13 alpha shell.
+Long-term goal: mature the app step by step, from private alpha to public alpha to public beta, until it is robust enough to become a public platform.
+2. Ship architecture as app architecture
+Ship element
+App / system meaning
+Bridge
+Central hub / dashboard: command, status, navigation to every deck
+Transporter and bridge elevator
+Primary authenticated entry and exit. The elevator opens only when a new user is granted access, which creates a new database entry plus entry/exit security checkpoints
+Two void ports
+Secondary, tightly controlled physical/technical exits (e.g. export/API egress). Monitored and logged
+Shuttlecraft fleet
+Satellite apps and micro-tools that launch from the hub and dock back (e.g. comms, 3D cabin pages)
+Sentinel
+Security agent / sentinel user: random in-domain checks, bot detection, deviation alerts
+Ship's log / Captain's Log
+Append-only audit log of access, deviations, CRs and demos (Jira PMC-134)
+Comms
+Messaging and notifications deck
+Owner's manual
+Living documentation: standards, practices, risk notices
+3. Security model
+Age gate (mandatory, before entry): design first. No ID images are stored. Prefer a self-attest gate or a third-party age check that returns only pass/fail. (PMC-251)
+Sentinel user: a least-privilege security agent that runs random checks while users are inside the domain. It reads and logs and never auto-deletes. (PMC-249)
+Deviation logging: any deviation after a successful verification is written to the ship's log with time, actor and checkpoint.
+Bot detection: a rigorous test plan for bots created inside the domain (scripts, rogue agents) or outside it (scrapers, fake sign-ups). A human confirms before anything is removed. (PMC-250)
+Secrets hygiene: no plaintext credentials anywhere. Passwords live in a password manager. Sensitive document files are only inventoried by path and locked down, never copied into databases. (PMC-258, PMC-193)
+Password-protected exports: private deliverables (e.g. the transcription workbook) are protected with the owner's password, which is never stored in files or tickets. (PMC-257)
+4. Crew / organization hierarchy and standards
+Captain: owner and final approver of all changes.
+Bridge officers: command staff for each deck/app.
+Chief engineer: new original character of Scottish heritage (Manuel lineage). Low-level mechanics, power, air and ship systems. Deliberately distinct from any existing franchise character.
+Ship's doctor: all first responders and medical residents report here. Every crew member and military member is finishing a medical residency.
+Military / defensive space force: hidden and separated. Reports only to the captain.
+Crew of about 2,000 needed to run a flagship. Each new user is paired with an ideal crew match.
+Standards and practices: the top-down hierarchy is posted in the organization. Every change is a CR, demoed, logged and reviewed. Only PG-13 content goes in public. Lore stays in the private book. (PMC-253)
+5. Hosting plan
+Public PG-13 alpha on GitHub Pages first (free). Enablement is tracked in PMC-228 / PMC-230 / PMC-237.
+Fallbacks: Cloudflare Pages (free) or Netlify (free), to be evaluated in PMC-252.
+Nothing private (manuscript, lore, personal data) is ever deployed. The private core stays off public hosting.
+6. Risks (name and IP check summary)
+Informational desk research only, not legal advice. Full report and sources: USS-SURRENDER-NAME-IP-CHECK-2026-09-30 (Jira PMC-254).
+MEDIUM: Star Trek flavor. The combination of Picard catchphrases ("Make it so, Number One", "Engage"), USS + transporter + shuttlecraft, and a Scotty-like Scottish chief engineer closely evokes Paramount/CBS Star Trek IP, which the studio has enforced (Paramount v. Axanar, 2016-17). Mitigation: original command phrases ("Proceed, First Officer"), "transit gate"/"lift" instead of transporter, "skiffs"/"tenders" instead of shuttlecraft, and a clearly original chief engineer.
+LOW: the "Surrender" name. Wynn Resorts (publicly traded) holds a live SURRENDER mark for nightclub services only. Small apps/studios use "Surrender"/"No Surrender". No "USS Surrender" product was found.
+LOW internally / MEDIUM if marketed as security: "Sentinel" overlaps SentinelOne (NYSE: S) and Microsoft Sentinel.
+LOW: "USS" prefix and generic ship elements (bridge, ship's log, crew) are stock naval/sci-fi elements. If pitching to government bodies, consider dropping "USS" to avoid implying an official US Navy connection.
+Other risks: scope creep, handling of personal data, and dependence on the Mac (offline since 9/26) for VM demos.
+7. Open questions for Robert
+Age gate: self-attest only, or a third-party age-check provider? What age threshold?
+Sentinel: how often and how intrusive should the random checks be? Who gets alerts?
+Calendar: which events may be moved if you miss the daily meeting? (Nothing moves without your OK.)
+Sensitive documents: which drives/folders may the sentinel inventory (paths only)?
+Chief engineer: name and backstory, kept original and in the private book.
+Naming: keep "USS Surrender" for the public build, or adopt a variant after attorney review?
+Hosting: is a custom domain wanted, and is GitHub Pages acceptable long term?
+Public beta / government market: what criteria define "mature enough"? (Parked: PMC-259.)

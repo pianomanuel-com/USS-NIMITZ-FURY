@@ -1,0 +1,316 @@
+{
+  "ae": {
+    "base_chunk_size": 512,
+    "chunk_compress_factor": 1,
+    "decoder": {
+      "dilation_lst": [
+        1,
+        2,
+        4,
+        1,
+        2,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hdim": 512,
+      "head": {
+        "hdim": 2048,
+        "idim": 512,
+        "ksz": 3,
+        "odim": 512
+      },
+      "idim": 24,
+      "intermediate_dim": 2048,
+      "ksz": 7,
+      "ksz_init": 7,
+      "num_layers": 10
+    },
+    "encoder": {
+      "dilation_lst": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hdim": 512,
+      "idim": 1253,
+      "intermediate_dim": 2048,
+      "ksz": 7,
+      "ksz_init": 7,
+      "num_layers": 10,
+      "odim": 24,
+      "spec_processor": {
+        "eps": 1e-05,
+        "hop_length": 512,
+        "n_fft": 2048,
+        "n_mels": 228,
+        "norm_mean": 0.0,
+        "norm_std": 1.0,
+        "sample_rate": 44100,
+        "win_length": 2048
+      }
+    },
+    "ldim": 24,
+    "n_delay": 0,
+    "sample_rate": 44100
+  },
+  "ae_ckpt_path": "unknown.pt",
+  "ae_train": "unknown",
+  "dp": {
+    "chunk_compress_factor": 6,
+    "latent_dim": 24,
+    "normalizer": {
+      "scale": 1.0
+    },
+    "predictor": {
+      "hdim": 128,
+      "n_layer": 2,
+      "n_style": 8,
+      "sentence_dim": 64,
+      "style_dim": 16
+    },
+    "sentence_encoder": {
+      "attn_encoder": {
+        "filter_channels": 256,
+        "hidden_channels": 64,
+        "n_heads": 2,
+        "n_layers": 2,
+        "p_dropout": 0.0
+      },
+      "char_dict_path": "resources/metadata/char_dict/opensource-multilingual2/char_dict.json",
+      "char_emb_dim": 64,
+      "convnext": {
+        "dilation_lst": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "idim": 64,
+        "intermediate_dim": 256,
+        "ksz": 5,
+        "num_layers": 6
+      },
+      "proj_out": {
+        "idim": 64,
+        "odim": 64
+      },
+      "text_embedder": {
+        "char_dict_path": "resources/metadata/char_dict/opensource-multilingual2/char_dict.json",
+        "char_emb_dim": 64
+      }
+    },
+    "style_encoder": {
+      "convnext": {
+        "dilation_lst": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "idim": 64,
+        "intermediate_dim": 256,
+        "ksz": 5,
+        "num_layers": 4
+      },
+      "proj_in": {
+        "chunk_compress_factor": 6,
+        "ldim": 24,
+        "odim": 64
+      },
+      "style_token_layer": {
+        "input_dim": 64,
+        "n_heads": 2,
+        "n_style": 8,
+        "n_units": 64,
+        "prototype_dim": 64,
+        "style_key_dim": 0,
+        "style_value_dim": 16
+      }
+    }
+  },
+  "dp_ckpt_path": "unknown.pt",
+  "dp_train": "unknown",
+  "split": "opensource-multilingual",
+  "ttl": {
+    "batch_expander": {
+      "n_batch_expand": 6
+    },
+    "chunk_compress_factor": 6,
+    "flow_matching": {
+      "sig_min": 0
+    },
+    "latent_dim": 24,
+    "normalizer": {
+      "scale": 0.25
+    },
+    "speech_prompted_text_encoder": {
+      "n_heads": 2,
+      "n_units": 256,
+      "style_dim": 256,
+      "text_dim": 256
+    },
+    "style_encoder": {
+      "convnext": {
+        "dilation_lst": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "idim": 256,
+        "intermediate_dim": 1024,
+        "ksz": 5,
+        "num_layers": 6
+      },
+      "proj_in": {
+        "chunk_compress_factor": 6,
+        "ldim": 24,
+        "odim": 256
+      },
+      "style_token_layer": {
+        "input_dim": 256,
+        "n_heads": 2,
+        "n_style": 50,
+        "n_units": 256,
+        "prototype_dim": 256,
+        "style_key_dim": 256,
+        "style_value_dim": 256
+      }
+    },
+    "text_encoder": {
+      "attn_encoder": {
+        "filter_channels": 1024,
+        "hidden_channels": 256,
+        "n_heads": 4,
+        "n_layers": 4,
+        "p_dropout": 0.1
+      },
+      "char_dict_path": "resources/metadata/char_dict/opensource-multilingual2/char_dict.json",
+      "convnext": {
+        "dilation_lst": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "idim": 256,
+        "intermediate_dim": 1024,
+        "ksz": 5,
+        "num_layers": 6
+      },
+      "proj_out": {
+        "idim": 256,
+        "odim": 256
+      },
+      "text_embedder": {
+        "char_dict_path": "resources/metadata/char_dict/opensource-multilingual2/char_dict.json",
+        "char_emb_dim": 256
+      }
+    },
+    "uncond_masker": {
+      "n_style": 50,
+      "prob_both_uncond": 0.04,
+      "prob_text_uncond": 0.01,
+      "std": 0.1,
+      "style_key_dim": 256,
+      "style_value_dim": 256,
+      "text_dim": 256
+    },
+    "vector_field": {
+      "last_convnext": {
+        "dilation_lst": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "idim": 512,
+        "intermediate_dim": 1024,
+        "ksz": 5,
+        "num_layers": 4
+      },
+      "main_blocks": {
+        "convnext_0": {
+          "dilation_lst": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "idim": 512,
+          "intermediate_dim": 1024,
+          "ksz": 5,
+          "num_layers": 4
+        },
+        "convnext_1": {
+          "dilation_lst": [
+            1
+          ],
+          "idim": 512,
+          "intermediate_dim": 1024,
+          "ksz": 5,
+          "num_layers": 1
+        },
+        "convnext_2": {
+          "dilation_lst": [
+            1
+          ],
+          "idim": 512,
+          "intermediate_dim": 1024,
+          "ksz": 5,
+          "num_layers": 1
+        },
+        "n_blocks": 4,
+        "style_cond_layer": {
+          "idim": 512,
+          "style_dim": 256
+        },
+        "text_cond_layer": {
+          "idim": 512,
+          "n_heads": 4,
+          "rotary_base": 10000,
+          "rotary_scale": 10,
+          "text_dim": 256,
+          "use_residual": true
+        },
+        "time_cond_layer": {
+          "idim": 512,
+          "time_dim": 64
+        }
+      },
+      "proj_in": {
+        "chunk_compress_factor": 6,
+        "ldim": 24,
+        "odim": 512
+      },
+      "proj_out": {
+        "chunk_compress_factor": 6,
+        "idim": 512,
+        "ldim": 24
+      },
+      "time_encoder": {
+        "hdim": 256,
+        "time_dim": 64
+      }
+    }
+  },
+  "ttl_ckpt_path": "unknown.pt",
+  "ttl_train": "unknown",
+  "tts_version": "v1.6.0"
+}

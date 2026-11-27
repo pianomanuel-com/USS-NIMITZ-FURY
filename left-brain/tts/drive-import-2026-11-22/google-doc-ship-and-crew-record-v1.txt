@@ -1,0 +1,103 @@
+Source: Google Doc "USS-NIMITZ-FURY Ship & Crew Record v1" (id 1pMtWD3NVoXN2C_Gsho5gtaqVzdZs34LSrqIeJT_9W5o)
+Fetched: 2026-11-23T01:3xZ via Google Docs connector; text extracted from document body.
+Words: 634
+
+USS-NIMITZ-FURY Ship & Crew Record v1
+Version: public (rated E) · 2026-10-15 · compiled by Grok Bot
+1. Ship overview
+USS-NIMITZ-FURY is Captain Robert Manuel's personal "ship": one container that holds his projects, sites, bots, music, memories and daily routines. The ship is the top container; decks are compartments; crew, connectors, bots and services live inside decks.
+
+Keeper repo: github.com/pianomanuel/uss-nimitz-fury (main at 33b0453 as of 2026-10-15)
+Jira: project PMC · Confluence: space USSNIMITZF
+Command rule: the Captain approves every merge, deploy, tag and delete. Drafts come first.
+2. Deck map
+Deck
+Purpose
+Status
+Bridge (bridge/)
+Hub, Bridge OS, crew stations, Starship-Phoenix-Ascent, pianomanuel.github.io
+Active. Prod + Dev Bridge served from the hub over Tailscale
+Comms (comms/)
+Sites, connectors, cross-AI notes (comms/crossai/), piano-man hub
+Active
+Sickbay (sickbay/)
+Diagnostics, system health checks
+Active (Grok Bot)
+Engineering (engineering/)
+Builds, deploy scripts, starship-agent, SQL archive
+Active. CI build + Zephyr gate green; dev deploy blocked until GitHub Pages is enabled
+Science (science/)
+Music, audio, scores
+Active
+Security (security/)
+Backups, audits, CI policies
+Active
+Templates / Docs / Native
+Site layouts, documentation, local tooling
+Active
+Deck 12 Memories (memories/)
+Photo-metadata index for the memory app; St. Stephen's organ photos (31 indexed by era)
+New 2026-10-15. Never published
+Deck 14 Library
+Proposed library deck
+Planned, not yet created (photos went to Deck 12 instead)
+
+Access model (PMC-537): one user login (Apple or Google) opens every deck. Only one restricted, adults-only area gets an extra age check, enforced in SQL. Login flow: 1) sign in with Apple or Google, 2) Deck 12 Memories, next steps to be defined.
+3. AI crew and bots
+Crew
+Role
+Captain Robert Manuel
+Command. Approves all merges, deploys, tags, deletes
+Eve (Meta)
+Number One: ops, releases and tags
+Grok Bot
+Main bot: diagnostics and automation; routes tasks
+Copilot
+Coding and Microsoft-side assistant; connections being collected (PMC-542)
+Cmdr. Ruth Calloway
+Security Officer; keeps the build log
+
+Crew coordinate through comms/crossai/ using a branch plus a PR. Nobody merges their own PR.
+4. People
+Person
+Notes
+Maggie
+Family; kept in the loop on church and music plans
+KJ
+Family
+Lauren
+Family
+Alyssa
+Family
+Kelly (St. Stephen's)
+Music contact at St. Stephen's Church; organ practice requested Tue/Thu/Fri mornings
+Jim
+Weekly Wednesday sessions with the Captain
+Mike Henning
+Hired the Captain at St. Stephen's (organ memories, Deck 12)
+
+Contacts are read-only for all bots.
+5. Infrastructure
+ManuelOps hub on the Captain's Mac (port 8444), Tailscale-only, serves Prod Bridge and Dev Bridge.
+File server port 8445 (to be confirmed stopped, PMC-408).
+Mirrors: nightly to SANDBOX drive and OneDrive; encrypted backup in Google Drive (GrokBot-Backup-2026-10-15).
+Ship Exchange Server (epic PMC-538): hub becomes the single data hub. PMC-539 hub promotion, PMC-540 SQL database, PMC-541 Exchange API, PMC-542 bot connectors, PMC-543 new-device onboarding, PMC-544 backup and restore, PMC-545 Zephyr tests.
+CI/QA (PMC-534): SQA full-stack workflow; Zephyr Scale tests; 500 iOS test-case pages in Confluence.
+All syncing goes over Tailscale, never the open internet. Free tiers only.
+6. Repos
+pianomanuel/uss-nimitz-fury (keeper, all decks)
+pianomanuel/pianomanuel.github.io (public site, rated E)
+Starship-Phoenix-Ascent and star-ship (Bridge stations, imported into keeper)
+Remaining repos to be migrated into keeper (PMC-389)
+7. Routines
+7:30 AM inbox briefing; nightly audit and mirrors; Ship's Log entries in Confluence (Ship's Log page).
+Back up before any large move. Weekly Wednesday time with Jim; organ practice mornings.
+8. Open decisions
+Alpha to prod: no-go until sign-in (Apple Team ID, Google/GitHub client IDs) and PMC-420, 495, 504, 511-516, 519, 524, 407, 390 close.
+Enable GitHub Pages for the dev deploy; prod auto-deploy conflicts with the Captain-approval rule.
+Login flow steps after Deck 12 Memories.
+Deck 14 Library: create or fold into Deck 12.
+Mac backup leg and Apple Photos index (need the Mac online).
+Delete the unencrypted local backup copy; make a private repo private (awaiting OK).
+Bot connection replies from Eve and Copilot (PMC-542).
+Credential rotation (PMC-407).

@@ -1,0 +1,11 @@
+{
+  "rule": "offline-allowance-2026-11-22",
+  "offline_minutes_available": 120,
+  "top_up_minutes_per_login": 120,
+  "pack_files": 11,
+  "pack_duration_secs": 7103,
+  "pack_duration": "118m 23s",
+  "allowance_minutes": 120,
+  "updated_utc": "2026-11-23T00:29:56Z",
+  "note": "Starting ledger. Login top-ups are recorded here; enforcement lives in the app build."
+}

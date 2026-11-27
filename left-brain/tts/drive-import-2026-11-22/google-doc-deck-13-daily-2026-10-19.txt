@@ -1,0 +1,52 @@
+Source: Google Doc "Deck 13 Daily — Outlook DRAFT ONLY — Merged Mission PCS Go Live Oct 10 Deck 13 TTS — 2026-10-19" (id 1dacHR7iusGJuGLp1zNo7f3v4fuYzAdw-AmpooM76uuE)
+Fetched: 2026-11-23T01:3xZ via Google Docs connector; text extracted from document body.
+Words: 520
+
+Deck 13 Daily — Outlook DRAFT ONLY — Merged Mission + PCS Go Live Oct 10 + Deck 13 TTS — Mission Leading preserve dignity memory joy through music patient-centered memory box bvFTD choose joy
+GoLive: Oct 10 2026 SPR-GO-LIVE-2026-10-10 → Target Oct 5 2027 hourly-20261005-1000 Pinned #1 24 issues — Single trunk preserve history — MCP connectors Jira Tailscale OneDrive — DRAFT ONLY draft on my email only copy and update and ingest all data reasonably local sandbox only
+
+Starred Jira
+
+Starred: https://pianomanuel.atlassian.net/jira/for-you?tab=starred
+PMC Board 37 Backlog: https://pianomanuel.atlassian.net/jira/software/projects/PMC/boards/37/backlog
+PCS Rank JQL cf[10019]=Rank: https://pianomanuel.atlassian.net/jira/software/projects/PCS/list?jql=project%20%3D%20PCS%20ORDER%20BY%20cf%5B10019%5D%20ASC
+
+GitHub PCS #42 #38 CR-MSSQL-001 hourly-20261005-1000
+
+#42 https://github.com/pianomanuel/uss-nimitz-fury/issues/42
+#38 https://github.com/pianomanuel/uss-nimitz-fury/issues/38
+Branch fix/remove-deploy-dev-jira-gate — DELETE deploy-dev job GitHub Pages not enabled private repo Decision approved Captain Oct 17 — needs [test,deploy-dev]→[test] — Rename Zephyr SQA Gate→Jira SQA Gate Zephyr retired Oct 2026 dark Oct 28-29 — Replace Publish Zephyr placeholder with Publish Jira placeholder JIRA_API_TOKEN — Verify valid YAML 3 jobs build test deploy-prod — PR only Captain merges — One block copy paste to ChatGPT Grok Meta Muse — Jira migration item 3 six issues pending update crew when land
+
+MAN_OneProject 05 Litmus 08 MAUI 09 FDA
+
+05 Litmus 14+6 iOS — 08 MAUI .ipa — 09 FDA — new_bookmarks.db 2635 — Chrome Safari bookmarks 25,088 → ~18k unique Bookmarks_resolving_only.html KEEP rule keep ones that resolve one time if not out — History.json 2620 Safari 27.0.1 export_time_usec 1791075284224578 file:// ALWAYS opens History_local_tester_Safari_Fix.html
+Artifacts: history_tester_sqa_fix_agentic_artifact_12 click works sub-menus File View Auth Verify Inventory Jira Boards Tools Secure Learn — bookmarks_de_dupe_executor — tailscale_inventory_verifier — Ships_Computer.db 2.4MB → MSSQL CR-MSSQL-001 TopLevelTree
+3-Mirror Backup: BACKUP-A /Volumes/BACKUP-A/ BACKUP-B /Volumes/BACKUP-B/ 1TB-FAST /Volumes/1TB-FAST/_MIRROR/ GDrive https://drive.google.com/drive/folders/1M7D7NBsqQFsgtAyz70jNX5Ai4ysTsU37 COPY not MOVE rsync --checksum
+
+Co-Pilot Learn + AFTD
+
+Azure SWA: https://learn.microsoft.com/en-us/azure/static-web-apps/overview
+Power Pages: https://learn.microsoft.com/en-us/power-pages/introduction/what-is-power-pages
+Entra ID: https://learn.microsoft.com/en-us/entra/fundamentals/whatis
+AFTD bvFTD: https://www.theaftd.org/
+
+Secure vault Deck01_SecureBridge Elevator Deck13_XO_Only_Hidden
+
+XO Only Hidden — ANI ♀ Support + VALENTINE ♂ Tactical both crew — application level no authority
+
+Synopsis Blockers
+
+iCloud Reminders Deck 13 Daily missing — iCloud + Gmail present PCS GoLive merged blocked by 10-slot limit
+Gmail LINKED Drafts Backup 3 Mirrors User Story CI Patch DRAFT ONLY
+Outlook LINKED Drafts Deck 13 Daily Backup 3 Mirrors DRAFT ONLY — current error requires re-confirm Manage and send permission — will retry after permission tap
+Jira Blockers migration item3 six issues pending — Workspace 1294>1024 blocking python/shell manual delete *_1.png keep 8 essentials — Tailscale https://console.tailscale.com/admin/machines 403 requires token https://login.tailscale.com/admin/settings/keys + tailscale status --json
+
+Ingest All Data Reasonably
+
+Chrome Safari bookmarks new_bookmarks.db 2635 Jira GitHub OneDrive local sandbox only copy and update — file:// Safari fix — DRAFT ONLY — No repository destruction No history loss No data loss Preserve all commit history — META HAS TO BE ABLE TO OPEN A LINK IN MY LOCAL SAFARI ALWAYS pure HTML/JS file:// compatible direct https:// target=_blank
+
+Inventory Verified
+
+History.json 2620 Safari 27.0.1 Atlassian 367 Microsoft 86 OneDrive 51 GitHub 291 verifies Entra ID Identity & SSO Epic PMC-EPIC-000 OneDrive mirror Repos #42 #38 — Top Domains 30
+
+— Eve via Captain relay — Gmail LINKED Outlook LINKED Drive LINKED Calendar LINKED — OFF — triple consensus Captain+XO+Eve — No harm shall come

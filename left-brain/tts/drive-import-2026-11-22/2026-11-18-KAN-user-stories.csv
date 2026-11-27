@@ -1,0 +1,108 @@
+key,type,summary,status,created,link
+KAN-1,Task,Contacts cleanup: Outlook + Google (backup + fixes) 2026-10-30,To Do,2026-10-30T11:48:35.485-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-1
+KAN-2,Story,Check CI across all repos and activate CI in uss-nimitz-fury-fleet,To Do,2026-10-30T11:55:41.948-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-2
+KAN-3,Task,Sites and login links update 2026-10-30,Done,2026-10-30T12:39:25.383-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-3
+KAN-4,Task,Make all internal links live on the TTS Bridge,To Do,2026-10-30T12:47:21.639-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-4
+KAN-5,Task,CR: Complete Amble private full-stack app (gates public static version),To Do,2026-10-30T15:37:22.896-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-5
+KAN-6,Task,OS fine-tune follow-ups — Mac,To Do,2026-10-30T15:37:25.163-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-6
+KAN-7,Task,Try Jira Forms for a fill-in change request form on PMC,To Do,2026-10-30T15:37:29.206-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-7
+KAN-8,Task,Sentinel user + random in-domain security checks + deviation logging,To Do,2026-10-30T15:37:31.407-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-8
+KAN-9,Task,Bot-detection test plan (bots inside or outside the domain),To Do,2026-10-30T15:37:33.389-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-9
+KAN-10,Task,Age gate before entry (design only),To Do,2026-10-30T15:37:50.181-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-10
+KAN-11,Task,Free hosting for the public PG-13 alpha (GitHub Pages first; fallback Cloudflare Pages / Netlify),To Do,2026-10-30T15:37:52.435-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-11
+KAN-12,Task,Ship org chart + standards and practices; new Scottish chief engineer character,To Do,2026-10-30T15:37:55.184-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-12
+KAN-13,Task,"Name / trademark / copyright conflict check (USS Surrender, Star Trek IP)",To Do,2026-10-30T15:37:58.292-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-13
+KAN-14,Task,Missed-meeting calendar auto-adjust (rules needed),To Do,2026-10-30T15:37:59.806-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-14
+KAN-15,Task,Transcription book from TTS sessions + password-protected Excel of links that open a search,To Do,2026-10-30T15:38:01.944-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-15
+KAN-16,Task,"Sensitive-docs sentinel (revised for safety): inventory paths + lock, no copying",To Do,2026-10-30T15:38:04.179-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-16
+KAN-17,Task,Trunk merge: pianomanuel/SQL -> decks/sql/ (history kept),To Do,2026-10-30T15:38:07.662-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-17
+KAN-18,Task,Trunk merge: pianomanuel/pianomanuel.github.io -> decks/github-io/ (history kept),To Do,2026-10-30T15:38:15.210-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-18
+KAN-19,Task,Move manuscript and restricted deck to private/ (excluded from publish),To Do,2026-10-30T15:38:17.356-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-19
+KAN-20,Task,Rename Phoenix Flare -> USS Surrender in code and file names,To Do,2026-10-30T15:38:19.607-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-20
+KAN-21,Task,Single-point-of-entry website — working build staged (2026-10-01),To Do,2026-10-30T15:38:22.128-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-21
+KAN-22,Story,Product line: Memory & legacy — pianomanuel.com / Pianoamble,To Do,2026-10-30T15:38:23.733-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-22
+KAN-23,Story,Product line: Care & family tools,To Do,2026-10-30T15:38:24.911-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-23
+KAN-24,Story,Product line: Dev infrastructure,To Do,2026-10-30T15:38:26.277-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-24
+KAN-25,Story,Product line: Creative works (Monopoly — never for sale),To Do,2026-10-30T15:38:27.949-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-25
+KAN-26,Story,Operating model: trunk-based development with SQA gates,To Do,2026-10-30T15:38:32.261-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-26
+KAN-27,Story,Daily release documentation,To Do,2026-10-30T15:38:33.447-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-27
+KAN-28,Story,Decide public launch sequencing (owner decision),To Do,2026-10-30T15:38:36.198-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-28
+KAN-29,Story,Legal: entity type and formation (owner decision),To Do,2026-10-30T15:38:36.751-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-29
+KAN-30,Task,"USS-NIMITZ-FURY: Login, Start Page & Captain's Chair",To Do,2026-10-30T15:38:39.446-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-30
+KAN-31,Story,[SEC] Sign in with Apple and Google (OIDC first factor),To Do,2026-10-30T15:38:41.162-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-31
+KAN-32,Story,[SEC] SMS one-time code and email magic link (first factor),To Do,2026-10-30T15:38:43.650-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-32
+KAN-33,Story,[SEC] Mandatory second factor: passkey (WebAuthn) or TOTP,To Do,2026-10-30T15:38:47.602-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-33
+KAN-34,Story,"[SEC] Session, crypto and abuse hardening",To Do,2026-10-30T15:38:59.719-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-34
+KAN-35,Story,"[SEC] Document auth architecture and map to NIST AAL2, HIPAA, FFIEC",To Do,2026-10-30T15:39:02.041-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-35
+KAN-36,Story,[WEB] Start Page and Captain's Chair control panel,To Do,2026-10-30T15:39:04.230-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-36
+KAN-37,Story,"[WEB] Captain's Chair navigation: keyboard, mobile and accessibility",To Do,2026-10-30T15:39:06.209-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-37
+KAN-38,Story,[DATA] Today panel from daily_tasks database (API stub),To Do,2026-10-30T15:39:08.593-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-38
+KAN-39,Story,"[SQA] Zephyr Scale test suite for login, MFA and Captain's Chair",To Do,2026-10-30T15:39:10.858-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-39
+KAN-40,Task,UX/UI: Figma mockups of Bridge OS + fly-in for Robert's review,To Do,2026-10-30T15:39:13.217-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-40
+KAN-41,Story,Single sign-in lands on the Bridge (Level 1 home base),To Do,2026-10-30T15:39:15.590-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-41
+KAN-42,Story,Elevator navigation between decks,To Do,2026-10-30T15:39:21.032-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-42
+KAN-43,Story,Ship blueprints research for deck layout,To Do,2026-10-30T15:39:22.912-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-43
+KAN-44,Story,Private deck behind locked pink door,To Do,2026-10-30T15:39:24.855-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-44
+KAN-45,Story,Ship clock: real time +1000 years,To Do,2026-10-30T15:39:27.045-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-45
+KAN-46,Task,Remove GitHub Pages dependency from Deploy to Dev,To Do,2026-10-30T15:39:29.249-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-46
+KAN-47,Task,Project import and populate — login → bridge → TTS,To Do,2026-10-30T15:39:31.235-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-47
+KAN-48,Story,[BRIDGE] Tailscale + hub health check (prod and dev return 200/302),To Do,2026-10-30T17:57:26.794-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-48
+KAN-49,Story,"[DATA] Sync private work archive (issues, docs, MP3s) to Bridges",To Do,2026-10-30T17:57:29.921-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-49
+KAN-50,Story,[DATA] Work.sqlite viewer on The Bridge (issues + pages tables),To Do,2026-10-30T17:57:33.256-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-50
+KAN-51,Story,[COMMS] MP3 briefing library player on The Bridge,To Do,2026-10-30T17:57:40.294-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-51
+KAN-52,Story,"[SEC] Private site login gate (passphrase hash, Tailscale-only)",To Do,2026-10-30T17:57:43.219-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-52
+KAN-53,Story,[UX] Skippable ~30s starship fly-in before The Bridge,To Do,2026-10-30T17:57:45.975-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-53
+KAN-54,Story,"[WEB] The Bridge dashboard — issues, pages, audio, database list",To Do,2026-10-30T17:57:49.211-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-54
+KAN-55,Story,[DATA] Refresh issues export from KAN into work.sqlite,To Do,2026-10-30T17:57:51.784-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-55
+KAN-56,Story,[DOCS] Refresh USSDOCS Markdown export into docs/ and pages table,To Do,2026-10-30T17:57:53.949-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-56
+KAN-57,Story,[SEC] Hard rule: uss-nimitz-fury-work never enables GitHub Pages,To Do,2026-10-30T17:57:57.438-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-57
+KAN-58,Story,[COMMS] MP3 briefing library player on The Bridge,To Do,2026-10-30T17:58:09.197-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-58
+KAN-59,Story,"[SEC] Private site login gate (passphrase hash, Tailscale-only)",To Do,2026-10-30T17:58:12.325-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-59
+KAN-60,Story,[UX] Skippable ~30s starship fly-in before The Bridge,To Do,2026-10-30T17:58:14.363-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-60
+KAN-61,Task,Bring Bridge website live (hub down: missing nimitz_gate module),To Do,2026-10-30T18:02:27.951-0400,https://uss-nimitz-fury.atlassian.net/browse/KAN-61
+KAN-64,Story,Record Grok Bot usage and keep work light until the Thursday reset,To Do,2026-11-09T17:11:16.358-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-64
+KAN-65,Story,P1: Record Grok Bot usage and keep work light until the Thursday reset,To Do,2026-11-09T17:12:21.166-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-65
+KAN-66,Story,Import all MP3 files (backup/compatibility copies) into the fury inventory,To Do,2026-11-09T17:13:27.421-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-66
+KAN-67,Story,"Group: Men's Parallel Bible site — Tony Evans Revelation, three versions, linked in Jira, Confluence, and Git",To Do,2026-11-09T17:23:21.087-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-67
+KAN-68,Epic,Library lane — build the library,To Do,2026-11-09T22:17:52.831-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-68
+KAN-69,Task,Questions for the library,To Do,2026-11-09T22:17:57.872-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-69
+KAN-70,Task,Briefing — how to make the page,To Do,2026-11-09T22:17:58.759-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-70
+KAN-71,Task,Briefing — board capture,To Do,2026-11-09T22:17:59.459-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-71
+KAN-72,Task,Briefing — handoff is clear,To Do,2026-11-09T22:18:00.187-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-72
+KAN-73,Task,Briefing — meet the crew,To Do,2026-11-09T22:18:00.868-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-73
+KAN-74,Task,Pages mirror,To Do,2026-11-09T22:18:01.565-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-74
+KAN-75,Task,Cross links for the library,To Do,2026-11-09T22:18:02.431-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-75
+KAN-76,Task,Cross links for the library,To Do,2026-11-09T22:18:22.417-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-76
+KAN-77,Task,Eve — Animates-style presence test,In Progress,2026-11-13T00:50:01.475-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-77
+KAN-78,Task,Research logic file and link all search SQL,To Do,2026-11-13T01:17:46.107-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-78
+KAN-79,Story,"Chosen S6E1 ""Dawning"" Bible study site (NIV | MSG parallel) — related to KAN-67",In Review,2026-11-16T21:37:15.585-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-79
+KAN-80,Story,Life Resume left/right-brain Excel and PDF package,To Do,2026-11-16T21:45:52.264-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-80
+KAN-81,Story,Memoir notes and Circles of a Life book drafts,To Do,2026-11-16T21:45:52.791-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-81
+KAN-82,Story,"Photo library inventory, de-dupe, and property timeline",To Do,2026-11-16T21:45:52.810-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-82
+KAN-83,Story,Super Memory App user stories and thesis outline,To Do,2026-11-16T21:45:54.001-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-83
+KAN-84,Story,Social profile bio drafts (do not post),To Do,2026-11-16T21:45:54.874-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-84
+KAN-85,Story,Rodgon history catalog,To Do,2026-11-16T21:46:10.360-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-85
+KAN-86,Story,Caregiver and caretaker schedules,To Do,2026-11-16T21:46:11.350-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-86
+KAN-87,Story,Crew album and portraits,To Do,2026-11-16T21:46:11.641-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-87
+KAN-88,Story,"Bridge call-and-response protocol (Eve leads, Ani answers)",To Do,2026-11-16T21:46:13.672-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-88
+KAN-89,Story,Move all databases to MSSQL on the Mac,To Do,2026-11-16T21:46:14.671-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-89
+KAN-90,Story,Bookmarks cleanup,To Do,2026-11-16T21:46:28.210-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-90
+KAN-91,Story,Email and file de-dupe (read-only first),To Do,2026-11-16T21:46:29.125-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-91
+KAN-92,Story,"OneDrive organize, inventory, and backup",To Do,2026-11-16T21:46:30.095-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-92
+KAN-93,Story,Personal data exports (Reminders and related),To Do,2026-11-16T21:46:30.799-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-93
+KAN-94,Story,Import remaining work from other Atlassian sites onto fury,To Do,2026-11-16T21:46:31.562-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-94
+KAN-95,Story,"Standard three-way link: Jira, Confluence, and Git",To Do,2026-11-16T21:46:39.800-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-95
+KAN-96,Story,iOS build plan for the ship apps,To Do,2026-11-16T21:46:40.575-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-96
+KAN-97,Story,Vocalis voice and piano product,To Do,2026-11-16T21:46:41.210-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-97
+KAN-98,Story,"Intro email draft to Admiral Ben Hawks (draft only, do not send)",To Do,2026-11-16T21:46:41.997-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-98
+KAN-99,Story,"Letter draft to Anna Lapwood (draft only, do not send)",To Do,2026-11-16T21:46:42.681-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-99
+KAN-100,Story,"Carrier Pigeon hourly routine — resumed Nov 16 (8 AM–9 PM ET, in-chat only)",To Do,2026-11-16T21:46:43.990-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-100
+KAN-101,Story,Captain command and macro index,To Do,2026-11-16T21:46:44.902-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-101
+KAN-102,Story,Import all data into MSSQL with tags and links tables,To Do,2026-11-16T21:52:51.812-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-102
+KAN-103,Story,"Import geotags/locations from photos and media, match each location to a search-engine place (lookup URL), and create follow-up tickets",To Do,2026-11-16T21:52:53.943-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-103
+KAN-104,Story,Unattended dev CI for ship docs repo,To Do,2026-11-16T21:52:56.373-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-104
+KAN-105,Story,Create top repo USS-NIMITZ-FURY,To Do,2026-11-16T22:19:26.858-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-105
+KAN-106,Story,Import other repos into top repo USS-NIMITZ-FURY,To Do,2026-11-16T22:19:42.788-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-106
+KAN-107,Story,Marketing campaign draft: internal + external with tested results,To Do,2026-11-16T22:27:59.568-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-107
+KAN-108,Story,Three-way link all stories + nav menu gap fixes,To Do,2026-11-16T22:30:02.957-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-108
+KAN-109,Story,Bridge app new build + TTS login gate,To Do,2026-11-16T22:48:29.486-0500,https://uss-nimitz-fury.atlassian.net/browse/KAN-109

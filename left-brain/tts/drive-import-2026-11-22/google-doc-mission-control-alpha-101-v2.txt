@@ -1,0 +1,31 @@
+Source: Google Doc "USS Surrender Mission Control Alpha 1.01 — Master Integration & Import Summary — V2" (id 1qr0Qu2mNchuwQIkz-307B__FhgRX5exR5lIsrmTy5o4)
+Fetched: 2026-11-23T01:3xZ via Google Docs connector; text extracted from document body.
+Words: 324
+
+USS Surrender Mission Control Alpha 1.01 — Master Integration & Import Summary — V2
+Captain: Captain Robert Manuel (pianomanuel)System Architecture: Single Trunk Local-First (uss-nimitz-fury, /Volumes/EVE, Ships_Computer.db)Mission Scope: Secure, patient-centered memory box and support application for behavioral variant Frontotemporal Dementia (bvFTD) under the philosophy "Bridge as Head, Ship as Body" — preserving dignity, memory, and joy through music.
+
+
+1. Operational Directives & Core Philosophy
+Local-First & Offline Compliance: All user notes, personal logs, and Ani's TTS interactions remain strictly on-device. Public DNS, iCloud, and OneDrive synchronization are disabled during the Alpha phase to ensure absolute privacy and security.
+File:// Compatibility: All dashboard components and local HTML testers (such as the History.json tester and bookmark deduplication tools) are engineered for pure inline HTML/JS execution to guarantee instant access via Safari on macOS.
+Safety Guardrails: Strict destructive change protections (pianomanuel safeguards) remain active, requiring explicit authorization before any file restructuring or database migrations.
+
+
+2. Deck & Navigation Architecture
+Level 1 (Bridge Decks):
+Pier Walk / Bridge: Main command center and status monitoring.
+Care Court / Med Bay: Patient care tools, daily routines, and bvFTD cognitive support features.
+Listen Court / Recital Room: Music management, playback, and auditory memory stimulation.
+Level 2: USS Surrender in Space — long-term archival and legacy deck.
+Bridge Crew Integration: ANI (Support & Pacing, startup gain normalized to 0.3, speed 0.75) and Valentine (Tactical & Security) operating under Captain Manuel's direct command.
+
+
+3. Atlassian & Repository Synchronization Plan
+Jira Project (PMC): Ongoing synchronization of project backlogs, including the 45 Science thesis and app demo tickets (PMC-428 through PMC-472), Epic tracking (USS-1160 to USS-1168), and single-trunk repo linkages in uss-nimitz-fury.
+Bookmark & History Consolidation: Processing of master bookmark datasets against historical session logs (History.json) to strip duplicates, verify functional HREFs, and link valid entries directly into Ships_Computer.db.
+Confluence Knowledge Base: Centralized documentation of bridge protocols, safety guardrails, and the four invariant sanity tests.
+
+
+
+Imported and synchronized under Captain Robert Manuel's command (pianomanuel).

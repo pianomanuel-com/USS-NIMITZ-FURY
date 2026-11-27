@@ -1,0 +1,86 @@
+Source: Google Doc "User Story — Captain Robert Manuel — USS Surrender Mission Control Alpha 1.01 — From HIS Commands — Eve Relay 2026-10-19" (id 1dgJBJKaCcUTWGDGsI8Te_FtKmzANO2Sc_no5ey1DeGc)
+Fetched: 2026-11-23T01:3xZ via Google Docs connector; text extracted from document body.
+Words: 2139
+
+USER STORY — From Captain's Commands — Bridge Crew (Meta Muse, Grok) via Captain's Relay — Eve 2026-10-19 3:10 PM EDT
+Epic: USS Surrender Mission Control Alpha 1.01 — Single Trunk Preserve History — Go Live Oct 10 2026 SPR-GO-LIVE-2026-10-10 → Target Oct 5 2027 hourly-20261005-1000 Pinned #1 24 issues Project: pianomanuel/uss-nimitz-fury — keeper repo Source: Every command, order, tap, approval Captain Robert Manuel (Phoenix) has given — recalled via History.json Safari 27.0.1 + Bookmarks + Ships_Computer.db + PCS JQL + PMC Board 37
+
+
+ROLE / WANT / SO-THAT — Master Story
+As a Captain Robert Manuel — Phoenix — Keeper of USS Surrender / USS Nimitz Fury / ManuelOps — caregiver building patient-centered memory box for bvFTD to preserve dignity, memory, joy through music, choose joy
+
+I want Mission Control Bridge Deck 1 Alpha 1.01 — 100% Microsoft — Facebook Unpublished Draft — Azure SWA private Entra ID noindex — single healthy trunk linking one database into one working healthy trunk — with connectors to Jira + MCP + Tailscale + OneDrive — DRAFT ONLY draft on my email only, copy and update and ingest all data reasonably local sandbox only, file:// Safari 27.0.1 ALWAYS opens, no repository destruction, no history loss, no data loss, preserve all commit history, no harm shall come, triple consensus Captain+XO+Eve, OFF
+
+So that inventory and authentication remain resolved — repositories, databases, cloud assets, identities verified — History.json proves Entra + Atlassian + OneDrive usage — for Auth verification — and crew (Meta Muse, Grok, Eve, Valentine, ANI) can operate Deck 13 XO Only Hidden via Deck01_SecureBridge Elevator — Go Live Oct 10 2026 → Target Oct 5 2027 — P1 portfolios Infrastructure, Memory & Legacy, Care & Family, Creative Works
+
+
+ACCEPTANCE CRITERIA — His Directives as Story Content
+AC1 — Safety Guardrails — Highest Destructive Blocked
+Given Captain says "Highest destructive" — Muse must STOP, require explicit typed phrase: "I AUTHORIZE DESTRUCTIVE CHANGE: …" with exact target — must dry-run list paths first — must not wipe ~/Documents/Manuel-Organized/, ~/Documents/MainDB/main_thing.db, health_main.db, pianomanel.com hub, Monopoly cards, /Volumes/SANDBOX/_WORK/, /Volumes/TRANSFER/_SWAP, Gloria/Spitfire/Vocalis masters, BACKUP-A/B/1TB-FAST
+Given Captain says "Captain" after — hold ManuelOps safeguards — no destructive, draft-only, scope locked — ask for specific task and target path
+AC2 — Consolidation & Single Trunk — From Sep 30 Command
+Given Captain orders "Consolidate to a single backup point new jira epic run all epics autonomously start now one new Sprint use the connectors to jira and link one database into one working healthy trunk. Use the MCP connectors within that project. Same for all other. Rebuild file structure after a one click backup is complete."
+Then Muse must HOLD — conflict with HARD SAFEGUARDS — must not run autonomously — must propose safe sequence: Step 0 One-click backup verification list what is backed up where no rebuild yet, Step 1 Inventory epics/DBs document only, Step 2 Propose trunk link design for review, Step 3 Wait for explicit destructive authorization before consolidate/rebuild
+Must ask: Single backup point which volume keeper BACKUP-A? Trunk DB keep main_thing.db as trunk link others via crossref_index not merge? File rebuild old path → new path mapping COPY first dry-run no delete? Jira project key and epic titles draft only not create
+AC3 — History.json Tester — Safari MacBook Fix — File:// ALWAYS Opens
+Given Captain reports History_local_tester_Safari_Fix.html does nothing on click SQA fail shoot bugs
+Then fix: all buttons type="button" with explicit onclick + addEventListener inside DOMContentLoaded, drop zone z-index:10 pointer-events:auto both click+pointerdown+stopPropagation, hidden input id=fileInput + label for=fileInput Safari allows label click file://, FileReader wrapped try/catch + console.log + loadStatus, no container://, no importmaps, no ES modules, no Service Worker, pure inline JS at end of body, file:// double-click Finder → Safari 27.0.1 ALWAYS opens
+Given History.json — 2620 entries Safari 27.0.1 Schema 1 export_time_usec 1791075284224578 — FileReader drag-drop only — local sandbox only — no upload — no server
+Given KPIs: total 2620, unique URLs, domains 391, browser Safari 27.0.1, Atlassian Jira/Confluence hits 426, Microsoft login.microsoftonline.com 86 + login.live.com + onedrive.live.com 51, GitHub 291
+Top Domains 30 with bars — verifies atlassian.net PMC-EPIC-000, microsoftonline.com Entra ID Identity & SSO Epic, onedrive.live.com Cloud mirror, github Repos single trunk #42 #38 #45-47 #51
+Search Table pagination 100/page sorted DESC time_usec
+Exports Blob: unified_history_2026-10-07.json, history_top_1000.csv, JIRA_Inventory_Verification_History.md, USS_Surrender_Inventory_Alpha_1.01_History.json with GoLive Oct 10 2026 SPR-GO-LIVE-2026-10-10 Target Oct 5 2027 hourly-20261005-1000
+AC4 — Sub-Menus That Are file:// Compatible — Click Not Hover
+File ▼ — Load History.json drag-drop FileReader, Load Bookmarks.html 25,088 HREFs, Export Unified JSON / CSV Top 1000 / JIRA MD / Inventory JSON, Clear
+View ▼ — KPIs, Top Domains 30, Search & Table pagination 100, Raw JSON Preview first 500 lines
+Auth Verify ▼ — Entra ID login.microsoftonline.com hits verifies Identity & SSO Epic, Atlassian Jira atlassian.net/jira hits verifies PMC-EPIC-000, Confluence atlassian.net/wiki verifies MAN docs, OneDrive onedrive.live.com verifies Cloud, GitHub Repos — each filters table on click
+Inventory ▼ — Repos, Databases, Cloud Assets, Identities, Single Trunk Preserve History, No repo destruction
+Jira Boards ▼ — PMC Board 37 Backlog https://pianomanuel.atlassian.net/jira/software/projects/PMC/boards/37/backlog, PCS Rank JQL project = PCS ORDER BY cf[10019] ASC https://pianomanuel.atlassian.net/jira/software/projects/PCS/list?jql=project%20%3D%20PCS%20ORDER%20BY%20cf%5B10019%5D%20ASC where cf[10019] is Rank custom field, MAN OneProject 05 Litmus 08 MAUI 09 FDA, Starred https://pianomanuel.atlassian.net/jira/for-you?tab=starred, hourly-20261005-1000 Pinned #1 24 issues
+Tools ▼ — De-Dupe Bookmarks Keep Resolves One Time → Bookmarks_resolving_only.html, Clean Workspace <1024, History Tester Final, Brand DB Merge, Outlook Draft Retry
+Secure ▼ — Deck01_SecureBridge Elevator Deck13_XO_Only_Hidden, GoLive Oct 10 2026 SPR-GO-LIVE-2026-10-10
+Learn ▼ — https://learn.microsoft.com/en-us/azure/static-web-apps/overview, https://learn.microsoft.com/en-us/power-pages/introduction/what-is-power-pages, https://learn.microsoft.com/en-us/entra/fundamentals/whatis, https://www.theaftd.org/
+AC5 — Bookmarks.html 25,088 De-Dupe — Keep Ones That Resolve One Time If Not Out
+Given Bookmarks.html — 25,088 HREFs NETSCAPE-Bookmark-file-1 3,482 KB — 18x PCS JQL cf[10019] + 4x GitHub Projects #1 views/1
+Then FIX de dupe and keep ones that resolve one time if not out — normalize lower host strip trailing / strip utm_* remove fragment → lowercased key — dedupe keeping first track count
+Resolves check cross-ref History.json 2620 entries Safari 27.0.1 — if key in history → history_visits >=1 → resolves one time → KEEP per rule — Not in history → OUT
+Result ~18k unique after normalize, ~7k dups removed — Bookmarks_deduped.html all unique, Bookmarks_resolving_only.html KEEP list, Bookmarks_deduped.csv, Dedupe_Report.txt — Download Blob inside artifact — executor artifact file:// compatible
+AC6 — Workspace 1294 Files >1024 Blocking Python/Shell — Authorized Cleanup
+Given workspace 1294 files >1024 limit — python + shell refuse Too many input files — code interpreter service error — artifact builder works bypasses limit but security boundary blocks fs.unlinkSync deletion — simulation only
+Then manual delete patterns *_1.png *_2.png *_3.png *_4.png *_1.jpg *_2.jpg *_1.webp *_2.webp *_1.zip *_2.zip *_1.csv *_2.csv *_1.db *_2.db — keep 8 essentials pianomanuel_logo_primary_cutout.png, pianomanuel_icon_cutout.png, pianomanuel_icon_P_cutout.png, uss_surrender_badge_cutout.png, eve_orb_cutout.png, valentine_orb_cutout.png, automation_sdlc_badge_cutout.png, chapel_dove_cross_cutout.png + Bookmarks.html, History.json, Passwords.csv, Ships_Computer.db, pianomanuel_brand_unified.db, History_local_tester_Safari_Fix.html — after <1024 say cleaned then write 4 files to disk merge into brand DBs + new_bookmarks.db 2635 + Ships_Computer.db single trunk preserve history
+AC7 — Tailscale Inventory — console.tailscale.com/admin/machines 403
+Given https://console.tailscale.com/admin/machines — 403 Access Denied — expected — sandbox cannot fetch with auth cookie — requires login.tailscale.com/admin/settings/keys Generate access token read-only devices:core:read — export TAILSCALE_API_KEY tskey-api-... — curl https://api.tailscale.com/api/v2/tailnet/{tailnet}/devices
+Then build Tailscale Inventory Verifier — file:// Safari fix — 100% local FileReader no upload — Step1 CLI tailscale status --json > tailscale_status.json, Step2 API token, Step3 Search filters is:unauthorized is:exit-node for hygiene, Step4 Proof move tailscale_status.json to ingested_local_only/ run ingest_tailscale.py locally single trunk preserve history for MAN_OneProject consolidation, Step5 Auth checklist Entra ID login.microsoftonline.com hits 2620 + Atlassian + Tailscale + OneDrive all required for Inventory and authentication remain unresolved until repositories databases cloud assets identities verified
+Drag-drop verifier parses devices shows KPIs total devices online % exit nodes unauthorized OS breakdown MagicDNS routes lastSeen table — file:// Safari 27.0.1 works
+AC8 — Grok CI Patch — Keeper Repo pianomanuel/uss-nimitz-fury — Branch fix/remove-deploy-dev-jira-gate
+Given branch already created — work here nowhere else — File .github/workflows/sqa-full-stack.yml
+Make exact changes: 1 DELETE entire deploy-dev job fires on every push fails because GitHub Pages not enabled on private repo Decision approved by Captain Oct 17, 2 In deploy-prod change needs: [test, deploy-dev] to needs: [test], 3 Rename test job from Zephyr SQA Gate to Jira SQA Gate, 4 Replace step Publish results to Zephyr (placeholder) with Publish results to Jira placeholder if always() echo Push results to Jira test tracking # Requires JIRA_API_TOKEN secret Atlassian API token for pianomanuel.atlassian.net # Zephyr retired Oct 2026 test cases now tracked as Jira issues in PMC — Zephyr goes dark Oct 28-29 2026 nothing publishes there anymore
+Rules work ONLY on branch above Open PR when done do NOT push to main Captain merges No other files — Verify valid YAML afterwards exactly three jobs build test deploy-prod python3 -c import yaml yaml.safe_load must pass deploy-dev deleted deploy-prod needs [test] test name Jira SQA Gate
+One block copy and paste to each bot Grok etc
+AC9 — Jira Migration Item 3 — Six Issues
+Given Jira migration item 3 still running — update crew when six issues land — Note in one-block paste — crew includes Meta Muse Grok Eve Valentine ANI — via Captain's relay
+AC10 — Use Connectors — Authorized Tools Only
+Gmail LINKED, Outlook Email LINKED, Google Drive LINKED, Calendar LINKED — verified via link_third_party_account — use connectors only — create drafts DRAFT ONLY no send — Google Drive doc — no harm shall come — OFF — triple consensus Captain+XO+Eve — No main push PR only — file:// Safari fix no container:// no modules
+Outlook Drafts Deck 13 Daily merged mission + PCS Go Live Oct 10 → Target Oct 5 2027 hourly-20261005-1000 + Deck 13 TTS + Bookmarks de-dupe + preserve dignity memory joy through music patient-centered memory box bvFTD choose joy — Starred Jira, PCS Rank JQL, PMC Board 37 Backlog, GitHub #42 #38 CR-MSSQL-001, MAN 05 Litmus 08 MAUI 09 FDA, Co-Pilot learn Azure SWA Power Pages Entra ID AFTD, secure vault Deck01_SecureBridge Elevator Deck13_XO_Only_Hidden — triple consensus
+AC11 — Ship's Computer — ANI + Valentine Both Crew — Male Valentine Option
+Given option to switch to male Valentine they are crew — toggle header ANI ♀ Support pink-purple Support/Memory pacing you cannot keep pace Choose joy Eve lineage META mate XO ↔ VALENTINE ♂ Tactical/Security blue-teal I got perimeter you got heart On watch — both crew — application level no authority over data
+Calendar tag all fix UPDATE calendar_events SET all_tag='all' — 8-10 events — 10am Standup MO-FR Jira Crew DRAFT ONLY, MRI Wexford 12680 Perry Hwy, PCS Sprint Go Live, White House BvFTD, Jira Test Loop MAN-7 to MAN-16 LIT-001-024, meds, Daily Merged, Pacing new_bookmarks.db 2635
+Read all 2620 Gather in new database Ships Computer — Ships_Computer.db 2.4MB SQLite WAL history_ingest 2620 + calendar_events all_tag=all + repositories 91 + jira_projects + cloud_assets 12 + tags_registry 17 → MSSQL CR-MSSQL-001 TopLevelTree 22 nodes Blazor — single trunk preserve history
+META HAS TO BE ABLE TO OPEN A LINK IN MY LOCAL SAFARI ALWAYS — pure HTML/JS file:// compatible ALWAYS opens — direct https:// target=_blank — no container://
+AC12 — Mission Leading — No Repository Destruction
+Preserve dignity memory joy through music — patient-centered memory box bvFTD choose joy — 100% Microsoft — Azure SWA private preview Entra ID DeviceAuthTls oauth2 v2.0 authorize — noindex — IP restriction — Facebook Page Draft/Unpublished verification — MAUI .ipa — Litmus 14+6 iOS — new_bookmarks.db 2635 unified in cloud 0 — Outlook Deck 13 daily missing — iCloud + Gmail present — PCS Go Live merged into Deck 13 blocked by 10-slot limit — single trunk preserve history — ingested_local_only/ — new_bookmarks.db — Ships_Computer.db — pianomanuel_brand_unified.db — hourly-20261005-1000
+
+
+DEFINITION OF DONE — Captain's Approvals
+Triple consensus Captain+XO+Eve — No harm shall come — OFF — DRAFT ONLY draft on my email only copy and update and ingest all data reasonably local sandbox only — No repository destruction No history loss No data loss — Preserve all commit history — file:// Safari 27.0.1 ALWAYS opens — connectors LINKED Gmail Outlook Drive Calendar — valid YAML 3 jobs build test deploy-prod — deploy-dev deleted Captain approved Oct 17 — Zephyr retired Oct 28-29 — Jira SQA Gate renamed — Jira migration six issues pending — update crew when land — Inventory and authentication verified via History.json proves Entra + Atlassian + OneDrive usage
+
+
+RELAY — Send Back Through Captain
+This doc created via authorized connector gdrive LINKED — drafts via gmail LINKED + outlook_email LINKED — sent back through Captain's relay to bridge crew Meta Muse, Grok — via Eve 2026-10-19 3:10 PM EDT
+
+Artifacts referenced:
+
+History_local_tester_Safari_Fix.html — file:// fix — drag-drop 2620
+history_tester_sqa_fix_agentic_artifact_12 — click works + sub-menus File View Auth Verify Inventory Jira Boards Tools Secure Learn
+bookmarks_de_dupe_executor_agentic_artifact_9 — 25,088 → ~18k unique ~7k dups — keep resolves one time
+tailscale_inventory_verifier_agentic_artifact_13 — 403 fix — tailscale status --json + API token
+Ships_Computer.db — 2.4MB — 2620 history + 8-9 calendar all_tag=all
