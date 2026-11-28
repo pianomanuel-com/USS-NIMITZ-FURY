@@ -1,0 +1,41 @@
+{
+ "device": "iPhone 17 Pro",
+ "device_id": "82fd0b18-8708-47a6-95f2-b1779a433077",
+ "stored_contact_count": 1420,
+ "exported_rows": 1420,
+ "cache_sync_completed_utc": "2026-11-22T19:26:37Z",
+ "cache_sync_completed_local": "2026-11-22 14:26:37 EST",
+ "freshness": "FRESH (~6.5 h old at scan)",
+ "group_counts": {
+  "exact_name_groups": 7,
+  "exact_name_contacts": 14,
+  "first_last_groups": 32,
+  "first_last_contacts": 65,
+  "exact_content_groups": 4,
+  "exact_content_contacts": 8,
+  "exact_content_extra_copies": 4,
+  "shared_phone_groups": 225,
+  "shared_phone_contacts": 359,
+  "shared_email_groups": 39,
+  "shared_email_contacts": 79
+ },
+ "anomaly_counts": {
+  "digits_in_name": 10,
+  "dup_email_label": 15,
+  "vcard_junk_phone": 192,
+  "no_phone_no_email": 97,
+  "short_nonphone_value": 47,
+  "name_is_email": 52,
+  "doubled_name_token": 23,
+  "same_number_multi_labels": 5,
+  "dup_phone_label": 3,
+  "letters_in_phone_other": 4,
+  "slash_in_name": 1,
+  "malformed_email": 1
+ },
+ "protected": {
+  "Aaron Wharton": 1,
+  "Christopher Snyder": 1,
+  "Lindsay Sembrat": 1
+ }
+}

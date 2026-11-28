@@ -1,0 +1,40 @@
+{
+ "device": "iPad Pro 12.9 inch 5th Gen",
+ "device_id": "8d0a9552-811f-4090-9b06-454c474a8b99",
+ "stored_contact_count": 2444,
+ "exported_rows": 2444,
+ "cache_sync_completed_utc": "2026-11-17T13:49:11Z",
+ "cache_sync_completed_local": "2026-11-17 08:49:11 EST",
+ "freshness": "STALE \u2014 5 days old; iPad offline since Nov 17",
+ "group_counts": {
+  "exact_name_groups": 753,
+  "exact_name_contacts": 1515,
+  "first_last_groups": 766,
+  "first_last_contacts": 1721,
+  "exact_content_groups": 429,
+  "exact_content_contacts": 860,
+  "exact_content_extra_copies": 431,
+  "shared_phone_groups": 606,
+  "shared_phone_contacts": 1438,
+  "shared_email_groups": 328,
+  "shared_email_contacts": 906
+ },
+ "anomaly_counts": {
+  "digits_in_name": 22,
+  "dup_phone_label": 685,
+  "doubled_name_token": 272,
+  "same_number_multi_labels": 110,
+  "vcard_junk_phone": 336,
+  "no_phone_no_email": 118,
+  "short_nonphone_value": 134,
+  "slash_in_name": 4,
+  "name_is_email": 85,
+  "letters_in_phone_other": 16,
+  "email_in_phone_field": 1
+ },
+ "protected": {
+  "Aaron Wharton": 2,
+  "Christopher Snyder": 2,
+  "Lindsay Sembrat": 3
+ }
+}

@@ -1,0 +1,100 @@
+{
+  "source": "Google Contacts",
+  "account": "pianomanuel@gmail.com",
+  "pull_date": "2026-11-22",
+  "total_contacts": 1329,
+  "connector_blockers": null,
+  "duplicate_signals": {
+    "exact_same_name": {
+      "groups": 0,
+      "contacts_involved": 0
+    },
+    "same_first_last_name_tokens": {
+      "groups": 29,
+      "contacts_involved": 59
+    },
+    "exact_same_content_name_phones_emails": {
+      "groups": 0,
+      "contacts_involved": 0
+    },
+    "same_phone_across_different_contacts_naive": {
+      "groups": 47,
+      "contacts_involved": 98
+    },
+    "same_phone_across_different_contacts_junk_aware": {
+      "groups": 233,
+      "contacts_involved": 545,
+      "size_histogram": {
+        "2": 177,
+        "3": 41,
+        "4": 11,
+        "5": 2,
+        "6": 1,
+        "8": 1
+      }
+    },
+    "same_email_across_different_contacts": {
+      "groups": 41,
+      "contacts_involved": 84,
+      "size_histogram": {
+        "2": 39,
+        "3": 2
+      }
+    }
+  },
+  "anomalies_contacts_affected": {
+    "vcard_junk_embedded_in_phone_values": 139,
+    "short_or_nonphone_value_in_phone_field_naive_incl_junk": 126,
+    "short_or_nonphone_value_in_phone_field_pure_no_junk": 1,
+    "letters_in_phone_value_nonjunk": 3,
+    "duplicate_phone_label_in_one_contact": 0,
+    "duplicate_email_label_in_one_contact": 0,
+    "same_number_under_multiple_labels_junk_aware": 118,
+    "doubled_token_in_display_name": 24,
+    "display_name_is_an_email_address": 35,
+    "no_phone_and_no_email": 102,
+    "no_phone_no_email_bare_no_address_org_url_birthday": 102,
+    "digits_in_display_name": 7,
+    "slash_in_display_name": 1,
+    "email_shaped_value_in_phone_field": 0,
+    "malformed_email": 0,
+    "empty_display_name": 3,
+    "outlook_urls_in_url_field": 0,
+    "outlook_com_email_addresses": 0
+  },
+  "protected_names": {
+    "Aaron Wharton": {
+      "count": 1,
+      "resourceNames": [
+        "people/c4103753464680593076"
+      ]
+    },
+    "Christopher Snyder": {
+      "count": 1,
+      "resourceNames": [
+        "people/c1684391197107905132"
+      ]
+    },
+    "Lindsay Sembrat": {
+      "count": 0,
+      "resourceNames": []
+    }
+  },
+  "caveats": [
+    "Google Contacts has ZERO exact-name and ZERO exact-content duplicate groups, unlike the Nov 16 iPad set (127 / 115). The Google set appears flattened: at most one phone entry and one email entry per contact, with multiple numbers crammed semicolon-separated into one value.",
+    "Shared-phone signal is heavily contaminated (Nov 16 \u00a76 rule applies): the same number appears on genuinely different people (e.g. Omnicell main number on Gregg Campanyo and Lianne Lessard; Christopher Snyder's work email on Jay Armstrong). Never delete on shared-phone/email alone.",
+    "urls field came back empty for all 1329 contacts; Outlook URLs cannot be verified from this pull.",
+    "The 102 no-phone-no-email contacts are all bare (no address, organization, URL, or birthday in the pull) \u2014 but the pull's field coverage is what Google returned; verify before any deletion.",
+    "Same-first+last-token groups include the known false pair The Good Feet Store / The UPS Store \u2014 do not merge."
+  ],
+  "files": {
+    "raw_pages": [
+      "/home/hatch/workspace/contacts-dedupe/pulls/google-contacts-2026-11-22/page-01.json",
+      "/home/hatch/workspace/contacts-dedupe/pulls/google-contacts-2026-11-22/page-02.json"
+    ],
+    "merged": "/home/hatch/workspace/contacts-dedupe/pulls/google-contacts-2026-11-22/all-contacts.json",
+    "analysis": "/home/hatch/workspace/contacts-dedupe/pulls/google-contacts-2026-11-22/analysis.json",
+    "analysis_refined": "/home/hatch/workspace/contacts-dedupe/pulls/google-contacts-2026-11-22/analysis-refined.json",
+    "manifest": "/home/hatch/workspace/contacts-dedupe/pulls/google-contacts-2026-11-22/manifest.json"
+  }
+}

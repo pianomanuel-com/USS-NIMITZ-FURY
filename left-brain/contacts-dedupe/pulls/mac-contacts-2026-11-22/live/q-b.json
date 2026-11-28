@@ -1,0 +1,1337 @@
+{
+  "query": "B",
+  "device": "macbook",
+  "pulled_at_utc": "2026-11-23T04:09:42Z",
+  "returned_count": 100,
+  "contacts": [
+    {
+      "addresses": [],
+      "displayName": "Barron B. Mack, Jr.",
+      "emails": [
+        {
+          "label": "other",
+          "value": "Barrymack@mackandmacklaw.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "2019924C-416F-48FA-9CD1-99D725AC3EAA:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Barron B. Mack\\, Jr.",
+      "emails": [
+        {
+          "label": "home",
+          "value": "Barrymack@mackandmacklaw.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "4395573D-EEB3-48D0-80D0-56D277E8BD80:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Donald B Bullock",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "(610) 906-6886"
+        }
+      ],
+      "platformId": "4043992E-C99F-4A63-A161-86A927C489ED:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Scotty B’s",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+14123045730"
+        }
+      ],
+      "platformId": "17989214-0A78-44CC-A67D-3A502283DF62:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "ABC Shark Tank",
+      "emails": [
+        {
+          "label": "other",
+          "value": "yNqOCLg.********@elevrus.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "F7239416-6AD1-4726-908D-782A030B0793:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Adobe Sms",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14793152290"
+        }
+      ],
+      "platformId": "28B75FE3-7974-45CA-AF90-52DB82C425D1:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Albert Flasko",
+      "emails": [
+        {
+          "label": "other",
+          "value": "flaskoal@gmail.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "0DF6B86F-293D-4C7F-8404-48C01A153D98:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Alicia Brooks",
+      "emails": [
+        {
+          "label": "home",
+          "value": "Alicia.Brooks@nttdata.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+17047540323"
+        }
+      ],
+      "platformId": "A62C2483-0B53-4DF3-94FA-1DE3474D5928:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "AnilKumar Vedhanabhatla",
+      "emails": [
+        {
+          "label": "other",
+          "value": "anilkumar.vedhanabhatla@randstadusa.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "54DD6590-CACC-40D8-8F57-08E10E8AF155:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Annette Elizabeth Yankana",
+      "emails": [
+        {
+          "label": "other",
+          "value": "a.yankana@umiami.edu"
+        }
+      ],
+      "phones": [],
+      "platformId": "622198A7-FC78-40C8-9946-CCF77E5959E1:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "BJ Moritz",
+      "emails": [],
+      "phones": [],
+      "platformId": "FBC824CE-2AAE-43FE-99BA-D47D8D4F006F:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Barbara Costa",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17242669499"
+        }
+      ],
+      "platformId": "AF221887-9C3F-4A96-B7CC-A9602C15A740:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Barry Mariana",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bmariana@ccgf.org"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "14124987832; 412-741-4900;115"
+        }
+      ],
+      "platformId": "6CA7A25A-DA03-4CDB-8935-C2E5881849A0:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Base44",
+      "emails": [
+        {
+          "label": "other",
+          "value": "team@mail.base44.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "4F5B6A6D-B193-40F6-AC7D-83E51DC64BA9:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Beloved Playa Mujeres",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "528886926232; +52 866 211 6223"
+        }
+      ],
+      "platformId": "ECB1F714-1633-4F72-964F-4703873BD59E:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Ben Girt",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+1 (724) 854-1429; +1 (724) 854-1429item1.X-ABLabel:other"
+        }
+      ],
+      "platformId": "FBF0D655-31C6-4EE4-8DCD-1E87772C6944:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Ben Silvis",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bsilvis@gmail.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "33258CEE-56A9-4D32-A7BE-0A39979444E4:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Benny Baggott",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(615) 426-3728; +14107791210; +14105610721"
+        }
+      ],
+      "platformId": "1309E00C-895D-49D3-90D5-2196633F65E9:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Benny Benack",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bennybenack@comcast.net"
+        }
+      ],
+      "phones": [],
+      "platformId": "4D41CB22-599D-46DE-A99E-57327A19F6C4:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Benson Sam",
+      "emails": [
+        {
+          "label": "other",
+          "value": "benson.sam@tekfortune.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "11CF5B51-CD24-4320-B424-1E9789E72713:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Best Buy",
+      "emails": [
+        {
+          "label": "other",
+          "value": "BestBuyInfo@emailinfo.bestbuy.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+15167968095"
+        }
+      ],
+      "platformId": "14861848-FD98-419C-AF1A-32008B6A8124:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Beth Feather",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bfeather140@comcast.net"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14129772425"
+        }
+      ],
+      "platformId": "6A6F53A7-3D2B-4886-BDD1-A4772ACD5567:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Beth Markel Funtal",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(724) 242-5240; (412) 512-0017"
+        }
+      ],
+      "platformId": "17FEE2BF-FE0E-4B54-B2E8-026AA0A849A8:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Beth Markel Markel Funtal",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14125120017; +17242425240"
+        }
+      ],
+      "platformId": "5D891B7C-6015-40F2-B9F0-AFCFFA8B8E6B:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bethany Notaro",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bethany@palegalservices.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14122811944; +14124351124"
+        }
+      ],
+      "platformId": "5ECC301E-1CE3-4914-BF6B-EA8E6948FC8E:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Betsy Tseronis",
+      "emails": [
+        {
+          "label": "home",
+          "value": "btseronis@gmail.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "9BED93E8-2A1B-4F4C-8F25-844EEBE3119A:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Betty Sund",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bettysund@yahoo.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "240B0CE5-EB21-4934-B057-37A17DF138BD:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bev",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bjpeatross@comcast.net"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17246011377item2.X-ABLabel:other; +17246011377"
+        }
+      ],
+      "platformId": "6923F379-B9F1-4B95-8CDB-44ED74E622BD:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Balbach",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bill@impactpittsburgh.com"
+        },
+        {
+          "label": "other",
+          "value": "thanks@impactpittsburgh.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "4A68A5B9-A1E5-4198-BE82-A787BCC84E8F:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Bauman",
+      "emails": [
+        {
+          "label": "other",
+          "value": "williamb@omnicell.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(724) 900-0927; (724) 741-6907"
+        }
+      ],
+      "platformId": "23B990CB-F963-44C6-B7DF-DC87FF706A6B:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Delmer",
+      "emails": [
+        {
+          "label": "other",
+          "value": "mail@goodrx.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14126285452"
+        }
+      ],
+      "platformId": "F54A6079-787E-4B32-9943-C1DC704B8E79:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill DiBenedetto",
+      "emails": [
+        {
+          "label": "other",
+          "value": "billdiben@comcast.net"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17247756256"
+        }
+      ],
+      "platformId": "E977C67C-8D83-49F3-83A7-E045F87B2665:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill E Chambers",
+      "emails": [
+        {
+          "label": "other",
+          "value": "William.Chambers@hmhs.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "CAA9FBBE-C86E-4F6B-BED6-F6CDFEBC6F9B:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Gerhart",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+14128581038"
+        }
+      ],
+      "platformId": "A5EF4AA2-D24A-4646-9127-BC8778DC2C0F:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Harris",
+      "emails": [
+        {
+          "label": "other",
+          "value": "billharrisv@gmail.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "7243441582"
+        }
+      ],
+      "platformId": "9A919BA7-74AA-42B3-9BEC-F11096329A3F:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Jansto",
+      "emails": [
+        {
+          "label": "other",
+          "value": "William.Jansto@omnicell.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17247418373"
+        }
+      ],
+      "platformId": "D17B6DD3-FF5C-4864-AA3A-73D7F627547D:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Longenecker",
+      "emails": [],
+      "phones": [],
+      "platformId": "F8C74188-B95D-46CB-B21D-A9F5F91B4399:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Shadle",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14127410985; +14128602437; 14129251977; +1 (412) 264-5101; 14129168268"
+        }
+      ],
+      "platformId": "235CE0A6-AA3A-41F0-903D-A663927C97A0:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill Wilbert",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "17242665497; +14125378984; (724) 741-8406"
+        }
+      ],
+      "platformId": "A25B673E-985C-4CA3-B827-8A751E11F5A7:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill and Jan Smith",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17323483389; +17245442288; (724)†375-4556"
+        }
+      ],
+      "platformId": "0E983303-73F4-4193-A236-449B85484E6C:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bill | William Smith",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17243754556; +17245442288; (724) 544-2288item5.X-ABLabel:mobile; +17323483389"
+        }
+      ],
+      "platformId": "97694B18-F843-423D-AAF0-BCD91A779BBF:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Billy Straub",
+      "emails": [
+        {
+          "label": "other",
+          "value": "wstraub@cpr-pa.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14127705148; 412-770-5148item2.X-ABLabel:otherX-SOCIALPROFILE;type=facebook;x-userid=100005174713365;x-displayname=William Straub:http://www.facebook.com/william.straub.7543"
+        }
+      ],
+      "platformId": "59313115-CB42-4366-AD91-00E0AFDCB1B6:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bipin Kaul",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17249803622; 14127496009; +14127491226"
+        }
+      ],
+      "platformId": "6FE4EA6A-E7FF-48EA-86B0-685AD29AE385:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bitbucket",
+      "emails": [
+        {
+          "label": "other",
+          "value": "notifications-noreply@bitbucket.org"
+        }
+      ],
+      "phones": [],
+      "platformId": "8CEA4ADB-5763-4041-871B-DFD278FC529A:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Blumenthal Ronnie",
+      "emails": [
+        {
+          "label": "other",
+          "value": "ronnieblum@aol.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "8D9A9455-89C5-4F69-84AB-6920776105A4:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Manuel",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+18438552241\\; +18032283079\\; +18434360437"
+        }
+      ],
+      "platformId": "124363BA-585E-4704-8741-42D028B8641F:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Mason",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bmason@ccgf.org"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14123673157; 412-741-4900;122; 412-965-7750"
+        }
+      ],
+      "platformId": "377C758E-B3C4-4A6B-B6E3-88F9A53C8DCF:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Meek",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bob.meek@omnicell.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "17247418051; +14123709861"
+        }
+      ],
+      "platformId": "025153C9-B713-458D-826A-01401D0BAB45:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Reed",
+      "emails": [
+        {
+          "label": "other",
+          "value": "sbreed22@verizon.net"
+        }
+      ],
+      "phones": [],
+      "platformId": "0DFEED41-924B-4875-9606-D570FBFD2FB1:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Snyder",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bob.snyder@omnicell.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(724) 741-7748; +1 (412) 329-8915"
+        }
+      ],
+      "platformId": "0447C80B-0216-43F7-A623-52079BA25A90:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Williams",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bobwilliams@gtt-it.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "4BA18F53-8BE3-4D40-B9A6-A9B866157D78:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob Wyche",
+      "emails": [],
+      "phones": [],
+      "platformId": "85FFF378-4A70-48B8-99ED-4342FDAEA45D:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bob's Wings",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "14122697468"
+        }
+      ],
+      "platformId": "68832568-E985-4569-BEC9-D80990E081A6:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bobbie",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bobbie106@aol.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "14128011174; +1 (412) 551-0161"
+        }
+      ],
+      "platformId": "8E6491AC-F95A-4BB4-9588-E240D31D9779:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bobbie Freger",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bfreger@sdlcpartners.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14123478032"
+        }
+      ],
+      "platformId": "18963F7E-340A-4000-96B3-2652ECB130A3:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bobby Shawgo",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17246365315"
+        }
+      ],
+      "platformId": "24E41D7B-45D7-4E6D-A767-A017E334B219:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bonnie Lipke",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(412) 480-0579"
+        }
+      ],
+      "platformId": "FFE3828E-57E7-4413-A9B9-3A8FE25AEA7A:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Boosty",
+      "emails": [
+        {
+          "label": "other",
+          "value": "noreply@boosty.to"
+        }
+      ],
+      "phones": [],
+      "platformId": "007B1BD1-8548-4FFA-949D-F6224F385D92:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bowser Nissan",
+      "emails": [
+        {
+          "label": "other",
+          "value": "ZR.BowserNissan@smidealer.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "1C515D27-63B8-4DFD-B669-6B6E03C8E9AC:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brad Grimm",
+      "emails": [
+        {
+          "label": "home",
+          "value": "bradgrimm23@gmail.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "1E1E0E1A-1A54-47FA-AA98-2D3C97D17B3C:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brad Lebakken",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bradleywayne777@hotmail.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14127414900; +14128051298"
+        }
+      ],
+      "platformId": "347FE494-0A42-4D03-870D-F6BC80E537CE:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brad stansbury",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bstansbury@softwaredesignsolutions.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(717) 608-2106"
+        }
+      ],
+      "platformId": "DA86EE4B-CC6F-4921-A283-FCE6D319B06D:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brandie Lee",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "901-315-9729; +19013991544"
+        }
+      ],
+      "platformId": "A77919F2-9075-4CFA-8CEE-BE74221FC3F4:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brandy Riggs",
+      "emails": [
+        {
+          "label": "other",
+          "value": "brandyriggs@ethnographische.stationnational.boutique"
+        }
+      ],
+      "phones": [],
+      "platformId": "A3590296-0003-4692-8767-D305E941AA9C:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brent Stater",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bmstater@gmail.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14124279979"
+        }
+      ],
+      "platformId": "B5E3A033-B6E7-4B2F-B389-F8AB568DE90A:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14128335039"
+        }
+      ],
+      "platformId": "73BDB9FD-04A9-47BC-8D1F-4A58B05AD4DD:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Albaugh",
+      "emails": [
+        {
+          "label": "other",
+          "value": "Brian.Albaugh@omnicell.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(724) 741-8931"
+        }
+      ],
+      "platformId": "3236B70C-80DF-43AE-B731-CF7B8FA8764D:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Bartels",
+      "emails": [
+        {
+          "label": "other",
+          "value": "brian.kent.bartels@gmail.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+1 (412) 628-1421"
+        }
+      ],
+      "platformId": "35C8C9EF-293A-400A-9505-AA9FD485D9A8:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Brown",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14129746264"
+        }
+      ],
+      "platformId": "6EA14DA5-CCE5-4481-9F22-AAB47FD030A1:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Conley",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bconley@marketsource.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+19132213931"
+        }
+      ],
+      "platformId": "A92C2E47-E6DE-4830-B69B-0FDD27ADEE42:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Diggins",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14123031682"
+        }
+      ],
+      "platformId": "A48AF048-9AC2-4CC7-B040-00D012410C30:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Vernon",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17247418736"
+        }
+      ],
+      "platformId": "C3B4D3E0-2777-4A31-AE31-EA3CDFD4C53F:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian Vinay",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bvinay@smithmicro.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14128375499"
+        }
+      ],
+      "platformId": "34F40E84-2BD7-4CB7-A48C-49527C2FCE8A:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brian.Vernon@omnicell.com Vernon",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(724) 741-8736"
+        }
+      ],
+      "platformId": "A249345E-40D0-48A9-A0C5-B55EB698C7C4:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bridget Scherder",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bearco094@yahoo.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14128605652; (412) 860-5652X-SOCIALPROFILE;type=twitter;x-userid=822571627573628928:http://twitter.com/bearco094"
+        }
+      ],
+      "platformId": "B37EEEF4-472A-4BC9-AC34-C34FEE16632C:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Brittany Holmes",
+      "emails": [
+        {
+          "label": "other",
+          "value": "Brittany.Holmes@MATRIXRes.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+12145979748item2.X-ABLabel:other; 12145979748"
+        }
+      ],
+      "platformId": "C0053E4F-9264-4FD0-8C93-1B1978C98736:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bruce Downing",
+      "emails": [
+        {
+          "label": "home",
+          "value": "bruce@odatomarketing.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "3A721F94-5C3C-4F61-99D5-E1766FA42B84:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bruce Kirin",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bek9999@aol.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(412) 310-8184; 14127968305"
+        }
+      ],
+      "platformId": "82A7A83C-AC7A-4C5A-99B8-B22EB9950946:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bruce Rhodes",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bruce.rhodes.92@facebook.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "399029FE-2E5A-419A-9404-56583771D224:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Bryan Jamison",
+      "emails": [],
+      "phones": [],
+      "platformId": "D46672CA-3CAE-418D-BFAE-DAD1C1EB6B70:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Callie Hub",
+      "emails": [
+        {
+          "label": "other",
+          "value": "calliehub@comporium.net"
+        }
+      ],
+      "phones": [],
+      "platformId": "67AA1025-34AD-46BA-BDB2-7D28CD032126:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Charlie Murdoch’s Piano Bar",
+      "emails": [
+        {
+          "label": "home",
+          "value": "info@charliemurdochs.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "920F1EB0-08E4-434B-9306-744E0C864124:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Chatbox AI",
+      "emails": [
+        {
+          "label": "home",
+          "value": "no-reply@mg.chatboxai.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "BA37DBE9-F7AA-4A3C-BF82-8B04FAEC035C:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Chaturbate",
+      "emails": [
+        {
+          "label": "other",
+          "value": "no-reply@chaturbate.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "473C2C48-B6B1-43DF-97E2-1407B9735675:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Chris Burgh",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "14123024831"
+        }
+      ],
+      "platformId": "D2931CA4-E29F-4723-B9BC-9FD0364FC2F8:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Chris Lambert",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "7603900581"
+        }
+      ],
+      "platformId": "AABE90D3-10D0-4760-8125-E50BCB9D9F0A:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Chub Dietz",
+      "emails": [
+        {
+          "label": "home",
+          "value": "cdietz@ingomarchurch.org"
+        }
+      ],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+14123643613"
+        }
+      ],
+      "platformId": "9FF291C9-07AF-475D-9ECF-FF9295861969:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Ciber Marketing",
+      "emails": [
+        {
+          "label": "other",
+          "value": "bbird@ciber.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "06AAE442-CB57-454C-A166-12417C13052B:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Citizens Bank Oakmont",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+14128288100"
+        }
+      ],
+      "platformId": "D6085CC2-6912-40EE-B7D6-DF0D7EB73436:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Citizens bank Text",
+      "emails": [],
+      "phones": [],
+      "platformId": "70CBF8BF-206A-470B-ACCD-9D87437BEDAF:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Clark Bedford",
+      "emails": [
+        {
+          "label": "home",
+          "value": "DirectorofMusic@christchurchfoxchapel.org"
+        }
+      ],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+14129638966"
+        }
+      ],
+      "platformId": "EA5494BB-1963-4B98-9079-1709918562F6:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Conf Room CW 3B (Not Available For General Booking)",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+17247418300"
+        }
+      ],
+      "platformId": "1FD86111-2165-450D-838F-FB5A4C5DEE44:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Courtyard Chesapeake Greenbrier",
+      "emails": [],
+      "phones": [
+        {
+          "label": "home",
+          "value": "+17574201700"
+        }
+      ],
+      "platformId": "E44F5B3F-6858-490F-AEF3-052A7FD71E72:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Craig Dobbins",
+      "emails": [
+        {
+          "label": "other",
+          "value": "cdobbins@sewickleypresby.org"
+        }
+      ],
+      "phones": [],
+      "platformId": "8BDFD13F-09B7-4E9C-A2B9-4124EBDC81FB:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Cranberry Twp. PA",
+      "emails": [],
+      "phones": [],
+      "platformId": "4B04F29C-4F3E-4669-8C3E-6DC82AF962C4:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "David Burleson",
+      "emails": [
+        {
+          "label": "other",
+          "value": "davidb@omnicell.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "(508) 360-5389; (508) 420-1177"
+        }
+      ],
+      "platformId": "9D18B2E2-5F50-4DD1-BC6C-9154D819C7F7:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Dawn Bates",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "17242664793"
+        }
+      ],
+      "platformId": "C59DE3AB-BA97-4D3C-8632-2F7D13F0C014:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "De'Shawn Bell-Ross",
+      "emails": [],
+      "phones": [
+        {
+          "label": "other",
+          "value": "+14122182008"
+        }
+      ],
+      "platformId": "750EF03E-D46A-4069-95A7-0E25D5CC56E9:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Deb Carr",
+      "emails": [
+        {
+          "label": "home",
+          "value": "deb.carr.56@facebook.com"
+        }
+      ],
+      "phones": [],
+      "platformId": "4960977D-F334-49B3-B12B-6442651E1E37:ABPerson"
+    },
+    {
+      "addresses": [],
+      "displayName": "Deb Hill",
+      "emails": [
+        {
+          "label": "other",
+          "value": "dhill@pyramid-group.com"
+        }
+      ],
+      "phones": [
+        {
+          "label": "other",
+          "value": "724-934-0158;215; +17248632597; 724-934-0158; 724-934-0158;215item1.X-ABLabel:other"
+        }
+      ],
+      "platformId": "AA28379F-43D9-4AC1-B8D1-A9E4C8CDAFED:ABPerson"
+    }
+  ]
+}

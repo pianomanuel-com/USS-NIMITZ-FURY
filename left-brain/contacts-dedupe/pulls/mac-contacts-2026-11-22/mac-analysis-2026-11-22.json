@@ -1,0 +1,2460 @@
+{
+ "device": "Macintosh HD (M1 MacBook Pro)",
+ "device_id": "81fa8bcf-c36e-95d7-7241-608d7655d33c",
+ "method": "live contacts.search: letter slices A-Z (limit 100 each, substring match, capped) + 34 targeted name batches (20 names each, limit 5 per name) closing the 661-name coverage gap found vs the pasted list; merged by platformId across 135 slice files (3,267 rows), then deduped to 1,419 by UUID base (25 :ABPerson suffix double-counts removed)",
+ "slices": {
+  "q-a.json": {
+   "query": "A",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:06:36Z"
+  },
+  "q-b.json": {
+   "query": "B",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:42Z"
+  },
+  "q-c.json": {
+   "query": "C",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:13Z"
+  },
+  "q-d.json": {
+   "query": "D",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:12Z"
+  },
+  "q-e.json": {
+   "query": "E",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T03:59:18Z"
+  },
+  "q-f.json": {
+   "query": "F",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T03:59:58Z"
+  },
+  "q-g.json": {
+   "query": "G",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:00:29Z"
+  },
+  "q-h.json": {
+   "query": "H",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:00:59Z"
+  },
+  "q-i.json": {
+   "query": "I",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:01:41Z"
+  },
+  "q-j.json": {
+   "query": "J",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:02:11Z"
+  },
+  "q-k.json": {
+   "query": "K",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:02:42Z"
+  },
+  "q-l.json": {
+   "query": "L",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:08Z"
+  },
+  "q-m.json": {
+   "query": "M",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:02Z"
+  },
+  "q-n.json": {
+   "query": "N",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:03:22Z"
+  },
+  "q-o-a.json": {
+   "query": "O-part1",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:17:07Z"
+  },
+  "q-o-c.json": {
+   "query": "O-part3",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:24:37Z"
+  },
+  "q-o-d.json": {
+   "query": "O-part4",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:24:50Z"
+  },
+  "q-p.json": {
+   "query": "P",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:03:22Z"
+  },
+  "q-q.json": {
+   "query": "Q",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:04:01Z"
+  },
+  "q-r.json": {
+   "query": "R",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:03:22Z"
+  },
+  "q-s-a.json": {
+   "query": "S-partA",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:20:00Z"
+  },
+  "q-s-b.json": {
+   "query": "S-partB",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:20:00Z"
+  },
+  "q-s-c.json": {
+   "query": "S-partC",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:20:00Z"
+  },
+  "q-s-d.json": {
+   "query": "S-partD",
+   "returned_count": 25,
+   "contacts": 25,
+   "pulled_at_utc": "2026-11-23T04:20:00Z"
+  },
+  "q-t-b.json": {
+   "query": "T-part2",
+   "returned_count": 50,
+   "contacts": 50,
+   "pulled_at_utc": "2026-11-23T04:18:23Z"
+  },
+  "q-t.json": {
+   "query": "T",
+   "returned_count": 100,
+   "contacts": 50,
+   "pulled_at_utc": "2026-11-23T04:13:10Z"
+  },
+  "q-target-01-p1.json": {
+   "query": "target-01-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:32:46Z"
+  },
+  "q-target-01-p2.json": {
+   "query": "target-01-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:32:46Z"
+  },
+  "q-target-01-p3.json": {
+   "query": "target-01-part3",
+   "returned_count": 5,
+   "contacts": 5,
+   "pulled_at_utc": "2026-11-23T04:32:46Z"
+  },
+  "q-target-02-p1.json": {
+   "query": "target-02-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:11Z"
+  },
+  "q-target-02-p2.json": {
+   "query": "target-02-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:11Z"
+  },
+  "q-target-02-p3.json": {
+   "query": "target-02-part3",
+   "returned_count": 4,
+   "contacts": 4,
+   "pulled_at_utc": "2026-11-23T04:34:11Z"
+  },
+  "q-target-03-p1.json": {
+   "query": "target-03-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:20Z"
+  },
+  "q-target-03-p2.json": {
+   "query": "target-03-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:20Z"
+  },
+  "q-target-03-p3.json": {
+   "query": "target-03-part3",
+   "returned_count": 5,
+   "contacts": 5,
+   "pulled_at_utc": "2026-11-23T04:34:20Z"
+  },
+  "q-target-04-p1.json": {
+   "query": "target-04-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:15Z"
+  },
+  "q-target-04-p2.json": {
+   "query": "target-04-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:15Z"
+  },
+  "q-target-04-p3.json": {
+   "query": "target-04-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:34:15Z"
+  },
+  "q-target-05-p1.json": {
+   "query": "target-05-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-05-p2.json": {
+   "query": "target-05-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-05-p3.json": {
+   "query": "target-05-part3",
+   "returned_count": 5,
+   "contacts": 5,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-06-p1.json": {
+   "query": "target-06-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:19Z"
+  },
+  "q-target-06-p2.json": {
+   "query": "target-06-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:19Z"
+  },
+  "q-target-06-p3.json": {
+   "query": "target-06-part3",
+   "returned_count": 3,
+   "contacts": 3,
+   "pulled_at_utc": "2026-11-23T04:34:19Z"
+  },
+  "q-target-07-kapil.json": {
+   "query": "target-07-kapil",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:50:02Z"
+  },
+  "q-target-07-karen-lochbihler.json": {
+   "query": "target-07-karen-lochbihler",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:50:03Z"
+  },
+  "q-target-07-karen-rask.json": {
+   "query": "target-07-karen-rask",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:50:03Z"
+  },
+  "q-target-07-karessa.json": {
+   "query": "target-07-karessa",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:50:03Z"
+  },
+  "q-target-07-p2.json": {
+   "query": "target-07-part2",
+   "returned_count": 7,
+   "contacts": 7,
+   "pulled_at_utc": "2026-11-23T04:46:47Z"
+  },
+  "q-target-07-p3.json": {
+   "query": "target-07-part3",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:43:29Z"
+  },
+  "q-target-07-p4.json": {
+   "query": "target-07-part4",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:43:29Z"
+  },
+  "q-target-08-p1.json": {
+   "query": "target-08-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:12Z"
+  },
+  "q-target-08-p2.json": {
+   "query": "target-08-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:12Z"
+  },
+  "q-target-08-p3.json": {
+   "query": "target-08-part3",
+   "returned_count": 7,
+   "contacts": 7,
+   "pulled_at_utc": "2026-11-23T04:34:12Z"
+  },
+  "q-target-09-p1.json": {
+   "query": "target-09-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:37:40Z"
+  },
+  "q-target-09-p2.json": {
+   "query": "target-09-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:37:40Z"
+  },
+  "q-target-09-p3.json": {
+   "query": "target-09-part3",
+   "returned_count": 6,
+   "contacts": 6,
+   "pulled_at_utc": "2026-11-23T04:37:40Z"
+  },
+  "q-target-10-p1.json": {
+   "query": "target-10-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:37:39Z"
+  },
+  "q-target-10-p2.json": {
+   "query": "target-10-lindsay",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:49:47Z"
+  },
+  "q-target-10-p2b.json": {
+   "query": "target-10-part2b",
+   "returned_count": 4,
+   "contacts": 4,
+   "pulled_at_utc": "2026-11-23T04:48:04Z"
+  },
+  "q-target-10-p3.json": {
+   "query": "target-10-part3",
+   "returned_count": 9,
+   "contacts": 9,
+   "pulled_at_utc": "2026-11-23T04:44:55Z"
+  },
+  "q-target-11-p1.json": {
+   "query": "target-11-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-11-p2.json": {
+   "query": "target-11-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-11-p3.json": {
+   "query": "target-11-part3",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-12-p1.json": {
+   "query": "target-12-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-12-p2.json": {
+   "query": "target-12-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-12-p3.json": {
+   "query": "target-12-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-13-p1.json": {
+   "query": "target-13-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:20Z"
+  },
+  "q-target-13-p2.json": {
+   "query": "target-13-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:20Z"
+  },
+  "q-target-13-p3.json": {
+   "query": "target-13-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:34:20Z"
+  },
+  "q-target-14-p1.json": {
+   "query": "target-14-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-14-p2.json": {
+   "query": "target-14-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-14-p3.json": {
+   "query": "target-14-part3",
+   "returned_count": 3,
+   "contacts": 3,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-15-p1.json": {
+   "query": "target-15-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:50:44Z"
+  },
+  "q-target-15-p2.json": {
+   "query": "target-15-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:50:44Z"
+  },
+  "q-target-15-p3.json": {
+   "query": "target-15-part3",
+   "returned_count": 5,
+   "contacts": 5,
+   "pulled_at_utc": "2026-11-23T04:50:44Z"
+  },
+  "q-target-16-p1.json": {
+   "query": "target-16-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-16-p2.json": {
+   "query": "target-16-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-17-p1.json": {
+   "query": "target-17-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:50:47Z"
+  },
+  "q-target-17-p2.json": {
+   "query": "target-17-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:50:47Z"
+  },
+  "q-target-17-p3.json": {
+   "query": "target-17-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:50:47Z"
+  },
+  "q-target-18-p1.json": {
+   "query": "target-18-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-18-p2.json": {
+   "query": "target-18-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-18-p3.json": {
+   "query": "target-18-part3",
+   "returned_count": 4,
+   "contacts": 4,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-19-p1.json": {
+   "query": "target-19-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:50:43Z"
+  },
+  "q-target-19-p2.json": {
+   "query": "target-19-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:50:43Z"
+  },
+  "q-target-19-p3.json": {
+   "query": "target-19-part3",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:50:43Z"
+  },
+  "q-target-20-p1.json": {
+   "query": "target-20-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-20-p2.json": {
+   "query": "target-20-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-20-p3.json": {
+   "query": "target-20-part3",
+   "returned_count": 4,
+   "contacts": 4,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-21-p1.json": {
+   "query": "target-21-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:14Z"
+  },
+  "q-target-21-p2.json": {
+   "query": "target-21-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:14Z"
+  },
+  "q-target-21-p3.json": {
+   "query": "target-21-part3",
+   "returned_count": 4,
+   "contacts": 4,
+   "pulled_at_utc": "2026-11-23T04:34:14Z"
+  },
+  "q-target-22-p1.json": {
+   "query": "target-22-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:52:00Z"
+  },
+  "q-target-22-p2.json": {
+   "query": "target-22-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:52:00Z"
+  },
+  "q-target-22-p3.json": {
+   "query": "target-22-part3",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:52:00Z"
+  },
+  "q-target-23-p1.json": {
+   "query": "target-23-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:36:51Z"
+  },
+  "q-target-23-p2.json": {
+   "query": "target-23-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:36:51Z"
+  },
+  "q-target-24-p1.json": {
+   "query": "target-24-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-24-p2.json": {
+   "query": "target-24-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-24-p3.json": {
+   "query": "target-24-part3",
+   "returned_count": 3,
+   "contacts": 3,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-25-p1.json": {
+   "query": "target-25-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-25-p2.json": {
+   "query": "target-25-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-25-p3.json": {
+   "query": "target-25-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-26-p1.json": {
+   "query": "target-26-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:51:57Z"
+  },
+  "q-target-26-p2.json": {
+   "query": "target-26-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:51:57Z"
+  },
+  "q-target-26-p3.json": {
+   "query": "target-26-part3",
+   "returned_count": 5,
+   "contacts": 5,
+   "pulled_at_utc": "2026-11-23T04:51:57Z"
+  },
+  "q-target-27-p1.json": {
+   "query": "target-27-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:24Z"
+  },
+  "q-target-27-p2.json": {
+   "query": "target-27-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:24Z"
+  },
+  "q-target-27-p3.json": {
+   "query": "target-27-part3",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:34:24Z"
+  },
+  "q-target-28-p1.json": {
+   "query": "target-28-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:51:54Z"
+  },
+  "q-target-28-p2.json": {
+   "query": "target-28-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:51:54Z"
+  },
+  "q-target-28-p3.json": {
+   "query": "target-28-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:51:54Z"
+  },
+  "q-target-29-p1.json": {
+   "query": "target-29-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-29-p2.json": {
+   "query": "target-29-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-29-p3.json": {
+   "query": "target-29-part3",
+   "returned_count": 7,
+   "contacts": 7,
+   "pulled_at_utc": "2026-11-23T04:34:17Z"
+  },
+  "q-target-30-p1.json": {
+   "query": "target-30-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-30-p2.json": {
+   "query": "target-30-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-30-p3.json": {
+   "query": "target-30-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:34:18Z"
+  },
+  "q-target-31-p1.json": {
+   "query": "target-31-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-31-p2.json": {
+   "query": "target-31-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-31-p3.json": {
+   "query": "target-31-part3",
+   "returned_count": 4,
+   "contacts": 4,
+   "pulled_at_utc": "2026-11-23T04:34:16Z"
+  },
+  "q-target-32-p1.json": {
+   "query": "target-32-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-32-p2.json": {
+   "query": "target-32-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-32-p3.json": {
+   "query": "target-32-part3",
+   "returned_count": 6,
+   "contacts": 6,
+   "pulled_at_utc": "2026-11-23T04:34:13Z"
+  },
+  "q-target-33-p1.json": {
+   "query": "target-33-part1",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:51:58Z"
+  },
+  "q-target-33-p2.json": {
+   "query": "target-33-part2",
+   "returned_count": 10,
+   "contacts": 10,
+   "pulled_at_utc": "2026-11-23T04:51:58Z"
+  },
+  "q-target-33-p3.json": {
+   "query": "target-33-part3",
+   "returned_count": 2,
+   "contacts": 2,
+   "pulled_at_utc": "2026-11-23T04:51:58Z"
+  },
+  "q-target-34-p1.json": {
+   "query": "target-34-part1",
+   "returned_count": 1,
+   "contacts": 1,
+   "pulled_at_utc": "2026-11-23T04:34:02Z"
+  },
+  "q-u.json": {
+   "query": "U",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:05:27Z"
+  },
+  "q-v.json": {
+   "query": "V",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:36Z"
+  },
+  "q-w.json": {
+   "query": "W",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:11Z"
+  },
+  "q-x.json": {
+   "query": "X",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:22Z"
+  },
+  "q-y.json": {
+   "query": "Y",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:22Z"
+  },
+  "q-z.json": {
+   "query": "Z",
+   "returned_count": 100,
+   "contacts": 100,
+   "pulled_at_utc": "2026-11-23T04:09:22Z"
+  }
+ },
+ "total_rows_across_slices": 3267,
+ "distinct_platformIds": 1444,
+ "distinct_contacts_uuid_base": 1419,
+ "suffix_variant_double_counts": 25,
+ "suffix_variant_bases": 25,
+ "ids_in_multiple_slices": 516,
+ "ids_with_fingerprint_variants_across_slices": 14,
+ "fingerprint_variant_ids": [
+  "0E983303-73F4-4193-A236-449B85484E6C:ABPerson",
+  "15E7049E-A8A9-45D1-B3CD-A18703A30EF2:ABPerson",
+  "354A0B39-EAFD-4577-8FB7-01DCCAA460A8:ABPerson",
+  "59313115-CB42-4366-AD91-00E0AFDCB1B6:ABPerson",
+  "60BDB6A1-572E-45DE-B857-0F8B51F6486F:ABPerson",
+  "629BCF4C-E52D-46EA-AB14-1D838DBE5A46:ABPerson",
+  "75C381E6-CBE4-4423-93B6-688B7DBE3A2C:ABPerson",
+  "8F59D7F9-3EED-4A7A-8F85-8193B0CD0D61:ABPerson",
+  "97359B9B-25A9-4B93-8ABE-4676370FA63D:ABPerson",
+  "A77919F2-9075-4CFA-8CEE-BE74221FC3F4:ABPerson",
+  "CDA46F35-E9AA-4A03-A8A7-BEEB80750284:ABPerson",
+  "D953EC4A-371B-4F27-A2A6-99D0A2AA7C36:ABPerson",
+  "E6A1E2EF-14E4-4A6F-8FF6-88EB0F834F97:ABPerson",
+  "FFE3828E-57E7-4413-A9B9-3A8FE25AEA7A:ABPerson"
+ ],
+ "group_counts": {
+  "exact_name_groups": 8,
+  "exact_name_contacts": 16,
+  "first_last_groups": 32,
+  "first_last_contacts": 65,
+  "exact_content_groups": 7,
+  "exact_content_contacts": 14,
+  "exact_content_extra_copies": 7,
+  "shared_phone_groups": 219,
+  "shared_phone_contacts": 353,
+  "shared_email_groups": 38,
+  "shared_email_contacts": 77
+ },
+ "anomaly_counts": {
+  "vcard_junk_phone": 188,
+  "name_is_email": 52,
+  "digits_in_name": 9,
+  "no_phone_no_email": 97,
+  "short_nonphone_value": 47,
+  "doubled_name_token": 24,
+  "malformed_email": 9,
+  "letters_in_phone_other": 4,
+  "phone_in_email_field": 4,
+  "slash_in_name": 1
+ },
+ "anomaly_examples": {
+  "vcard_junk_phone": [
+   [
+    "Hilary A. Bendik Esquire",
+    [
+     "+14122811988\\; +14122811995"
+    ]
+   ],
+   [
+    "Mikaela A Fisher",
+    [
+     "+14122976387\\; (412) 297-6387item2.X-ABLabel:other"
+    ]
+   ],
+   [
+    "The Rev. John A. Porter",
+    [
+     "+14123816020\\; +14127411676\\; +14127587862"
+    ]
+   ]
+  ],
+  "name_is_email": [
+   "Sachin.a@saxonglobal.com",
+   "Shah.a@e-solutionsinc.com",
+   "news@e.lenscrafters.com",
+   "no-reply@e.udemymail.com",
+   "DoNotReply@verify.orcid.org"
+  ],
+  "doubled_name_token": [
+   "Anthony jrs jrs Pizza",
+   "Apurva Kasala (TC) Kasala",
+   "Beth Markel Markel Funtal",
+   "Cordant Health Solutions Health Solutions",
+   "Corinne Hughes Hughes Dlugonski"
+  ],
+  "short_nonphone_value": [
+   [
+    "Andrew Rini",
+    [
+     "type=facebook",
+     "x-displayname=Andrew Rini:http://www.facebook.com/andrew.rini"
+    ]
+   ],
+   [
+    "Ashley Holahan",
+    [
+     "111"
+    ]
+   ],
+   [
+    "Austin Raeder",
+    [
+     "213"
+    ]
+   ],
+   [
+    "Barry Mariana",
+    [
+     "115"
+    ]
+   ],
+   [
+    "Billy Straub",
+    [
+     "type=facebook",
+     "x-displayname=William Straub:http://www.facebook.com/william.straub.7543"
+    ]
+   ]
+  ]
+ },
+ "groups": {
+  "exact_name": {
+   "amrita khatri": [
+    "48C91D1E-5652-4A18-9C5D-FDC121CA1798:ABPerson",
+    "48C91D1E-5652-4FDC-9C5D-FDC121CA1798:ABPerson"
+   ],
+   "barron b. mack jr.": [
+    "2019924C-416F-48FA-9CD1-99D725AC3EAA:ABPerson",
+    "4395573D-EEB3-48D0-80D0-56D277E8BD80:ABPerson"
+   ],
+   "capital one": [
+    "90B32642-1FAD-4869-85F5-91FA0C01FD41:ABPerson",
+    "90C32642-1FAD-4869-85F5-91FA0C01FD41:ABPerson"
+   ],
+   "luke m. m. wehner": [
+    "42144EEB-DC78-4FBA-9175-3AF53060F30E:ABPerson",
+    "D953EC4A-371B-4F27-A2A6-99D0A2AA7C36:ABPerson"
+   ],
+   "john kinyanjui phd": [
+    "4FA63945-2F47-4094-9102-01A4F63F7320:ABPerson",
+    "9EBEDA82-D4D6-4ED4-A6CD-E6FA8F0AE172:ABPerson"
+   ],
+   "katie clarke pmp csm": [
+    "34D5589F-D165-40DE-84B2-5952B3E4C7DD:ABPerson",
+    "96783646-3C8F-4A79-BBBD-744C23783D00:ABPerson"
+   ],
+   "sandra lane cpo": [
+    "4FE5B9F5-4CF8-489C-B97E-28DB4664417A:ABPerson",
+    "6FA4444C-807E-4C0C-9ECC-8DF6AFA580A0:ABPerson"
+   ],
+   "upmc": [
+    "4C9F5E15-11B7-41BC-94CD-ED31B61697A9:ABPerson",
+    "52244AD6-51E9-4FBD-90E0-793E215DDE3B:ABPerson"
+   ]
+  },
+  "first_last": {
+   "allan clark": [
+    "C3788FA7-42B6-4BC9-80C0-13E5DC5745EB:ABPerson",
+    "F81AF67D-2D23-4896-A0ED-FBE3A26FAC3A:ABPerson"
+   ],
+   "amrita khatri": [
+    "48C91D1E-5652-4A18-9C5D-FDC121CA1798:ABPerson",
+    "48C91D1E-5652-4FDC-9C5D-FDC121CA1798:ABPerson"
+   ],
+   "apurva kasala": [
+    "34D741A9-9C29-41D7-8A3E-53728FA232E2:ABPerson",
+    "45EE1C8E-04A9-48DE-B582-79628E8826AD:ABPerson"
+   ],
+   "barron jr.": [
+    "2019924C-416F-48FA-9CD1-99D725AC3EAA:ABPerson",
+    "4395573D-EEB3-48D0-80D0-56D277E8BD80:ABPerson"
+   ],
+   "beth funtal": [
+    "17FEE2BF-FE0E-4B54-B2E8-026AA0A849A8:ABPerson",
+    "5D891B7C-6015-40F2-B9F0-AFCFFA8B8E6B:ABPerson"
+   ],
+   "bill smith": [
+    "0E983303-73F4-4193-A236-449B85484E6C:ABPerson",
+    "97694B18-F843-423D-AAF0-BCD91A779BBF:ABPerson"
+   ],
+   "capital one": [
+    "90B32642-1FAD-4869-85F5-91FA0C01FD41:ABPerson",
+    "90C32642-1FAD-4869-85F5-91FA0C01FD41:ABPerson"
+   ],
+   "cleverware in": [
+    "0E4131DC-E47C-44FC-BEEF-0864BF4BEF68:ABPerson",
+    "AFA6A9E1-B3DA-48A1-B8A5-8F6820D0ED14:ABPerson"
+   ],
+   "corinne dlugonski": [
+    "2C9219D2-6D70-4FDB-B7DE-4805BE298251:ABPerson",
+    "C060D542-A25F-4BA3-B436-242D1A927D0D:ABPerson"
+   ],
+   "dna washington": [
+    "13C14F24-AC96-4BF4-8D75-48E9DF4628AD:ABPerson",
+    "908B40C1-26D6-4A02-BCEF-A270C3AC7244:ABPerson"
+   ],
+   "dr. house": [
+    "29176634-C54D-46CF-B409-F39167435001:ABPerson",
+    "352B510E-6CBF-4036-AF91-9E8BABC718A1:ABPerson",
+    "63C26846-0105-48D1-A1C9-6EDCD19E8095:ABPerson"
+   ],
+   "kenneth house": [
+    "544FD184-0635-4A14-8020-3A8B91514072:ABPerson",
+    "AFD16BEE-8D72-4D3F-A2B3-60D17AD3B540:ABPerson"
+   ],
+   "dan scheduler": [
+    "3F1410CA-9070-4034-999A-20B06F713213:ABPerson",
+    "809D64FD-CD2B-442A-B829-D2FA46D8F5B5:ABPerson"
+   ],
+   "garden steakhouse": [
+    "581F84AB-A5D1-4317-9C65-ED20D83B02E3:ABPerson",
+    "C1772224-8EE9-4577-862E-B22090464031:ABPerson"
+   ],
+   "santosh krishnamurthy": [
+    "079211D9-03B8-490B-A3CB-9FA243524470:ABPerson",
+    "CC5CC3B3-B2D2-4BB1-9854-9CB66B29AF0B:ABPerson"
+   ],
+   "david sykut": [
+    "B21ED42D-5A64-4E82-8287-7A19F3D57273:ABPerson",
+    "B3E691E4-A61B-4C4F-BEF9-021A71E1E30E:ABPerson"
+   ],
+   "dr. clark": [
+    "6FC5788F-40BD-41D5-B807-86F66DDD5A38:ABPerson",
+    "80B5F981-7DE2-4ED2-BF45-D136165B50A7:ABPerson"
+   ],
+   "dr. thomas": [
+    "330504FD-C2B5-465F-B886-732845B79F1E:ABPerson",
+    "E45A1039-4CCD-4FE9-BC01-B7E5E5196D74:ABPerson"
+   ],
+   "luke wehner": [
+    "42144EEB-DC78-4FBA-9175-3AF53060F30E:ABPerson",
+    "D953EC4A-371B-4F27-A2A6-99D0A2AA7C36:ABPerson"
+   ],
+   "puff stuff": [
+    "BBBD87EA-0480-4380-B0F7-4557BC8E86AC:ABPerson",
+    "D7D0DA00-4D44-4795-A848-16940FF25E2C:ABPerson"
+   ],
+   "st. church": [
+    "D410ECDF-E28B-44B9-8B23-7EEE69C8D88C:ABPerson",
+    "EDCBA94B-30EF-4091-82B8-62551784F561:ABPerson"
+   ],
+   "john macdonald": [
+    "973C1ECA-15F5-451C-9313-329FE718BDD0:ABPerson",
+    "AEC5E532-3EE7-4771-A121-910CF6F846A7:ABPerson"
+   ],
+   "john phd": [
+    "4FA63945-2F47-4094-9102-01A4F63F7320:ABPerson",
+    "9EBEDA82-D4D6-4ED4-A6CD-E6FA8F0AE172:ABPerson"
+   ],
+   "katie csm": [
+    "34D5589F-D165-40DE-84B2-5952B3E4C7DD:ABPerson",
+    "96783646-3C8F-4A79-BBBD-744C23783D00:ABPerson"
+   ],
+   "lab bayer": [
+    "4CF172C3-0534-4A3C-8264-6A0C21B2813A:ABPerson",
+    "68E5DEED-AC07-4D54-BB85-080DA2478008:ABPerson"
+   ],
+   "lake church": [
+    "8C75499F-5BC1-41C1-9BD8-CD37BF0A16C6:ABPerson",
+    "FECC7613-C03A-4780-AB93-606B6C0B43EA:ABPerson"
+   ],
+   "pt valley": [
+    "2C18BB51-EE67-4553-B571-29D51B986E0A:ABPerson",
+    "93D0F4F1-4B3A-4163-B23F-8C3357918EB8:ABPerson"
+   ],
+   "sandra cpo": [
+    "4FE5B9F5-4CF8-489C-B97E-28DB4664417A:ABPerson",
+    "6FA4444C-807E-4C0C-9ECC-8DF6AFA580A0:ABPerson"
+   ],
+   "the team": [
+    "64D8463A-756B-49BF-AC7E-0F3CB71CE8E8:ABPerson",
+    "C74E101D-D525-4E74-9295-5142162C080D:ABPerson"
+   ],
+   "the store": [
+    "18668CC9-BD95-4CA3-B1F6-19247A992078:ABPerson",
+    "CD01B01B-D8FD-476A-93BE-B087BFDD712C:ABPerson"
+   ],
+   "west cycle": [
+    "350DC9FE-4ED1-43BA-99E6-252DAF067195:ABPerson",
+    "7D1A8F9C-E033-433B-ADF3-57C1BF76E27D:ABPerson"
+   ],
+   "david provenzano": [
+    "15B3E4BC-338A-453D-B13C-ED19C71C7117:ABPerson",
+    "43299E95-2842-431A-84CC-B6711A4B8855:ABPerson"
+   ]
+  },
+  "exact_content": {
+   "amrita khatri | () | ('amrita.k@nityo.com',)": [
+    "48C91D1E-5652-4A18-9C5D-FDC121CA1798:ABPerson",
+    "48C91D1E-5652-4FDC-9C5D-FDC121CA1798:ABPerson"
+   ],
+   "barron b. mack jr. | () | ('barrymack@mackandmacklaw.com',)": [
+    "2019924C-416F-48FA-9CD1-99D725AC3EAA:ABPerson",
+    "4395573D-EEB3-48D0-80D0-56D277E8BD80:ABPerson"
+   ],
+   "capital one | () | ('capitalone@notification.capitalone.com',)": [
+    "90B32642-1FAD-4869-85F5-91FA0C01FD41:ABPerson",
+    "90C32642-1FAD-4869-85F5-91FA0C01FD41:ABPerson"
+   ],
+   "luke m. m. wehner | ('4127362927', '7247498702', '7247498785') | ()": [
+    "42144EEB-DC78-4FBA-9175-3AF53060F30E:ABPerson",
+    "D953EC4A-371B-4F27-A2A6-99D0A2AA7C36:ABPerson"
+   ],
+   "john kinyanjui phd | () | ('wakinyanjui@gmail.com',)": [
+    "4FA63945-2F47-4094-9102-01A4F63F7320:ABPerson",
+    "9EBEDA82-D4D6-4ED4-A6CD-E6FA8F0AE172:ABPerson"
+   ],
+   "katie clarke pmp csm | ('4125962236', '4127814787') | ('john.costello@cookmyosite.com',)": [
+    "34D5589F-D165-40DE-84B2-5952B3E4C7DD:ABPerson",
+    "96783646-3C8F-4A79-BBBD-744C23783D00:ABPerson"
+   ],
+   "sandra lane cpo | ('4128417169',) | ()": [
+    "4FE5B9F5-4CF8-489C-B97E-28DB4664417A:ABPerson",
+    "6FA4444C-807E-4C0C-9ECC-8DF6AFA580A0:ABPerson"
+   ]
+  },
+  "shared_phone_diff_names": {
+   "7245177722": [
+    "63C26846-0105-48D1-A1C9-6EDCD19E8095:ABPerson",
+    "F5377E94-3EE6-4AFC-84D3-D3EEE1FBDAB0:ABPerson"
+   ],
+   "4127411676": [
+    "9AC25C62-CDB1-4B07-8636-278C3E855FD2:ABPerson",
+    "CDC3F799-B6E1-4AF8-B147-15E4DCEA85ED:ABPerson",
+    "F1BDE884-389C-49A3-8DED-C38472E8E6C5:ABPerson",
+    "FAC9C308-560E-4D79-8A57-50580634592B:ABPerson"
+   ],
+   "4123197925": [
+    "C3788FA7-42B6-4BC9-80C0-13E5DC5745EB:ABPerson",
+    "F81AF67D-2D23-4896-A0ED-FBE3A26FAC3A:ABPerson"
+   ],
+   "7242639322": [
+    "80B5F981-7DE2-4ED2-BF45-D136165B50A7:ABPerson",
+    "C3788FA7-42B6-4BC9-80C0-13E5DC5745EB:ABPerson"
+   ],
+   "4122017712": [
+    "C3788FA7-42B6-4BC9-80C0-13E5DC5745EB:ABPerson",
+    "F81AF67D-2D23-4896-A0ED-FBE3A26FAC3A:ABPerson"
+   ],
+   "4125834947": [
+    "736540C5-E0CA-4E6F-804E-63B527E683DB:ABPerson",
+    "CE4DDF06-EA8A-4491-8625-5489D16E7E29:ABPerson",
+    "FFA9DA92-7585-4E8E-A61C-BE83DC54C0E3:ABPerson"
+   ],
+   "4125830945": [
+    "736540C5-E0CA-4E6F-804E-63B527E683DB:ABPerson",
+    "CE4DDF06-EA8A-4491-8625-5489D16E7E29:ABPerson",
+    "FFA9DA92-7585-4E8E-A61C-BE83DC54C0E3:ABPerson"
+   ],
+   "4127168611": [
+    "1A43D561-D15A-4FDB-AC73-659BE4E85C69:ABPerson",
+    "379AEBCF-DBEF-4263-BF9D-EAD76ADC7422:ABPerson",
+    "7452D0ED-0CDD-4DD2-B622-165238266BE1:ABPerson"
+   ],
+   "4127491222": [
+    "1A43D561-D15A-4FDB-AC73-659BE4E85C69:ABPerson",
+    "379AEBCF-DBEF-4263-BF9D-EAD76ADC7422:ABPerson",
+    "7452D0ED-0CDD-4DD2-B622-165238266BE1:ABPerson"
+   ],
+   "4122643020": [
+    "89EB4EEF-1E79-498E-A579-6AAFE5FA3772:ABPerson",
+    "DFA4947D-A69E-48EA-9AA7-A85452F06969:ABPerson"
+   ],
+   "7247418812": [
+    "34D741A9-9C29-41D7-8A3E-53728FA232E2:ABPerson",
+    "45EE1C8E-04A9-48DE-B582-79628E8826AD:ABPerson"
+   ],
+   "4123576699": [
+    "CB030EAC-77FE-4D9D-A1F0-9EB552CFF136:ABPerson",
+    "DD7904BD-CF4C-433E-AEEB-4C2DDD59603F:ABPerson"
+   ],
+   "7249336106": [
+    "672BE8B3-CD6E-4E5D-8EB5-3ABBBF344473:ABPerson",
+    "CB030EAC-77FE-4D9D-A1F0-9EB552CFF136:ABPerson",
+    "DD7904BD-CF4C-433E-AEEB-4C2DDD59603F:ABPerson"
+   ],
+   "8032283079": [
+    "124363BA-585E-4704-8741-42D028B8641F:ABPerson",
+    "F2700A65-A354-493A-BBB8-8F87C46FBBA9:ABPerson"
+   ],
+   "8436555111": [
+    "04A7C957-E35B-4D46-A045-32CB4DAE5639:ABPerson",
+    "F2700A65-A354-493A-BBB8-8F87C46FBBA9:ABPerson"
+   ],
+   "4127600647": [
+    "A716D5A5-4E6F-4922-A55C-C64DA628E659:ABPerson",
+    "FB95CEF8-7E7D-4ED3-905C-ACF21D507E4D:ABPerson"
+   ],
+   "4124143408": [
+    "4243BB06-E5AC-4F3E-87D3-E38109D5E13C:ABPerson",
+    "D275BD12-F6A2-4A11-A764-A75E45AC2D07:ABPerson"
+   ],
+   "7249330300": [
+    "0C8A4BAB-5988-4DB0-BE6B-AA2EF5C85633:ABPerson",
+    "DF92C72D-7A36-4873-9B3E-AFEC097B8618:ABPerson"
+   ],
+   "4125612367": [
+    "32CC9B90-E8A5-4E1F-B9A0-E784655D089A:ABPerson",
+    "3E07BFA9-D7CF-45F8-9D48-BB2246C25820:ABPerson",
+    "4B1DA0B4-9C45-445C-A336-76B64CF23FA3:ABPerson",
+    "750CBFB9-2180-4A34-A084-27F984FB698E:ABPerson",
+    "F5C84893-576B-426C-A4AE-C035ED62EE8A:ABPerson"
+   ],
+   "4127414900": [
+    "1D52FBDA-BCC7-416A-A2E9-F5531579A159:ABPerson",
+    "347FE494-0A42-4D03-870D-F6BC80E537CE:ABPerson",
+    "377C758E-B3C4-4A6B-B6E3-88F9A53C8DCF:ABPerson",
+    "5DBBB9E5-5410-4155-84DD-C77C4DF56A02:ABPerson",
+    "6CA7A25A-DA03-4CDB-8935-C2E5881849A0:ABPerson",
+    "ABE94941-9351-4BC4-B05C-AFDFF8A631AC:ABPerson",
+    "D9838196-0AF5-4C19-AC4A-E9E1E0350F3A:ABPerson",
+    "FB36A0B3-1142-49CB-8B17-A1C07DDA37DA:ABPerson"
+   ],
+   "4105610721": [
+    "1309E00C-895D-49D3-90D5-2196633F65E9:ABPerson",
+    "DD09F424-24CE-4D71-9084-430A197CCA9E:ABPerson",
+    "E52D5338-2F92-4937-B147-82ADAD284E06:ABPerson"
+   ],
+   "4107791210": [
+    "1309E00C-895D-49D3-90D5-2196633F65E9:ABPerson",
+    "DD09F424-24CE-4D71-9084-430A197CCA9E:ABPerson",
+    "E52D5338-2F92-4937-B147-82ADAD284E06:ABPerson"
+   ],
+   "7242425240": [
+    "17FEE2BF-FE0E-4B54-B2E8-026AA0A849A8:ABPerson",
+    "5D891B7C-6015-40F2-B9F0-AFCFFA8B8E6B:ABPerson"
+   ],
+   "4125120017": [
+    "17FEE2BF-FE0E-4B54-B2E8-026AA0A849A8:ABPerson",
+    "5D891B7C-6015-40F2-B9F0-AFCFFA8B8E6B:ABPerson"
+   ],
+   "4126285452": [
+    "35668324-3544-455F-878F-54C0B98FAA03:ABPerson",
+    "8EBA8193-092B-45C3-B664-3BEA658A965F:ABPerson",
+    "F54A6079-787E-4B32-9943-C1DC704B8E79:ABPerson"
+   ],
+   "7247756256": [
+    "0B590259-BA2B-40EF-8DFD-5936516CCA49:ABPerson",
+    "E977C67C-8D83-49F3-83A7-E045F87B2665:ABPerson"
+   ],
+   "4128581038": [
+    "51113F86-AE38-444B-A4CC-078CADB03FFC:ABPerson",
+    "A5EF4AA2-D24A-4646-9127-BC8778DC2C0F:ABPerson"
+   ],
+   "4127410985": [
+    "235CE0A6-AA3A-41F0-903D-A663927C97A0:ABPerson",
+    "534B98A3-0524-4FDB-A51D-F296F0D35148:ABPerson",
+    "6A986FAF-83DF-44EA-BF6A-1CCD596249A6:ABPerson",
+    "AADF8C70-6754-4208-80F7-A5F6139C1CF7:ABPerson"
+   ],
+   "4129168268": [
+    "235CE0A6-AA3A-41F0-903D-A663927C97A0:ABPerson",
+    "6A986FAF-83DF-44EA-BF6A-1CCD596249A6:ABPerson",
+    "AADF8C70-6754-4208-80F7-A5F6139C1CF7:ABPerson"
+   ],
+   "4125378984": [
+    "586357C6-7599-4D0A-A6FD-BE5A162375B0:ABPerson",
+    "A25B673E-985C-4CA3-B827-8A751E11F5A7:ABPerson",
+    "B57937D0-6A41-4641-816C-2F3D29CBFEF7:ABPerson",
+    "DE09711A-EE52-4FA8-ABF8-B2D0AA417EB8:ABPerson"
+   ],
+   "7242665497": [
+    "586357C6-7599-4D0A-A6FD-BE5A162375B0:ABPerson",
+    "A25B673E-985C-4CA3-B827-8A751E11F5A7:ABPerson",
+    "B57937D0-6A41-4641-816C-2F3D29CBFEF7:ABPerson",
+    "DE09711A-EE52-4FA8-ABF8-B2D0AA417EB8:ABPerson"
+   ],
+   "7323483389": [
+    "0E983303-73F4-4193-A236-449B85484E6C:ABPerson",
+    "5C430874-9AFD-4767-A31D-39C231E3785D:ABPerson",
+    "97694B18-F843-423D-AAF0-BCD91A779BBF:ABPerson"
+   ],
+   "7245442288": [
+    "0E983303-73F4-4193-A236-449B85484E6C:ABPerson",
+    "97694B18-F843-423D-AAF0-BCD91A779BBF:ABPerson"
+   ],
+   "3754556": [
+    "0E983303-73F4-4193-A236-449B85484E6C:ABPerson",
+    "5C430874-9AFD-4767-A31D-39C231E3785D:ABPerson"
+   ],
+   "4127491226": [
+    "6FE4EA6A-E7FF-48EA-86B0-685AD29AE385:ABPerson",
+    "C1A2D196-56E9-4AB8-8AEA-7CD4029D9327:ABPerson"
+   ],
+   "4127496009": [
+    "6FE4EA6A-E7FF-48EA-86B0-685AD29AE385:ABPerson",
+    "C1A2D196-56E9-4AB8-8AEA-7CD4029D9327:ABPerson"
+   ],
+   "8438552241": [
+    "1161A4EA-1B52-4FD0-BF33-581236E22BF9:ABPerson",
+    "124363BA-585E-4704-8741-42D028B8641F:ABPerson"
+   ],
+   "8434360437": [
+    "04A7C957-E35B-4D46-A045-32CB4DAE5639:ABPerson",
+    "124363BA-585E-4704-8741-42D028B8641F:ABPerson"
+   ],
+   "4123298915": [
+    "0447C80B-0216-43F7-A623-52079BA25A90:ABPerson",
+    "977CF843-81C3-4EB6-A38C-5B5095745011:ABPerson"
+   ],
+   "7246365315": [
+    "24E41D7B-45D7-4E6D-A767-A017E334B219:ABPerson",
+    "D950E83F-8F17-4898-B83E-74D7E835BAD6:ABPerson"
+   ],
+   "4128051298": [
+    "347FE494-0A42-4D03-870D-F6BC80E537CE:ABPerson",
+    "5DBBB9E5-5410-4155-84DD-C77C4DF56A02:ABPerson"
+   ],
+   "9013159729": [
+    "A77919F2-9075-4CFA-8CEE-BE74221FC3F4:ABPerson",
+    "FDC8D532-973C-44B5-B031-81813A7B96FE:ABPerson"
+   ],
+   "9013991544": [
+    "A77919F2-9075-4CFA-8CEE-BE74221FC3F4:ABPerson",
+    "FDC8D532-973C-44B5-B031-81813A7B96FE:ABPerson"
+   ],
+   "7247418736": [
+    "A249345E-40D0-48A9-A0C5-B55EB698C7C4:ABPerson",
+    "C3B4D3E0-2777-4A31-AE31-EA3CDFD4C53F:ABPerson"
+   ],
+   "4128605652": [
+    "B37EEEF4-472A-4BC9-AC34-C34FEE16632C:ABPerson",
+    "CD2EA4E4-BD42-4A68-8967-762E9674EC67:ABPerson"
+   ],
+   "2145979748": [
+    "8F184B7B-F247-4518-8E1A-2782901B4A37:ABPerson",
+    "C0053E4F-9264-4FD0-8C93-1B1978C98736:ABPerson"
+   ],
+   "4127968305": [
+    "82A7A83C-AC7A-4C5A-99B8-B22EB9950946:ABPerson",
+    "EB301DB2-243F-4BA0-A849-5ECBC7C5A0B0:ABPerson"
+   ],
+   "4128288100": [
+    "2A89D1AA-62ED-4D7C-BE5B-2AFDF0661329:ABPerson",
+    "D6085CC2-6912-40EE-B7D6-DF0D7EB73436:ABPerson"
+   ],
+   "7242664793": [
+    "63C4DDD4-C671-46CE-B10E-D79F080CFE7D:ABPerson",
+    "C59DE3AB-BA97-4D3C-8632-2F7D13F0C014:ABPerson"
+   ],
+   "7248632597": [
+    "38322C81-69D3-4944-9649-4945DA36B77F:ABPerson",
+    "AA28379F-43D9-4AC1-B8D1-A9E4C8CDAFED:ABPerson"
+   ],
+   "7249340158": [
+    "184583D3-AA64-480A-AA94-4DCF93EC106A:ABPerson",
+    "38322C81-69D3-4944-9649-4945DA36B77F:ABPerson",
+    "5183AAD9-B044-4F15-9FF6-518165830D6F:ABPerson",
+    "AA28379F-43D9-4AC1-B8D1-A9E4C8CDAFED:ABPerson"
+   ],
+   "7245615330": [
+    "45B47B90-0700-438E-992A-FECDA9656997:ABPerson",
+    "DC624F40-1BD1-4C57-8063-D2B6B883CCB7:ABPerson"
+   ],
+   "4409189341": [
+    "45B47B90-0700-438E-992A-FECDA9656997:ABPerson",
+    "FBE60B80-A13A-45F0-9A61-9C82B8B35F9E:ABPerson"
+   ],
+   "7247418140": [
+    "D0C8FD8B-EF4B-45AF-9242-9ABD1D963DA4:ABPerson",
+    "ED03AD93-3970-4861-913D-4EF1214CF8E4:ABPerson"
+   ],
+   "7242033193": [
+    "094DA809-233B-475D-921B-04754BE9D8D8:ABPerson",
+    "28C31984-0547-4258-A238-78BB3F6C241E:ABPerson"
+   ],
+   "7572200242": [
+    "5BCFBC0B-DDC7-4B18-B0EF-46428EF98096:ABPerson",
+    "7BDBDEA8-EC2E-404B-A165-D5EF29F9B186:ABPerson"
+   ],
+   "4126352308": [
+    "5BCFBC0B-DDC7-4B18-B0EF-46428EF98096:ABPerson",
+    "7BDBDEA8-EC2E-404B-A165-D5EF29F9B186:ABPerson"
+   ],
+   "2487925344": [
+    "741C42F8-FE2A-4CF2-B8EF-04AA50D76049:ABPerson",
+    "DDA07966-0CB2-4C7C-9D61-DEBE2EEBAC2B:ABPerson"
+   ],
+   "4122983871": [
+    "741C42F8-FE2A-4CF2-B8EF-04AA50D76049:ABPerson",
+    "DDA07966-0CB2-4C7C-9D61-DEBE2EEBAC2B:ABPerson"
+   ],
+   "4129254220": [
+    "6920236D-3B0F-431D-AB13-E6EED4D08DE4:ABPerson",
+    "6A5A7F0A-4B23-4EA5-AF8A-7A2857D7E7D3:ABPerson"
+   ],
+   "7242519777": [
+    "6920236D-3B0F-431D-AB13-E6EED4D08DE4:ABPerson",
+    "6A5A7F0A-4B23-4EA5-AF8A-7A2857D7E7D3:ABPerson"
+   ],
+   "8148350386": [
+    "C2203330-F7A5-427D-819C-3737541EB585:ABPerson",
+    "C8582BA1-726E-4777-AEAE-5BC4CF3B3F18:ABPerson"
+   ],
+   "6159821670": [
+    "4E36497B-F693-4F05-B3C2-A3C3A237AD26:ABPerson",
+    "EEE2E762-0188-410B-8F01-AF9FF4439B78:ABPerson"
+   ],
+   "7243273441": [
+    "3E3A8ACC-12F9-4A66-B2E3-B2A5DA3B7762:ABPerson",
+    "4EC1D40E-6117-44F5-AF07-2A123CCDE5EB:ABPerson"
+   ],
+   "4126070084": [
+    "35849174-76B5-4626-8D8C-625EFEF981F1:ABPerson",
+    "53A6F710-262A-435B-B14A-6EAA27E53564:ABPerson"
+   ],
+   "7242341247": [
+    "35849174-76B5-4626-8D8C-625EFEF981F1:ABPerson",
+    "53A6F710-262A-435B-B14A-6EAA27E53564:ABPerson"
+   ],
+   "7247411023": [
+    "7F36EB24-45D1-4A22-98DE-3C2F2C05BC68:ABPerson",
+    "D15555C1-FDA4-46FC-A085-F61704142DB8:ABPerson"
+   ],
+   "4129135681": [
+    "06E3D0BD-1408-45A8-A1CF-4A9A5D3B6A9C:ABPerson",
+    "BEC26905-981A-4DFE-9693-A82B6D1A5151:ABPerson"
+   ],
+   "8046735220": [
+    "5ED1F0C7-6C13-4AAD-AA30-7EEF968D59C7:ABPerson",
+    "FEA33D65-48ED-4985-95B7-2FE5E82E6CE3:ABPerson"
+   ],
+   "5164228999": [
+    "0E4131DC-E47C-44FC-BEEF-0864BF4BEF68:ABPerson",
+    "3E07BFA9-D7CF-45F8-9D48-BB2246C25820:ABPerson",
+    "AFA6A9E1-B3DA-48A1-B8A5-8F6820D0ED14:ABPerson",
+    "F45DFD93-D67D-446F-AE93-384C6A5F9437:ABPerson"
+   ],
+   "4432236653": [
+    "38322C81-69D3-4944-9649-4945DA36B77F:ABPerson",
+    "3E07BFA9-D7CF-45F8-9D48-BB2246C25820:ABPerson"
+   ],
+   "5088310703": [
+    "3F19EE27-F022-44E8-A281-060EE486A5C1:ABPerson",
+    "418257CA-2A45-49E7-94CA-9CDAED98A5B5:ABPerson"
+   ],
+   "7173303018": [
+    "3F19EE27-F022-44E8-A281-060EE486A5C1:ABPerson",
+    "418257CA-2A45-49E7-94CA-9CDAED98A5B5:ABPerson"
+   ],
+   "7247794704": [
+    "3F19EE27-F022-44E8-A281-060EE486A5C1:ABPerson",
+    "418257CA-2A45-49E7-94CA-9CDAED98A5B5:ABPerson"
+   ],
+   "4128181631": [
+    "2C9219D2-6D70-4FDB-B7DE-4805BE298251:ABPerson",
+    "C060D542-A25F-4BA3-B436-242D1A927D0D:ABPerson"
+   ],
+   "4125617246": [
+    "13C14F24-AC96-4BF4-8D75-48E9DF4628AD:ABPerson",
+    "908B40C1-26D6-4A02-BCEF-A270C3AC7244:ABPerson"
+   ],
+   "7245959025": [
+    "352B510E-6CBF-4036-AF91-9E8BABC718A1:ABPerson",
+    "544FD184-0635-4A14-8020-3A8B91514072:ABPerson"
+   ],
+   "7247734502": [
+    "29176634-C54D-46CF-B409-F39167435001:ABPerson",
+    "352B510E-6CBF-4036-AF91-9E8BABC718A1:ABPerson",
+    "544FD184-0635-4A14-8020-3A8B91514072:ABPerson",
+    "AFD16BEE-8D72-4D3F-A2B3-60D17AD3B540:ABPerson",
+    "F470BF76-0375-4D4F-93D3-82690E2F9E26:ABPerson"
+   ],
+   "7247418469": [
+    "328714C8-815E-4360-83C4-402AC0692D99:ABPerson",
+    "544FD184-0635-4A14-8020-3A8B91514072:ABPerson"
+   ],
+   "4122644930": [
+    "123B2035-0C90-4639-BB70-FEAC69541A36:ABPerson",
+    "A07F4A7A-E223-47D2-9009-BF60A3C2EDDF:ABPerson"
+   ],
+   "4123354094": [
+    "3F1410CA-9070-4034-999A-20B06F713213:ABPerson",
+    "809D64FD-CD2B-442A-B829-D2FA46D8F5B5:ABPerson"
+   ],
+   "7248201861": [
+    "7A5946AB-9BE0-4C4E-A6F2-CB00A36F2BBC:ABPerson",
+    "EB301DB2-243F-4BA0-A849-5ECBC7C5A0B0:ABPerson"
+   ],
+   "6094447874": [
+    "1F0E4F2B-7EBF-4BDE-B1C4-6E6320EF0791:ABPerson",
+    "7A5946AB-9BE0-4C4E-A6F2-CB00A36F2BBC:ABPerson"
+   ],
+   "2074093481": [
+    "673B1799-7646-4039-9A28-2C8928DCA86A:ABPerson",
+    "6EE0D501-58D1-4899-B8FA-E9652E29B49B:ABPerson"
+   ],
+   "8008413000": [
+    "3CAB0DD8-5E41-4A26-BD88-B3F037B03A98:ABPerson",
+    "99FCE890-77E3-43E9-9DF2-1E368B13F94C:ABPerson"
+   ],
+   "4127881071": [
+    "26469F2D-B8A5-4864-AAAB-4160DD624AFC:ABPerson",
+    "3CAB0DD8-5E41-4A26-BD88-B3F037B03A98:ABPerson",
+    "99FCE890-77E3-43E9-9DF2-1E368B13F94C:ABPerson",
+    "B21ED42D-5A64-4E82-8287-7A19F3D57273:ABPerson",
+    "B2CBE6A6-B924-4FE8-954A-84E4705A8BF3:ABPerson",
+    "B3E691E4-A61B-4C4F-BEF9-021A71E1E30E:ABPerson",
+    "B8BB27C9-F4C9-4B9F-BD6B-68ED570D54AD:ABPerson"
+   ],
+   "4127358128": [
+    "37BA300E-7EF6-4070-9317-25CEB10B2B1B:ABPerson",
+    "4A1E4A84-CCB8-4647-A347-862811462870:ABPerson"
+   ],
+   "4122836400": [
+    "736540C5-E0CA-4E6F-804E-63B527E683DB:ABPerson",
+    "FFA9DA92-7585-4E8E-A61C-BE83DC54C0E3:ABPerson"
+   ],
+   "4152720510": [
+    "0B497833-DB02-45EF-AE26-68CFC004096A:ABPerson",
+    "D10018DE-BA88-4FE3-AA5E-0BCD89C1E98D:ABPerson"
+   ],
+   "4128499025": [
+    "65303819-559B-4CCE-B47A-FFCA48327553:ABPerson",
+    "6BE1003F-A2B5-46D7-ACD0-95D16D73EA5B:ABPerson"
+   ],
+   "8047779538": [
+    "1852DEF7-ABB6-449A-A0CC-6BD95D33137E:ABPerson",
+    "3806693A-0F28-4A37-8BF4-543C22752661:ABPerson"
+   ],
+   "7247418985": [
+    "1852DEF7-ABB6-449A-A0CC-6BD95D33137E:ABPerson",
+    "3806693A-0F28-4A37-8BF4-543C22752661:ABPerson"
+   ],
+   "4122410542": [
+    "9033E77F-E201-4213-BEE1-812D5D7A08DD:ABPerson",
+    "D893925F-8283-47E1-A36C-B07D1636F32A:ABPerson"
+   ],
+   "7249801892": [
+    "40402152-4A0B-41F6-8CC9-3805DC87F1E7:ABPerson",
+    "D67B7FE1-CB04-4885-AA84-DCF437EA06DA:ABPerson"
+   ],
+   "4124001697": [
+    "0A68D6EB-F227-4C0E-9E88-6CAF1C8657E5:ABPerson",
+    "87DC3876-4F7C-48AC-AA03-5F6B2C9BE673:ABPerson",
+    "957F4372-F381-4C24-91B6-42699BF47991:ABPerson"
+   ],
+   "9258647303": [
+    "32EC0A60-C2D8-4FD5-BA15-55C6EAA0BA4D:ABPerson",
+    "E94E9D9A-2F2E-45A1-82C8-672B34AF380D:ABPerson"
+   ],
+   "8443032409": [
+    "8BDF588D-2185-4B70-BCD6-FF8E839B2C80:ABPerson",
+    "DB226BE8-FBAC-4260-81AF-B8538FB328CE:ABPerson"
+   ],
+   "8008002727": [
+    "15E7049E-A8A9-45D1-B3CD-A18703A30EF2:ABPerson",
+    "9EC64D93-C0C2-4986-AED3-2887D3C19859:ABPerson",
+    "ABF48282-6BC6-4CCF-8B37-F1887AD61295:ABPerson"
+   ],
+   "7490440": [
+    "15E7049E-A8A9-45D1-B3CD-A18703A30EF2:ABPerson",
+    "9EC64D93-C0C2-4986-AED3-2887D3C19859:ABPerson",
+    "ABF48282-6BC6-4CCF-8B37-F1887AD61295:ABPerson"
+   ],
+   "4122591614": [
+    "15E7049E-A8A9-45D1-B3CD-A18703A30EF2:ABPerson",
+    "ABF48282-6BC6-4CCF-8B37-F1887AD61295:ABPerson"
+   ],
+   "7247722664": [
+    "29BC0E9E-4515-470E-AC07-82E570EA8CF3:ABPerson",
+    "6BEF4F01-9D09-4301-9785-F7F1789A6140:ABPerson"
+   ],
+   "3049144027": [
+    "581F84AB-A5D1-4317-9C65-ED20D83B02E3:ABPerson",
+    "C1772224-8EE9-4577-862E-B22090464031:ABPerson"
+   ],
+   "5136521141": [
+    "46C96B20-22C7-42DB-B06F-033E19AEE21C:ABPerson",
+    "86F691B4-5342-4B5A-A838-C620DDFFD528:ABPerson"
+   ],
+   "4128023100": [
+    "5981CCD0-DFA7-4F21-BB58-65B7EA2B0D54:ABPerson",
+    "635B8371-6585-4F90-ABB1-7420860248B1:ABPerson",
+    "EDFFBA29-A34E-43CF-A452-8589FD0EC441:ABPerson"
+   ],
+   "4122627800": [
+    "31EB8D8D-8911-4DF0-AF8D-DFF5C7319762:ABPerson",
+    "330504FD-C2B5-465F-B886-732845B79F1E:ABPerson",
+    "55FA6B9A-5665-4491-997C-CB87B6AA4070:ABPerson",
+    "E45A1039-4CCD-4FE9-BC01-B7E5E5196D74:ABPerson"
+   ],
+   "4127419226": [
+    "31EB8D8D-8911-4DF0-AF8D-DFF5C7319762:ABPerson",
+    "55FA6B9A-5665-4491-997C-CB87B6AA4070:ABPerson",
+    "E45A1039-4CCD-4FE9-BC01-B7E5E5196D74:ABPerson"
+   ],
+   "7744696005": [
+    "3855AD51-C4E7-47BC-AF92-7E4ACC52714A:ABPerson",
+    "9CDEF458-07B2-4206-9EC8-7B1C426037E2:ABPerson"
+   ],
+   "5083760865": [
+    "3855AD51-C4E7-47BC-AF92-7E4ACC52714A:ABPerson",
+    "9CDEF458-07B2-4206-9EC8-7B1C426037E2:ABPerson"
+   ],
+   "8773876481": [
+    "3855AD51-C4E7-47BC-AF92-7E4ACC52714A:ABPerson",
+    "9CDEF458-07B2-4206-9EC8-7B1C426037E2:ABPerson"
+   ],
+   "4125128159": [
+    "534B98A3-0524-4FDB-A51D-F296F0D35148:ABPerson",
+    "6920236D-3B0F-431D-AB13-E6EED4D08DE4:ABPerson"
+   ],
+   "7247418460": [
+    "534B98A3-0524-4FDB-A51D-F296F0D35148:ABPerson",
+    "6920236D-3B0F-431D-AB13-E6EED4D08DE4:ABPerson"
+   ],
+   "7245442754": [
+    "2A75EE04-8B9D-42C8-B504-34E6D2C65E2B:ABPerson",
+    "43B97283-1E94-48E2-9318-79D5FB066486:ABPerson"
+   ],
+   "4124257363": [
+    "4B17EF54-F539-4B1B-BA19-46A647B1047B:ABPerson",
+    "801627A9-2C76-4471-85F7-7FBD98C5DDEE:ABPerson"
+   ],
+   "4124529905": [
+    "4B17EF54-F539-4B1B-BA19-46A647B1047B:ABPerson",
+    "801627A9-2C76-4471-85F7-7FBD98C5DDEE:ABPerson"
+   ],
+   "7247093689": [
+    "5DBBB9E5-5410-4155-84DD-C77C4DF56A02:ABPerson",
+    "ABE94941-9351-4BC4-B05C-AFDFF8A631AC:ABPerson"
+   ],
+   "4125854271": [
+    "AAF2D3BE-A1AF-42C8-94FF-F01B292D0FE5:ABPerson",
+    "B3E691E4-A61B-4C4F-BEF9-021A71E1E30E:ABPerson"
+   ],
+   "4124710888": [
+    "1ED8B681-8224-4AB5-8D73-D03BF34A1489:ABPerson",
+    "3783CDA1-6545-495D-8DC2-BB2EC7C755AD:ABPerson",
+    "D5593970-1AB5-42DD-802A-FCD032B2D573:ABPerson"
+   ],
+   "4124710864": [
+    "3783CDA1-6545-495D-8DC2-BB2EC7C755AD:ABPerson",
+    "D5593970-1AB5-42DD-802A-FCD032B2D573:ABPerson"
+   ],
+   "4129834853": [
+    "80AD2408-4569-4882-8C10-2647D1FE1DE5:ABPerson",
+    "F32A6F00-AA40-44FF-9FF8-AF0E0897BA32:ABPerson"
+   ],
+   "4123671670": [
+    "9CAE7427-769A-4E85-AAB9-5A5266081389:ABPerson",
+    "FD767EC9-2D3B-4779-AAD3-9646B474F084:ABPerson"
+   ],
+   "4404398520": [
+    "5295DEEA-F815-4812-8E60-CACF49FDCCB0:ABPerson",
+    "FB2F2B2B-65B2-4986-ACA2-E2E0A25CE772:ABPerson"
+   ],
+   "4405034902": [
+    "5295DEEA-F815-4812-8E60-CACF49FDCCB0:ABPerson",
+    "FB2F2B2B-65B2-4986-ACA2-E2E0A25CE772:ABPerson"
+   ],
+   "4127191249": [
+    "0A1F364A-0640-4C07-B481-A0A6FB2F9F2D:ABPerson",
+    "2BCC5028-C702-40B4-88D8-B386FD0F108C:ABPerson",
+    "B618F4AE-3DEC-4298-B6DB-4E992669F580:ABPerson"
+   ],
+   "3178176006": [
+    "7E184439-7B38-4D15-9532-A980367335FD:ABPerson",
+    "BE78FD03-9EC9-4A91-8A91-84F5E42F1E28:ABPerson",
+    "C2203330-F7A5-427D-819C-3737541EB585:ABPerson"
+   ],
+   "3033355510": [
+    "7E184439-7B38-4D15-9532-A980367335FD:ABPerson",
+    "C2203330-F7A5-427D-819C-3737541EB585:ABPerson"
+   ],
+   "4129446062": [
+    "079211D9-03B8-490B-A3CB-9FA243524470:ABPerson",
+    "CC5CC3B3-B2D2-4BB1-9854-9CB66B29AF0B:ABPerson"
+   ],
+   "4123728800": [
+    "B21ED42D-5A64-4E82-8287-7A19F3D57273:ABPerson",
+    "B3E691E4-A61B-4C4F-BEF9-021A71E1E30E:ABPerson",
+    "B8BB27C9-F4C9-4B9F-BD6B-68ED570D54AD:ABPerson"
+   ],
+   "7249356116": [
+    "62E80A67-1501-40FD-80A3-F867B912D629:ABPerson",
+    "7AED2369-2A7F-4C78-99FE-7C08328FEA00:ABPerson"
+   ],
+   "7248169221": [
+    "62E80A67-1501-40FD-80A3-F867B912D629:ABPerson",
+    "7AED2369-2A7F-4C78-99FE-7C08328FEA00:ABPerson"
+   ],
+   "4125848286": [
+    "401A4984-5800-4CE8-8BC0-F033BDAF0526:ABPerson",
+    "4C44D691-ACD6-4805-A40D-3939B904BE1A:ABPerson"
+   ],
+   "4128609567": [
+    "05B451FA-00CB-4659-8AC9-427DD169606F:ABPerson",
+    "0F014399-3D9E-47FD-99B7-1724743F07C9:ABPerson"
+   ],
+   "4122645140": [
+    "05B451FA-00CB-4659-8AC9-427DD169606F:ABPerson",
+    "0F014399-3D9E-47FD-99B7-1724743F07C9:ABPerson"
+   ],
+   "7242605179": [
+    "6FC5788F-40BD-41D5-B807-86F66DDD5A38:ABPerson",
+    "80B5F981-7DE2-4ED2-BF45-D136165B50A7:ABPerson"
+   ],
+   "4122010012": [
+    "80B5F981-7DE2-4ED2-BF45-D136165B50A7:ABPerson",
+    "AC778C7D-966C-4F92-A468-C517E8566D7E:ABPerson"
+   ],
+   "4127418809": [
+    "330504FD-C2B5-465F-B886-732845B79F1E:ABPerson",
+    "E45A1039-4CCD-4FE9-BC01-B7E5E5196D74:ABPerson"
+   ],
+   "4125438453": [
+    "272EA957-A5C4-455F-950A-D0C94E5BF762:ABPerson",
+    "4727B2E8-4220-4613-8FAF-1F63CAE783DE:ABPerson"
+   ],
+   "7247498702": [
+    "42144EEB-DC78-4FBA-9175-3AF53060F30E:ABPerson",
+    "D953EC4A-371B-4F27-A2A6-99D0A2AA7C36:ABPerson",
+    "EB795CB8-82AE-4243-B26D-879F1473E24C:ABPerson"
+   ],
+   "5855327061": [
+    "70A69D60-E814-4DCD-A3DC-3ACDCD142352:ABPerson",
+    "EFE5041F-DFC8-498E-8F03-9F73132D0D55:ABPerson"
+   ],
+   "8454731137": [
+    "38EE69CD-81DD-4293-BA02-F6F4D0DB8DD6:ABPerson",
+    "3F6B2E9F-6697-4345-AF17-3E6480C9C88B:ABPerson",
+    "70A69D60-E814-4DCD-A3DC-3ACDCD142352:ABPerson",
+    "EFE5041F-DFC8-498E-8F03-9F73132D0D55:ABPerson"
+   ],
+   "4124151199": [
+    "5D40FDF1-8941-413D-8615-8788CD5D391E:ABPerson",
+    "EC6F3449-7B9D-402E-AB3F-1D06BCB7AC4A:ABPerson"
+   ],
+   "8665253599": [
+    "C8E9E4DD-7EA0-4D38-932B-4CBF85686339:ABPerson",
+    "EC6F3449-7B9D-402E-AB3F-1D06BCB7AC4A:ABPerson"
+   ],
+   "4127477771": [
+    "BBBD87EA-0480-4380-B0F7-4557BC8E86AC:ABPerson",
+    "D7D0DA00-4D44-4795-A848-16940FF25E2C:ABPerson"
+   ],
+   "4122755502": [
+    "2FF9C1ED-2E02-4EA9-8E4F-1F2655544EB9:ABPerson",
+    "DD1259E2-EE66-4464-B79A-775A4ADCF587:ABPerson"
+   ],
+   "4123891763": [
+    "12CFD5AD-A859-449D-ACA6-B4100B07096F:ABPerson",
+    "B08DCB5E-E157-4F16-ACA9-8B2F555C4567:ABPerson",
+    "D7EF19CD-90D8-4339-A16C-1A0C5FBAEC39:ABPerson"
+   ],
+   "4402255736": [
+    "008AD7F1-D943-4617-92CB-81AD5BB45497:ABPerson",
+    "4FBCA87E-E611-4B3B-AE4B-D03F3041E788:ABPerson"
+   ],
+   "8478472810": [
+    "008AD7F1-D943-4617-92CB-81AD5BB45497:ABPerson",
+    "B8522844-47F3-4260-9A8B-29651A0061C9:ABPerson"
+   ],
+   "7202041990": [
+    "008AD7F1-D943-4617-92CB-81AD5BB45497:ABPerson",
+    "B8522844-47F3-4260-9A8B-29651A0061C9:ABPerson"
+   ],
+   "8007454900": [
+    "2BB6A897-9379-4DA3-A783-A31F6441277B:ABPerson",
+    "40D7AD98-6431-48C8-B5A2-21B93ED42F14:ABPerson",
+    "60A2A633-DC69-4A07-9C4D-6ECA99497738:ABPerson"
+   ],
+   "180074549005928": [
+    "40D7AD98-6431-48C8-B5A2-21B93ED42F14:ABPerson",
+    "60A2A633-DC69-4A07-9C4D-6ECA99497738:ABPerson"
+   ],
+   "7247435928": [
+    "2BB6A897-9379-4DA3-A783-A31F6441277B:ABPerson",
+    "40D7AD98-6431-48C8-B5A2-21B93ED42F14:ABPerson",
+    "60A2A633-DC69-4A07-9C4D-6ECA99497738:ABPerson"
+   ],
+   "4126516656": [
+    "4C1DD4DC-E586-4B0E-861C-9E8A1B890534:ABPerson",
+    "60A2A633-DC69-4A07-9C4D-6ECA99497738:ABPerson"
+   ],
+   "8666148324": [
+    "7E93CD31-1CE0-4B30-8976-A39531208976:ABPerson",
+    "9E2EAD15-1A1A-4A50-9046-DAC00BDDEA0B:ABPerson",
+    "B846864E-99C4-416F-ADC1-CE18EF3E5D69:ABPerson"
+   ],
+   "9856121290": [
+    "51113F86-AE38-444B-A4CC-078CADB03FFC:ABPerson",
+    "D883691F-DFBC-4BF3-BF7C-88B6285216D2:ABPerson"
+   ],
+   "9856744544": [
+    "51113F86-AE38-444B-A4CC-078CADB03FFC:ABPerson",
+    "D883691F-DFBC-4BF3-BF7C-88B6285216D2:ABPerson"
+   ],
+   "4123750300": [
+    "2B1625FC-1973-4A1E-BE9F-579B531F2DE6:ABPerson",
+    "65303819-559B-4CCE-B47A-FFCA48327553:ABPerson"
+   ],
+   "7024993352": [
+    "2FCB36B4-62D7-4E6B-BB92-0D7200F7C233:ABPerson",
+    "E3DB5686-9261-4760-9E09-5F480D75EAC8:ABPerson"
+   ],
+   "2158966127": [
+    "25716EAD-D26B-4867-B53E-4A492F67F139:ABPerson",
+    "CD2EA4E4-BD42-4A68-8967-762E9674EC67:ABPerson"
+   ],
+   "4122625260": [
+    "3F9B2C22-7A6A-4C28-9757-1C14BCAC3ACC:ABPerson",
+    "A0C16526-0E19-46A0-B7CA-627A033A868D:ABPerson"
+   ],
+   "8773852694": [
+    "A33D6BFA-AC2D-430A-8E44-D6466BDD7485:ABPerson",
+    "F4AC5150-E342-47DB-9F55-FBFE1E2F1FCE:ABPerson"
+   ],
+   "8008648331": [
+    "797F70D3-A85D-4CF1-B99F-E2ADB457C4BB:ABPerson",
+    "CFF8F7C1-42FB-4C5B-9AEF-A0B1C34A1D3C:ABPerson"
+   ],
+   "8133211662": [
+    "75D383CC-AE5A-4EFD-B057-F28861701401:ABPerson",
+    "D2FA292D-DFBE-4D3A-88F4-D14186620939:ABPerson"
+   ],
+   "4126093332": [
+    "2510E12E-1151-467C-A1EE-112B606F15CB:ABPerson",
+    "801627A9-2C76-4471-85F7-7FBD98C5DDEE:ABPerson"
+   ],
+   "4124153857": [
+    "5D40FDF1-8941-413D-8615-8788CD5D391E:ABPerson",
+    "87DD69B8-BB1B-42C7-9CBE-79536CC4636A:ABPerson"
+   ],
+   "7573758503": [
+    "3F9B2C22-7A6A-4C28-9757-1C14BCAC3ACC:ABPerson",
+    "EABFE4E4-1C66-4791-AC2D-FA6F9237B8C9:ABPerson"
+   ],
+   "4123038690": [
+    "0DA634BD-14CB-46EE-A658-067AAE8B316A:ABPerson",
+    "87C5AC91-BFE5-4658-A1E0-4C384C5E0410:ABPerson"
+   ],
+   "4125962236": [
+    "2798A7A3-EAD4-4DD1-A829-B6D3F4E170B3:ABPerson",
+    "34D5589F-D165-40DE-84B2-5952B3E4C7DD:ABPerson",
+    "96783646-3C8F-4A79-BBBD-744C23783D00:ABPerson"
+   ],
+   "4127814787": [
+    "2798A7A3-EAD4-4DD1-A829-B6D3F4E170B3:ABPerson",
+    "34D5589F-D165-40DE-84B2-5952B3E4C7DD:ABPerson",
+    "96783646-3C8F-4A79-BBBD-744C23783D00:ABPerson"
+   ],
+   "4124447155": [
+    "4940CB44-8C2A-45AF-88F6-C5EF01D602BD:ABPerson",
+    "63EEDD93-9065-4187-9A7E-17A524185372:ABPerson"
+   ],
+   "4127477709": [
+    "4940CB44-8C2A-45AF-88F6-C5EF01D602BD:ABPerson",
+    "FB2F2B2B-65B2-4986-ACA2-E2E0A25CE772:ABPerson"
+   ],
+   "4124016755": [
+    "7EC78FF3-2EB5-4C68-895B-FE52A9AB58E5:ABPerson",
+    "9103073B-2C48-4881-B857-59255B7E0F70:ABPerson"
+   ],
+   "4124063120": [
+    "4CF172C3-0534-4A3C-8264-6A0C21B2813A:ABPerson",
+    "5AFBFF4E-94BE-4471-9394-F0A66DEA5C07:ABPerson",
+    "68E5DEED-AC07-4D54-BB85-080DA2478008:ABPerson"
+   ],
+   "8035485489": [
+    "8C75499F-5BC1-41C1-9BD8-CD37BF0A16C6:ABPerson",
+    "FECC7613-C03A-4780-AB93-606B6C0B43EA:ABPerson"
+   ],
+   "8034317332": [
+    "694B5A0F-BC8B-4581-83EE-B9AB05010C14:ABPerson",
+    "9130A2C6-2CB5-4091-90A7-B9BB891E1D04:ABPerson"
+   ],
+   "2039133291": [
+    "694B5A0F-BC8B-4581-83EE-B9AB05010C14:ABPerson",
+    "9130A2C6-2CB5-4091-90A7-B9BB891E1D04:ABPerson"
+   ],
+   "4127418700": [
+    "470ACC00-BDC0-4E91-903B-533CF3FA3C0B:ABPerson",
+    "583FE349-5657-4149-9496-511AC3FF80F7:ABPerson",
+    "694B5A0F-BC8B-4581-83EE-B9AB05010C14:ABPerson"
+   ],
+   "4127414504": [
+    "470ACC00-BDC0-4E91-903B-533CF3FA3C0B:ABPerson",
+    "583FE349-5657-4149-9496-511AC3FF80F7:ABPerson",
+    "694B5A0F-BC8B-4581-83EE-B9AB05010C14:ABPerson"
+   ],
+   "4129045300": [
+    "182FA1DC-8E3B-4E5A-BE12-40809F64A2A4:ABPerson",
+    "D75A2A30-6763-4B8C-8124-24274A1597F8:ABPerson"
+   ],
+   "4122622272": [
+    "502D474C-2D12-48D9-B1D0-7A1886E57882:ABPerson",
+    "510A3575-7398-42A8-B423-E77364D8CFA7:ABPerson",
+    "EDFFBA29-A34E-43CF-A452-8589FD0EC441:ABPerson",
+    "FA145018-E792-4527-8EE3-BE0D92066448:ABPerson"
+   ],
+   "4125713637": [
+    "4DB771C8-1924-403B-82D0-A7E970D03185:ABPerson",
+    "A2625F74-0BBE-44F9-82EC-825B54BDC382:ABPerson",
+    "D9217D95-D7BB-4691-9E00-92B5100A5188:ABPerson"
+   ],
+   "2402921345": [
+    "1517F7ED-E715-419C-9688-BDFB541FCFAD:ABPerson",
+    "6C040B6A-953C-4F1C-8EF5-3E65D3B7E7E3:ABPerson"
+   ],
+   "7247088727": [
+    "0A72BCF2-9180-459B-8F14-D65C110E48F0:ABPerson",
+    "DD785AE9-FBC1-4D54-9DA0-A01379C8C892:ABPerson"
+   ],
+   "7247418072": [
+    "5778A8E4-36A8-4127-A38E-CE2202264FB5:ABPerson",
+    "DDA4F498-B94B-4E44-BF33-3B9649636A6D:ABPerson"
+   ],
+   "7243121989": [
+    "1F6B720F-D556-4220-AB49-2E3A34370C2E:ABPerson",
+    "3A712E6C-F410-4104-9574-6E2B7D45C487:ABPerson"
+   ],
+   "7245531633": [
+    "1F6B720F-D556-4220-AB49-2E3A34370C2E:ABPerson",
+    "63EEDD93-9065-4187-9A7E-17A524185372:ABPerson"
+   ],
+   "7247418449": [
+    "1F6B720F-D556-4220-AB49-2E3A34370C2E:ABPerson",
+    "63EEDD93-9065-4187-9A7E-17A524185372:ABPerson"
+   ],
+   "7245846257": [
+    "3F40ED73-E3A5-4AF7-9022-57DD78274A70:ABPerson",
+    "4C8FD456-E28C-4CC6-A0BE-1BEFF0B42DF5:ABPerson"
+   ],
+   "7247416812": [
+    "3F40ED73-E3A5-4AF7-9022-57DD78274A70:ABPerson",
+    "4C8FD456-E28C-4CC6-A0BE-1BEFF0B42DF5:ABPerson"
+   ],
+   "4403913251": [
+    "3CC85EBE-9D42-4D61-B968-0654725FEF7A:ABPerson",
+    "3F40ED73-E3A5-4AF7-9022-57DD78274A70:ABPerson",
+    "4B7A84EE-9FDA-43C6-8E65-E32A6BB48DDE:ABPerson"
+   ],
+   "4127160400": [
+    "29E10564-B12D-49B5-94FD-E92D9600FA37:ABPerson",
+    "9AC25C62-CDB1-4B07-8636-278C3E855FD2:ABPerson",
+    "CDC3F799-B6E1-4AF8-B147-15E4DCEA85ED:ABPerson"
+   ],
+   "7243787828": [
+    "02095FFF-641B-477D-A0BA-B3485B6DB515:ABPerson",
+    "AC5630D4-6109-4E0E-B18E-AF3CCB93C974:ABPerson",
+    "DFC8E60F-492F-4FE4-91F3-CA1302022651:ABPerson"
+   ],
+   "2015249600": [
+    "10DB3A47-0ECD-4C47-8C9E-EB2C696D8680:ABPerson",
+    "82B2EE53-4600-4AA1-8278-810D5898F1AD:ABPerson",
+    "FDC8D532-973C-44B5-B031-81813A7B96FE:ABPerson"
+   ],
+   "5137015460": [
+    "17C3660C-6B13-456A-B2AD-0320B4BABF57:ABPerson",
+    "818D3A2E-39AA-455B-8C9F-4C9943898E18:ABPerson"
+   ],
+   "8447370202": [
+    "4B7A84EE-9FDA-43C6-8E65-E32A6BB48DDE:ABPerson",
+    "7C8A7087-CA29-4C78-9AFD-8B53162A0F7B:ABPerson"
+   ],
+   "4127496800": [
+    "2C18BB51-EE67-4553-B571-29D51B986E0A:ABPerson",
+    "93D0F4F1-4B3A-4163-B23F-8C3357918EB8:ABPerson"
+   ],
+   "4123699200": [
+    "18668CC9-BD95-4CA3-B1F6-19247A992078:ABPerson",
+    "74F0A381-5108-48D1-A0C0-5EA61B159419:ABPerson"
+   ],
+   "6312482591": [
+    "52244AD6-51E9-4FBD-90E0-793E215DDE3B:ABPerson",
+    "ACBAE6A5-819D-4682-AA7A-24BDFC3599FE:ABPerson"
+   ],
+   "4128417169": [
+    "4FE5B9F5-4CF8-489C-B97E-28DB4664417A:ABPerson",
+    "6FA4444C-807E-4C0C-9ECC-8DF6AFA580A0:ABPerson",
+    "87673440-E241-47CF-81A0-88699E4530DA:ABPerson"
+   ],
+   "4125181007": [
+    "AFFA8224-9C99-4D99-95D5-2209F305817E:ABPerson",
+    "EDFFBA29-A34E-43CF-A452-8589FD0EC441:ABPerson",
+    "F16B6321-F276-4C73-9332-CE46F6E690D4:ABPerson"
+   ],
+   "3126122269": [
+    "2ACFBD25-0CA1-47DD-B9C0-72103BDDE156:ABPerson",
+    "CA63FEED-A3D3-4D32-B955-4808E74E1997:ABPerson"
+   ],
+   "9522367271": [
+    "3CA0E6A6-C46B-4127-85C4-B4E7CEA6D761:ABPerson",
+    "98BCAF7D-8A85-42B6-AE4C-561A7AA7C85B:ABPerson"
+   ],
+   "4129801755": [
+    "749F2F72-2FB2-49EB-ABF0-E08FDBD1C00B:ABPerson",
+    "C7B319D4-218E-4FF3-813F-F766615D202B:ABPerson"
+   ],
+   "4127416350": [
+    "55AB85B9-3C82-4E78-9B4B-2D8BE3D06862:ABPerson",
+    "749F2F72-2FB2-49EB-ABF0-E08FDBD1C00B:ABPerson",
+    "C7B319D4-218E-4FF3-813F-F766615D202B:ABPerson"
+   ],
+   "8008374966": [
+    "011C86A8-AD18-49D2-BC24-023C60728CE1:ABPerson",
+    "58DB37EE-FEE2-442A-A396-58DB7ABBD661:ABPerson",
+    "6B04940B-3753-4DD3-802E-D87434B3E0B9:ABPerson"
+   ],
+   "4123757627": [
+    "1AA9F2EA-535A-48FD-8049-FBB144F6B807:ABPerson",
+    "5840052F-AC5F-4DCC-97B1-7D1E3060E1A4:ABPerson"
+   ],
+   "7247473629": [
+    "0D80DF32-4F4B-43A3-BB0E-BFE1C3E64A59:ABPerson",
+    "CF4C97DF-9EA9-4E16-AB0A-663799F1A9BB:ABPerson"
+   ],
+   "7046410821": [
+    "1161A4EA-1B52-4FD0-BF33-581236E22BF9:ABPerson",
+    "DBDB37AE-C4B9-4D82-8918-196062B010C3:ABPerson"
+   ],
+   "4122692501": [
+    "35849174-76B5-4626-8D8C-625EFEF981F1:ABPerson",
+    "E8A1A9AA-0C1F-4C2E-AC2B-9ADAD7C1BFE7:ABPerson"
+   ],
+   "4122622200": [
+    "350DC9FE-4ED1-43BA-99E6-252DAF067195:ABPerson",
+    "7D1A8F9C-E033-433B-ADF3-57C1BF76E27D:ABPerson"
+   ],
+   "8664140496": [
+    "1852DEF7-ABB6-449A-A0CC-6BD95D33137E:ABPerson",
+    "FB976972-CF7B-4320-8BDC-2CB0B4551209:ABPerson"
+   ],
+   "5122717671": [
+    "567C6640-49B8-4A79-AF48-BC09A4D61384:ABPerson",
+    "9D84CB69-CF9C-45F3-823C-1B93723E2B12:ABPerson"
+   ],
+   "4127882558": [
+    "23E5B9BC-CFEF-4697-BBD2-5D1AF9F2167F:ABPerson",
+    "5F9566FE-1140-4545-B7C2-21FDE3F616E2:ABPerson"
+   ],
+   "4082284941": [
+    "8648016C-1C8A-4EC0-8EB7-66C26908F8FA:ABPerson",
+    "FE11E3AC-160A-45A0-B984-D071F93416B8:ABPerson"
+   ],
+   "4142579473": [
+    "D18EBECB-5AF5-4D6B-8A9E-B944973A5A94:ABPerson",
+    "E994F956-DAEA-4A80-8A89-7EB30128F966:ABPerson"
+   ],
+   "4142396399": [
+    "D18EBECB-5AF5-4D6B-8A9E-B944973A5A94:ABPerson",
+    "E994F956-DAEA-4A80-8A89-7EB30128F966:ABPerson"
+   ],
+   "4123482283": [
+    "CE4E1E8B-6E7C-454A-A332-27E79CFB5BCF:ABPerson",
+    "DC492CFF-9A86-41DD-9410-BAA2ECFC3564:ABPerson"
+   ],
+   "4123482269": [
+    "CE4E1E8B-6E7C-454A-A332-27E79CFB5BCF:ABPerson",
+    "DC492CFF-9A86-41DD-9410-BAA2ECFC3564:ABPerson"
+   ],
+   "4122217640": [
+    "15B3E4BC-338A-453D-B13C-ED19C71C7117:ABPerson",
+    "25771985-17C7-45FB-9404-2CB156CCF4AF:ABPerson",
+    "43299E95-2842-431A-84CC-B6711A4B8855:ABPerson"
+   ],
+   "4087570257": [
+    "9034448D-1FA1-4037-A69C-228145A95F21:ABPerson",
+    "BB5588D5-0B6A-426C-AB19-04183D68437F:ABPerson"
+   ],
+   "7244173461": [
+    "0BE0688A-3ECF-44BD-A5C3-60B88E2EC7BB:ABPerson",
+    "29BC0E9E-4515-470E-AC07-82E570EA8CF3:ABPerson"
+   ]
+  },
+  "shared_email_diff_names": {
+   "carol.warren4@gmail.com": [
+    "6B5F2ACE-B04B-440D-92A2-34ADE4273C28:ABPerson",
+    "C3788FA7-42B6-4BC9-80C0-13E5DC5745EB:ABPerson"
+   ],
+   "apurva.kasala@omnicell.com": [
+    "34D741A9-9C29-41D7-8A3E-53728FA232E2:ABPerson",
+    "45EE1C8E-04A9-48DE-B582-79628E8826AD:ABPerson"
+   ],
+   "mail@goodrx.com": [
+    "35668324-3544-455F-878F-54C0B98FAA03:ABPerson",
+    "F54A6079-787E-4B32-9943-C1DC704B8E79:ABPerson"
+   ],
+   "bearco094@yahoo.com": [
+    "B37EEEF4-472A-4BC9-AC34-C34FEE16632C:ABPerson",
+    "CD2EA4E4-BD42-4A68-8967-762E9674EC67:ABPerson"
+   ],
+   "brittany.holmes@matrixres.com": [
+    "8F184B7B-F247-4518-8E1A-2782901B4A37:ABPerson",
+    "C0053E4F-9264-4FD0-8C93-1B1978C98736:ABPerson"
+   ],
+   "ccwoody@att.net": [
+    "5BCFBC0B-DDC7-4B18-B0EF-46428EF98096:ABPerson",
+    "7BDBDEA8-EC2E-404B-A165-D5EF29F9B186:ABPerson"
+   ],
+   "chip.setser@omnicell.com": [
+    "4E36497B-F693-4F05-B3C2-A3C3A237AD26:ABPerson",
+    "EEE2E762-0188-410B-8F01-AF9FF4439B78:ABPerson"
+   ],
+   "john_scarpino@yahoo.com": [
+    "06E3D0BD-1408-45A8-A1CF-4A9A5D3B6A9C:ABPerson",
+    "BEC26905-981A-4DFE-9693-A82B6D1A5151:ABPerson"
+   ],
+   "corinne.dlugonski@facebook.com": [
+    "2C9219D2-6D70-4FDB-B7DE-4805BE298251:ABPerson",
+    "C060D542-A25F-4BA3-B436-242D1A927D0D:ABPerson"
+   ],
+   "michael.mckivigan@omnicell.com": [
+    "328714C8-815E-4360-83C4-402AC0692D99:ABPerson",
+    "544FD184-0635-4A14-8020-3A8B91514072:ABPerson"
+   ],
+   "dan@pennpiano.com": [
+    "B57937D0-6A41-4641-816C-2F3D29CBFEF7:ABPerson",
+    "DE09711A-EE52-4FA8-ABF8-B2D0AA417EB8:ABPerson"
+   ],
+   "dvorster@cleverdevices.com": [
+    "C5F8BE4A-74F1-4E59-BC81-38BA425BE419:ABPerson",
+    "FB976972-CF7B-4320-8BDC-2CB0B4551209:ABPerson"
+   ],
+   "marym@omnicell.com": [
+    "2EC277B2-2DD3-4AF2-AAC5-5A9CAC994E0C:ABPerson",
+    "4B19AC12-A8CE-42E5-98DC-540FA7A4447F:ABPerson"
+   ],
+   "ghoffman@questeq.com": [
+    "2B1625FC-1973-4A1E-BE9F-579B531F2DE6:ABPerson",
+    "65303819-559B-4CCE-B47A-FFCA48327553:ABPerson",
+    "6BE1003F-A2B5-46D7-ACD0-95D16D73EA5B:ABPerson"
+   ],
+   "emily.sadd@facebook.com": [
+    "D5BE3E6F-F425-4289-A176-B05ED5433DEF:ABPerson",
+    "EEE6BA75-1260-4AFA-BE59-C25013C5180C:ABPerson"
+   ],
+   "geetha.karunala@omnicell.com": [
+    "2B076AD9-F5CE-4348-A880-4D739D011E7B:ABPerson",
+    "D2F8BEFD-74BD-4ABC-8FA1-040751F43D85:ABPerson"
+   ],
+   "vikram.singh@softnice.com": [
+    "AE1B1AC2-335B-4521-8CA7-CD5FB4223442:ABPerson",
+    "DED37572-B248-4C77-8440-2261B1410621:ABPerson"
+   ],
+   "jessiewerre@gmail.com": [
+    "46D78D4C-D293-47AF-8760-360D89AE37E9:ABPerson",
+    "74D84676-6B60-4021-A10C-C9E3A10DEEF8:ABPerson"
+   ],
+   "james.jennings@pesi.net": [
+    "5295DEEA-F815-4812-8E60-CACF49FDCCB0:ABPerson",
+    "FB2F2B2B-65B2-4986-ACA2-E2E0A25CE772:ABPerson"
+   ],
+   "nelda.houston@pmausa.net": [
+    "7E184439-7B38-4D15-9532-A980367335FD:ABPerson",
+    "BE78FD03-9EC9-4A91-8A91-84F5E42F1E28:ABPerson"
+   ],
+   "dsykut@yahoo.com": [
+    "B21ED42D-5A64-4E82-8287-7A19F3D57273:ABPerson",
+    "B3E691E4-A61B-4C4F-BEF9-021A71E1E30E:ABPerson"
+   ],
+   "allanw_md@yahoo.com": [
+    "6FC5788F-40BD-41D5-B807-86F66DDD5A38:ABPerson",
+    "80B5F981-7DE2-4ED2-BF45-D136165B50A7:ABPerson"
+   ],
+   "donotreply@gpoa.com": [
+    "330504FD-C2B5-465F-B886-732845B79F1E:ABPerson",
+    "E45A1039-4CCD-4FE9-BC01-B7E5E5196D74:ABPerson"
+   ],
+   "ithelpdesk@omnicell.com": [
+    "7E93CD31-1CE0-4B30-8976-A39531208976:ABPerson",
+    "9E2EAD15-1A1A-4A50-9046-DAC00BDDEA0B:ABPerson"
+   ],
+   "ian.salvatierra@gmail.com": [
+    "2FCB36B4-62D7-4E6B-BB92-0D7200F7C233:ABPerson",
+    "E3DB5686-9261-4760-9E09-5F480D75EAC8:ABPerson"
+   ],
+   "heather.irwin@modis.com": [
+    "2BB6A897-9379-4DA3-A783-A31F6441277B:ABPerson",
+    "40D7AD98-6431-48C8-B5A2-21B93ED42F14:ABPerson"
+   ],
+   "jordanh@thefountaingroup.com": [
+    "75D383CC-AE5A-4EFD-B057-F28861701401:ABPerson",
+    "D2FA292D-DFBE-4D3A-88F4-D14186620939:ABPerson"
+   ],
+   "john.sipes@syndicusinc.com": [
+    "3F9B2C22-7A6A-4C28-9757-1C14BCAC3ACC:ABPerson",
+    "EABFE4E4-1C66-4791-AC2D-FA6F9237B8C9:ABPerson"
+   ],
+   "michael.swallow@omnicell.com": [
+    "3F40ED73-E3A5-4AF7-9022-57DD78274A70:ABPerson",
+    "4C8FD456-E28C-4CC6-A0BE-1BEFF0B42DF5:ABPerson"
+   ],
+   "steve@snsnetworking.net": [
+    "BF240FFC-ED89-4131-8AF4-E59C6511E51C:ABPerson",
+    "EDFFBA29-A34E-43CF-A452-8589FD0EC441:ABPerson"
+   ],
+   "spratte@ceiamerica.com": [
+    "A2625F74-0BBE-44F9-82EC-825B54BDC382:ABPerson",
+    "D9217D95-D7BB-4691-9E00-92B5100A5188:ABPerson"
+   ],
+   "josephrs2@comcast.net": [
+    "02095FFF-641B-477D-A0BA-B3485B6DB515:ABPerson",
+    "DFC8E60F-492F-4FE4-91F3-CA1302022651:ABPerson"
+   ],
+   "jyothy@nihaki.com": [
+    "567C6640-49B8-4A79-AF48-BC09A4D61384:ABPerson",
+    "9D84CB69-CF9C-45F3-823C-1B93723E2B12:ABPerson"
+   ],
+   "kevinm@crowdstaffing.com": [
+    "8648016C-1C8A-4EC0-8EB7-66C26908F8FA:ABPerson",
+    "FE11E3AC-160A-45A0-B984-D071F93416B8:ABPerson"
+   ],
+   "donotreply@medentmobile.com": [
+    "15B3E4BC-338A-453D-B13C-ED19C71C7117:ABPerson",
+    "25771985-17C7-45FB-9404-2CB156CCF4AF:ABPerson"
+   ],
+   "mohamed.aniz@idctechnologies.com": [
+    "9034448D-1FA1-4037-A69C-228145A95F21:ABPerson",
+    "BB5588D5-0B6A-426C-AB19-04183D68437F:ABPerson"
+   ],
+   "lizzyw408@gmail.com": [
+    "1EBEE4E6-C1DB-4905-AC5B-12E2D31DB8F0:ABPerson",
+    "BFDC04F1-16ED-4394-8A15-B0C29C14B2FE:ABPerson"
+   ],
+   "youngareitz@hotmail.com": [
+    "0BE0688A-3ECF-44BD-A5C3-60B88E2EC7BB:ABPerson",
+    "29BC0E9E-4515-470E-AC07-82E570EA8CF3:ABPerson"
+   ]
+  }
+ },
+ "protected": {
+  "Aaron Wharton": [
+   {
+    "contact_id": "E068DADC-9BAE-4262-BCA1-9F3DDDE05CA7:ABPerson",
+    "display_name": "Aaron Wharton",
+    "phones": [
+     "4124007696",
+     "4128212531"
+    ],
+    "emails": [
+     "abwharton@yahoo.com"
+    ]
+   }
+  ],
+  "Christopher Snyder": [
+   {
+    "contact_id": "D15555C1-FDA4-46FC-A085-F61704142DB8:ABPerson",
+    "display_name": "Christopher Snyder",
+    "phones": [
+     "7247411023",
+     "7247416734"
+    ],
+    "emails": [
+     "christopher.snyder@omnicell.com"
+    ]
+   }
+  ],
+  "Lindsay Sembrat": [
+   {
+    "contact_id": "182FA1DC-8E3B-4E5A-BE12-40809F64A2A4:ABPerson",
+    "display_name": "Lindsay Elyse Sembrat",
+    "phones": [
+     "4125391433",
+     "4129045300"
+    ],
+    "emails": [
+     "lindsay@synergystaffing.com"
+    ]
+   }
+  ]
+ },
+ "pasted_list_crosscheck": {
+  "pasted_lines": 1417,
+  "pasted_unique_norm_names": 1412,
+  "live_unique_norm_names": 1411,
+  "in_paste_not_in_live_unique": 1,
+  "in_paste_not_in_live_lines": 1,
+  "paste_only_names": [
+   "luke m. wehner"
+  ],
+  "in_live_not_in_paste_unique": 0,
+  "in_live_not_in_paste_contacts": 0,
+  "live_only_names": [],
+  "first_letter_paste_vs_live": {
+   "1": [
+    1,
+    1
+   ],
+   "A": [
+    81,
+    82
+   ],
+   "B": [
+    73,
+    73
+   ],
+   "C": [
+    101,
+    102
+   ],
+   "D": [
+    119,
+    119
+   ],
+   "E": [
+    42,
+    42
+   ],
+   "F": [
+    27,
+    27
+   ],
+   "G": [
+    57,
+    57
+   ],
+   "H": [
+    37,
+    37
+   ],
+   "I": [
+    11,
+    11
+   ],
+   "J": [
+    145,
+    145
+   ],
+   "K": [
+    62,
+    62
+   ],
+   "L": [
+    72,
+    72
+   ],
+   "M": [
+    130,
+    130
+   ],
+   "N": [
+    43,
+    43
+   ],
+   "O": [
+    14,
+    14
+   ],
+   "P": [
+    65,
+    65
+   ],
+   "Q": [
+    1,
+    1
+   ],
+   "R": [
+    69,
+    69
+   ],
+   "S": [
+    133,
+    133
+   ],
+   "T": [
+    68,
+    68
+   ],
+   "U": [
+    13,
+    13
+   ],
+   "V": [
+    24,
+    24
+   ],
+   "W": [
+    19,
+    19
+   ],
+   "X": [
+    1,
+    1
+   ],
+   "Y": [
+    3,
+    3
+   ],
+   "Z": [
+    6,
+    6
+   ]
+  }
+ },
+ "iphone_overlap": {
+  "fingerprints_mac": 1412,
+  "fingerprints_iphone": 1416,
+  "fingerprints_common": 1399,
+  "fingerprints_mac_only": 13,
+  "fingerprints_iphone_only": 17,
+  "mac_contacts_in_common_fingerprints": 1406,
+  "iphone_contacts_in_common_fingerprints": 1403,
+  "platformIds_mac": 1419,
+  "platformIds_iphone": 1420,
+  "platformIds_shared": 0,
+  "platformIds_mac_only": 1419,
+  "platformIds_iphone_only": 1420,
+  "mac_only_fingerprint_names_sample": [
+   "Dom AutoGlass",
+   "Hugging Face",
+   "Jay Armstrong",
+   "Jeff Rawn",
+   "Joel Veigas",
+   "Karessa Hinkle",
+   "Katie Ann Manuel",
+   "Lynn Zurbrick Sherman",
+   "Nikki Fetzick",
+   "Scott Morlock",
+   "Sheetz",
+   "Tony Zekas",
+   "William Kiser"
+  ],
+  "iphone_only_fingerprint_names_sample": [
+   "+18889034449",
+   "Dom AutoGlass",
+   "Jay Armstrong",
+   "Jeff Rawn",
+   "Joel Veigas",
+   "Karessa Hinkle",
+   "Katie Ann Manuel",
+   "Lisa Jaworowski",
+   "Luke M. Wehner",
+   "Lynn Zurbrick Sherman",
+   "Nikki Fetzick",
+   "Scott Morlock",
+   "Sheetz",
+   "Tony Zekas",
+   "William Kiser",
+   "notifications"
+  ]
+ },
+ "limits": [
+  "Each letter slice capped at 100 (ranked substring match) \u2014 coverage is verified by the pasted-list cross-check, not guaranteed by the API.",
+  "The live API returns 25 macOS records twice (same UUID with and without the :ABPerson suffix); all counts in this file are on the 1,419 UUID-base-deduped set, not the 1,444 raw platformId rows. The same suffix pattern appears in the iPad cache \u2014 its Nov 22 counts were NOT re-audited for it.",
+  "A few corrupted phone values (very long backslash runs) were transcribed approximately by pull workers; presence-based anomaly counts are unaffected; exact backslash-run lengths may differ.",
+  "URL/website fields are NOT exposed by any contacts command \u2014 not scanned.",
+  "Live format has no addresses, organizations, job titles, birthdays, or notes.",
+  "Shared phone/email across different names is usually field contamination, not duplication."
+ ],
+ "pull_completed_at_utc": "2026-11-23T04:52:18Z",
+ "targeted_batches": "34 of 34 complete (batches 01-34); batch 07 split into 7 part files incl. single-name files for Kapil Kumar, Karen Lochbihler, Karen Rask, Karessa Hinkle; batch 10 split into 4 part files incl. q-target-10-p2.json (Lindsay Elyse Sembrat)"
+}

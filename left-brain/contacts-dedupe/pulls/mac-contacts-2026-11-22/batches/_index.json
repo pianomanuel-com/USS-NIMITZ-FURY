@@ -1,0 +1,206 @@
+{
+ "target-01.txt": {
+  "count": 20,
+  "first": "ant.wilson@supabase.com",
+  "last": "Eddie Rosado",
+  "out": "live/q-target-01.json"
+ },
+ "target-02.txt": {
+  "count": 20,
+  "first": "eInkPads.com",
+  "last": "Glen Meakem",
+  "out": "live/q-target-02.json"
+ },
+ "target-03.txt": {
+  "count": 20,
+  "first": "Google",
+  "last": "Hirdesh Kumar",
+  "out": "live/q-target-03.json"
+ },
+ "target-04.txt": {
+  "count": 20,
+  "first": "Holly Rosino",
+  "last": "Joel Kennedy",
+  "out": "live/q-target-04.json"
+ },
+ "target-05.txt": {
+  "count": 20,
+  "first": "Joel Miller",
+  "last": "Jos\u221a\u00a9 | Jos\u221a\u00a9 Layo Puentes",
+  "out": "live/q-target-05.json"
+ },
+ "target-06.txt": {
+  "count": 20,
+  "first": "Joseph DiMaggio",
+  "last": "Kaitlyn Ducsay",
+  "out": "live/q-target-06.json"
+ },
+ "target-07.txt": {
+  "count": 20,
+  "first": "Kapil Kumar",
+  "last": "Katina Yablinsky",
+  "out": "live/q-target-07.json"
+ },
+ "target-08.txt": {
+  "count": 20,
+  "first": "Katrina",
+  "last": "Kushal Shah",
+  "out": "live/q-target-08.json"
+ },
+ "target-09.txt": {
+  "count": 20,
+  "first": "Lab",
+  "last": "Laurie Ratner",
+  "out": "live/q-target-09.json"
+ },
+ "target-10.txt": {
+  "count": 20,
+  "first": "Le Truong",
+  "last": "Lou Laughlin",
+  "out": "live/q-target-10.json"
+ },
+ "target-11.txt": {
+  "count": 20,
+  "first": "Louis Bovan",
+  "last": "Margaret Sechler",
+  "out": "live/q-target-11.json"
+ },
+ "target-12.txt": {
+  "count": 20,
+  "first": "Margaret Whitacre",
+  "last": "Matt Bennett",
+  "out": "live/q-target-12.json"
+ },
+ "target-13.txt": {
+  "count": 20,
+  "first": "Matt Deines",
+  "last": "Michael Guidry",
+  "out": "live/q-target-13.json"
+ },
+ "target-14.txt": {
+  "count": 20,
+  "first": "Michael Handley",
+  "last": "Mike Deasy",
+  "out": "live/q-target-14.json"
+ },
+ "target-15.txt": {
+  "count": 20,
+  "first": "Mike Mckivigan",
+  "last": "MSA",
+  "out": "live/q-target-15.json"
+ },
+ "target-16.txt": {
+  "count": 20,
+  "first": "Music Go Round",
+  "last": "Nick Barthen",
+  "out": "live/q-target-16.json"
+ },
+ "target-17.txt": {
+  "count": 20,
+  "first": "Nick Cecchetti",
+  "last": "Omnicell University",
+  "out": "live/q-target-17.json"
+ },
+ "target-18.txt": {
+  "count": 20,
+  "first": "OneDrive",
+  "last": "Paul Antonio Scribe",
+  "out": "live/q-target-18.json"
+ },
+ "target-19.txt": {
+  "count": 20,
+  "first": "Pavan Paradesi",
+  "last": "Porn300",
+  "out": "live/q-target-19.json"
+ },
+ "target-20.txt": {
+  "count": 20,
+  "first": "Possible Spam",
+  "last": "Raj Singh",
+  "out": "live/q-target-20.json"
+ },
+ "target-21.txt": {
+  "count": 20,
+  "first": "Rajasekhar Reddy",
+  "last": "Reshma Patel",
+  "out": "live/q-target-21.json"
+ },
+ "target-22.txt": {
+  "count": 20,
+  "first": "Richard Hogan",
+  "last": "Rodgon Art Academy",
+  "out": "live/q-target-22.json"
+ },
+ "target-23.txt": {
+  "count": 20,
+  "first": "Rohit Yadav",
+  "last": "Sam Nelson",
+  "out": "live/q-target-23.json"
+ },
+ "target-24.txt": {
+  "count": 20,
+  "first": "sam@clickforinterviews.com",
+  "last": "Sardlor",
+  "out": "live/q-target-24.json"
+ },
+ "target-25.txt": {
+  "count": 20,
+  "first": "Satendra Bagasi",
+  "last": "Shari Foehringer",
+  "out": "live/q-target-25.json"
+ },
+ "target-26.txt": {
+  "count": 20,
+  "first": "Sharon Barber",
+  "last": "Sonos",
+  "out": "live/q-target-26.json"
+ },
+ "target-27.txt": {
+  "count": 20,
+  "first": "Soundsonline News",
+  "last": "Steve Cooper",
+  "out": "live/q-target-27.json"
+ },
+ "target-28.txt": {
+  "count": 20,
+  "first": "Steve Fleck",
+  "last": "Tailscale",
+  "out": "live/q-target-28.json"
+ },
+ "target-29.txt": {
+  "count": 20,
+  "first": "Tarun Sharma",
+  "last": "Theresa Schroth",
+  "out": "live/q-target-29.json"
+ },
+ "target-30.txt": {
+  "count": 20,
+  "first": "Thermo-Fisher",
+  "last": "Tom Welsch",
+  "out": "live/q-target-30.json"
+ },
+ "target-31.txt": {
+  "count": 20,
+  "first": "ToneWoodAmp",
+  "last": "UPMC",
+  "out": "live/q-target-31.json"
+ },
+ "target-32.txt": {
+  "count": 20,
+  "first": "UPMC UPMC",
+  "last": "Vishnu Madineni",
+  "out": "live/q-target-32.json"
+ },
+ "target-33.txt": {
+  "count": 20,
+  "first": "Vivek Bhakhri",
+  "last": "Workday Notifications",
+  "out": "live/q-target-33.json"
+ },
+ "target-34.txt": {
+  "count": 1,
+  "first": "Youthtown Lights",
+  "last": "Youthtown Lights",
+  "out": "live/q-target-34.json"
+ }
+}

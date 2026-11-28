@@ -1,0 +1,169 @@
+{
+  "total": 1330,
+  "exact_name_groups": 1,
+  "exact_name_contacts": 3,
+  "first_last_groups": 25,
+  "first_last_contacts": 51,
+  "exact_content_groups": 0,
+  "exact_content_contacts": 0,
+  "same_email_diff_name_groups": 42,
+  "same_email_diff_name_contacts": 86,
+  "same_phone_groups": null,
+  "anomalies": {
+    "doubled_token_in_display_name": 23,
+    "display_name_is_email": 35,
+    "no_email": 336,
+    "digits_in_display_name": 7,
+    "slash_in_display_name": 1,
+    "malformed_email": 215,
+    "url_like_in_exposed_fields": 1,
+    "empty_display_name": 3,
+    "email_in_name_tokens": 0
+  },
+  "protected": {
+    "Aaron Wharton": 1,
+    "Christopher Snyder": 1,
+    "Lindsay Sembrat": 0
+  },
+  "with_emails": 994,
+  "with_phones_exposed": 0,
+  "with_org": 1,
+  "with_title": 0,
+  "with_notes_nonempty": 0
+}
+
+--- EXACT NAME GROUPS ---
+  '' x3: (blank) [no email]; (blank) [Do***@wvumedicine.org]; (blank) [in***@ststephenschurch.net]
+
+--- FIRST+LAST GROUPS (sample, all if <=40) ---
+  ('apurva', 'kasala'): Apurva Kasala (TC) Kasala [ap***@omnicell.com]; Apurva Kasala [ap***@omnicell.com]
+  ('beth', 'funtal'): Beth Markel Markel Funtal [be***@facebook.com; bfuntal@comcast.net; bfuntal@verizon.net]; Beth Markel Funtal [bf***@verizon.net; beth.funtal@facebook.com; bfuntal@comcast.net]
+  ('bill', 'smith'): Bill and Jan Smith [bi***@compestsolutions.com; wpaulsmith.analyst@gmail.com]; Bill | William Smith [bi***@compestsolutions.com; wpaulsmith.analyst@gmail.com]
+  ('carol', 'woody'): Carol and Robert Woody [cc***@att.net]; Carol Woody [cc***@att.net]
+  ('cleverware', 'in'): CleverWare In [no email]; CleverWare Stand Up Call In [no email]
+  ('corinne', 'dlugonski'): Corinne Hughes Hughes Dlugonski [co***@facebook.com]; Corinne Hughes Dlugonski [co***@facebook.com]
+  ('dan', 'scheduler'): Dan Scheduler [no email]; Dan Sittig Scheduler [no email]
+  ('david', 'sykut'): David R. Richard Sykut [ds***@yahoo.com]; David Richard Sykut [ds***@yahoo.com]
+  ('dna', 'washington'): DNA Pain Management- Washington [no email]; DNA Washington [no email]
+  ('do', 'house'): DO Kenneth House [Mi***@omnicell.com]; DO Dr. Kenneth House [no email]
+  ('dr.', 'clark'): Dr. Allan Clark [al***@yahoo.com]; Dr. Doc Clark [al***@yahoo.com]
+  ('dr.', 'house'): Dr. Kenneth House [no email]; Dr. House [no email]
+  ('dr.', 'thomas'): Dr. Dr. Duke Thomas [do***@gpoa.com]; Dr. Duke Thomas [do***@gpoa.com]
+  ('garden', 'steakhouse'): Garden Grill Grill Steakhouse [no email]; Garden Grill Steakhouse [no email]
+  ('john', 'macdonald'): John Alexander Macdonald [ki***@gmail.com]; John Z. MacDonald [no email]
+  ('lab', 'bayer'): Lab at at Bayer [no email]; Lab at Bayer [no email]
+  ('lake', 'church'): Lake Church [no email]; Lake Wylie Lutheran Church [no email]
+  ('luke', 'wehner'): Luke M. M. Wehner [Lu***@compaid.com; Luke.Wehner@cai.io; Devin_Cox@compaid.com]; Luke M. Wehner [De***@compaid.com; Luke_Wehner@compaid.com; Luke.Wehner@cai.io]
+  ('md', 'provenzano'): MD David Diagnostics & Provenzano [Do***@medentmobile.com]; MD Dr. David Diagnostics & Provenzano [Do***@medentmobile.com]; MD David Provenzano [no email]
+  ('pt', 'valley'): PT Valley [no email]; PT Heritage Heritage Valley [no email]
+  ('puff', 'stuff'): Puff n Stuff [no email]; Puff Stuff [no email]
+  ('santosh', 'krishnamurthy'): Santosh Krishnamurthy [ed***@softwaredesignsolutions.com; SKKrishnamurthy@ciber.com]; Santosh K Krishnamurthy [SK***@ciber.com]
+  ('the', 'store'): The Good Feet Store [go***@goodfeet.com]; The UPS Store [he***@kinkstore.com; enews@upsstore.com; gnnycrbtt@yahoo.com]
+  ('the', 'team'): The Buffer Team [he***@buffer.com]; The VMware Team [do***@vmware.com]
+  ('west', 'cycle'): West Hills Honda Cycle [no email]; West Hills Honda Hills Honda Cycle [no email]
+
+--- EXACT CONTENT GROUPS ---
+
+--- SAME EMAIL, DIFFERENT NAMES ---
+  allanw_md@yahoo.com: Dr. Allan Clark [al***@yahoo.com]; Dr. Doc Clark [al***@yahoo.com]
+  apurva.kasala@omnicell.com: Apurva Kasala (TC) Kasala [ap***@omnicell.com]; Apurva Kasala [ap***@omnicell.com]
+  bearco094@yahoo.com: Bridget Scherder [be***@yahoo.com]; bearco094@yahoo.com [be***@yahoo.com]
+  bill@compestsolutions.com; wpaulsmith.analyst@gmail.com: Bill and Jan Smith [bi***@compestsolutions.com; wpaulsmith.analyst@gmail.com]; Bill | William Smith [bi***@compestsolutions.com; wpaulsmith.analyst@gmail.com]
+  brittany.holmes@matrixres.com: Lisa Jaworowski [Br***@MATRIXRes.com]; Brittany Holmes [Br***@MATRIXRes.com]
+  carol.warren4@gmail.com: Allan Clark [ca***@gmail.com]; Carol Warren [ca***@gmail.com]
+  ccwoody@att.net: Carol and Robert Woody [cc***@att.net]; ccwoody@att.net [cc***@att.net]; Carol Woody [cc***@att.net]
+  chip.setser@omnicell.com: Chip Setser [ch***@omnicell.com]; Scott Jubeck [ch***@omnicell.com]
+  christopher.snyder@omnicell.com: Christopher Snyder [ch***@omnicell.com]; Jay Armstrong [ch***@omnicell.com]
+  corinne.dlugonski@facebook.com: Corinne Hughes Hughes Dlugonski [co***@facebook.com]; Corinne Hughes Dlugonski [co***@facebook.com]
+  dan@pennpiano.com: Michelle [da***@pennpiano.com]; Dan Sittig [da***@pennpiano.com]
+  donotreply@gpoa.com: Dr. Dr. Duke Thomas [do***@gpoa.com]; Dr. Duke Thomas [do***@gpoa.com]
+  donotreply@medentmobile.com: MD David Diagnostics & Provenzano [Do***@medentmobile.com]; MD Dr. David Diagnostics & Provenzano [Do***@medentmobile.com]
+  dsykut@yahoo.com: David R. Richard Sykut [ds***@yahoo.com]; David Richard Sykut [ds***@yahoo.com]
+  dvorster@cleverdevices.com: West Hills Nissan [DV***@CleverDevices.com]; Daniel Vorster [DV***@CleverDevices.com]
+  emily.sadd@facebook.com: Harvest Test [em***@facebook.com]; Emily Savage Sadd [em***@facebook.com]
+  geetha.karunala@omnicell.com: Geetha Karunala [Ge***@omnicell.com]; Matt Hiller [ge***@omnicell.com]
+  ghoffman@questeq.com: Tony Welty [gh***@questeq.com]; ghoffman@questeq.com [gh***@questeq.com]; Gary Hofmann [gh***@questeq.com]
+  heather.irwin@modis.com: Heather Irwin [he***@modis.com]; heather.irwin@modis.com [he***@modis.com]
+  ian.salvatierra@gmail.com: Ian S [ia***@gmail.com]; Ian Salvatierra [ia***@gmail.com]
+  ithelpdesk@omnicell.com: IT Helpdesk [it***@omnicell.com]; Nicole Madia [it***@omnicell.com]
+  james.jennings@pesi.net: Jim Jennings [Ja***@pesi.net]; Premier Technology Services Inc. [Ja***@pesi.net]
+  jessiewerre@gmail.com: Jess Rice [je***@gmail.com]; Jess Werre [je***@gmail.com]
+  john.sipes@syndicusinc.com: John Sipes [jo***@syndicusinc.com]; John Sipes\, SPHR\, SHRM-SCP [jo***@syndicusinc.com]
+  john_scarpino@yahoo.com: John Scarpino [jo***@yahoo.com]; John Scarpino\, D.Sc.\, M.S.\, MBA [jo***@yahoo.com]
+  jordanh@thefountaingroup.com: Jordan Herring [Jo***@thefountaingroup.com]; Itss [Jo***@thefountaingroup.com]
+  josephrs2@comcast.net: Joe Sullivan [jo***@comcast.net]; Joseph Sullivan [jo***@comcast.net]
+  jyothy@nihaki.com: Paula De Renzo [Jy***@nihaki.com]; Jyothy Govind [Jy***@nihaki.com]
+  kevinm@crowdstaffing.com: Kevin Matthew [ke***@crowdstaffing.com]; Kevin Metthew [ke***@crowdstaffing.com]
+  lizzyw408@gmail.com: lizzyw408@gmail.com White [li***@gmail.com]; lizzyw408@gmail.com [li***@gmail.com]
+  mail@goodrx.com: GoodRx [ma***@goodrx.com]; Bill Delmer [ma***@goodrx.com]
+  marym@omnicell.com: Mary Mcgivern [MA***@omnicell.com]; Fine Wine & Good Spirits [MA***@omnicell.com]
+  michael.mckivigan@omnicell.com: DO Kenneth House [Mi***@omnicell.com]; Mike Mckivigan [Mi***@omnicell.com]
+  michael.swallow@omnicell.com: Michael Swallow [mi***@omnicell.com]; Philip Joseph [mi***@omnicell.com]
+  mohamed.aniz@idctechnologies.com: Mohamed Aniz [mo***@idctechnologies.com]; Matt [mo***@idctechnologies.com]
+  nelda.houston@pmausa.net: Dr. Nelda K Houston [ne***@pmausa.net]; Nelda K Houston [ne***@pmausa.net]
+  noreply@t.safelite.com: Dom AutoGlass [no***@t.safelite.com]; Safelight Auto [no***@t.safelite.com]
+  spratte@ceiamerica.com: spratte@ceiamerica.com [sp***@ceiamerica.com]; Sarah Pratte [sp***@ceiamerica.com]
+  steve@snsnetworking.net: Sanjay Balah [st***@snsnetworking.net]; steve@snsnetworking.net [st***@snsnetworking.net]
+  timothyamanuel@gmail.com: Erie Roofing [ti***@gmail.com]; Tim Manuel [ti***@gmail.com]
+  vikram.singh@softnice.com: James [vi***@softnice.com]; Vikram Singh [vi***@softnice.com]
+  youngareitz@hotmail.com: Gordon Gold [yo***@hotmail.com]; youngareitz@hotmail.com youngareitz@hotmail.com [yo***@hotmail.com]
+
+--- ANOMALY EXAMPLES ---
+  doubled_token_in_display_name: 23
+    - Apurva Kasala (TC) Kasala [ap***@omnicell.com]
+    - Kim's Vape Vape Loft [sr***@experis.com]
+    - Corinne Hughes Hughes Dlugonski [co***@facebook.com]
+    - Luke M. M. Wehner [Lu***@compaid.com; Luke.Wehner@cai.io; Devin_Cox@compaid.com]
+    - Timothy S S Radigan [TR***@ciber.com]
+    - Mary Jo Jo Goodrich [ma***@facebook.com]
+    - Elaine Kraft Kraft Pfeil [el***@facebook.com; emdpraze@aol.com]
+    - Cordant Health Solutions Health Solutions [s_***@hotmail.com]
+  display_name_is_email: 35
+    - spratte@ceiamerica.com [sp***@ceiamerica.com]
+    - swood@oxfordsolutionsinc.com [ro***@omnicell.com; swood@oxfordsolutionsinc.com]
+    - mackenzi_hermeier@oxfordcorp.com [ma***@oxfordcorp.comite; mackenzi_hermeier@oxfordcorp.com]
+    - fdentici@kuhnsmarket.com [fd***@kuhnsmarket.com; careers@kuhnsmarket.com]
+    - satish@srinav.net [sa***@srinav.net]
+    - jeffrey_thomascaf1038d$97491c@reply.theladder [je***@reply.theladders.co; jeffrey_thomascaf1038d$97491c@reply.theladder]
+    - donotreply@ahn.org [do***@ahn.org]
+    - donotreply@rxorder.walgreens.com [do***@mail.walgreens.com; donotreply@rxorder.walgreens.com; christophersciullo@openarc.net]
+  no_email: 336
+    - Ashley MAnuel [no email]
+    - (blank) [no email]
+    - Ginger Stage [no email]
+    - David Hennessey [no email]
+    - Nadia Lucas [no email]
+    - Sabrina Anne [no email]
+    - Diane Cleaners [no email]
+    - Jack Walsh [no email]
+  digits_in_display_name: 7
+    - lizzyw408@gmail.com White [li***@gmail.com]
+    - jeffrey_thomascaf1038d$97491c@reply.theladder [je***@reply.theladders.co; jeffrey_thomascaf1038d$97491c@reply.theladder]
+    - Ryan Robinson - 502375 [rr***@infinity-cs.com]
+    - bearco094@yahoo.com [be***@yahoo.com]
+    - Porn300 [su***@servitubes.com]
+    - lizzyw408@gmail.com [li***@gmail.com]
+    - Conf Room CW 3B (Not Available For General Booking) [no email]
+  slash_in_display_name: 1
+    - http://cheap-rx-pharm. com [no email]
+  malformed_email: 215
+    - Kim Hutton [ro***@icloud.com; roseann@oakleafpersonalcarehome.com]
+    - GitHub [su***@github.com; no-reply@github.com]
+    - Venkat Raj [in***@linkedin.com; venkat@sapotsystems.com]
+    - Deborah Holt [ho***@gmail.com; holtcpa@zoominternet.net]
+    - April Kuzemchak [ap***@softwaredesignsolutions.com; april@softwaredesignsolutions.comit]
+    - Ratner Laurie [la***@theratnerfamily.com; vince.girardi@rcmt.com]
+    - Bill Wilbert [da***@pennpiano.com; bill.wilbert@omnicell.com]
+    - Andy Pulkowski [ap***@gmail.com; andy.pulkowski@facebook.com; apulkowski@essentialsconsulting.com]
+  url_like_in_exposed_fields: 1
+    - http://cheap-rx-pharm. com [no email]
+  empty_display_name: 3
+    - (blank) [no email]
+    - (blank) [Do***@wvumedicine.org]
+    - (blank) [in***@ststephenschurch.net]
+  email_in_name_tokens: 0
+
+--- PROTECTED ---
+  Aaron Wharton: 1 ['Aaron Wharton [ab***@yahoo.com]']
+  Christopher Snyder: 1 ['Christopher Snyder [ch***@omnicell.com]']
+  Lindsay Sembrat: 0 []

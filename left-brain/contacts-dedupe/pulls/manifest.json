@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-23T02:12:00Z",
+  "created_local": "2026-11-22 21:12 EST",
+  "purpose": "Phase 1 INVENTORY ONLY for Robert's aggressive contacts clean/dedupe (ordered Nov 22, 2026). READ-ONLY pull; nothing deleted, merged, or edited on any device.",
+  "source": "device-data daemon store, paged pull (limit 200, offset paging, literal mode)",
+  "devices": [
+    {"device": "iPhone 17 Pro", "device_id": "82fd0b18-8708-47a6-95f2-b1779a433077", "stored_contact_count": 1420, "exported_rows": 1420, "unique_ids": 1420, "cache_sync_completed_utc": "2026-11-22T19:26:37Z", "cache_sync_completed_local": "2026-11-22 14:26:37 EST", "freshness": "FRESH (~6.5 h old at scan)", "pages_dir": "iphone-2026-11-22/", "pages": 8},
+    {"device": "iPad Pro 12.9 inch 5th Gen", "device_id": "8d0a9552-811f-4090-9b06-454c474a8b99", "stored_contact_count": 2444, "exported_rows": 2444, "unique_ids": 2444, "cache_sync_completed_utc": "2026-11-17T13:49:11Z", "cache_sync_completed_local": "2026-11-17 08:49:11 EST", "freshness": "STALE - 5 days old; iPad offline since Nov 17", "pages_dir": "ipad-2026-11-22/", "pages": 13}
+  ],
+  "verification": "Exported counts match device-data contacts status exactly (1420/1420, 2444/2444); zero cross-page duplicate IDs. iPhone live spot-check 02:05Z: all 100 live platformIds present in cache; first-3 IDs match cache order, one-position ordering drift by live index 2 (ABC Shark Tank) - minor live-vs-cache divergence.",
+  "checksums": "SHA256SUMS.txt",
+  "not_paired": "mini iPad and any second iPad are NOT paired with Muse - no data pulled for them. M1 MacBook contacts not pulled (no contacts source exposed here).",
+  "limits": [
+    "URL/website fields are NOT exposed by any contacts command - not scanned.",
+    "Cache has no addresses, organizations, job titles, birthdays, or notes.",
+    "Shared phone/email across different names is usually field contamination, not duplication."
+  ]
+}
