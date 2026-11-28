@@ -1,0 +1,55 @@
+{
+  "source": "Microsoft Outlook contacts (Microsoft 365, account pianomanuel@gmail.com)",
+  "pull_date_utc": "2026-11-23T02:06:42Z",
+  "total_contacts": 1330,
+  "duplicate_signals": {
+    "exact_same_display_name_groups": 1,
+    "exact_same_display_name_contacts": 3,
+    "same_first_last_token_groups": 25,
+    "same_first_last_token_contacts": 51,
+    "exact_same_content_name_plus_unpacked_emails_groups": 0,
+    "exact_same_content_contacts": 0,
+    "same_unpacked_email_across_different_names_groups": 156,
+    "same_unpacked_email_across_different_names_contacts": 339,
+    "same_phone_across_different_names_groups": null,
+    "same_phone_note": "NOT COMPUTABLE - the Outlook connector exposes no phone fields at all (0 of 1330 contacts returned any phone; get returns the same field set)."
+  },
+  "field_anomalies_contacts_affected": {
+    "digits_in_display_name": 7,
+    "display_name_is_email": 35,
+    "doubled_token_in_display_name": 23,
+    "empty_display_name": 3,
+    "no_email": 336,
+    "semicolon_packed_multi_address_in_one_email_value": 214,
+    "slash_in_display_name": 1,
+    "suffix_corruption_comit_comite": 3,
+    "truly_malformed_unpacked_email": 1,
+    "url_like_in_exposed_fields": 1,
+    "vcard_junk_in_email_value": 12
+  },
+  "field_coverage": {
+    "with_emails_raw_entries": 994,
+    "raw_email_strings": 994,
+    "unpacked_email_addresses": 1297,
+    "distinct_unpacked_addresses": 1114,
+    "with_phones_exposed": 0,
+    "with_organization": 1,
+    "with_title": 0,
+    "with_nonempty_notes": 0,
+    "with_given_name": 1326,
+    "with_family_name": 419,
+    "empty_display_name": 3
+  },
+  "protected_names": {
+    "Aaron Wharton": 1,
+    "Christopher Snyder": 1,
+    "Lindsay Sembrat": 0
+  },
+  "blockers_and_limits": [
+    "Phones: connector returns NO phone field for any contact (list and get agree). Same-phone duplicate signal cannot be computed; vCard junk / duplicate labels / same-number-under-multiple-labels / email-in-phone-field cannot be scanned.",
+    "URL/website fields: NOT exposed by the connector. Outlook URL removal remains Robert-only, by hand in the Contacts app / Outlook on the web. No URL field was scanned or claimed.",
+    "Emails: 214 contacts carry semicolon-packed multi-address strings in a single email value; analysis unpacked them. 12 contacts carry vCard junk (itemN.X-ABLabel) inside email values.",
+    "Notes/titles/addresses/birthdays: not exposed (notes always empty string; titles/addresses/birthdays absent). Empty-shell check (no phone+no email) cannot be completed - phones unknown.",
+    "No total_people returned by the connector; completeness verified by pagination to empty next_page_token (14 pages, 13x100 + 30) and 1330 unique resource_names."
+  ]
+}
