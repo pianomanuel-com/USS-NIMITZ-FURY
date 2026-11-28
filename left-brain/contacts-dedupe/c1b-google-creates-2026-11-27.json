@@ -1,0 +1,501 @@
+{
+ "generated": "2026-11-27T21:40:32Z",
+ "bucket": "C1b",
+ "creates": [
+  {
+   "group": "ABC Shark Tank",
+   "iphone_id": "6CBA56DF-62E2-45DD-88DE-4DA3D62F43FF",
+   "mac_id": "F7239416-6AD1-4726-908D-782A030B0793:ABPerson",
+   "name": "ABC Shark Tank",
+   "emails": [
+    "yNqOCLg.********@elevrus.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Advance auto",
+   "iphone_id": "099F96E7-C4FC-4FA1-8B8C-D1E10D72A2A3:ABPerson",
+   "mac_id": "35B59C20-A3AD-4F2A-92E1-278DCEB16ECD:ABPerson",
+   "name": "Advance auto",
+   "emails": [],
+   "phones": [
+    "+16465767818"
+   ]
+  },
+  {
+   "group": "Atomic Alex",
+   "iphone_id": "F6F9E241-BAF9-4748-9911-49FFA9F9825B",
+   "mac_id": "64EEB90B-86FF-43D8-9841-C0467134ECF4:ABPerson",
+   "name": "Atomic Alex",
+   "emails": [
+    "alex@atomic.chat"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Bill Balbach",
+   "iphone_id": "8AB7DDE9-33D2-4105-A4E8-8472FB457ECF",
+   "mac_id": "4A68A5B9-A1E5-4198-BE82-A787BCC84E8F:ABPerson",
+   "name": "Bill Balbach",
+   "emails": [
+    "bill@impactpittsburgh.com",
+    "thanks@impactpittsburgh.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Brandy Riggs",
+   "iphone_id": "36EF7A0C-DB41-42C5-9BF0-8890ABF8B428",
+   "mac_id": "A3590296-0003-4692-8767-D305E941AA9C:ABPerson",
+   "name": "Brandy Riggs",
+   "emails": [
+    "brandyriggs@ethnographische.stationnational.boutique"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Canvas Prints Discount",
+   "iphone_id": "C307D77E-F9EF-471A-AAB6-63D89A02A3B6",
+   "mac_id": "C3017245-992E-494F-A639-EDD2FA22AE94:ABPerson",
+   "name": "Canvas Prints Discount",
+   "emails": [
+    "QT4Mqu5****@ihindia.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Chelsea with IFTTT",
+   "iphone_id": "7076BA75-BF67-490F-A447-1C57F6E960C0",
+   "mac_id": "5E6289D4-B933-4AB3-ABE4-1F8A01543F84:ABPerson",
+   "name": "Chelsea with IFTTT",
+   "emails": [
+    "chelsea.c@ifttt.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Ciari Guitars",
+   "iphone_id": "F09AF407-32F5-4597-BD71-352C5788F1D7",
+   "mac_id": "A4F6D870-8A9A-48A5-A6E2-01EE8BCF1584:ABPerson",
+   "name": "Ciari Guitars",
+   "emails": [
+    "hello@ciariguitars.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Cinemark.com",
+   "iphone_id": "7A114195-0B6C-4E28-A1F7-4661D67472BE",
+   "mac_id": "F2A638A3-A9F4-4781-A82E-37EB47DECB37:ABPerson",
+   "name": "Cinemark.com",
+   "emails": [
+    "cinemark@info.cinemark.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "CLIP STUDIO",
+   "iphone_id": "76080FCF-3014-4FDC-8309-66E86B450421",
+   "mac_id": "D85A0BE2-630B-490A-ACE9-25F7EFC2E04F:ABPerson",
+   "name": "CLIP STUDIO",
+   "emails": [
+    "no-reply@clip-studio.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "CVS.com",
+   "iphone_id": "9287DB42-1E46-4854-A3BD-7C92417AFD47",
+   "mac_id": "60C439EE-6737-4BA0-A40C-502E3A30C609:ABPerson",
+   "name": "CVS.com",
+   "emails": [
+    "CVS.com@CVSHealth.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Debby Frantti",
+   "iphone_id": "6403E3B3-D634-432A-9CC0-5A3722D3DCF0",
+   "mac_id": "722C76B1-AE94-40BF-BE64-CAEFE05AA1C4:ABPerson",
+   "name": "Debby Frantti",
+   "emails": [
+    "dfrantti@ststephenschurch.net"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Dementia News",
+   "iphone_id": "2B9FA8FC-88B6-4C63-964C-FB0F64AB31F6",
+   "mac_id": "A68B1C71-CB78-411A-92E2-D08DCE6E3236:ABPerson",
+   "name": "Dementia News",
+   "emails": [
+    "sJdtAoD****@ihindia.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Dementia Program",
+   "iphone_id": "DBFF5A54-A861-45BF-833D-807AD9E0EFFE",
+   "mac_id": "ADE11494-1C5D-4CFA-970F-657E13088EBE:ABPerson",
+   "name": "Dementia Program",
+   "emails": [
+    "fyb0TuM****@ihindia.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Donna Nguyen",
+   "iphone_id": "F85717C8-FE92-458B-A95F-72D21D9E1733",
+   "mac_id": "38A5A21C-CE98-4E72-B502-979284184F22:ABPerson",
+   "name": "Donna Nguyen",
+   "emails": [
+    "donna.n@insidercondos.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Donner Music",
+   "iphone_id": "EEA3C8C7-F38A-43AC-94FC-8B1DC49B5B3E",
+   "mac_id": "C8AA0B59-9724-49CF-87D2-F746C703205F:ABPerson",
+   "name": "Donner Music",
+   "emails": [
+    "service@donnerdeal.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "eInkPads.com",
+   "iphone_id": "CCFACD4E-0C4C-4F5C-80A2-70CD1B26F182",
+   "mac_id": "B7830355-DB31-44BF-AF2A-3CF12D4508E9:ABPerson",
+   "name": "eInkPads.com",
+   "emails": [
+    "sales@einkpads.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Eliora Roei",
+   "iphone_id": "9F8E2F86-2A55-4BEF-B4F2-89DA4FF961DC",
+   "mac_id": "E4B97447-45E4-4291-899E-408B05875E81:ABPerson",
+   "name": "Eliora Roei",
+   "emails": [
+    "elioraroei@barrydale.roje.com.br"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Elvis Agard",
+   "iphone_id": "75A63CA3-C532-4C5A-A5EA-ABBDE32A7C70",
+   "mac_id": "9367749A-C490-407A-A75F-125A4720C65A:ABPerson",
+   "name": "Elvis Agard",
+   "emails": [
+    "agardelvis4@gmail.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Find My",
+   "iphone_id": "145D175C-0813-42AE-8D9B-ED4B2E8E083C",
+   "mac_id": "EDD2A330-11F2-40BD-9089-DA26876B0302:ABPerson",
+   "name": "Find My",
+   "emails": [
+    "noreply@email.apple.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Flickr Mail",
+   "iphone_id": "7438AF45-DC72-4833-841D-CAFDF604FE0F",
+   "mac_id": "72690364-6075-4C6A-A223-3CCF4BCBBCB4:ABPerson",
+   "name": "Flickr Mail",
+   "emails": [
+    "flickrteam@arrow.flickr.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "FOX One",
+   "iphone_id": "014C6F79-4D6A-434B-B499-3F6D81D7332E",
+   "mac_id": "97CAD028-D594-45B2-B9C5-2D25E4824D64:ABPerson",
+   "name": "FOX One",
+   "emails": [
+    "email@ses.fox.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Grok xAI",
+   "iphone_id": "F9CFF08D-40F1-4877-B634-6C1EC3AB0739",
+   "mac_id": "A6B24392-7181-45FD-9A53-41D28BB2EAF1:ABPerson",
+   "name": "Grok xAI",
+   "emails": [
+    "receipts+acct_1PksddHJohyvID2c@stripe.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Julia Morgan",
+   "iphone_id": "A02871BD-6B75-4AD6-A9F4-755C3CAA6327",
+   "mac_id": "80BF35A8-06BF-4575-8B4A-98A88686FBD9:ABPerson",
+   "name": "Julia Morgan",
+   "emails": [
+    "julia.morgan@smartbear.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Karmveer Gothwal",
+   "iphone_id": "403FF541-86E8-4038-93AC-8C8CBD414956",
+   "mac_id": "764CACF2-53FE-4293-AC97-C8503FB0182C:ABPerson",
+   "name": "Karmveer Gothwal",
+   "emails": [
+    "Karmveer.Gothwal@talentburst.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Karthika R",
+   "iphone_id": "D5DF87ED-16B5-4A4E-86DB-10944CC692BE",
+   "mac_id": "8B250277-FB66-4EA3-8CD3-20399E987CA0:ABPerson",
+   "name": "Karthika R",
+   "emails": [
+    "karthika.r@vdartinc.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Manus Team",
+   "iphone_id": "B9FAD799-FDA2-4AD9-B0CE-9727A95BD0D4",
+   "mac_id": "83A5A4B1-8655-406B-B422-E306CCA2E73F:ABPerson",
+   "name": "Manus Team",
+   "emails": [
+    "noreply@mail.manus.im"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Marc Jovani",
+   "iphone_id": "17F04F79-9ABA-4CF4-852B-CE61D287235E",
+   "mac_id": "FF817C1B-107B-44D2-81D1-FAA267C52C8C:ABPerson",
+   "name": "Marc Jovani",
+   "emails": [
+    "marc@cinematiccomposing.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Matt from Motion",
+   "iphone_id": "31D11664-F883-4914-BF71-438B1EFE277D",
+   "mac_id": "54DFBA31-C957-40FA-8CEB-A4C4D5BAEA48:ABPerson",
+   "name": "Matt from Motion",
+   "emails": [
+    "matt@updates.motion.dev"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Mobbin Team",
+   "iphone_id": "C38C9487-3082-4912-8A35-F83ADA75D08E",
+   "mac_id": "B4C87B90-A4A9-4C25-9BA5-701A03D4DB25:ABPerson",
+   "name": "Mobbin Team",
+   "emails": [
+    "team@mobbin.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Mr j Robert Manuel IV",
+   "iphone_id": "2A1F9FD1-88EE-4981-B4F9-8D4B769AC946",
+   "mac_id": "D84645D0-B51A-4214-BCF0-D85E4E312726:ABPerson",
+   "name": "Mr j Robert Manuel IV",
+   "emails": [
+    "pianomanuel@gmail.com",
+    "pianomanuel@hotmail.com",
+    "pianomanuel@icloud.com"
+   ],
+   "phones": [
+    "(724) 272-1175"
+   ]
+  },
+  {
+   "group": "MyChart-Deals",
+   "iphone_id": "8746971E-B442-4F3C-BCEE-61542C32F766",
+   "mac_id": "B809CD90-7083-4D12-BF38-517E8696A0FE:ABPerson",
+   "name": "MyChart-Deals",
+   "emails": [
+    "YTMVMNqz@pgzRvSzpG.us"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Nest Home Report",
+   "iphone_id": "4971E69F-1FE6-4D66-BD89-0193A82E1A9F",
+   "mac_id": "E00D64DC-A63F-4F15-AE85-2499AC38B686:ABPerson",
+   "name": "Nest Home Report",
+   "emails": [
+    "account@nest.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Nextdoor Local News",
+   "iphone_id": "F2859028-0B1A-4AB4-BB7B-AD4E7EBA393C",
+   "mac_id": "599B70F4-E795-4831-877D-623057E27F60:ABPerson",
+   "name": "Nextdoor Local News",
+   "emails": [
+    "no-reply@rs.email.nextdoor.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Phyllis via Messenger",
+   "iphone_id": "8AF65B03-92B7-4316-A9AA-371215D71F50",
+   "mac_id": "5DC92265-7FD7-463E-A0EA-3E4038550476:ABPerson",
+   "name": "Phyllis via Messenger",
+   "emails": [
+    "messages@facebookmail.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Planning Center",
+   "iphone_id": "B87A6535-A185-46B9-9162-870E20F91458",
+   "mac_id": "39D072B7-BBBA-4C30-8A0C-424C8E9327F3:ABPerson",
+   "name": "Planning Center",
+   "emails": [],
+   "phones": [
+    "+18317775411"
+   ]
+  },
+  {
+   "group": "Playback Beta",
+   "iphone_id": "FB00ED37-0FCB-4C32-9746-12E0CCCDF3C8",
+   "mac_id": "24B0717D-2540-46B7-84C6-77BE44E8B5C2:ABPerson",
+   "name": "Playback Beta",
+   "emails": [
+    "playbackbeta@multitracks.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Read Assistant",
+   "iphone_id": "530D0117-AC91-4EBA-A0D2-E0C18AE45592",
+   "mac_id": "B1CA316A-FA83-4709-8E96-95EC7467FB4C:ABPerson",
+   "name": "Read Assistant",
+   "emails": [
+    "executiveassistant@e.read.ai"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Rebecca Godlove",
+   "iphone_id": "201A5F6D-B274-4253-916F-708E6AC11AEE",
+   "mac_id": "1F750CFC-95C8-4C23-8FA3-1AC0F3E8E5B9:ABPerson",
+   "name": "Rebecca Godlove",
+   "emails": [
+    "rgodlove@impactschoolofthearts.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Robert via SpaceXAI",
+   "iphone_id": "85DED50B-15D7-47AB-B679-BBE0E5C92A22",
+   "mac_id": "CCC7C103-E81A-4619-A156-1273F5F9736D:ABPerson",
+   "name": "Robert via SpaceXAI",
+   "emails": [
+    "updates@email.grok.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Rodgon Art Academy",
+   "iphone_id": "3EB5C952-1DC1-4427-816D-30ED90699F56",
+   "mac_id": "B59E78E2-E426-4CD0-AA54-2375BE1D910A:ABPerson",
+   "name": "Rodgon Art Academy",
+   "emails": [
+    "rodgonartacademy@h.kajabimail.net"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Spitfire Audio",
+   "iphone_id": "7FBC702E-201A-4AEA-9AA2-8B91AE5C2846",
+   "mac_id": "F2F3C468-5AE6-4658-A36F-627D856AB787:ABPerson",
+   "name": "Spitfire Audio",
+   "emails": [
+    "do_not_reply@spitfireaudio.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "St. Stephen's Church",
+   "iphone_id": "014BB304-12AA-4459-8605-9ABD1CDAF16F",
+   "mac_id": "D410ECDF-E28B-44B9-8B23-7EEE69C8D88C:ABPerson",
+   "name": "St. Stephen's Church",
+   "emails": [
+    "kharrington-ststephenschurch.net@shared1.ccsend.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Sugar Balance",
+   "iphone_id": "E1CDE232-2150-4387-8D81-B84B5EF274AD",
+   "mac_id": "CC382F28-B520-486D-BE94-3FBDC6CD40BD:ABPerson",
+   "name": "Sugar Balance",
+   "emails": [
+    "S59nHC8****@ihindia.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Tractor-Supply",
+   "iphone_id": "5479D729-D36C-4CE9-B825-6A4513791ACA",
+   "mac_id": "A8637297-7FF2-4827-933E-0BC68196ED42:ABPerson",
+   "name": "Tractor-Supply",
+   "emails": [
+    "XnGqIECO@cdFzmGinj.us"
+   ],
+   "phones": []
+  },
+  {
+   "group": "USS-NIMITZ-FURY",
+   "iphone_id": "C463E270-9C50-4324-902D-4F1294AF18B2",
+   "mac_id": "E6085971-62EE-4434-BB50-B29549A1E3F6:ABPerson",
+   "name": "USS-NIMITZ-FURY",
+   "emails": [
+    "noreply@github.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "WIRED Daily",
+   "iphone_id": "5A763A37-0E56-4C05-8191-70E3A03E35D1",
+   "mac_id": "3C0CA20B-CC86-425B-94A0-347202C5E0C7:ABPerson",
+   "name": "WIRED Daily",
+   "emails": [
+    "wired@newsletters.wired.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Wix.com",
+   "iphone_id": "83139473-E680-4172-BED9-2343FB3DCC1B",
+   "mac_id": "33CC9204-DE09-411A-8277-B98B4DF2A068:ABPerson",
+   "name": "Wix.com",
+   "emails": [
+    "wix-team@notification.wix.com"
+   ],
+   "phones": []
+  },
+  {
+   "group": "Yogesh Singh",
+   "iphone_id": "29E94505-7895-4AE0-83A2-80AE1ADCBF87",
+   "mac_id": "84B8C747-536C-4110-92A0-0F797C234829:ABPerson",
+   "name": "Yogesh Singh",
+   "emails": [
+    "Yogesh.Singh@AxiomGlobal.com"
+   ],
+   "phones": []
+  }
+ ]
+}

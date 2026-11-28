@@ -1,0 +1,639 @@
+{
+ "bucket": "C1b",
+ "stage": "complete-partial",
+ "groups": [
+  {
+   "group": "Advance auto",
+   "iphone_id": "099F96E7-C4FC-4FA1-8B8C-D1E10D72A2A3:ABPerson",
+   "mac_id": "35B59C20-A3AD-4F2A-92E1-278DCEB16ECD:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c1068235905985196",
+   "google_emails": [],
+   "google_phones": [
+    "+16465767818"
+   ],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Atomic Alex",
+   "iphone_id": "F6F9E241-BAF9-4748-9911-49FFA9F9825B",
+   "mac_id": "64EEB90B-86FF-43D8-9841-C0467134ECF4:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c1432629785389260347",
+   "google_emails": [
+    "alex@atomic.chat"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Bill Balbach",
+   "iphone_id": "8AB7DDE9-33D2-4105-A4E8-8472FB457ECF",
+   "mac_id": "4A68A5B9-A1E5-4198-BE82-A787BCC84E8F:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c1732148894624425481",
+   "google_emails": [
+    "bill@impactpittsburgh.com",
+    "thanks@impactpittsburgh.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Brandy Riggs",
+   "iphone_id": "36EF7A0C-DB41-42C5-9BF0-8890ABF8B428",
+   "mac_id": "A3590296-0003-4692-8767-D305E941AA9C:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c3375987059580730376",
+   "google_emails": [
+    "brandyriggs@ethnographische.stationnational.boutique"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Chelsea with IFTTT",
+   "iphone_id": "7076BA75-BF67-490F-A447-1C57F6E960C0",
+   "mac_id": "5E6289D4-B933-4AB3-ABE4-1F8A01543F84:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5232438333450283995",
+   "google_emails": [
+    "chelsea.c@ifttt.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Ciari Guitars",
+   "iphone_id": "F09AF407-32F5-4597-BD71-352C5788F1D7",
+   "mac_id": "A4F6D870-8A9A-48A5-A6E2-01EE8BCF1584:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c3086183458418912411",
+   "google_emails": [
+    "hello@ciariguitars.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Cinemark.com",
+   "iphone_id": "7A114195-0B6C-4E28-A1F7-4661D67472BE",
+   "mac_id": "F2A638A3-A9F4-4781-A82E-37EB47DECB37:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5969160632090759451",
+   "google_emails": [
+    "cinemark@info.cinemark.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "CLIP STUDIO",
+   "iphone_id": "76080FCF-3014-4FDC-8309-66E86B450421",
+   "mac_id": "D85A0BE2-630B-490A-ACE9-25F7EFC2E04F:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c2224854703006377640",
+   "google_emails": [
+    "no-reply@clip-studio.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "CVS.com",
+   "iphone_id": "9287DB42-1E46-4854-A3BD-7C92417AFD47",
+   "mac_id": "60C439EE-6737-4BA0-A40C-502E3A30C609:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c6947026586201396001",
+   "google_emails": [
+    "CVS.com@CVSHealth.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Debby Frantti",
+   "iphone_id": "6403E3B3-D634-432A-9CC0-5A3722D3DCF0",
+   "mac_id": "722C76B1-AE94-40BF-BE64-CAEFE05AA1C4:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c1897504368880645241",
+   "google_emails": [
+    "dfrantti@ststephenschurch.net"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Donna Nguyen",
+   "iphone_id": "F85717C8-FE92-458B-A95F-72D21D9E1733",
+   "mac_id": "38A5A21C-CE98-4E72-B502-979284184F22:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c7146835925201703112",
+   "google_emails": [
+    "donna.n@insidercondos.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Donner Music",
+   "iphone_id": "EEA3C8C7-F38A-43AC-94FC-8B1DC49B5B3E",
+   "mac_id": "C8AA0B59-9724-49CF-87D2-F746C703205F:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c7569193018956312837",
+   "google_emails": [
+    "service@donnerdeal.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "eInkPads.com",
+   "iphone_id": "CCFACD4E-0C4C-4F5C-80A2-70CD1B26F182",
+   "mac_id": "B7830355-DB31-44BF-AF2A-3CF12D4508E9:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c7315998441185071480",
+   "google_emails": [
+    "sales@einkpads.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Eliora Roei",
+   "iphone_id": "9F8E2F86-2A55-4BEF-B4F2-89DA4FF961DC",
+   "mac_id": "E4B97447-45E4-4291-899E-408B05875E81:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c603706852486956241",
+   "google_emails": [
+    "elioraroei@barrydale.roje.com.br"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Elvis Agard",
+   "iphone_id": "75A63CA3-C532-4C5A-A5EA-ABBDE32A7C70",
+   "mac_id": "9367749A-C490-407A-A75F-125A4720C65A:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c798569654076957011",
+   "google_emails": [
+    "agardelvis4@gmail.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Find My",
+   "iphone_id": "145D175C-0813-42AE-8D9B-ED4B2E8E083C",
+   "mac_id": "EDD2A330-11F2-40BD-9089-DA26876B0302:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c8792421692913100526",
+   "google_emails": [
+    "noreply@email.apple.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Flickr Mail",
+   "iphone_id": "7438AF45-DC72-4833-841D-CAFDF604FE0F",
+   "mac_id": "72690364-6075-4C6A-A223-3CCF4BCBBCB4:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c4680518360710729455",
+   "google_emails": [
+    "flickrteam@arrow.flickr.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "FOX One",
+   "iphone_id": "014C6F79-4D6A-434B-B499-3F6D81D7332E",
+   "mac_id": "97CAD028-D594-45B2-B9C5-2D25E4824D64:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c2573542084716238383",
+   "google_emails": [
+    "email@ses.fox.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Grok xAI",
+   "iphone_id": "F9CFF08D-40F1-4877-B634-6C1EC3AB0739",
+   "mac_id": "A6B24392-7181-45FD-9A53-41D28BB2EAF1:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c7858322975997385803",
+   "google_emails": [
+    "receipts+acct_1PksddHJohyvID2c@stripe.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Julia Morgan",
+   "iphone_id": "A02871BD-6B75-4AD6-A9F4-755C3CAA6327",
+   "mac_id": "80BF35A8-06BF-4575-8B4A-98A88686FBD9:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5864942404574257343",
+   "google_emails": [
+    "julia.morgan@smartbear.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Karmveer Gothwal",
+   "iphone_id": "403FF541-86E8-4038-93AC-8C8CBD414956",
+   "mac_id": "764CACF2-53FE-4293-AC97-C8503FB0182C:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c3164336512911546595",
+   "google_emails": [
+    "Karmveer.Gothwal@talentburst.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Karthika R",
+   "iphone_id": "D5DF87ED-16B5-4A4E-86DB-10944CC692BE",
+   "mac_id": "8B250277-FB66-4EA3-8CD3-20399E987CA0:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5029702706503445305",
+   "google_emails": [
+    "karthika.r@vdartinc.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Manus Team",
+   "iphone_id": "B9FAD799-FDA2-4AD9-B0CE-9727A95BD0D4",
+   "mac_id": "83A5A4B1-8655-406B-B422-E306CCA2E73F:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c2005252043869915100",
+   "google_emails": [
+    "noreply@mail.manus.im"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Marc Jovani",
+   "iphone_id": "17F04F79-9ABA-4CF4-852B-CE61D287235E",
+   "mac_id": "FF817C1B-107B-44D2-81D1-FAA267C52C8C:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5649134926546479136",
+   "google_emails": [
+    "marc@cinematiccomposing.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Matt from Motion",
+   "iphone_id": "31D11664-F883-4914-BF71-438B1EFE277D",
+   "mac_id": "54DFBA31-C957-40FA-8CEB-A4C4D5BAEA48:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c2408765361521793620",
+   "google_emails": [
+    "matt@updates.motion.dev"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Mobbin Team",
+   "iphone_id": "C38C9487-3082-4912-8A35-F83ADA75D08E",
+   "mac_id": "B4C87B90-A4A9-4C25-9BA5-701A03D4DB25:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c4144943654798072049",
+   "google_emails": [
+    "team@mobbin.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Mr j Robert Manuel IV",
+   "iphone_id": "2A1F9FD1-88EE-4981-B4F9-8D4B769AC946",
+   "mac_id": "D84645D0-B51A-4214-BCF0-D85E4E312726:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c6872995343053461839",
+   "google_emails": [
+    "pianomanuel@gmail.com",
+    "pianomanuel@hotmail.com",
+    "pianomanuel@icloud.com"
+   ],
+   "google_phones": [
+    "(724) 272-1175"
+   ],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "MyChart-Deals",
+   "iphone_id": "8746971E-B442-4F3C-BCEE-61542C32F766",
+   "mac_id": "B809CD90-7083-4D12-BF38-517E8696A0FE:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c6089164917477433671",
+   "google_emails": [
+    "YTMVMNqz@pgzRvSzpG.us"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Nest Home Report",
+   "iphone_id": "4971E69F-1FE6-4D66-BD89-0193A82E1A9F",
+   "mac_id": "E00D64DC-A63F-4F15-AE85-2499AC38B686:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c8835990700242802711",
+   "google_emails": [
+    "account@nest.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Nextdoor Local News",
+   "iphone_id": "F2859028-0B1A-4AB4-BB7B-AD4E7EBA393C",
+   "mac_id": "599B70F4-E795-4831-877D-623057E27F60:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c2334564791402704837",
+   "google_emails": [
+    "no-reply@rs.email.nextdoor.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Phyllis via Messenger",
+   "iphone_id": "8AF65B03-92B7-4316-A9AA-371215D71F50",
+   "mac_id": "5DC92265-7FD7-463E-A0EA-3E4038550476:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5737125691758582195",
+   "google_emails": [
+    "messages@facebookmail.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Planning Center",
+   "iphone_id": "B87A6535-A185-46B9-9162-870E20F91458",
+   "mac_id": "39D072B7-BBBA-4C30-8A0C-424C8E9327F3:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c6301159950462638873",
+   "google_emails": [],
+   "google_phones": [
+    "+18317775411"
+   ],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Playback Beta",
+   "iphone_id": "FB00ED37-0FCB-4C32-9746-12E0CCCDF3C8",
+   "mac_id": "24B0717D-2540-46B7-84C6-77BE44E8B5C2:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c3966477350451685453",
+   "google_emails": [
+    "playbackbeta@multitracks.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Read Assistant",
+   "iphone_id": "530D0117-AC91-4EBA-A0D2-E0C18AE45592",
+   "mac_id": "B1CA316A-FA83-4709-8E96-95EC7467FB4C:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c580801392549636220",
+   "google_emails": [
+    "executiveassistant@e.read.ai"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Rebecca Godlove",
+   "iphone_id": "201A5F6D-B274-4253-916F-708E6AC11AEE",
+   "mac_id": "1F750CFC-95C8-4C23-8FA3-1AC0F3E8E5B9:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c1332160422203204406",
+   "google_emails": [
+    "rgodlove@impactschoolofthearts.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Robert via SpaceXAI",
+   "iphone_id": "85DED50B-15D7-47AB-B679-BBE0E5C92A22",
+   "mac_id": "CCC7C103-E81A-4619-A156-1273F5F9736D:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5908040253949998006",
+   "google_emails": [
+    "updates@email.grok.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Rodgon Art Academy",
+   "iphone_id": "3EB5C952-1DC1-4427-816D-30ED90699F56",
+   "mac_id": "B59E78E2-E426-4CD0-AA54-2375BE1D910A:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c5395939167713163648",
+   "google_emails": [
+    "rodgonartacademy@h.kajabimail.net"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Spitfire Audio",
+   "iphone_id": "7FBC702E-201A-4AEA-9AA2-8B91AE5C2846",
+   "mac_id": "F2F3C468-5AE6-4658-A36F-627D856AB787:ABPerson",
+   "google_create": "verified",
+   "google_resource": "people/c992315729677315610",
+   "google_emails": [
+    "do_not_reply@spitfireaudio.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "St. Stephen's Church",
+   "iphone_id": "014BB304-12AA-4459-8605-9ABD1CDAF16F",
+   "mac_id": "D410ECDF-E28B-44B9-8B23-7EEE69C8D88C:ABPerson",
+   "google_create": "verified",
+   "error": "{'ok': False, 'raw': '', 'stderr': 'Error: privsep transport failed\\n\\nCaused by:\\n    0: send client fds to trampoline via SCM_RIGHTS\\n    1: write fd count prefix\\n    2: Broken pipe (os error 32)\\n'}",
+   "google_resource": "people/c702933118963072571",
+   "google_emails": [
+    "kharrington-ststephenschurch.net@shared1.ccsend.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Tractor-Supply",
+   "iphone_id": "5479D729-D36C-4CE9-B825-6A4513791ACA",
+   "mac_id": "A8637297-7FF2-4827-933E-0BC68196ED42:ABPerson",
+   "google_create": "verified",
+   "error": "{'ok': False, 'raw': '', 'stderr': 'Error: privsep transport failed\\n\\nCaused by:\\n    0: read envelope from privsep socket\\n    1: Connection reset by peer (os error 104)\\n'}",
+   "google_resource": "people/c7839295441963748909",
+   "google_emails": [
+    "XnGqIECO@cdFzmGinj.us"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "USS-NIMITZ-FURY",
+   "iphone_id": "C463E270-9C50-4324-902D-4F1294AF18B2",
+   "mac_id": "E6085971-62EE-4434-BB50-B29549A1E3F6:ABPerson",
+   "google_create": "verified",
+   "error": "{'ok': False, 'raw': '', 'stderr': 'Error: privsep transport failed\\n\\nCaused by:\\n    0: read envelope from privsep socket\\n    1: Connection reset by peer (os error 104)\\n'}",
+   "google_resource": "people/c6015280355983556299",
+   "google_emails": [
+    "noreply@github.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "WIRED Daily",
+   "iphone_id": "5A763A37-0E56-4C05-8191-70E3A03E35D1",
+   "mac_id": "3C0CA20B-CC86-425B-94A0-347202C5E0C7:ABPerson",
+   "google_create": "verified",
+   "error": "{'ok': False, 'raw': '', 'stderr': 'Error: privsep transport failed\\n\\nCaused by:\\n    0: read envelope from privsep socket\\n    1: Connection reset by peer (os error 104)\\n'}",
+   "google_resource": "people/c549067994426869216",
+   "google_emails": [
+    "wired@newsletters.wired.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Wix.com",
+   "iphone_id": "83139473-E680-4172-BED9-2343FB3DCC1B",
+   "mac_id": "33CC9204-DE09-411A-8277-B98B4DF2A068:ABPerson",
+   "google_create": "verified",
+   "error": "{'ok': False, 'raw': '', 'stderr': 'Error: privsep transport failed\\n\\nCaused by:\\n    0: send client fds to trampoline via SCM_RIGHTS\\n    1: write fd count prefix\\n    2: Broken pipe (os error 32)\\n'}",
+   "google_resource": "people/c4212287311770285318",
+   "google_emails": [
+    "wix-team@notification.wix.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "Yogesh Singh",
+   "iphone_id": "29E94505-7895-4AE0-83A2-80AE1ADCBF87",
+   "mac_id": "84B8C747-536C-4110-92A0-0F797C234829:ABPerson",
+   "google_create": "verified",
+   "error": "{'ok': False, 'raw': '', 'stderr': 'Error: privsep transport failed\\n\\nCaused by:\\n    0: send client fds to trampoline via SCM_RIGHTS\\n    1: write fd count prefix\\n    2: Broken pipe (os error 32)\\n'}",
+   "google_resource": "people/c116094112921494753",
+   "google_emails": [
+    "Yogesh.Singh@AxiomGlobal.com"
+   ],
+   "google_phones": [],
+   "iphone_delete": "deleted-verified",
+   "mac_delete": "PENDING \u2014 Macintosh HD offline since Nov 25, 2026; delete when Mac is online"
+  },
+  {
+   "group": "ABC Shark Tank",
+   "iphone_id": "6CBA56DF-62E2-45DD-88DE-4DA3D62F43FF",
+   "mac_id": "F7239416-6AD1-4726-908D-782A030B0793:ABPerson",
+   "google_create": "SKIPPED \u2014 email masked with ******** in Nov 22 pulls AND live iPhone read; real value unrecoverable via available tools",
+   "iphone_delete": "not attempted",
+   "mac_delete": "not attempted"
+  },
+  {
+   "group": "Canvas Prints Discount",
+   "iphone_id": "C307D77E-F9EF-471A-AAB6-63D89A02A3B6",
+   "mac_id": "C3017245-992E-494F-A639-EDD2FA22AE94:ABPerson",
+   "google_create": "SKIPPED \u2014 email masked with ******** in Nov 22 pulls AND live iPhone read; real value unrecoverable via available tools",
+   "iphone_delete": "not attempted",
+   "mac_delete": "not attempted"
+  },
+  {
+   "group": "Dementia News",
+   "iphone_id": "2B9FA8FC-88B6-4C63-964C-FB0F64AB31F6",
+   "mac_id": "A68B1C71-CB78-411A-92E2-D08DCE6E3236:ABPerson",
+   "google_create": "SKIPPED \u2014 email masked with ******** in Nov 22 pulls AND live iPhone read; real value unrecoverable via available tools",
+   "iphone_delete": "not attempted",
+   "mac_delete": "not attempted"
+  },
+  {
+   "group": "Dementia Program",
+   "iphone_id": "DBFF5A54-A861-45BF-833D-807AD9E0EFFE",
+   "mac_id": "ADE11494-1C5D-4CFA-970F-657E13088EBE:ABPerson",
+   "google_create": "SKIPPED \u2014 email masked with ******** in Nov 22 pulls AND live iPhone read; real value unrecoverable via available tools",
+   "iphone_delete": "not attempted",
+   "mac_delete": "not attempted"
+  },
+  {
+   "group": "Sugar Balance",
+   "iphone_id": "E1CDE232-2150-4387-8D81-B84B5EF274AD",
+   "mac_id": "CC382F28-B520-486D-BE94-3FBDC6CD40BD:ABPerson",
+   "google_create": "SKIPPED \u2014 email masked with ******** in Nov 22 pulls AND live iPhone read; real value unrecoverable via available tools",
+   "iphone_delete": "not attempted",
+   "mac_delete": "not attempted"
+  }
+ ],
+ "summary": {
+  "google_created_verified": 44,
+  "iphone_deleted_verified": 44,
+  "mac_deleted": 0,
+  "mac_pending": 44,
+  "skipped_masked_email": 5,
+  "c2_untouched": 1031,
+  "c3_untouched": 150,
+  "c1a_untouched": 0
+ }
+}
