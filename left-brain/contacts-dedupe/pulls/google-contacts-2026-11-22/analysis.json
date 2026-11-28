@@ -1,0 +1,749 @@
+{
+  "summary": {
+    "total": 1329,
+    "exact_same_name": {
+      "groups": 0,
+      "contacts_involved": 0,
+      "size_histogram": {}
+    },
+    "same_first_last_tokens": {
+      "groups": 29,
+      "contacts_involved": 59,
+      "size_histogram": {
+        "2": 28,
+        "3": 1
+      }
+    },
+    "exact_same_content": {
+      "groups": 0,
+      "contacts_involved": 0,
+      "size_histogram": {}
+    },
+    "same_phone_diff_contacts": {
+      "groups": 47,
+      "contacts_involved": 98,
+      "size_histogram": {
+        "2": 43,
+        "3": 4
+      }
+    },
+    "same_email_diff_contacts": {
+      "groups": 41,
+      "contacts_involved": 84,
+      "size_histogram": {
+        "2": 39,
+        "3": 2
+      }
+    }
+  },
+  "anomalies": {
+    "empty_display_name": 3,
+    "vcard_junk_in_phone": 139,
+    "short_or_nonphone_value": 126,
+    "no_phone_no_email": 102,
+    "doubled_name_token": 24,
+    "display_name_is_email": 35,
+    "digits_in_display_name": 7,
+    "slash_in_display_name": 1
+  },
+  "anomaly_examples": {
+    "empty_display_name": [
+      {
+        "resourceName": "people/c9218939237992984392",
+        "display": "",
+        "example": "people/c9218939237992984392"
+      },
+      {
+        "resourceName": "people/c5607445236158922206",
+        "display": "",
+        "example": "people/c5607445236158922206"
+      },
+      {
+        "resourceName": "people/c8878032694195360277",
+        "display": "",
+        "example": "people/c8878032694195360277"
+      }
+    ],
+    "vcard_junk_in_phone": [
+      {
+        "resourceName": "people/c6471839513587520506",
+        "display": "Austin Zimmerman",
+        "example": "(724) 814-1936; (724)\u201a\u00c4\u2020814-1936item1.X-ABLabel:home"
+      },
+      {
+        "resourceName": "people/c1291564163832384512",
+        "display": "Sara Locy",
+        "example": "+17248201846; +17248201846item2.X-ABLabel:other"
+      },
+      {
+        "resourceName": "people/c895563714509790027",
+        "display": "MD David Provenzano",
+        "example": "412.221.7640item1.X-ABLabel:work; +14122217640"
+      },
+      {
+        "resourceName": "people/c741401994534203365",
+        "display": "First Baptist Church Of Pittsburgh",
+        "example": "+1 (412) 621-0500item1.X-ABLabel:home; +14126210500"
+      },
+      {
+        "resourceName": "people/c892952610632387797",
+        "display": "CleverWare Stand Up Call In",
+        "example": "1 (516) 422-8999,,7520,7520; 1 (516) 422-8999\\,\\,7520\\,7520item1.X-ABLabel:other"
+      }
+    ],
+    "short_or_nonphone_value": [
+      {
+        "resourceName": "people/c6471839513587520506",
+        "display": "Austin Zimmerman",
+        "example": "(724) 814-1936; (724)\u201a\u00c4\u2020814-1936item1.X-ABLabel:home"
+      },
+      {
+        "resourceName": "people/c1291564163832384512",
+        "display": "Sara Locy",
+        "example": "+17248201846; +17248201846item2.X-ABLabel:other"
+      },
+      {
+        "resourceName": "people/c895563714509790027",
+        "display": "MD David Provenzano",
+        "example": "412.221.7640item1.X-ABLabel:work; +14122217640"
+      },
+      {
+        "resourceName": "people/c741401994534203365",
+        "display": "First Baptist Church Of Pittsburgh",
+        "example": "+1 (412) 621-0500item1.X-ABLabel:home; +14126210500"
+      },
+      {
+        "resourceName": "people/c8923391571155202421",
+        "display": "Mark Webb",
+        "example": "+17247418072; (724) 709-3841 - ADM On-Call only"
+      }
+    ],
+    "no_phone_no_email": [
+      {
+        "resourceName": "people/c8215659431974843122",
+        "display": "Jim Cunningham\\\\\\, CPA",
+        "example": "Jim Cunningham\\\\\\, CPA"
+      },
+      {
+        "resourceName": "people/c7347011474675196175",
+        "display": "Bryan Jamison",
+        "example": "Bryan Jamison"
+      },
+      {
+        "resourceName": "people/c2389720791672595911",
+        "display": "Suzanne Gilliland",
+        "example": "Suzanne Gilliland"
+      },
+      {
+        "resourceName": "people/c9045645075060694382",
+        "display": "Louis Bovan",
+        "example": "Louis Bovan"
+      },
+      {
+        "resourceName": "people/c3420708088899039586",
+        "display": "Wendy Russell",
+        "example": "Wendy Russell"
+      }
+    ],
+    "doubled_name_token": [
+      {
+        "resourceName": "people/c6691847662866417717",
+        "display": "Luke M. M. Wehner",
+        "example": "Luke M. M. Wehner"
+      },
+      {
+        "resourceName": "people/c7206329140184912230",
+        "display": "Garden Grill Grill Steakhouse",
+        "example": "Garden Grill Grill Steakhouse"
+      },
+      {
+        "resourceName": "people/c3265814837170097891",
+        "display": "Timothy S S Radigan",
+        "example": "Timothy S S Radigan"
+      },
+      {
+        "resourceName": "people/c4994916405009912392",
+        "display": "Mayo Help Help Desk",
+        "example": "Mayo Help Help Desk"
+      },
+      {
+        "resourceName": "people/c1161903368165626500",
+        "display": "Mary Jo Jo Goodrich",
+        "example": "Mary Jo Jo Goodrich"
+      }
+    ],
+    "display_name_is_email": [
+      {
+        "resourceName": "people/c7375669482873566675",
+        "display": "jira@atlassiansupport.atlassian.net",
+        "example": "jira@atlassiansupport.atlassian.net"
+      },
+      {
+        "resourceName": "people/c2516367563892715725",
+        "display": "ssmith@sewickleypresby.org",
+        "example": "ssmith@sewickleypresby.org"
+      },
+      {
+        "resourceName": "people/c4298914330435530177",
+        "display": "bearco094@yahoo.com",
+        "example": "bearco094@yahoo.com"
+      },
+      {
+        "resourceName": "people/c3561435101735823801",
+        "display": "ccwoody@att.net",
+        "example": "ccwoody@att.net"
+      },
+      {
+        "resourceName": "people/c4401647126456435677",
+        "display": "Shelby.Raquet@yorkrsg.com",
+        "example": "Shelby.Raquet@yorkrsg.com"
+      }
+    ],
+    "digits_in_display_name": [
+      {
+        "resourceName": "people/c7651319433828213312",
+        "display": "Porn300",
+        "example": "Porn300"
+      },
+      {
+        "resourceName": "people/c4298914330435530177",
+        "display": "bearco094@yahoo.com",
+        "example": "bearco094@yahoo.com"
+      },
+      {
+        "resourceName": "people/c3238147617719445085",
+        "display": "lizzyw408@gmail.com",
+        "example": "lizzyw408@gmail.com"
+      },
+      {
+        "resourceName": "people/c2865295541012464970",
+        "display": "Ryan Robinson - 502375",
+        "example": "Ryan Robinson - 502375"
+      },
+      {
+        "resourceName": "people/c7130862566174119548",
+        "display": "Conf Room CW 3B (Not Available For General Booking)",
+        "example": "Conf Room CW 3B (Not Available For General Booking)"
+      }
+    ],
+    "slash_in_display_name": [
+      {
+        "resourceName": "people/c1155787880225565496",
+        "display": "http://cheap-rx-pharm. com",
+        "example": "http://cheap-rx-pharm. com"
+      }
+    ]
+  },
+  "protected": {
+    "Aaron Wharton": [
+      {
+        "resourceName": "people/c4103753464680593076",
+        "display": "Aaron Wharton",
+        "phones": [
+          "(412) 821-2531; (412) 400-7696"
+        ],
+        "emails": [
+          "abwharton@yahoo.com"
+        ]
+      }
+    ],
+    "Christopher Snyder": [
+      {
+        "resourceName": "people/c1684391197107905132",
+        "display": "Christopher Snyder",
+        "phones": [
+          "+17247416734; (724) 741-1023"
+        ],
+        "emails": [
+          "christopher.snyder@omnicell.com"
+        ]
+      }
+    ],
+    "Lindsay Sembrat": []
+  },
+  "groups": {
+    "exact_same_name": {},
+    "same_first_last_tokens": {
+      "('ashley', 'connelly')": [
+        "people/c8623507600088933544",
+        "people/c8616378813331795663"
+      ],
+      "('luke', 'wehner')": [
+        "people/c6691847662866417717",
+        "people/c3191941401784634972"
+      ],
+      "('dr', 'thomas')": [
+        "people/c6712854448841355414",
+        "people/c2988730929700739283"
+      ],
+      "('md', 'provenzano')": [
+        "people/c895563714509790027",
+        "people/c4060735327754097425",
+        "people/c2860410896178028440"
+      ],
+      "('cleverware', 'in')": [
+        "people/c892952610632387797",
+        "people/c9051886955212662936"
+      ],
+      "('lake', 'church')": [
+        "people/c8822275570578258348",
+        "people/c6995552475444041751"
+      ],
+      "('dna', 'washington')": [
+        "people/c7885274142840562861",
+        "people/c6592672360440101965"
+      ],
+      "('garden', 'steakhouse')": [
+        "people/c7206329140184912230",
+        "people/c3017788707005194809"
+      ],
+      "('puff', 'stuff')": [
+        "people/c1774293422391861411",
+        "people/c296815174298540177"
+      ],
+      "('dr', 'clark')": [
+        "people/c6252322300626140330",
+        "people/c3734327172046878837"
+      ],
+      "('pt', 'valley')": [
+        "people/c7666744140945069036",
+        "people/c2757838564497400008"
+      ],
+      "('david', 'sykut')": [
+        "people/c3893115160257806666",
+        "people/c5765290691551489802"
+      ],
+      "('news', 'com')": [
+        "people/c2783064331323735832",
+        "people/c7163615157808714845"
+      ],
+      "('dan', 'scheduler')": [
+        "people/c358564365763191457",
+        "people/c8862882882183492543"
+      ],
+      "('corinne', 'dlugonski')": [
+        "people/c1638557483589553084",
+        "people/c4295831871068207883"
+      ],
+      "('the', 'store')": [
+        "people/c7074918162480483970",
+        "people/c7564101423383894557"
+      ],
+      "('brian', 'vernon')": [
+        "people/c7454405605023413298",
+        "people/c8852120815063977961"
+      ],
+      "('santosh', 'krishnamurthy')": [
+        "people/c6319933259103312216",
+        "people/c2011241446744711726"
+      ],
+      "('apurva', 'kasala')": [
+        "people/c1673255553751635726",
+        "people/c3904490162107138917"
+      ],
+      "('carol', 'woody')": [
+        "people/c3880758176348049864",
+        "people/c8024617334534770251"
+      ],
+      "('beth', 'funtal')": [
+        "people/c144347554694267679",
+        "people/c7219505565034588341"
+      ],
+      "('the', 'team')": [
+        "people/c7746548584776448483",
+        "people/c2341233187823674894"
+      ],
+      "('west', 'cycle')": [
+        "people/c1212540568752234977",
+        "people/c7819644957446717071"
+      ],
+      "('dr', 'house')": [
+        "people/c5045004283570846904",
+        "people/c4730194004091931377"
+      ],
+      "('maggie', 'manuel')": [
+        "people/c4947145502480044576",
+        "people/c6665482896652092885"
+      ],
+      "('bill', 'smith')": [
+        "people/c8809574881991818511",
+        "people/c8396381244683770925"
+      ],
+      "('lab', 'bayer')": [
+        "people/c8589466552614939448",
+        "people/c3261508030680420126"
+      ],
+      "('john', 'macdonald')": [
+        "people/c4397453582657994857",
+        "people/c774662867561731683"
+      ],
+      "('do', 'house')": [
+        "people/c3657445919490777389",
+        "people/c496711355382880336"
+      ]
+    },
+    "exact_same_content": {},
+    "same_phone_diff_contacts": {
+      "4122217640114122217640": [
+        "people/c4060735327754097425",
+        "people/c895563714509790027"
+      ],
+      "4123671670": [
+        "people/c4530917384884048358",
+        "people/c6543057396407340433"
+      ],
+      "151642289997520752015164228999752075201": [
+        "people/c892952610632387797",
+        "people/c9051886955212662936"
+      ],
+      "8035485489": [
+        "people/c6995552475444041751",
+        "people/c8822275570578258348"
+      ],
+      "4125617246": [
+        "people/c6592672360440101965",
+        "people/c7885274142840562861"
+      ],
+      "4124063120": [
+        "people/c3261508030680420126",
+        "people/c8589466552614939448",
+        "people/c9018939172412052894"
+      ],
+      "3049144027": [
+        "people/c3017788707005194809",
+        "people/c7206329140184912230"
+      ],
+      "6312482591": [
+        "people/c5825965911529692431",
+        "people/c8440262633603683883"
+      ],
+      "4127477771": [
+        "people/c1774293422391861411",
+        "people/c296815174298540177"
+      ],
+      "4123757627": [
+        "people/c559385712924479804",
+        "people/c6025339212501527345"
+      ],
+      "7242033193": [
+        "people/c7729652561390967225",
+        "people/c842264037930522620"
+      ],
+      "4127496800": [
+        "people/c2757838564497400008",
+        "people/c7666744140945069036"
+      ],
+      "7249801892": [
+        "people/c2843607581807361167",
+        "people/c8044722426532663395"
+      ],
+      "4123354094": [
+        "people/c358564365763191457",
+        "people/c8862882882183492543"
+      ],
+      "4128288100": [
+        "people/c6585781774696310093",
+        "people/c8079342076896990219"
+      ],
+      "4128181631": [
+        "people/c1638557483589553084",
+        "people/c4295831871068207883"
+      ],
+      "7247418736": [
+        "people/c7454405605023413298",
+        "people/c8852120815063977961"
+      ],
+      "4129446062": [
+        "people/c2011241446744711726",
+        "people/c6319933259103312216"
+      ],
+      "7247418812": [
+        "people/c1673255553751635726",
+        "people/c3904490162107138917"
+      ],
+      "1412635230817572200242": [
+        "people/c3880758176348049864",
+        "people/c8024617334534770251"
+      ],
+      "8666148324": [
+        "people/c3638717557953520402",
+        "people/c4444378277895064951",
+        "people/c5501540127973842576"
+      ],
+      "7247756256": [
+        "people/c2461849901148056464",
+        "people/c5406469145660472749"
+      ],
+      "4128023100": [
+        "people/c5625501583527431378",
+        "people/c6497318870165100029"
+      ],
+      "4122755502": [
+        "people/c6254793957678582391",
+        "people/c6300791341550518841"
+      ],
+      "1724266549714125378984": [
+        "people/c5237981287354369763",
+        "people/c5657609983779874113"
+      ],
+      "4082284941": [
+        "people/c27764958173813355",
+        "people/c507983376740534560"
+      ],
+      "141278810718008413000": [
+        "people/c5369590756878992492",
+        "people/c8156262707798709687"
+      ],
+      "7246365315": [
+        "people/c2242861853941464635",
+        "people/c7699057129910208655"
+      ],
+      "8773852694": [
+        "people/c1339712046350235736",
+        "people/c3593355689500203681"
+      ],
+      "4127191249": [
+        "people/c1378254088704123811",
+        "people/c6516273413421357953"
+      ],
+      "4125713637": [
+        "people/c3241859326317966477",
+        "people/c5310752331343007586"
+      ],
+      "4128417169": [
+        "people/c4366701180780170510",
+        "people/c7121099459032461249"
+      ],
+      "7247418140": [
+        "people/c6978113031387524535",
+        "people/c8130387821292121119"
+      ],
+      "8008648331": [
+        "people/c2385354377634246998",
+        "people/c5698588706988162"
+      ],
+      "4122622272": [
+        "people/c3164350757356805627",
+        "people/c5322594715777804221"
+      ],
+      "7243787828": [
+        "people/c1753135045611275238",
+        "people/c7091998747145155432",
+        "people/c7812770084875491326"
+      ],
+      "4127490459": [
+        "people/c2542815798570644084",
+        "people/c8568580699974493790"
+      ],
+      "2074093481": [
+        "people/c3420113570931783931",
+        "people/c3654151988927727153"
+      ],
+      "4123038690": [
+        "people/c2880267586578460758",
+        "people/c4166610231537828268"
+      ],
+      "5136521141": [
+        "people/c5272539204123747089",
+        "people/c6734544982924312835"
+      ],
+      "7247734502": [
+        "people/c4730194004091931377",
+        "people/c6523235407232321683",
+        "people/c8645569021661443811"
+      ],
+      "4126285452": [
+        "people/c3824118436871942368",
+        "people/c7309571445831204421"
+      ],
+      "4127358128": [
+        "people/c1732535894913816179",
+        "people/c7080377252811908638"
+      ],
+      "4129834853": [
+        "people/c1226357684688648409",
+        "people/c1669690683692169025"
+      ],
+      "4129135681": [
+        "people/c57039631397554984",
+        "people/c7712422387416982263"
+      ],
+      "14127881071141278810711": [
+        "people/c2713673971988428152",
+        "people/c8788334716035614981"
+      ],
+      "9258647303": [
+        "people/c4889569011192559587",
+        "people/c5913233436427185135"
+      ]
+    },
+    "same_email_diff_contacts": {
+      "donotreply@gpoa.com": [
+        "people/c2988730929700739283",
+        "people/c6712854448841355414"
+      ],
+      "christopher.snyder@omnicell.com": [
+        "people/c1684391197107905132",
+        "people/c8523686622314626078"
+      ],
+      "bearco094@yahoo.com": [
+        "people/c4298914330435530177",
+        "people/c5955514750213662670"
+      ],
+      "allanw_md@yahoo.com": [
+        "people/c3734327172046878837",
+        "people/c6252322300626140330"
+      ],
+      "ccwoody@att.net": [
+        "people/c3561435101735823801",
+        "people/c3880758176348049864",
+        "people/c8024617334534770251"
+      ],
+      "dsykut@yahoo.com": [
+        "people/c3893115160257806666",
+        "people/c5765290691551489802"
+      ],
+      "jordanh@thefountaingroup.com": [
+        "people/c3924581976175341670",
+        "people/c5725033353313843053"
+      ],
+      "james.jennings@pesi.net": [
+        "people/c7278565784920136034",
+        "people/c8590046401093390477"
+      ],
+      "lizzyw408@gmail.com": [
+        "people/c3238147617719445085",
+        "people/c6597939154309870866"
+      ],
+      "geetha.karunala@omnicell.com": [
+        "people/c1751570955970858346",
+        "people/c5547984701675157101"
+      ],
+      "jessiewerre@gmail.com": [
+        "people/c1122817836513025464",
+        "people/c2109845153379065037"
+      ],
+      "vikram.singh@softnice.com": [
+        "people/c2241949725330982038",
+        "people/c75274168342434736"
+      ],
+      "ian.salvatierra@gmail.com": [
+        "people/c715808041750360398",
+        "people/c8508496388134223238"
+      ],
+      "steve@snsnetworking.net": [
+        "people/c4130609197254721983",
+        "people/c7967121004576944184"
+      ],
+      "ghoffman@questeq.com": [
+        "people/c7870360444485257579",
+        "people/c8560443669673128331",
+        "people/c857105492779864069"
+      ],
+      "jyothy@nihaki.com": [
+        "people/c4889799470615861824",
+        "people/c8398062129556286857"
+      ],
+      "corinne.dlugonski@facebook.com": [
+        "people/c1638557483589553084",
+        "people/c4295831871068207883"
+      ],
+      "michael.swallow@omnicell.com": [
+        "people/c1100604948494096628",
+        "people/c5494345890165717464"
+      ],
+      "brittany.holmes@matrixres.com": [
+        "people/c4087580432437506219",
+        "people/c7650051664739414766"
+      ],
+      "noreply@t.safelite.com": [
+        "people/c110971164111993094",
+        "people/c9055936761554105013"
+      ],
+      "apurva.kasala@omnicell.com": [
+        "people/c1673255553751635726",
+        "people/c3904490162107138917"
+      ],
+      "carol.warren4@gmail.com": [
+        "people/c1705686297798292557",
+        "people/c3058203200460367041"
+      ],
+      "john.sipes@syndicusinc.com": [
+        "people/c6445262792846020873",
+        "people/c7284473035677985455"
+      ],
+      "ithelpdesk@omnicell.com": [
+        "people/c3638717557953520402",
+        "people/c4444378277895064951"
+      ],
+      "emily.sadd@facebook.com": [
+        "people/c5147128111148378259",
+        "people/c7308975984366393"
+      ],
+      "dan@pennpiano.com": [
+        "people/c5237981287354369763",
+        "people/c8671528963696561689"
+      ],
+      "kevinm@crowdstaffing.com": [
+        "people/c27764958173813355",
+        "people/c507983376740534560"
+      ],
+      "chip.setser@omnicell.com": [
+        "people/c3269920445686253371",
+        "people/c8770685941640585408"
+      ],
+      "donotreply@medentmobile.com": [
+        "people/c2860410896178028440",
+        "people/c4060735327754097425"
+      ],
+      "spratte@ceiamerica.com": [
+        "people/c3241859326317966477",
+        "people/c5310752331343007586"
+      ],
+      "nelda.houston@pmausa.net": [
+        "people/c4290610975446904050",
+        "people/c8885617999529732439"
+      ],
+      "heather.irwin@modis.com": [
+        "people/c3401005995757156165",
+        "people/c588551283209715579"
+      ],
+      "josephrs2@comcast.net": [
+        "people/c7091998747145155432",
+        "people/c7812770084875491326"
+      ],
+      "timothyamanuel@gmail.com": [
+        "people/c1844654150024933586",
+        "people/c2544058201575434376"
+      ],
+      "marym@omnicell.com": [
+        "people/c6991309095072951402",
+        "people/c9203639812763856810"
+      ],
+      "mohamed.aniz@idctechnologies.com": [
+        "people/c3515464217800866310",
+        "people/c7898637718879766228"
+      ],
+      "mail@goodrx.com": [
+        "people/c3824118436871942368",
+        "people/c7309571445831204421"
+      ],
+      "john_scarpino@yahoo.com": [
+        "people/c57039631397554984",
+        "people/c7712422387416982263"
+      ],
+      "michael.mckivigan@omnicell.com": [
+        "people/c3657445919490777389",
+        "people/c8746373349347851524"
+      ],
+      "dvorster@cleverdevices.com": [
+        "people/c3265024185140061914",
+        "people/c5772722735206190881"
+      ],
+      "youngareitz@hotmail.com": [
+        "people/c9068927386194132011",
+        "people/c9204637409149059766"
+      ]
+    }
+  }
+}

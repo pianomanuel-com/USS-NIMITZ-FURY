@@ -1,0 +1,43 @@
+{
+  "source": "Google Contacts (People API, people/me connections)",
+  "account": "pianomanuel@gmail.com",
+  "connector": "google_contacts (hatch_gws_cli people.people.connections.list)",
+  "connector_status_at_pull": "connected",
+  "pull_timestamp_utc": "2026-11-23T02:05:00Z",
+  "pull_timestamp_local": "2026-11-22 21:05 EST",
+  "person_fields_requested": "names,emailAddresses,phoneNumbers,urls,organizations,addresses,birthdays,nicknames,metadata",
+  "page_size": 1000,
+  "pages": 2,
+  "total_items_reported_by_api": 1329,
+  "total_contacts_pulled": 1329,
+  "pagination_complete": true,
+  "next_page_token_at_end": null,
+  "files": {
+    "all-contacts.json": {
+      "bytes": 2070607,
+      "sha256": "5b173781c80795396fd8d8af172dabb949a34468e9f87c69c9ad063116f2c5e3"
+    },
+    "analysis-refined.json": {
+      "bytes": 37252,
+      "sha256": "464f3b8fada208122f1e89b2c5656db66469fdb2019c78cac789964c3efbeffa"
+    },
+    "analysis.json": {
+      "bytes": 21572,
+      "sha256": "55b505c24a6a15d77e25898c8983ffb2b3c6fa02778d2ca2f29c3b19ace38d32"
+    },
+    "page-01.json": {
+      "bytes": 1673527,
+      "sha256": "254635cef5d0eec8d8a0d24727d0b6597ac9770e3b1f3595fa9174794b6ec1d9"
+    },
+    "page-02.json": {
+      "bytes": 553304,
+      "sha256": "4b3e90ae111f972f6334d67f1220e660b00da887d45beaf609ee39515f9c27ca"
+    }
+  },
+  "notes": [
+    "Full set pulled in 2 pages (1000 + 329); API totalItems=1329 matches pulled count.",
+    "Each Google contact carries at most ONE phoneNumbers entry and ONE emailAddresses entry in this pull; multi-number values are semicolon-joined inside a single entry, often with embedded vCard junk (itemN.X-ABLabel etc.).",
+    "urls field returned empty for all 1329 contacts, so Outlook URLs could NOT be verified from this pull (same practical limitation as device contacts, though the field exists in the API).",
+    "No contacts were created, edited, or deleted. Read-only inventory."
+  ]
+}
