@@ -6312,3 +6312,8 @@ Generated 2026-11-17. Reasons are categories only; no matched content is reprodu
 - Live Confluence pages and Jira issues: live-system content; only the on-disk inventories and exports were staged. See READINESS.md.
 - `~/workspace/agents/` runtime tool outputs and `~/workspace/.hatch-browser/` browser state: runtime internals, never staged.
 
+## I. Reference imports — held in source repos (Nov 29, 2026)
+
+| Source | Held out | Reason |
+|---|---|---|
+| `pianomanuel/TTS-i-SURRENDER` @ `4a5b1f12` | 14 photos + 1 video (`attachments/`, 13,708,345 bytes) | Held in source repo, referenced by manifest at `left-brain/tts/imports/tts-i-surrender/manifest.md`, not copied — binaries rule |
