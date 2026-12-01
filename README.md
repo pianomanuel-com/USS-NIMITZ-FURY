@@ -26,7 +26,7 @@ Start: Code → Codespaces → Create codespace on `main`. Stop it when you leav
 
 ## Imported repositories
 
-Copies live under `repos/<name>/` on the `import/all-repos` branch (KAN-106). Source repositories are not deleted, renamed, or transferred. After a copy is imported, verified (file count or expected omissions), and this branch is pushed, the source may be archived (read-only) with a pointer back here.
+Copies live under `repos/<name>/` on `main` after KAN-106 was squash-merged on 2026-11-19 (merge commit `63b4ce2854fa617fd1578a7b977e83f99a93a08c`). `import/all-repos` was the historical review branch. Upstream sources remain intact; none were archived, deleted, renamed, or transferred by this merge. Any later archival requires a separate review because archiving a GitHub Pages source can stop its live site.
 
 | Source | Method | Verified | Notes |
 | --- | --- | --- | --- |
@@ -44,12 +44,12 @@ Copies live under `repos/<name>/` on the `import/all-repos` branch (KAN-106). So
 - `pianomanuel/USS-NIMITZ-FURY` — this repository (the source of truth).
 - `pianomanuel/glowing-invention` — empty repository; nothing to import or verify.
 - `pianomanuel-com/MainDB` — empty repository; nothing to import or verify.
-- Private TTS / Deck 13 repository — skipped; not imported and not listed. No repo by that name was found under `pianomanuel` or `pianomanuel-com`.
+- `pianomanuel/TTS-i-SURRENDER` — a repository with this name is visible as **private** in GitHub metadata (checked 2026-11-20). Its relationship to Deck 13 is not verified. Metadata only was inspected: no files, source, text, audio, credentials, or backup contents were opened. It was not imported or copied. Private visibility is confirmed; exclusive Captain Robert access is **not** verified by this metadata check. Keep it source-only and private; do not copy, index, publish, archive, or change permissions without explicit Captain authorization.
 - Named repos not found under `pianomanuel` or `pianomanuel-com`: uss-surrender, uss-nimitz-fury-site, revelation-study, uss-nimitz-fury-fleet, uss-nimitz-fury-work. (STARSHIP is imported as `star-ship`.)
 
 ## Rules
 
 - No secrets in this repository. `.env` and credential files are left out of imports.
 - Never overwrite or delete the last working version.
-- Private TTS / Deck 13 content is not imported here.
+- Private TTS / Deck 13 content is not imported here. A private repository is visible in account metadata, but Captain-only collaborator access has not been independently verified.
 - To unarchive a source repository later: GitHub → the repo → Settings → Danger Zone → Unarchive this repository, or `gh repo unarchive OWNER/REPO`.
