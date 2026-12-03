@@ -113,6 +113,22 @@ class TopDownRebuildTest(unittest.TestCase):
             ).fetchone()[0]
             con.execute("DELETE FROM photos")
             con.execute("DELETE FROM places WHERE place_id = 'PLACE-TEST'")
+            con.execute(
+                """
+                INSERT INTO repository
+                  (repo_id, ship_id, name, path, on_branch, notes)
+                VALUES ('REPO-not-a-repo', 'SHIP-NIMITZ', 'not-a-repo',
+                        'repos/not-a-repo', 'old-branch', 'was here')
+                """
+            )
+            con.execute(
+                """
+                INSERT INTO links
+                  (parent_table, parent_id, child_table, child_id, kind, origin)
+                VALUES ('ship', 'SHIP-NIMITZ', 'repository', 'REPO-not-a-repo',
+                        'contains', 'kept')
+                """
+            )
             con.commit()
             con.close()
 
@@ -138,6 +154,15 @@ class TopDownRebuildTest(unittest.TestCase):
             ).fetchone()[0]
             indexed_changes = con.execute(
                 "SELECT COUNT(*) FROM ai_search WHERE src_table = 'change_log'"
+            ).fetchone()[0]
+            kept_link = con.execute(
+                """
+                SELECT COUNT(*) FROM links
+                WHERE child_table = 'repository' AND child_id = 'REPO-not-a-repo'
+                """
+            ).fetchone()[0]
+            latest_detail = con.execute(
+                "SELECT detail FROM change_log ORDER BY id DESC LIMIT 1"
             ).fetchone()[0]
             con.close()
         finally:
@@ -179,6 +204,9 @@ class TopDownRebuildTest(unittest.TestCase):
         self.assertEqual(version_hit_again, "16")
         self.assertEqual(indexed_changes, changes_again)
         self.assertEqual(photo_edge, 1)
+        self.assertNotIn("not-a-repo", repo_names)
+        self.assertEqual(kept_link, 0)
+        self.assertIn("not-a-repo", latest_detail)
 
 
 if __name__ == "__main__":

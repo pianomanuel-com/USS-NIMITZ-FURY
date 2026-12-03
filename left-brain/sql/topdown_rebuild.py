@@ -16,10 +16,12 @@ before children. Nothing in here drops a table. The links table is a
 projection: each rebuild reads the foreign keys the CREATE statements
 declared and writes them again from the top of the ship downward.
 
-Repository rows come from the repos/ directories on disk. Branch rows
-come from the checked out branch and the origin refs. A later run
-follows that tree instead of a list frozen in this file. Narrative
-rows are inserted once and left in place.
+Repository rows come from the repos/ directories on disk. A directory
+that is no longer there is removed from the table, and that rebuild's
+change log names it. Branch rows come from the checked out branch and
+the origin refs. A later run follows that tree instead of a list frozen
+in this file. Narrative rows for eras, events, and repos that are still
+on disk are inserted once and left in place.
 
 Run: python3 left-brain/sql/topdown_rebuild.py --db /tmp/captainslog.sqlite
 """
@@ -404,6 +406,33 @@ def refresh_search(con: sqlite3.Connection) -> None:
     )
 
 
+def _retire_missing_repositories(con: sqlite3.Connection, present) -> list:
+    """Drop repository rows whose directory is gone, and links to them.
+
+    Notes on directories that are still under repos/ stay. A missing
+    directory cannot keep an old on_branch, or the next rebuild stops.
+    """
+    present = set(present)
+    retired = []
+    rows = con.execute(
+        "SELECT repo_id, name FROM repository ORDER BY name"
+    ).fetchall()
+    for repo_id, name in rows:
+        if name in present:
+            continue
+        con.execute(
+            """
+            DELETE FROM links
+            WHERE (parent_table = 'repository' AND parent_id = ?)
+               OR (child_table = 'repository' AND child_id = ?)
+            """,
+            (repo_id, repo_id),
+        )
+        con.execute("DELETE FROM repository WHERE repo_id = ?", (repo_id,))
+        retired.append(name)
+    return retired
+
+
 def seed(con: sqlite3.Connection) -> None:
     head = working_branch()
     if not import_merge_present():
@@ -475,6 +504,7 @@ def seed(con: sqlite3.Connection) -> None:
             "UPDATE repository SET on_branch = ? WHERE repo_id = ?",
             (head, repo_id),
         )
+    retired = _retire_missing_repositories(con, repo_directories())
     for number, title in PROJECTS:
         project_id = "PRJ-%d" % number
         con.execute(
@@ -554,7 +584,15 @@ def seed(con: sqlite3.Connection) -> None:
         """,
         (
             "Rebuilt on %s after import merge %s. "
-            "CREATE IF NOT EXISTS. No DROP." % (head, IMPORT_COMMIT),
+            "CREATE IF NOT EXISTS. No DROP.%s"
+            % (
+                head,
+                IMPORT_COMMIT,
+                (
+                    " Directories no longer under repos/: %s."
+                    % ", ".join(retired)
+                ) if retired else "",
+            ),
         ),
     )
     con.execute(
