@@ -55,6 +55,10 @@ class TopDownRebuildTest(unittest.TestCase):
             branch = con.execute(
                 "SELECT role FROM branch_record WHERE branch_name = 'import/all-repos'"
             ).fetchone()[0]
+            con.execute(
+                "UPDATE eras SET notes = 'kept by hand' WHERE era_id = 'ERA-PRESENT'"
+            )
+            con.commit()
             organizes = con.execute(
                 """
                 SELECT COUNT(*) FROM links
@@ -83,6 +87,15 @@ class TopDownRebuildTest(unittest.TestCase):
             changes_again = con.execute("SELECT COUNT(*) FROM change_log").fetchone()[0]
             audits_again = con.execute("SELECT COUNT(*) FROM audit_events").fetchone()[0]
             repos = con.execute("SELECT COUNT(*) FROM repository").fetchone()[0]
+            kept = con.execute(
+                "SELECT notes FROM eras WHERE era_id = 'ERA-PRESENT'"
+            ).fetchone()[0]
+            stored_roles = dict(
+                con.execute("SELECT branch_name, role FROM branch_record")
+            )
+            repo_names = {
+                row[0] for row in con.execute("SELECT name FROM repository")
+            }
             con.close()
         finally:
             os.unlink(handle.name)
@@ -94,9 +107,17 @@ class TopDownRebuildTest(unittest.TestCase):
         self.assertEqual(first["circles"], 6)
         self.assertEqual(first["schema_version"], "16")
         self.assertEqual(first["top"], "ship")
-        self.assertEqual(first["ship_branches"], ["main"])
-        self.assertEqual(first["repo_branches"], ["main"])
-        self.assertEqual(first["project_branches"], ["main"])
+        head = topdown.working_branch()
+        self.assertEqual(first["ship_branches"], [head])
+        self.assertEqual(first["repo_branches"], [head])
+        self.assertEqual(first["project_branches"], [head])
+        self.assertEqual(repo_names, set(topdown.repo_directories()))
+        self.assertEqual(stored_roles, {
+            name: role for name, (role, _note) in topdown.branch_roles().items()
+        })
+        self.assertEqual(topdown.branch_roles()["import/all-repos"][0], "superseded")
+        self.assertEqual(topdown.branch_roles()[head][0], "working")
+        self.assertEqual(kept, "kept by hand")
         self.assertEqual(first["foreign_key_breaks"], [])
         self.assertEqual(first["dangling_links"], [])
         self.assertGreater(links, 0)

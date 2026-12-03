@@ -16,13 +16,20 @@ before children. Nothing in here drops a table. The links table is a
 projection: each rebuild reads the foreign keys the CREATE statements
 declared and writes them again from the top of the ship downward.
 
+Repository rows come from the repos/ directories on disk. Branch rows
+come from the checked out branch and the origin refs. A later run
+follows that tree instead of a list frozen in this file. Narrative
+rows are inserted once and left in place.
+
 Run: python3 left-brain/sql/topdown_rebuild.py --db /tmp/captainslog.sqlite
 """
 
 from __future__ import annotations
 
 import argparse
+import re
 import sqlite3
+import subprocess
 import sys
 from pathlib import Path
 
@@ -36,45 +43,44 @@ SHIP_SCHEMA = ROOT / "left-brain" / "sql" / "016_ship_captainslog.sql"
 IMPORT_COMMIT = "63b4ce2854fa617fd1578a7b977e83f99a93a08c"
 SHIP_ID = "SHIP-NIMITZ"
 
-REPOS = (
-    ("uss-nimitz-fury-docs", "pianomanuel/uss-nimitz-fury-docs", "git subtree",
-     "history preserved"),
-    ("uss-nimitz-fury-wiki", "pianomanuel/uss-nimitz-fury-wiki", "git subtree",
-     "history preserved"),
-    ("chosen-s6e1-dawning-study", "pianomanuel/chosen-s6e1-dawning-study",
-     "git subtree", "history preserved; public GitHub Pages site"),
-    ("star-ship", "pianomanuel/star-ship", "git subtree",
-     "history preserved; holds the CREATE architecture"),
-    ("cautious-octo-invention-demo-repository",
-     "pianomanuel/cautious-octo-invention-demo-repository", "git subtree",
-     "history preserved"),
-    ("sand-arch-ocean-garden", "pianomanuel/sand-arch-ocean-garden", "git subtree",
-     "history preserved"),
-    ("social-two-way", "pianomanuel/social-two-way", "git subtree",
-     "history preserved"),
-    ("pianomanuel.github.io", "pianomanuel/pianomanuel.github.io", "plain copy",
-     "history not copied; one TTS file omitted; public GitHub Pages site"),
-    ("glowing-invention", "pianomanuel/glowing-invention", "placeholder",
-     "empty at import; source left intact"),
-    ("USS-PHOENIX-FURY", "pianomanuel/USS-NIMITZ-FURY", "placeholder",
-     "station promoted 2026-11-19; parent ship stays the source of truth"),
-)
+# Notes for copies already described by KAN-106. A directory under repos/
+# that is not listed here is still recorded, with method "directory".
+KNOWN_REPOS = {
+    "uss-nimitz-fury-docs": (
+        "pianomanuel/uss-nimitz-fury-docs", "git subtree", "history preserved"),
+    "uss-nimitz-fury-wiki": (
+        "pianomanuel/uss-nimitz-fury-wiki", "git subtree", "history preserved"),
+    "chosen-s6e1-dawning-study": (
+        "pianomanuel/chosen-s6e1-dawning-study", "git subtree",
+        "history preserved; public GitHub Pages site"),
+    "star-ship": (
+        "pianomanuel/star-ship", "git subtree",
+        "history preserved; holds the CREATE architecture"),
+    "cautious-octo-invention-demo-repository": (
+        "pianomanuel/cautious-octo-invention-demo-repository", "git subtree",
+        "history preserved"),
+    "sand-arch-ocean-garden": (
+        "pianomanuel/sand-arch-ocean-garden", "git subtree", "history preserved"),
+    "social-two-way": (
+        "pianomanuel/social-two-way", "git subtree", "history preserved"),
+    "pianomanuel.github.io": (
+        "pianomanuel/pianomanuel.github.io", "plain copy",
+        "history not copied; one TTS file omitted; public GitHub Pages site"),
+    "glowing-invention": (
+        "pianomanuel/glowing-invention", "placeholder",
+        "empty at import; source left intact"),
+    "USS-PHOENIX-FURY": (
+        "pianomanuel/USS-NIMITZ-FURY", "placeholder",
+        "station promoted 2026-11-19; parent ship stays the source of truth"),
+}
 
-# Project boards shown for pianomanuel-com. Recorded on main. Not deleted.
+# Project boards shown for pianomanuel-com. Inserted once. Not deleted.
 PROJECTS = (
     (16, "[TEMPLATE] @USS-STARSHIP-NIMITZ-FURY"),
     (14, "@USS-STARSHIP-NIMITZ-FURY"),
     (15, "[COPY] USS-NIMITZ-FURY"),
     (6, "USS-NIMITZ-FURY"),
     (12, "USS-NIMITZ-FURY"),
-)
-
-SUPERSEDED = (
-    "import/all-repos",
-    "links/three-way",
-    "feature/KAN-109-bridge-new-build",
-    "feature/KAN-123-devcontainer",
-    "cursor/pigeon-grok-check-298b",
 )
 
 # Era titles and tag names already printed on website/captains-log.html.
@@ -118,6 +124,85 @@ EVENT_TAGS = (
 
 def _read(path: Path) -> str:
     return path.read_text(encoding="utf-8")
+
+
+def _git(*args: str) -> str:
+    return subprocess.check_output(
+        ["git", *args], cwd=ROOT, text=True
+    ).strip()
+
+
+def working_branch() -> str:
+    name = _git("rev-parse", "--abbrev-ref", "HEAD")
+    if name == "HEAD":
+        raise SystemExit("rebuild needs a branch checkout, not a detached HEAD")
+    return name
+
+
+def import_merge_present() -> bool:
+    result = subprocess.run(
+        ["git", "merge-base", "--is-ancestor", IMPORT_COMMIT, "HEAD"],
+        cwd=ROOT,
+    )
+    return result.returncode == 0
+
+
+def repo_directories():
+    root = ROOT / "repos"
+    return sorted(
+        path.name
+        for path in root.iterdir()
+        if path.is_dir() and not path.name.startswith(".")
+    )
+
+
+def _stat_count(stat: str, word: str) -> int:
+    match = re.search(r"(\d+) " + word, stat)
+    return int(match.group(1)) if match else 0
+
+
+def branch_roles():
+    """Role for each origin ref, read from git on this run."""
+    if not import_merge_present():
+        raise SystemExit(
+            "HEAD does not contain the import merge %s" % IMPORT_COMMIT
+        )
+    head = working_branch()
+    roles = {
+        head: (
+            "working",
+            "Checked out branch. It contains import merge %s." % IMPORT_COMMIT,
+        )
+    }
+    listed = _git(
+        "for-each-ref", "--format=%(refname:short)", "refs/remotes/origin"
+    )
+    for ref in listed.splitlines():
+        ref = ref.strip()
+        if not ref.startswith("origin/") or ref.endswith("/HEAD"):
+            continue
+        name = ref[len("origin/"):]
+        if name == head:
+            continue
+        ancestor = subprocess.run(
+            ["git", "merge-base", "--is-ancestor", ref, "HEAD"],
+            cwd=ROOT,
+        ).returncode == 0
+        if ancestor:
+            roles[name] = ("merged", "Contained in the checked out branch.")
+            continue
+        stat = _git("diff", "--shortstat", "HEAD", ref)
+        if _stat_count(stat, "deletion") > _stat_count(stat, "insertion"):
+            roles[name] = (
+                "superseded",
+                "Not merged. Checking it out over this branch removes files this branch holds.",
+            )
+        else:
+            roles[name] = (
+                "open",
+                "Not merged. It still has changes this branch does not.",
+            )
+    return roles
 
 
 def _exec(con: sqlite3.Connection, sql: str) -> None:
@@ -295,20 +380,31 @@ def _require_dir(path: Path) -> None:
 
 
 def seed(con: sqlite3.Connection) -> None:
+    head = working_branch()
+    if not import_merge_present():
+        raise SystemExit(
+            "HEAD does not contain the import merge %s" % IMPORT_COMMIT
+        )
     _require_dir(ROOT / "left-brain")
     _require_dir(ROOT / "right-brain")
     con.execute(
         """
-        INSERT OR REPLACE INTO ship
+        INSERT OR IGNORE INTO ship
           (ship_id, ship_name, repo, branch, after_commit, role)
         VALUES (?, 'USS-NIMITZ-FURY', 'pianomanuel/USS-NIMITZ-FURY',
-                'main', ?, 'source of truth')
+                ?, ?, 'source of truth')
         """,
-        (SHIP_ID, IMPORT_COMMIT),
+        (SHIP_ID, head, IMPORT_COMMIT),
     )
     con.execute(
         """
-        INSERT OR REPLACE INTO trunk
+        UPDATE ship SET branch = ?, after_commit = ? WHERE ship_id = ?
+        """,
+        (head, IMPORT_COMMIT, SHIP_ID),
+    )
+    con.execute(
+        """
+        INSERT OR IGNORE INTO trunk
           (trunk_id, ship_id, trunk_name, path, purpose)
         VALUES ('TRUNK-LEFT', ?, 'Left Brain', 'left-brain',
                 'SQA, orders, and the database rebuild')
@@ -317,60 +413,62 @@ def seed(con: sqlite3.Connection) -> None:
     )
     con.execute(
         """
-        INSERT OR REPLACE INTO trunk
+        INSERT OR IGNORE INTO trunk
           (trunk_id, ship_id, trunk_name, path, purpose)
         VALUES ('TRUNK-RIGHT', ?, 'Right Brain', 'right-brain',
                 'Creative hull')
         """,
         (SHIP_ID,),
     )
-    con.execute(
-        """
-        INSERT OR REPLACE INTO branch_record (branch_name, ship_id, role, note)
-        VALUES ('main', ?, 'main', ?)
-        """,
-        (
-            SHIP_ID,
-            "Working branch. Holds the tree after import merge %s."
-            % IMPORT_COMMIT,
-        ),
-    )
-    for name in SUPERSEDED:
+    for name, (role, note) in branch_roles().items():
         con.execute(
             """
-            INSERT OR REPLACE INTO branch_record
-              (branch_name, ship_id, role, note)
-            VALUES (?, ?, 'superseded',
-                    'Behind main. Not merged: a merge would remove files main already holds.')
+            INSERT INTO branch_record (branch_name, ship_id, role, note)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(branch_name) DO UPDATE SET
+              role = excluded.role,
+              note = excluded.note
             """,
-            (name, SHIP_ID),
+            (name, SHIP_ID, role, note),
         )
-    for name, source, method, notes in REPOS:
+    for name in repo_directories():
+        source, method, notes = KNOWN_REPOS.get(
+            name, (None, "directory", "Present under repos/.")
+        )
+        repo_id = "REPO-" + name
         path = "repos/" + name
-        _require_dir(ROOT / path)
         con.execute(
             """
-            INSERT OR REPLACE INTO repository
+            INSERT OR IGNORE INTO repository
               (repo_id, ship_id, trunk_id, name, source, method, path,
                on_branch, notes)
-            VALUES (?, ?, NULL, ?, ?, ?, ?, 'main', ?)
+            VALUES (?, ?, NULL, ?, ?, ?, ?, ?, ?)
             """,
-            ("REPO-" + name, SHIP_ID, name, source, method, path, notes),
+            (repo_id, SHIP_ID, name, source, method, path, head, notes),
+        )
+        con.execute(
+            "UPDATE repository SET on_branch = ? WHERE repo_id = ?",
+            (head, repo_id),
         )
     for number, title in PROJECTS:
+        project_id = "PRJ-%d" % number
         con.execute(
             """
-            INSERT OR REPLACE INTO project
+            INSERT OR IGNORE INTO project
               (project_id, ship_id, owner, number, title, on_branch, disposition)
-            VALUES (?, ?, 'pianomanuel-com', ?, ?, 'main',
-                    'Consolidated onto main after the import merge. Board not deleted.')
+            VALUES (?, ?, 'pianomanuel-com', ?, ?, ?,
+                    'Recorded against the checked out branch. Board not deleted.')
             """,
-            ("PRJ-%d" % number, SHIP_ID, number, title),
+            (project_id, SHIP_ID, number, title, head),
+        )
+        con.execute(
+            "UPDATE project SET on_branch = ? WHERE project_id = ?",
+            (head, project_id),
         )
     for era_id, era_name, starts_on, ends_on, notes in ERAS:
         con.execute(
             """
-            INSERT OR REPLACE INTO eras
+            INSERT OR IGNORE INTO eras
               (era_id, ship_id, era_name, starts_on, ends_on, notes)
             VALUES (?, ?, ?, ?, ?, ?)
             """,
@@ -378,7 +476,7 @@ def seed(con: sqlite3.Connection) -> None:
         )
     con.execute(
         """
-        INSERT OR REPLACE INTO people (person_id, display_name, role, notes)
+        INSERT OR IGNORE INTO people (person_id, display_name, role, notes)
         VALUES ('PERSON-CAPTAIN', 'Captain Robert Manuel', 'Captain',
                 'Signs the bridge pages. No private record is stored here.')
         """
@@ -386,7 +484,7 @@ def seed(con: sqlite3.Connection) -> None:
     for event_id, era_id, title, happened_on, summary in EVENTS:
         con.execute(
             """
-            INSERT OR REPLACE INTO events
+            INSERT OR IGNORE INTO events
               (event_id, era_id, event_title, happened_on, summary)
             VALUES (?, ?, ?, ?, ?)
             """,
@@ -394,7 +492,7 @@ def seed(con: sqlite3.Connection) -> None:
         )
     for tag_id, tag_name in TAGS:
         con.execute(
-            "INSERT OR REPLACE INTO tags (tag_id, tag_name) VALUES (?, ?)",
+            "INSERT OR IGNORE INTO tags (tag_id, tag_name) VALUES (?, ?)",
             (tag_id, tag_name),
         )
     for event_id, tag_id in EVENT_TAGS:
@@ -411,7 +509,7 @@ def seed(con: sqlite3.Connection) -> None:
     meta = {
         "schema_version": "16",
         "topdown": "parent-before-child",
-        "branch": "main",
+        "branch": head,
         "after_commit": IMPORT_COMMIT,
         "public_dns": "off",
         "database": "CaptainsLog",
@@ -430,8 +528,8 @@ def seed(con: sqlite3.Connection) -> None:
         VALUES ('topdown_rebuild_016', 'algorithm', ?)
         """,
         (
-            "Rebuilt on main after import merge %s. "
-            "CREATE IF NOT EXISTS. No DROP." % IMPORT_COMMIT,
+            "Rebuilt on %s after import merge %s. "
+            "CREATE IF NOT EXISTS. No DROP." % (head, IMPORT_COMMIT),
         ),
     )
     con.execute(
@@ -439,7 +537,7 @@ def seed(con: sqlite3.Connection) -> None:
         INSERT INTO audit_events(event, detail, source)
         VALUES ('topdown_rebuild', ?, 'topdown_rebuild.py')
         """,
-        ("main after %s" % IMPORT_COMMIT,),
+        ("%s after %s" % (head, IMPORT_COMMIT),),
     )
 
 
@@ -506,10 +604,13 @@ def rebuild(db_path: str) -> dict:
         raise SystemExit("rebuild failed verification: %s" % report)
     if report["top"] != "ship":
         raise SystemExit("top of the walk is %s, expected ship" % report["top"])
-    if report["ship_branches"] != ["main"] or report["repo_branches"] != ["main"]:
+    head = working_branch()
+    if report["ship_branches"] != [head] or report["repo_branches"] != [head]:
         raise SystemExit("branch consolidation failed: %s" % report)
-    if report["project_branches"] != ["main"]:
+    if report["project_branches"] != [head]:
         raise SystemExit("project consolidation failed: %s" % report)
+    if report["repos"] != len(repo_directories()):
+        raise SystemExit("repository rows do not match repos/: %s" % report)
     return report
 
 
