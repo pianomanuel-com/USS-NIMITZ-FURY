@@ -1,0 +1,9 @@
+# META_MUSE descriptor. The folder name is the module name.
+# The API key is not stored here. Helpers read META_AI_API_KEY from the
+# environment at call time and never log or print that value.
+id: "META_MUSE"
+title: "Meta Muse"
+description: "List models and send chat completions on the Meta AI Muse API. The key stays in META_AI_API_KEY."
+include_in_prompt: false
+require_auth: true
+aliases: ["Meta AI", "Muse API", "api.meta.ai"]

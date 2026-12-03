@@ -55,6 +55,22 @@ CREATE TABLE IF NOT EXISTS project (
   disposition TEXT NOT NULL
 );
 
+-- Integration registry. Child of ship. The API key is not a column.
+CREATE TABLE IF NOT EXISTS integration (
+  integration_id TEXT PRIMARY KEY,
+  ship_id TEXT NOT NULL REFERENCES ship(ship_id),
+  module_name TEXT NOT NULL,
+  base_url TEXT NOT NULL,
+  key_env TEXT NOT NULL,
+  default_model TEXT NOT NULL,
+  contact TEXT,
+  models_status TEXT NOT NULL,
+  chat_status TEXT NOT NULL,
+  catalog_date TEXT NOT NULL,
+  catalog TEXT NOT NULL,
+  notes TEXT
+);
+
 -- 3. CaptainsLog parents (KAN-118 names).
 CREATE TABLE IF NOT EXISTS eras (
   era_id TEXT PRIMARY KEY,
@@ -163,6 +179,7 @@ CREATE INDEX IF NOT EXISTS idx_trunk_ship ON trunk(ship_id);
 CREATE INDEX IF NOT EXISTS idx_branch_ship ON branch_record(ship_id);
 CREATE INDEX IF NOT EXISTS idx_repo_ship ON repository(ship_id);
 CREATE INDEX IF NOT EXISTS idx_project_ship ON project(ship_id);
+CREATE INDEX IF NOT EXISTS idx_integration_ship ON integration(ship_id);
 CREATE INDEX IF NOT EXISTS idx_eras_ship ON eras(ship_id);
 CREATE INDEX IF NOT EXISTS idx_events_era ON events(era_id);
 CREATE INDEX IF NOT EXISTS idx_photos_event ON photos(event_id);

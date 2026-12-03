@@ -41,6 +41,10 @@ FURY_SCHEMA = (
     ROOT / "left-brain" / "fury-build" / "ENGINEERING" / "fury-core-db-schema.sql"
 )
 SHIP_SCHEMA = ROOT / "left-brain" / "sql" / "016_ship_captainslog.sql"
+META_MUSE_DIR = ROOT / "left-brain" / "custom-connectors" / "META_MUSE"
+if str(META_MUSE_DIR) not in sys.path:
+    sys.path.insert(0, str(META_MUSE_DIR))
+import META_MUSE  # noqa: E402
 
 IMPORT_COMMIT = "63b4ce2854fa617fd1578a7b977e83f99a93a08c"
 SHIP_ID = "SHIP-NIMITZ"
@@ -520,6 +524,30 @@ def seed(con: sqlite3.Connection) -> None:
             "UPDATE project SET on_branch = ? WHERE project_id = ?",
             (head, project_id),
         )
+    muse = META_MUSE.public_record()
+    con.execute(
+        """
+        INSERT OR IGNORE INTO integration (
+          integration_id, ship_id, module_name, base_url, key_env,
+          default_model, contact, models_status, chat_status,
+          catalog_date, catalog, notes
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """,
+        (
+            muse["integration_id"],
+            SHIP_ID,
+            muse["module_name"],
+            muse["base_url"],
+            muse["key_env"],
+            muse["default_model"],
+            muse["contact"],
+            muse["models_status"],
+            muse["chat_status"],
+            muse["catalog_date"],
+            muse["catalog"],
+            muse["notes"],
+        ),
+    )
     for era_id, era_name, starts_on, ends_on, notes in ERAS:
         con.execute(
             """

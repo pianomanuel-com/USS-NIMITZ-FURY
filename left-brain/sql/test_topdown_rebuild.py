@@ -27,6 +27,7 @@ class TopDownRebuildTest(unittest.TestCase):
         names = create_names(sqlite_sql)
         self.assertEqual(names[0], "ship")
         self.assertLess(names.index("ship"), names.index("trunk"))
+        self.assertLess(names.index("ship"), names.index("integration"))
         self.assertLess(names.index("trunk"), names.index("repository"))
         self.assertLess(names.index("eras"), names.index("events"))
         self.assertLess(names.index("events"), names.index("photos"))
@@ -39,6 +40,8 @@ class TopDownRebuildTest(unittest.TestCase):
         for name in names:
             self.assertIn("dbo.%s" % name, mssql)
         self.assertIn("CREATE OR ALTER PROCEDURE dbo.RebuildLinksTopDown", mssql)
+        self.assertIn("dbo.integration", mssql)
+        self.assertIn("FROM dbo.integration AS i", mssql)
         self.assertIn("CREATE DATABASE CaptainsLog", mssql)
         self.assertIn("BEGIN TRANSACTION", mssql)
         self.assertIn("SELECT DISTINCT", mssql)
@@ -164,6 +167,22 @@ class TopDownRebuildTest(unittest.TestCase):
             latest_detail = con.execute(
                 "SELECT detail FROM change_log ORDER BY id DESC LIMIT 1"
             ).fetchone()[0]
+            integration = con.execute(
+                """
+                SELECT module_name, base_url, key_env, default_model,
+                       models_status, chat_status, catalog
+                FROM integration WHERE integration_id = 'INT-META-MUSE'
+                """
+            ).fetchone()
+            integration_edge = con.execute(
+                """
+                SELECT COUNT(*) FROM links
+                WHERE parent_table = 'ship' AND parent_id = 'SHIP-NIMITZ'
+                  AND child_table = 'integration' AND child_id = 'INT-META-MUSE'
+                  AND kind = 'contains'
+                """
+            ).fetchone()[0]
+            order = topdown.topo_tables(con)
             con.close()
         finally:
             os.unlink(handle.name)
@@ -207,6 +226,20 @@ class TopDownRebuildTest(unittest.TestCase):
         self.assertNotIn("not-a-repo", repo_names)
         self.assertEqual(kept_link, 0)
         self.assertIn("not-a-repo", latest_detail)
+        self.assertEqual(
+            integration,
+            (
+                "META_MUSE",
+                "https://api.meta.ai/v1",
+                "META_AI_API_KEY",
+                "muse-spark-1.3",
+                "verified_http_200",
+                "pending_billing",
+                ",".join(topdown.META_MUSE.CATALOG),
+            ),
+        )
+        self.assertEqual(integration_edge, 1)
+        self.assertLess(order.index("ship"), order.index("integration"))
 
 
 if __name__ == "__main__":
