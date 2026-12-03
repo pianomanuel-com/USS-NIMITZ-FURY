@@ -60,7 +60,8 @@
 
 - **Maggie Manuel** — wife; shares the iCloud Family Calendar. Birthday Nov 19 (turned 63). Gift hunt still open (super-automatic cappuccino, $300–$800; he buys it himself — never purchase through Eve).
 - **Kate, Libby** — daughters.
-- **Jim Radant** — weekly counselor, Ship's Counselor (named Nov 17). Tuesdays. No counseling content recorded or shared without Robert's word.
+- **Jane Jetson** — Ship's Counselor. Fictional character. No counseling content on the ship.
+- **Jim Radant** — weekly counselor. Tuesdays. Not a ship-crew billet. No counseling content recorded or shared without Robert's word.
 - **Kelli Nan** — Choir Master/Organist at St. Stephen's. **Bill Balbach** — Pastor, Impact Christian Church. **Josh Roach** — worship leader; sealed letter staged, unsent.
 - **Dr. Tad Gorske** — neuropsychologist (MoCA). **Dr. Patira** — neurology. **Dr. Robert Bailey** — neurosurgeon ("an angel").
 - **Peter Nossal** — next-door neighbor, developer; wants a 10-minute demo (staged, waiting on Robert's call).
