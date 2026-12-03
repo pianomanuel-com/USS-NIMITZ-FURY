@@ -43,7 +43,7 @@ Copies live under `repos/<name>/` on `main` after KAN-106 was squash-merged on 2
 
 `main` contains the KAN-106 import merge `63b4ce2854fa617fd1578a7b977e83f99a93a08c`, and later work sits on top of that commit. The rebuild reads the checked out branch, the directories under `repos/`, and the `origin` refs. It does not keep a frozen branch list. A ref that is behind this history and whose checkout would remove files already held here is recorded as superseded and is not merged. The pianomanuel-com project boards numbered 6, 12, 14, 15, and 16 are recorded against the checked out branch. Those boards are not deleted. A second run leaves era notes, event text, and repo notes already stored.
 
-The database rebuild is `python3 left-brain/sql/topdown_rebuild.py --db /tmp/captainslog.sqlite`. It applies the shipped CREATE scripts first, then `left-brain/sql/016_ship_captainslog.sql`, parent before child. It does not drop tables. The SQL Server form, for the Mac when SQL Server is online, is `left-brain/sql/016_ship_captainslog.mssql.sql` (KAN-118). Public DNS stays off.
+The database rebuild is `python3 left-brain/sql/topdown_rebuild.py --db /tmp/captainslog.sqlite`. It applies the shipped CREATE scripts first, then `left-brain/sql/016_ship_captainslog.sql`, parent before child. It does not drop tables. The SQL Server form, for the Mac when SQL Server is online, is `left-brain/sql/016_ship_captainslog.mssql.sql` (KAN-118). The rebuild registers `META_MUSE` (`left-brain/custom-connectors/META_MUSE`) on that database. Its key is the `META_AI_API_KEY` environment variable and is not stored. Public DNS stays off.
 
 ## Not imported
 

@@ -157,6 +157,22 @@ CREATE TABLE dbo.project (
   disposition NVARCHAR(400) NOT NULL
 );
 GO
+IF OBJECT_ID(N'dbo.integration', N'U') IS NULL
+CREATE TABLE dbo.integration (
+  integration_id NVARCHAR(40) NOT NULL CONSTRAINT PK_integration PRIMARY KEY,
+  ship_id NVARCHAR(40) NOT NULL CONSTRAINT FK_integration_ship REFERENCES dbo.ship(ship_id),
+  module_name NVARCHAR(40) NOT NULL,
+  base_url NVARCHAR(200) NOT NULL,
+  key_env NVARCHAR(80) NOT NULL,
+  default_model NVARCHAR(80) NOT NULL,
+  contact NVARCHAR(120) NULL,
+  models_status NVARCHAR(40) NOT NULL,
+  chat_status NVARCHAR(40) NOT NULL,
+  catalog_date NVARCHAR(20) NOT NULL,
+  catalog NVARCHAR(400) NOT NULL,
+  notes NVARCHAR(400) NULL
+);
+GO
 
 -- CaptainsLog parents, then children, then associations.
 IF OBJECT_ID(N'dbo.eras', N'U') IS NULL
@@ -384,6 +400,9 @@ BEGIN
   SELECT N'ship', p.ship_id, N'project', p.project_id, N'contains'  FROM dbo.project AS p;
 
   INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', i.ship_id, N'integration', i.integration_id, N'contains'  FROM dbo.integration AS i;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
   SELECT N'ship', e.ship_id, N'eras', e.era_id, N'contains'  FROM dbo.eras AS e;
 
   INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
@@ -455,5 +474,32 @@ BEGIN
   );
 
   COMMIT TRANSACTION;
+END
+GO
+
+-- Register META_MUSE when the ship row is already present. No key value.
+IF OBJECT_ID(N'dbo.integration', N'U') IS NOT NULL
+   AND EXISTS (SELECT 1 FROM dbo.ship WHERE ship_id = N'SHIP-NIMITZ')
+   AND NOT EXISTS (SELECT 1 FROM dbo.integration WHERE integration_id = N'INT-META-MUSE')
+BEGIN
+  INSERT INTO dbo.integration (
+    integration_id, ship_id, module_name, base_url, key_env,
+    default_model, contact, models_status, chat_status,
+    catalog_date, catalog, notes
+  )
+  VALUES (
+    N'INT-META-MUSE',
+    N'SHIP-NIMITZ',
+    N'META_MUSE',
+    N'https://api.meta.ai/v1',
+    N'META_AI_API_KEY',
+    N'muse-spark-1.3',
+    N'myeve@muse.ai',
+    N'verified_http_200',
+    N'pending_billing',
+    N'2026-12-03',
+    N'muse-wonder-1.0,muse-spark-1.3,muse-spark-1.3-contributor,muse-spark-1.2,muse-spark-1.2-contributor,muse-spark-1.1,muse-ember-1.0,muse-image-1.0,muse-voice-transcribe-1.0,sam-3.1',
+    N'Module left-brain/custom-connectors/META_MUSE. /v1/models verified HTTP 200 on 2026-12-03. /v1/chat/completions pending billing (HTTP 402 billing_not_configured). Key is not stored. Public DNS off.'
+  );
 END
 GO

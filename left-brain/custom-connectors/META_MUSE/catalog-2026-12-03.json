@@ -1,0 +1,23 @@
+{
+  "catalog_date": "2026-12-03",
+  "base_url": "https://api.meta.ai/v1",
+  "models_path": "/v1/models",
+  "chat_completions_path": "/v1/chat/completions",
+  "default_model": "muse-spark-1.3",
+  "contact": "myeve@muse.ai",
+  "key_env": "META_AI_API_KEY",
+  "models_status": "verified_http_200",
+  "chat_status": "pending_billing",
+  "models": [
+    "muse-wonder-1.0",
+    "muse-spark-1.3",
+    "muse-spark-1.3-contributor",
+    "muse-spark-1.2",
+    "muse-spark-1.2-contributor",
+    "muse-spark-1.1",
+    "muse-ember-1.0",
+    "muse-image-1.0",
+    "muse-voice-transcribe-1.0",
+    "sam-3.1"
+  ]
+}
