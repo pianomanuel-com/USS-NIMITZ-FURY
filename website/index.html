@@ -8,9 +8,9 @@
   :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.6rem; }
   .logo { font-size: 1.4rem; font-weight: 700; color: var(--accent); letter-spacing: 1px; }
-  nav { display: flex; gap: 1.5rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
   nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; padding: 0.4rem 0; border-bottom: 2px solid transparent; }
   nav a:hover, nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
   .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
@@ -35,6 +35,7 @@
     <a href="repos.html">Repos</a>
     <a href="database.html">Database</a>
     <a href="systems.html">Systems</a>
+    <a href="bridge-app.html">Bridge App</a>
   </nav>
   <span class="status">● ONLINE</span>
 </header>

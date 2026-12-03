@@ -7,10 +7,10 @@
 <style>
   :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
   body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
-  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.6rem; }
   .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
   nav a { color: var(--text); text-decoration: none; margin-left: 1.2rem; }
-  nav a:hover { color: var(--accent); }
+  nav a:hover, nav a.active { color: var(--accent); }
   .container { max-width: 800px; margin: 2rem auto; padding: 0 1.5rem; }
   h1 { color: var(--accent); }
   .status-ok { color: #4ade80; }
@@ -22,9 +22,13 @@
 <header>
   <div class="logo">USS-NIMITZ-FURY</div>
   <nav>
-    <a href="index.html">Bridge</a>
-    <a href="systems.html">Systems</a>
+    <a href="index.html">Mission</a>
+    <a href="captains-log.html">Captain’s Log</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="repos.html">Repos</a>
     <a href="database.html">Database</a>
+    <a href="systems.html" class="active">Systems</a>
+    <a href="bridge-app.html">Bridge App</a>
   </nav>
 </header>
 <main class="container">
@@ -34,7 +38,7 @@
     <li><span class="status-ok">●</span> CI: bridge-verify.yml lane active</li>
     <li><span class="status-wait">●</span> Publish to prod/dev: no target yet (STAR-49)</li>
     <li><span class="status-wait">●</span> Mac / Bridge host: Tailscale reported up 2026-12-02 9:03 PM ET. This agent is not on the tailnet, so the bridge was not confirmed from here.</li>
-    <li><span class="status-ok">●</span> Pigeon: updated 2026-12-01 20:00 ET — check ok, Grok asked (PIGEON-1201-EVE)</li>
+    <li><span class="status-ok">●</span> Pigeon: updated 2026-12-02 20:50 ET — quiet, still waiting on Grok (PIGEON-1201-EVE)</li>
     <li><span class="status-ok">●</span> CaptainsLog SQL: full Server scripts in progress (KAN-118)</li>
   </ul>
 </main>

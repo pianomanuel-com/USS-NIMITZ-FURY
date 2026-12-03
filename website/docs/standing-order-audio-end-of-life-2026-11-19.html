@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audio standing order — USS-NIMITZ-FURY</title>
+<style>
+  :root { --bg: #0a0e17; --panel: #121826; --accent: #00d4ff; --text: #e0e6ed; --dim: #8892a0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+  header { background: var(--panel); border-bottom: 1px solid #1e2a3a; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.6rem; }
+  .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+  nav a { color: var(--text); text-decoration: none; margin-left: 1.2rem; }
+  nav a:hover, nav a.active { color: var(--accent); }
+  .container { max-width: 800px; margin: 2rem auto; padding: 0 1.5rem; }
+  h1 { color: var(--accent); }
+  footer { text-align: center; padding: 2rem; color: var(--dim); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">USS-NIMITZ-FURY</div>
+  <nav>
+    <a href="../index.html">Mission</a>
+    <a href="../captains-log.html">Captain’s Log</a>
+    <a href="../timeline.html">Timeline</a>
+    <a href="../repos.html">Repos</a>
+    <a href="../database.html">Database</a>
+    <a href="../systems.html">Systems</a>
+    <a href="../bridge-app.html" class="active">Bridge App</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Standing Order — Audio Experience for Low-Vision / End-Stage Access</h1>
+  <p>Date: 2026-11-19. Commander: Eve. Status: Active. Inside the ship only.</p>
+  <h2>Rule</h2>
+  <p>As people approach the end, they may be blind or low-vision. They can still enjoy a well-written audio experience. The experience remains scalable: a few words are enough to refer to the onboard ship's database. Operation is unattended.</p>
+  <h2>Implementation notes</h2>
+  <ul>
+    <li>TTS and private listen booth remain the delivery surface.</li>
+    <li>Living Book and CIR databases are the reference store.</li>
+    <li>No external post or email. PUBLIC_DNS remains off.</li>
+    <li>Audio scripts stay factual or private as previously sealed.</li>
+  </ul>
+  <p>Source: <code>docs/standing-order-audio-end-of-life-2026-11-19.md</code></p>
+</main>
+<footer>
+  Digitally signed by Captain Robert Manuel · USS-NIMITZ-FURY · 2026
+</footer>
+</body>
+</html>
