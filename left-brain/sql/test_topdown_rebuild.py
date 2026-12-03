@@ -40,6 +40,9 @@ class TopDownRebuildTest(unittest.TestCase):
             self.assertIn("dbo.%s" % name, mssql)
         self.assertIn("CREATE OR ALTER PROCEDURE dbo.RebuildLinksTopDown", mssql)
         self.assertIn("CREATE DATABASE CaptainsLog", mssql)
+        self.assertIn("BEGIN TRANSACTION", mssql)
+        self.assertIn("SELECT DISTINCT", mssql)
+        self.assertIn("COMMIT TRANSACTION", mssql)
 
     def test_rebuild_is_idempotent_and_on_main(self):
         handle = tempfile.NamedTemporaryFile(suffix=".sqlite", delete=False)
@@ -80,6 +83,37 @@ class TopDownRebuildTest(unittest.TestCase):
             fury = con.execute(
                 "SELECT COUNT(*) FROM sqlite_master WHERE name = 'FURY_PING_LOG'"
             ).fetchone()[0]
+            version_hit = con.execute(
+                """
+                SELECT body FROM ai_search
+                WHERE src_table = 'meta' AND src_id = 'schema_version'
+                """
+            ).fetchone()[0]
+            con.execute(
+                """
+                INSERT INTO places (place_id, place_name)
+                VALUES ('PLACE-TEST', 'Test berth')
+                """
+            )
+            con.execute(
+                """
+                INSERT INTO photos (photo_id, event_id, place_id)
+                VALUES ('PHOTO-1', 'EVT-KAN-106', 'PLACE-TEST'),
+                       ('PHOTO-2', 'EVT-KAN-106', 'PLACE-TEST')
+                """
+            )
+            topdown.rebuild_links(con)
+            photo_edge = con.execute(
+                """
+                SELECT COUNT(*) FROM links
+                WHERE parent_table = 'events' AND parent_id = 'EVT-KAN-106'
+                  AND child_table = 'places' AND child_id = 'PLACE-TEST'
+                  AND kind = 'associates'
+                """
+            ).fetchone()[0]
+            con.execute("DELETE FROM photos")
+            con.execute("DELETE FROM places WHERE place_id = 'PLACE-TEST'")
+            con.commit()
             con.close()
 
             second = topdown.rebuild(handle.name)
@@ -96,6 +130,15 @@ class TopDownRebuildTest(unittest.TestCase):
             repo_names = {
                 row[0] for row in con.execute("SELECT name FROM repository")
             }
+            version_hit_again = con.execute(
+                """
+                SELECT body FROM ai_search
+                WHERE src_table = 'meta' AND src_id = 'schema_version'
+                """
+            ).fetchone()[0]
+            indexed_changes = con.execute(
+                "SELECT COUNT(*) FROM ai_search WHERE src_table = 'change_log'"
+            ).fetchone()[0]
             con.close()
         finally:
             os.unlink(handle.name)
@@ -132,6 +175,10 @@ class TopDownRebuildTest(unittest.TestCase):
         self.assertEqual(tagged, 1)
         self.assertEqual(dns, "off")
         self.assertEqual(fury, 1)
+        self.assertEqual(version_hit, "16")
+        self.assertEqual(version_hit_again, "16")
+        self.assertEqual(indexed_changes, changes_again)
+        self.assertEqual(photo_edge, 1)
 
 
 if __name__ == "__main__":

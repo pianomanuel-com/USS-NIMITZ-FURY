@@ -379,6 +379,31 @@ def _require_dir(path: Path) -> None:
         raise SystemExit("missing directory: %s" % path)
 
 
+def refresh_search(con: sqlite3.Connection) -> None:
+    """013 snapshots meta and change_log before seed. Rebuild those rows."""
+    exists = con.execute(
+        "SELECT 1 FROM sqlite_master WHERE name = 'ai_search'"
+    ).fetchone()
+    if exists is None:
+        return
+    con.execute(
+        "DELETE FROM ai_search WHERE src_table IN ('meta', 'change_log')"
+    )
+    con.execute(
+        """
+        INSERT INTO ai_search(src_table, src_id, title, body)
+        SELECT 'meta', key, key, value FROM meta
+        """
+    )
+    con.execute(
+        """
+        INSERT INTO ai_search(src_table, src_id, title, body)
+        SELECT 'change_log', printf('%d', id), action, coalesce(detail, '')
+        FROM change_log
+        """
+    )
+
+
 def seed(con: sqlite3.Connection) -> None:
     head = working_branch()
     if not import_merge_present():
@@ -595,6 +620,7 @@ def rebuild(db_path: str) -> dict:
         _exec(con, _read(FURY_SCHEMA))
         _exec(con, _read(SHIP_SCHEMA))
         seed(con)
+        refresh_search(con)
         rebuild_links(con)
         con.commit()
         report = verify(con)

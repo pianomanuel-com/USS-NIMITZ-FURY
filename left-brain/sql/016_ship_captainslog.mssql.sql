@@ -322,142 +322,138 @@ CREATE OR ALTER PROCEDURE dbo.RebuildLinksTopDown
 AS
 BEGIN
   SET NOCOUNT ON;
+  SET XACT_ABORT ON;
+  BEGIN TRANSACTION;
+
+  DECLARE @edges TABLE (
+    parent_table NVARCHAR(80) NOT NULL,
+    parent_id NVARCHAR(200) NOT NULL,
+    child_table NVARCHAR(80) NOT NULL,
+    child_id NVARCHAR(200) NOT NULL,
+    kind NVARCHAR(40) NOT NULL
+  );
+
   DELETE FROM dbo.links WHERE origin = N'algorithm';
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'ship', s.ship_id, N'circle', c.circle_id, N'organizes', N'algorithm'
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', s.ship_id, N'circle', c.circle_id, N'organizes'
   FROM dbo.ship AS s
   CROSS JOIN dbo.circle AS c;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'circle', card.circle_id, N'idea_card', card.card_id, N'contains', N'algorithm'
-  FROM dbo.idea_card AS card;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'circle', card.circle_id, N'idea_card', card.card_id, N'contains'  FROM dbo.idea_card AS card;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'circle', t.circle_id, N'track', t.track_id, N'contains', N'algorithm'
-  FROM dbo.track AS t
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'circle', t.circle_id, N'track', t.track_id, N'contains'  FROM dbo.track AS t
   WHERE t.circle_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'idea_card', t.linked_card, N'track', t.track_id, N'contains', N'algorithm'
-  FROM dbo.track AS t
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'idea_card', t.linked_card, N'track', t.track_id, N'contains'  FROM dbo.track AS t
   WHERE t.linked_card IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'circle', t.circle_id, N'idea_card', t.linked_card, N'associates', N'algorithm'
-  FROM dbo.track AS t
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'circle', t.circle_id, N'idea_card', t.linked_card, N'associates'  FROM dbo.track AS t
   WHERE t.circle_id IS NOT NULL AND t.linked_card IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'circle', s.circle_id, N'source_file', s.source_id, N'contains', N'algorithm'
-  FROM dbo.source_file AS s
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'circle', s.circle_id, N'source_file', s.source_id, N'contains'  FROM dbo.source_file AS s
   WHERE s.circle_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'circle', s.circle_id, N'song', s.song_id, N'contains', N'algorithm'
-  FROM dbo.song AS s
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'circle', s.circle_id, N'song', s.song_id, N'contains'  FROM dbo.song AS s
   WHERE s.circle_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'circle', r.circle_id, N'reminder', r.rem_id, N'contains', N'algorithm'
-  FROM dbo.reminder AS r
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'circle', r.circle_id, N'reminder', r.rem_id, N'contains'  FROM dbo.reminder AS r
   WHERE r.circle_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'ship', t.ship_id, N'trunk', t.trunk_id, N'contains', N'algorithm'
-  FROM dbo.trunk AS t;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', t.ship_id, N'trunk', t.trunk_id, N'contains'  FROM dbo.trunk AS t;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'ship', b.ship_id, N'branch_record', b.branch_name, N'contains', N'algorithm'
-  FROM dbo.branch_record AS b;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', b.ship_id, N'branch_record', b.branch_name, N'contains'  FROM dbo.branch_record AS b;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'ship', r.ship_id, N'repository', r.repo_id, N'contains', N'algorithm'
-  FROM dbo.repository AS r;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', r.ship_id, N'repository', r.repo_id, N'contains'  FROM dbo.repository AS r;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'trunk', r.trunk_id, N'repository', r.repo_id, N'contains', N'algorithm'
-  FROM dbo.repository AS r
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'trunk', r.trunk_id, N'repository', r.repo_id, N'contains'  FROM dbo.repository AS r
   WHERE r.trunk_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'ship', p.ship_id, N'project', p.project_id, N'contains', N'algorithm'
-  FROM dbo.project AS p;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', p.ship_id, N'project', p.project_id, N'contains'  FROM dbo.project AS p;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'ship', e.ship_id, N'eras', e.era_id, N'contains', N'algorithm'
-  FROM dbo.eras AS e;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'ship', e.ship_id, N'eras', e.era_id, N'contains'  FROM dbo.eras AS e;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'eras', ev.era_id, N'events', ev.event_id, N'contains', N'algorithm'
-  FROM dbo.events AS ev;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'eras', ev.era_id, N'events', ev.event_id, N'contains'  FROM dbo.events AS ev;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', ph.event_id, N'photos', ph.photo_id, N'contains', N'algorithm'
-  FROM dbo.photos AS ph
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', ph.event_id, N'photos', ph.photo_id, N'contains'  FROM dbo.photos AS ph
   WHERE ph.event_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'places', ph.place_id, N'photos', ph.photo_id, N'contains', N'algorithm'
-  FROM dbo.photos AS ph
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'places', ph.place_id, N'photos', ph.photo_id, N'contains'  FROM dbo.photos AS ph
   WHERE ph.place_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', ph.event_id, N'places', ph.place_id, N'associates', N'algorithm'
-  FROM dbo.photos AS ph
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', ph.event_id, N'places', ph.place_id, N'associates'  FROM dbo.photos AS ph
   WHERE ph.event_id IS NOT NULL AND ph.place_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', a.event_id, N'audio_id3', a.audio_id, N'contains', N'algorithm'
-  FROM dbo.audio_id3 AS a
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', a.event_id, N'audio_id3', a.audio_id, N'contains'  FROM dbo.audio_id3 AS a
   WHERE a.event_id IS NOT NULL;
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', ep.event_id, N'event_person', ep.event_id + N'|' + ep.person_id, N'contains', N'algorithm'
-  FROM dbo.event_person AS ep;
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', ep.event_id, N'event_person', ep.event_id + N'|' + ep.person_id, N'contains'  FROM dbo.event_person AS ep;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'people', ep.person_id, N'event_person', ep.event_id + N'|' + ep.person_id, N'contains'  FROM dbo.event_person AS ep;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', ep.event_id, N'people', ep.person_id, N'associates'  FROM dbo.event_person AS ep;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', ep.event_id, N'event_place', ep.event_id + N'|' + ep.place_id, N'contains'  FROM dbo.event_place AS ep;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'places', ep.place_id, N'event_place', ep.event_id + N'|' + ep.place_id, N'contains'  FROM dbo.event_place AS ep;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', ep.event_id, N'places', ep.place_id, N'associates'  FROM dbo.event_place AS ep;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', et.event_id, N'event_theme', et.event_id + N'|' + et.theme_id, N'contains'  FROM dbo.event_theme AS et;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'themes', et.theme_id, N'event_theme', et.event_id + N'|' + et.theme_id, N'contains'  FROM dbo.event_theme AS et;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', et.event_id, N'themes', et.theme_id, N'associates'  FROM dbo.event_theme AS et;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', et.event_id, N'event_tag', et.event_id + N'|' + et.tag_id, N'contains'  FROM dbo.event_tag AS et;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'tags', et.tag_id, N'event_tag', et.event_id + N'|' + et.tag_id, N'contains'  FROM dbo.event_tag AS et;
+
+  INSERT INTO @edges (parent_table, parent_id, child_table, child_id, kind)
+  SELECT N'events', et.event_id, N'tags', et.tag_id, N'associates'  FROM dbo.event_tag AS et;
 
   INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'people', ep.person_id, N'event_person', ep.event_id + N'|' + ep.person_id, N'contains', N'algorithm'
-  FROM dbo.event_person AS ep;
+  SELECT DISTINCT e.parent_table, e.parent_id, e.child_table, e.child_id, e.kind, N'algorithm'
+  FROM @edges AS e
+  WHERE NOT EXISTS (
+    SELECT 1
+    FROM dbo.links AS kept
+    WHERE kept.parent_table = e.parent_table
+      AND kept.parent_id = e.parent_id
+      AND kept.child_table = e.child_table
+      AND kept.child_id = e.child_id
+      AND kept.kind = e.kind
+  );
 
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', ep.event_id, N'people', ep.person_id, N'associates', N'algorithm'
-  FROM dbo.event_person AS ep;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', ep.event_id, N'event_place', ep.event_id + N'|' + ep.place_id, N'contains', N'algorithm'
-  FROM dbo.event_place AS ep;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'places', ep.place_id, N'event_place', ep.event_id + N'|' + ep.place_id, N'contains', N'algorithm'
-  FROM dbo.event_place AS ep;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', ep.event_id, N'places', ep.place_id, N'associates', N'algorithm'
-  FROM dbo.event_place AS ep;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', et.event_id, N'event_theme', et.event_id + N'|' + et.theme_id, N'contains', N'algorithm'
-  FROM dbo.event_theme AS et;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'themes', et.theme_id, N'event_theme', et.event_id + N'|' + et.theme_id, N'contains', N'algorithm'
-  FROM dbo.event_theme AS et;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', et.event_id, N'themes', et.theme_id, N'associates', N'algorithm'
-  FROM dbo.event_theme AS et;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', et.event_id, N'event_tag', et.event_id + N'|' + et.tag_id, N'contains', N'algorithm'
-  FROM dbo.event_tag AS et;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'tags', et.tag_id, N'event_tag', et.event_id + N'|' + et.tag_id, N'contains', N'algorithm'
-  FROM dbo.event_tag AS et;
-
-  INSERT INTO dbo.links (parent_table, parent_id, child_table, child_id, kind, origin)
-  SELECT N'events', et.event_id, N'tags', et.tag_id, N'associates', N'algorithm'
-  FROM dbo.event_tag AS et;
+  COMMIT TRANSACTION;
 END
 GO
