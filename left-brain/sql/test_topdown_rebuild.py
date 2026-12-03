@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Rebuild twice and check the top-down CREATE order."""
+
+import os
+import re
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+import topdown_rebuild as topdown  # noqa: E402
+
+
+def create_names(sql):
+    return re.findall(r"(?m)^CREATE TABLE IF NOT EXISTS (\w+)", sql)
+
+
+class TopDownRebuildTest(unittest.TestCase):
+    def test_schema_files_create_without_dropping(self):
+        sqlite_sql = (topdown.SHIP_SCHEMA).read_text(encoding="utf-8")
+        mssql = (topdown.ROOT / "left-brain" / "sql" / "016_ship_captainslog.mssql.sql").read_text(
+            encoding="utf-8"
+        )
+        names = create_names(sqlite_sql)
+        self.assertEqual(names[0], "ship")
+        self.assertLess(names.index("ship"), names.index("trunk"))
+        self.assertLess(names.index("trunk"), names.index("repository"))
+        self.assertLess(names.index("eras"), names.index("events"))
+        self.assertLess(names.index("events"), names.index("photos"))
+        self.assertLess(names.index("events"), names.index("event_tag"))
+        self.assertLess(names.index("people"), names.index("event_person"))
+        self.assertLess(names.index("tags"), names.index("event_tag"))
+        self.assertNotIn("DROP TABLE", sqlite_sql.upper())
+        self.assertNotIn("DELETE FROM", sqlite_sql.upper())
+        self.assertNotIn("DROP TABLE", mssql.upper())
+        for name in names:
+            self.assertIn("dbo.%s" % name, mssql)
+        self.assertIn("CREATE OR ALTER PROCEDURE dbo.RebuildLinksTopDown", mssql)
+        self.assertIn("CREATE DATABASE CaptainsLog", mssql)
+
+    def test_rebuild_is_idempotent_and_on_main(self):
+        handle = tempfile.NamedTemporaryFile(suffix=".sqlite", delete=False)
+        handle.close()
+        try:
+            first = topdown.rebuild(handle.name)
+            links = first["links"]
+            con = sqlite3.connect(handle.name)
+            changes = con.execute("SELECT COUNT(*) FROM change_log").fetchone()[0]
+            audits = con.execute("SELECT COUNT(*) FROM audit_events").fetchone()[0]
+            photos = con.execute("SELECT COUNT(*) FROM photos").fetchone()[0]
+            audio = con.execute("SELECT COUNT(*) FROM audio_id3").fetchone()[0]
+            branch = con.execute(
+                "SELECT role FROM branch_record WHERE branch_name = 'import/all-repos'"
+            ).fetchone()[0]
+            organizes = con.execute(
+                """
+                SELECT COUNT(*) FROM links
+                WHERE parent_table = 'ship' AND child_table = 'circle'
+                  AND kind = 'organizes'
+                """
+            ).fetchone()[0]
+            tagged = con.execute(
+                """
+                SELECT COUNT(*) FROM links
+                WHERE parent_table = 'events' AND parent_id = 'EVT-KAN-106'
+                  AND child_table = 'tags' AND child_id = 'TAG-BRIDGE'
+                  AND kind = 'associates'
+                """
+            ).fetchone()[0]
+            dns = con.execute(
+                "SELECT value FROM meta WHERE key = 'public_dns'"
+            ).fetchone()[0]
+            fury = con.execute(
+                "SELECT COUNT(*) FROM sqlite_master WHERE name = 'FURY_PING_LOG'"
+            ).fetchone()[0]
+            con.close()
+
+            second = topdown.rebuild(handle.name)
+            con = sqlite3.connect(handle.name)
+            changes_again = con.execute("SELECT COUNT(*) FROM change_log").fetchone()[0]
+            audits_again = con.execute("SELECT COUNT(*) FROM audit_events").fetchone()[0]
+            repos = con.execute("SELECT COUNT(*) FROM repository").fetchone()[0]
+            con.close()
+        finally:
+            os.unlink(handle.name)
+
+        self.assertEqual(first["integrity"], "ok")
+        self.assertEqual(first["ships"], 1)
+        self.assertEqual(first["repos"], 10)
+        self.assertEqual(first["projects"], 5)
+        self.assertEqual(first["circles"], 6)
+        self.assertEqual(first["schema_version"], "16")
+        self.assertEqual(first["top"], "ship")
+        self.assertEqual(first["ship_branches"], ["main"])
+        self.assertEqual(first["repo_branches"], ["main"])
+        self.assertEqual(first["project_branches"], ["main"])
+        self.assertEqual(first["foreign_key_breaks"], [])
+        self.assertEqual(first["dangling_links"], [])
+        self.assertGreater(links, 0)
+        self.assertEqual(second["links"], links)
+        self.assertEqual(second["repos"], repos)
+        self.assertEqual(changes_again, changes + 1)
+        self.assertEqual(audits_again, audits + 1)
+        self.assertEqual(photos, 0)
+        self.assertEqual(audio, 0)
+        self.assertEqual(branch, "superseded")
+        self.assertEqual(organizes, 6)
+        self.assertEqual(tagged, 1)
+        self.assertEqual(dns, "off")
+        self.assertEqual(fury, 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

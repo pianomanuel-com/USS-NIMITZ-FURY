@@ -39,6 +39,12 @@ Copies live under `repos/<name>/` on `main` after KAN-106 was squash-merged on 2
 | [social-two-way](https://github.com/pianomanuel/social-two-way) | git subtree | 6 = 6 files (head acc8795d) | history preserved |
 | [pianomanuel.github.io](https://github.com/pianomanuel/pianomanuel.github.io) | plain copy | 12 of 13 files (head 72fa26ce) | history not copied; one TTS / Deck 13 related file omitted; public GitHub Pages site |
 
+## One branch
+
+`main` is the working branch. The KAN-106 import merge is `63b4ce2854fa617fd1578a7b977e83f99a93a08c`, and later work sits on top of that commit. The refs `import/all-repos`, `links/three-way`, `feature/KAN-109-bridge-new-build`, `feature/KAN-123-devcontainer`, and `cursor/pigeon-grok-check-298b` are behind `main`. They stay unmerged: merging any of them removes files `main` already holds. The pianomanuel-com project boards numbered 6, 12, 14, 15, and 16 are recorded against this same branch. Those boards are not deleted.
+
+The database rebuild is `python3 left-brain/sql/topdown_rebuild.py --db /tmp/captainslog.sqlite`. It applies the shipped CREATE scripts first, then `left-brain/sql/016_ship_captainslog.sql`, parent before child. It does not drop tables. The SQL Server form, for the Mac when SQL Server is online, is `left-brain/sql/016_ship_captainslog.mssql.sql` (KAN-118). Public DNS stays off.
+
 ## Not imported
 
 - `pianomanuel/USS-NIMITZ-FURY` — this repository (the source of truth).
