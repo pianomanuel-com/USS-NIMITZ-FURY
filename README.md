@@ -38,6 +38,7 @@ Copies live under `repos/<name>/` on `main` after KAN-106 was squash-merged on 2
 | [sand-arch-ocean-garden](https://github.com/pianomanuel/sand-arch-ocean-garden) | git subtree | 181 = 181 files (head c409b584) | history preserved |
 | [social-two-way](https://github.com/pianomanuel/social-two-way) | git subtree | 6 = 6 files (head acc8795d) | history preserved |
 | [pianomanuel.github.io](https://github.com/pianomanuel/pianomanuel.github.io) | plain copy | 12 of 13 files (head 72fa26ce) | history not copied; one TTS / Deck 13 related file omitted; public GitHub Pages site |
+| [MainDB](https://github.com/pianomanuel-com/MainDB) | placeholder | 0 files (empty, no commits) | source left intact |
 
 ## One branch
 
@@ -49,7 +50,6 @@ The database rebuild is `python3 left-brain/sql/topdown_rebuild.py --db /tmp/cap
 
 - `pianomanuel/USS-NIMITZ-FURY` — this repository (the source of truth).
 - `pianomanuel/glowing-invention` — empty repository; nothing to import or verify.
-- `pianomanuel-com/MainDB` — empty repository; nothing to import or verify.
 - `pianomanuel/TTS-i-SURRENDER` — a repository with this name is visible as **private** in GitHub metadata (checked 2026-11-20). Its relationship to Deck 13 is not verified. Metadata only was inspected: no files, source, text, audio, credentials, or backup contents were opened. It was not imported or copied. Private visibility is confirmed; exclusive Captain Robert access is **not** verified by this metadata check. Keep it source-only and private; do not copy, index, publish, archive, or change permissions without explicit Captain authorization.
 - Named repos not found under `pianomanuel` or `pianomanuel-com`: uss-surrender, uss-nimitz-fury-site, revelation-study, uss-nimitz-fury-fleet, uss-nimitz-fury-work. (STARSHIP is imported as `star-ship`.)
 
