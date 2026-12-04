@@ -38,6 +38,7 @@ Copies live under `repos/<name>/` on `main` after KAN-106 was squash-merged on 2
 | [sand-arch-ocean-garden](https://github.com/pianomanuel/sand-arch-ocean-garden) | git subtree | 181 = 181 files (head c409b584) | history preserved |
 | [social-two-way](https://github.com/pianomanuel/social-two-way) | git subtree | 6 = 6 files (head acc8795d) | history preserved |
 | [pianomanuel.github.io](https://github.com/pianomanuel/pianomanuel.github.io) | plain copy | 12 of 13 files (head 72fa26ce) | history not copied; one TTS / Deck 13 related file omitted; public GitHub Pages site |
+| [pixel-frost-delta-prism](https://github.com/pianomanuel/pixel-frost-delta-prism) | git subtree | 178 = 178 files (upstream main 06932d53) | KAN-152; upstream left intact; preview client secret omitted |
 
 ## One branch
 

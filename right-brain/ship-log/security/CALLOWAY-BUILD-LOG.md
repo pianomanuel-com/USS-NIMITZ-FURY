@@ -21,3 +21,14 @@ This log records integration builds. It stores no secrets, no key values, and no
 - Status: verified `/v1/models` HTTP 200; chat completions pending billing
 - Public DNS: off
 - Officer: Cmdr. Ruth Calloway
+
+## 2026-12-04 — pixel-frost-delta-prism
+
+- Ticket: KAN-152
+- Import: `repos/pixel-frost-delta-prism/` from `pianomanuel/pixel-frost-delta-prism` `main` (`06932d53`)
+- Method: git subtree, same `repos/<name>/` layout as the copies already on the ship. No nested `.git/` directory.
+- Files: 178 paths. No `.env`, token, or credential files were in the source tree.
+- Secret: the baked preview client secret in `src/lib/auth/preview.ts` was left out. The constant is empty. Deployments still read `GROK_AUTH_CLIENT_SECRET` from the environment.
+- Upstream: not modified, deleted, or pushed. ManuelOps and TTS-i-SURRENDER were not touched.
+- Public DNS: off
+- Officer: Cmdr. Ruth Calloway
