@@ -14,7 +14,7 @@ Find the topic, go to the ship location. "Trunk" means the master-database trunk
 | Robert — Captain, sole owner, final authority | Bridge — Captain's chair | "I have the keys to the ship" |
 | Bridge crew (characters, all over 40) | Bridge — crew stations | USS-352 (11 officers), USS-1698 (10 crew) — roster conflict unresolved |
 | 45-second fly-in → elevator → bridge greeting | Bridge — entry flow | 45 s per USS-1718/1734/1744; 55 s per USS-834; 10.5 s Figma storyboard per USS-352 — conflict unresolved |
-| Ship's Log (public) | Bridge — log | Ship's Counselor is Jane Jetson, a fictional character (no counseling content) |
+| Ship's Log (public) | Bridge — log | Nov 17 entry named Jim Ship's Counselor. Later correction: Jane Jetson, a fictional character (no counseling content) |
 | Ship name — USS Nimitz Fury | Bridge — hull | Confirmed Nov 22; NOT Phoenix, NOT Peregrine (0 Jira hits for Peregrine) |
 | Stardate = local date + 144,000 years | Bridge — clock | Nov 22 = 146026.11.22 |
 | Crew uniforms — black-and-gold | Bridge — crew | USS-352, USS-1698 |
