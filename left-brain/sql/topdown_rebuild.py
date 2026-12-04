@@ -75,6 +75,9 @@ KNOWN_REPOS = {
     "glowing-invention": (
         "pianomanuel/glowing-invention", "placeholder",
         "empty at import; source left intact"),
+    "MainDB": (
+        "pianomanuel-com/MainDB", "placeholder",
+        "empty at import; source left intact"),
     "USS-PHOENIX-FURY": (
         "pianomanuel/USS-NIMITZ-FURY", "placeholder",
         "station promoted 2026-11-19; parent ship stays the source of truth"),

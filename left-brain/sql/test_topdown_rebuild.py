@@ -189,8 +189,9 @@ class TopDownRebuildTest(unittest.TestCase):
 
         self.assertEqual(first["integrity"], "ok")
         self.assertEqual(first["ships"], 1)
-        self.assertEqual(first["repos"], 11)
+        self.assertEqual(first["repos"], 12)
         self.assertIn("pixel-frost-delta-prism", repo_names)
+        self.assertIn("MainDB", repo_names)
         self.assertEqual(first["projects"], 5)
         self.assertEqual(first["circles"], 6)
         self.assertEqual(first["schema_version"], "16")
