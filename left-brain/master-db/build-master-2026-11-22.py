@@ -238,7 +238,7 @@ nov17 = [
     ("USS-1766", "Meeting with Jim Radant — Nov 17, 2026 (Look-back)", "To Do",
      "Story, Unassigned, Medium | Confluence p.13860865"),
     ("USS-1767", "Ship's Log Publish — Nov 17, 2026 (Ship's Counselor)", "To Do",
-     "Story, Unassigned, Medium | Confluence p.13729814"),
+     "Story, Unassigned, Medium | Confluence p.13729814 | Ship's Counselor is Jane Jetson (fictional)"),
     ("USS-1768", "Website for Jim Nov 17 — built from his ten photos", "To Do",
      "Story, Unassigned, Medium | Confluence p.13729822"),
     ("USS-1769", "Website for Jim Nov 17 — published at Robert's order.", "To Do",

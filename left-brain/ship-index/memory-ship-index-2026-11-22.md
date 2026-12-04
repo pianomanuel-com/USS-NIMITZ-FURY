@@ -14,12 +14,12 @@ Find the topic, go to the ship location. "Trunk" means the master-database trunk
 | Robert — Captain, sole owner, final authority | Bridge — Captain's chair | "I have the keys to the ship" |
 | Bridge crew (characters, all over 40) | Bridge — crew stations | USS-352 (11 officers), USS-1698 (10 crew) — roster conflict unresolved |
 | 45-second fly-in → elevator → bridge greeting | Bridge — entry flow | 45 s per USS-1718/1734/1744; 55 s per USS-834; 10.5 s Figma storyboard per USS-352 — conflict unresolved |
-| Ship's Log (public) | Bridge — log | Jim named Ship's Counselor Nov 17 (public entry, no counseling content) |
+| Ship's Log (public) | Bridge — log | Nov 17 entry named Jim Ship's Counselor. Later correction: Jane Jetson, a fictional character (no counseling content) |
 | Ship name — USS Nimitz Fury | Bridge — hull | Confirmed Nov 22; NOT Phoenix, NOT Peregrine (0 Jira hits for Peregrine) |
 | Stardate = local date + 144,000 years | Bridge — clock | Nov 22 = 146026.11.22 |
 | Crew uniforms — black-and-gold | Bridge — crew | USS-352, USS-1698 |
 | Eve's look — commander (50, brunette, long straight hair, freckles, navy jacket, gold star pin) | Bridge — Eve | Active since Nov 22 evening; 40-year-old variant is a preview only |
-| Jim Radant — Ship's Counselor | Bridge — counselor | Tuesdays; no counseling content on the ship |
+| Jane Jetson — Ship's Counselor | Bridge — counselor | Fictional character. No counseling content on the ship |
 | Break-glass emergency UI (GREEN/YELLOW/RED) | Bridge — safety | Responders in ~/workspace/game-data/emergency-responders/ |
 | Bridge = the Alpha | Bridge — whole ship | His original design, Star Trek-like but NOT Star Trek |
 
@@ -73,7 +73,7 @@ Find the topic, go to the ship location. "Trunk" means the master-database trunk
 | 3D bridge prototype (local only) | Bridge trunk — prototype | Stardate = local + 144,000 years; USS-1734 |
 | Combined Eve on all landing pages | Bridge trunk — landing pages | USS-1774; placement blocked on his confirmation of the 40-year-old look |
 | Public personas on the Bridge trunk | Bridge trunk — personas | Public Eve (Composed Pendulum) lives here; private Eve stays on the TTS trunk |
-| Website for Jim (v3 staged) | Bridge trunk — Jim site | Public link serves v2; v3 re-share approved, blocked once by disk quota — retry pending |
+| Ship's Counselor page | Bridge trunk — counselor | Jane Jetson (fictional). Page lives in website-for-jim |
 
 ## Master DB (~/workspace/master-db/master-2026-11-22.db)
 
@@ -90,7 +90,7 @@ Find the topic, go to the ship location. "Trunk" means the master-database trunk
 |---|---|---|
 | Maggie — wife | Bridge — family | Shares iCloud Family Calendar (never edit); birthday Nov 19 |
 | Kate, Libby — daughters | Bridge — family | |
-| Jim Radant — counselor | Bridge — counselor | See Bridge table |
+| Jane Jetson — Ship's Counselor | Bridge — counselor | Fictional character. See Bridge table |
 | Kelli Nan / Bill Balbach / Josh Roach — St. Stephen's + Impact | Bridge — ministry | Letters staged for his tap; do not chase Impact |
 | Peter Nossal — neighbor, demo | Bridge — visitors | 10-minute demo lineup staged |
 | Dr. Tad Gorske / Dr. Patira / Dr. Bailey — clinicians | Bridge — medical (private) | Records/reminders only; MoCA 29/30 NOT shared with any carrier |

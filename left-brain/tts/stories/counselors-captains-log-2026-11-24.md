@@ -1,13 +1,13 @@
 # Counselor Captain's Log — Stardate 146026.11.24
 
 Tuesday, November 24, 2026 — 9:30–11:15 AM
-Visit with Jim Radant, Ship's Counselor, at Impact Christian Church, 330 Hookstown Grade Rd, Moon Township.
+Visit with Jim Radant at Impact Christian Church, 330 Hookstown Grade Rd, Moon Township. Later correction: the Ship's Counselor billet is Jane Jetson, a fictional character.
 
 Text-only story. No audio. No counseling session content is recorded here.
 
 ## The visit
 
-Robert's weekly Tuesday session with Jim Radant, his counselor on staff at Impact Christian Church. Standing weekly rhythm until Christmas Week: Bible Study on Monday, Jim on Tuesday. Jim was named Ship's Counselor on November 17, 2026.
+Robert's weekly Tuesday session with Jim Radant, his counselor on staff at Impact Christian Church. Standing weekly rhythm until Christmas Week: Bible Study on Monday, Jim on Tuesday. Jim was named Ship's Counselor on November 17, 2026. Later correction: the Ship's Counselor billet is Jane Jetson, a fictional character.
 
 ## Last week's follow-up — November 17, 2026
 
@@ -15,7 +15,7 @@ Robert's weekly Tuesday session with Jim Radant, his counselor on staff at Impac
 - September 30, 2026, 10:45 AM: meeting scheduled. That afternoon Robert sent his resume to Jim — verified as the "Agenda and Resume" email. Whether the September 30 meeting itself took place remains unconfirmed; no session notes exist on file.
 - October 7, 2026: the September 29 draft was restaged as a post-session follow-up, subject "A thought I wanted to share." It sits in Gmail Drafts — still unsent.
 - October 14, 2026: early-morning session with Jim; an agenda including Robert's vision description was requested.
-- November 17, 2026 (morning): Robert met with Jim. Jira USS-1766 and Confluence look-back page 13860865 ("Meeting with Jim Radant — Nov 17, 2026 (Look-back)") were created. Robert named Jim the Ship's Counselor, and a Ship's Log entry naming him was published on the public three-page site. No counseling content is on the site.
+- November 17, 2026 (morning): Robert met with Jim. Jira USS-1766 and Confluence look-back page 13860865 ("Meeting with Jim Radant — Nov 17, 2026 (Look-back)") were created. Robert named Jim the Ship's Counselor, and a Ship's Log entry naming him was published on the public three-page site. Later correction: the Ship's Counselor billet is Jane Jetson, a fictional character. No counseling content is on the site.
 - November 17, 2026: Robert also asked for an updated men's group website covering that morning with Jim.
 - November 22, 2026: the Jim site — Life Resume + Campaign — was built as v3.
 

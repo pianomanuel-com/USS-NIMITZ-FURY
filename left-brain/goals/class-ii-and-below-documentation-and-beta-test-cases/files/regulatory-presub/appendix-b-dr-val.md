@@ -10,7 +10,7 @@
 - **Boundaries (hard):** Dr. Val never gives medical advice, never interprets symptoms or results, never recommends treatment. Every lesson ends with: *"Your care team knows your story best — bring them your questions."* If a patient types a medical question, Dr. Val redirects to the care team or nurse line. These boundaries are part of the regulatory posture (see 05, Q6).
 
 ## Crew role
-Dr. Val joins the bridge crew as **Ship's Counselor / Patient Guide** — the crew member whose station is the patient's side of every appointment. (Crew manifest update: separate step.)
+Jane Jetson joins the bridge crew as **Ship's Counselor** — a fictional character, not a real person. Dr. Val stays the animated patient guide and is not the ship billet. (Crew manifest: Jane Jetson.)
 
 ## Video lessons — scripts (DRAFT)
 Each lesson is 60–90 seconds. Format: Dr. Val voice-over + simple animation + on-screen text. Plain language throughout, paced for cognitively disabled viewers. Pauses marked [beat].
