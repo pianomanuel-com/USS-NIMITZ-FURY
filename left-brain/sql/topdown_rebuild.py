@@ -81,6 +81,9 @@ KNOWN_REPOS = {
     "USS-PHOENIX-FURY": (
         "pianomanuel/USS-NIMITZ-FURY", "placeholder",
         "station promoted 2026-11-19; parent ship stays the source of truth"),
+    "pixel-frost-delta-prism": (
+        "pianomanuel/pixel-frost-delta-prism", "git subtree",
+        "KAN-152; upstream left intact; preview client secret omitted"),
 }
 
 # Project boards shown for pianomanuel-com. Inserted once. Not deleted.
