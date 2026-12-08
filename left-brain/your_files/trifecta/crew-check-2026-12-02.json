@@ -1,0 +1,132 @@
+{
+ "SANDBOX_quarantine_2026_10_10_your_files_database_handoff_all_databases_sqlite__crew__crew_members": {
+  "rows": 19,
+  "name_column": "name",
+  "names_sample": [
+   "Robert",
+   "Eve",
+   "Marcus Hale",
+   "Carol Benson",
+   "Dana Whitfield",
+   "Rachel Donnelly",
+   "Tom Beckett",
+   "Joey Callahan",
+   "Megan Sloane",
+   "Cody Fletcher",
+   "Victor Salazar",
+   "Alicia Grant",
+   "Sam Whitaker",
+   "Derek Vance",
+   "Holly Mercer",
+   "Abby Thornton",
+   "Ruth Calloway",
+   "Eddie Marsh",
+   "Hank Delaney"
+  ],
+  "known_roster_hits": []
+ },
+ "nimitz_fury_naming_crew_db__crew": {
+  "rows": 10,
+  "name_column": "name",
+  "names_sample": [
+   "Joseph Robert Manuel, IV",
+   "Eve",
+   "Dr. Grok",
+   "Dara Venn",
+   "Sera Renn",
+   "Nyah Okafor",
+   "Jas Corvin",
+   "Ruth Calloway",
+   "Mara Quinn",
+   "Dr. Vera Ashford"
+  ],
+  "known_roster_hits": []
+ },
+ "nimitz_fury_naming_cross_comms_db__crew": {
+  "rows": 8,
+  "name_column": "name",
+  "names_sample": [
+   "Joseph Robert Manuel, IV",
+   "Eve",
+   "Dr. Grok",
+   "Dara Venn",
+   "Silas Renn",
+   "Nyah Okafor",
+   "Jax Corvin",
+   "Ruth Calloway"
+  ],
+  "known_roster_hits": []
+ },
+ "ts_spaces_ship_s_world_app_db__crew_profiles": {
+  "rows": 0,
+  "name_column": "display_name",
+  "names_sample": [],
+  "known_roster_hits": []
+ },
+ "pianomanuel_hub_contacts_contacts__contacts": {
+  "rows": 3071,
+  "name_column": "display_name",
+  "names_sample": [
+   "**************************",
+   "<noreply@mail.samsungcareplus.onpointwarranty.com>",
+   "A&E",
+   "AAA East Central",
+   "AAA_Winner",
+   "ABC",
+   "AFTD",
+   "AFTD Events",
+   "AFTD Webinars",
+   "AR Denis",
+   "ASMR Cham",
+   "Aaron Albert",
+   "Aaron Anthony",
+   "Aaron Nazif",
+   "Aaron Reed",
+   "Aaron Wharton",
+   "Aaron Wharton",
+   "Abbey Martin",
+   "Abby Graham",
+   "Abby Gross",
+   "Abdul Sameer",
+   "Accordion Time",
+   "Adam Bleil",
+   "Adam Feick",
+   "Adam Liu"
+  ],
+  "known_roster_hits": [
+   "Beverly Semich"
+  ]
+ },
+ "contacts_inventory_contacts_inventory_2026_09_29__device_contacts": {
+  "rows": 996,
+  "name_column": "display_name",
+  "names_sample": [
+   "Aaron Wharton",
+   "Adobe Sms",
+   "Akshay Srivastav",
+   "Alex",
+   "Alicia Brooks",
+   "Allan Clark",
+   "Allan Mcclaine",
+   "Amar",
+   "Amar Alva",
+   "Amy Dougherty",
+   "Andrea",
+   "Andy Griffin",
+   "Andy Pulkowski",
+   "Ankit Kumar",
+   "Anna Gilmore",
+   "Annie Singer",
+   "Anthony jrs Pizza",
+   "Anthony Lecce",
+   "Apple",
+   "Apple Return",
+   "April Kuzemchak",
+   "April Quinn",
+   "Apurva Kasala (TC)",
+   "Archana Ashok",
+   "Ashay Tomar"
+  ],
+  "known_roster_hits": []
+ }
+}

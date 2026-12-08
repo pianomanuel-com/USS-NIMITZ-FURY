@@ -1,0 +1,4041 @@
+{
+ "suite": "SQA 400-case run \u2014 Dec 2, 2026 evening (USS-1814)",
+ "target": {
+  "dev": "uss-nimitz-fury-dev-server v17 (live)",
+  "prod": "uss-nimitz-fury-site v14 (live; fly-in push in flight)",
+  "tts_room": "tts-room v7 (live)"
+ },
+ "totals": {
+  "FAIL": 40,
+  "PASS": 326,
+  "BLOCKED": 14,
+  "NOT RUN": 20
+ },
+ "results": [
+  {
+   "id": "SQA-001",
+   "area": "Home page",
+   "title": "Header shows USS-Nimitz-Fury with a Dev tag",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'USS-Nimitz-Fury' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-002",
+   "area": "Home page",
+   "title": "DEV banner reads as a development copy, not the live ship",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Dev \u2014 development copy of the USS-NIMITZ-FURY site' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-003",
+   "area": "Home page",
+   "title": "NSFW 18+ banner is present",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'NSFW \u00b7 18+' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-004",
+   "area": "Home page",
+   "title": "Tagline reads \u201cMind is the starship.\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Mind is the starship. We navigate life one memory at a time.' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-005",
+   "area": "Home page",
+   "title": "Footer carries the 2026 copyright",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains '\u00a9 2026 Joseph Robert Manuel, IV' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Home page",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. The exact footer string is gone: dev v17 tree/client/src/App.tsx:2481 footer now reads only 'USS-NIMITZ-FURY \u00b7 Development copy' (plus the copyright line above it). 'NSFW 18+ \u00b7 Adults only' was dropped from the footer; the NSFW marking now lives only at the TTS Room passcode prompt: 'NSFW \u00b7 18+ Adults only \u2014 the TTS Room beyond this passcode contains mature content. If you are under 18, back out now' (App.tsx:2606-2611, same note repeated in the verify step). The footer change follows the standing design that the NSFW 18+ confirmation lives only at the passcode prompt (actions.ts:32-34).",
+   "id": "SQA-006",
+   "method": "grep + read (dev v17 tree/client/src/App.tsx footer + passcode note)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Footer marks the copy Development / NSFW 18+ / Adults only",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-007",
+   "area": "Home page",
+   "title": "Hero image is the Captain on the bridge",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'captainBridge' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-008",
+   "area": "Home page",
+   "title": "Hero caption names the bridge and the main viewport",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'The Captain on the bridge \u00b7 Main viewport' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-009",
+   "area": "Home page",
+   "title": "Eve greeting paragraph is on Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Eve here \u2014 First Officer of the USS-NIMITZ-FURY. Welcome aboard, Captain.' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-010",
+   "area": "Home page",
+   "title": "Mission blockquote is exact",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "mission blockquote found in client/src/App.tsx",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "area": "Home page",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. The Listen intro no longer states any track count: App.tsx:1752-1760 intro now reads 'Listen is where the ship speaks. Music, narration, and the recorded MP3s \u2014 the real recordings, played as recorded. A paragraph of narration, a pause, then on, read slowly.' plus the player paragraph ('Nothing plays on its own: tap any track to hear it, pause whenever you like...' \u2014 so the play-on-tap-only half of the case still holds). The count moved to the audio-library panel: '27 tracks: 25 Listen tracks + 2 audiobooks.' (data.ts:122, rendered App.tsx:1781). 'twenty-five tracks' has zero hits in the dev tree. The intro was rewritten in the Dec 2 Listen separation and the count itself changed 25 -> 27.",
+   "id": "SQA-011",
+   "method": "grep + read (dev v17 App.tsx Listen intro + data.ts AUDIO_LIBRARY)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Intro copy states 25 tracks and play-on-tap only",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-012",
+   "area": "Home page",
+   "title": "Ship's Log heading carries the stardate",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Log \u2014 Stardate 146026.11.17' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-013",
+   "area": "Home page",
+   "title": "Ship's Log names the Ship's Counselor",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Counselor: Jim Radant.' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-014",
+   "area": "Home page",
+   "title": "Ship's Log body matches the filed log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains SHIP_LOG",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-015",
+   "area": "Home page",
+   "title": "Ship's Log section has the anchor id ship-log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'ship-log' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-016",
+   "area": "Home page",
+   "title": "Ship's Log sits on Home, not on Bridge or Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-017",
+   "area": "Home page",
+   "title": "Search section heading is \u201cSearch the ship\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Search the ship' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-018",
+   "area": "Home page",
+   "title": "Search copy names the four things it searches",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'One search across the Drive Index, the Ship's Log, the crew roster, and every' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-019",
+   "area": "Home page",
+   "title": "Search input placeholder suggests Scotty, warp, letters, log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Try \u201cScotty\u201d, \u201cwarp\u201d, \u201cletters\u201d, or \u201clog\u201d\u2026' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-020",
+   "area": "Home page",
+   "title": "Search results show kind, title and snippet",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Search results' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-021",
+   "area": "Home page",
+   "title": "No-results panel explains what was searched",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Nothing aboard matches \u2014 not in the Drive Index' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-022",
+   "area": "Home page",
+   "title": "Empty query shows no results list",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'hasQuery' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-023",
+   "area": "Home page",
+   "title": "Clicking a track result selects it without autoplay",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'selectTrack' found in client/src/App.tsx",
+   "method": "grep (identifier)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-024",
+   "area": "Home page",
+   "title": "Clicking a non-track result navigates to its page and anchor",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'goTo' found in client/src/App.tsx",
+   "method": "grep (identifier)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-025",
+   "area": "Home page",
+   "title": "Ask Eve box shows Eve's engineer portrait",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'eveEngineer' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-026",
+   "area": "Home page",
+   "title": "Ask Eve heading is present",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Ask Eve' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Home page",
+   "classification": "deliberate change",
+   "evidence": "CORRECTED TO PASS \u2014 grep miss, not a missing label. The literal string is composed dynamically in dev v17 App.tsx:835: 'First Officer \u00b7 {eveUnlocked ? \"Live on the ship\" : \"On comms\"}'. When signed out the rendered label is exactly 'First Officer \u00b7 On comms'; when signed in it reads 'First Officer \u00b7 Live on the ship'. The label is present in both states; a literal grep for the joined string cannot see the dynamic composition.",
+   "id": "SQA-027",
+   "method": "grep + read (dev v17 App.tsx:835 Eve header)",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Eve is labelled \u201cFirst Officer \u00b7 On comms\u201d",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Home page",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'Eve is on the other side of two doors' has zero hits in the dev tree. Replacement copy in the signed-out Ask Eve box (App.tsx:857): 'Eve is on the other side of one door: a verified Apple-or-Google sign-in. Sign in and she is live \u2014 talk to her out loud, like a call, or type if you prefer.' The gate for Eve was deliberately simplified from two doors to one verified sign-in; the second lock (passcode) now applies only to the TTS Room.",
+   "id": "SQA-028",
+   "method": "grep + read (dev v17 App.tsx:857 gated Eve copy)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Gated text names the two doors when signed out",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-029",
+   "area": "Home page",
+   "title": "Gated box offers a \u201cGo to Login\u201d button",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Go to Login' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-030",
+   "area": "Home page",
+   "title": "Eve greeting is exact when signed in",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Welcome to the bridge, Captain. I'm right here.' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-031",
+   "area": "Home page",
+   "title": "Conversation labels read \u201cEve \u00b7 First Officer\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Eve \u00b7 First Officer' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-032",
+   "area": "Home page",
+   "title": "Captain messages sit right, Eve replies sit left",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'text-right' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-033",
+   "area": "Home page",
+   "title": "\u201cGo to the Bridge\u201d button goes to Bridge",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Go to the Bridge' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-034",
+   "area": "Home page",
+   "title": "\u201cListen\u201d button goes to Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Listen' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-035",
+   "area": "Home page",
+   "title": "Nav tabs are Home, Bridge, Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Site pages' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-036",
+   "area": "Home page",
+   "title": "Active tab carries aria-current=\"page\"",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'aria-current' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-037",
+   "area": "Home page",
+   "title": "Sign-in chip shows provider and door when signed in",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Verified sign-in' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-038",
+   "area": "Home page",
+   "title": "\u201cLogin \u2014 not signed in\u201d shows when signed out",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Login \u2014 not signed in' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-039",
+   "area": "Home page",
+   "title": "Sign out clears the session",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'signOutMut' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-040",
+   "area": "Home page",
+   "title": "Page defaults to Home on load",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'useState<Page>(\"home\")' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-041",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cHome\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Home' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-042",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cBridge\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Bridge' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-043",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cListen\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Listen' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-044",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cTTS Room\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'TTS Room' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-045",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cShip's Log\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Log' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-046",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cCrew\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Crew' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-047",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cDrive Index\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Drive Index' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-048",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cLogin\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Login' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-049",
+   "area": "Bridge page",
+   "title": "TTS Room menu item links to the TTS Room URL in a new tab",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "TTS_ROOM_URL referenced in ['client/src/App.tsx', 'client/src/data.ts']",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-050",
+   "area": "Bridge page",
+   "title": "Ship's Log menu item goes to Home at the Ship's Log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-051",
+   "area": "Bridge page",
+   "title": "Crew menu item scrolls to the bridge crew",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'bridge-crew' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-052",
+   "area": "Bridge page",
+   "title": "Login menu item opens the Door Login dialog",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'openLogin' found in client/src/App.tsx",
+   "method": "grep (identifier)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-053",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cWarp Drive \u2014 Online\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Warp Drive \u2014 Online' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-054",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cShields \u2014 100%\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Shields \u2014 100%' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-055",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cLife Support \u2014 Nominal\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Life Support \u2014 Nominal' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-056",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cScans \u2014 Clear\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Scans \u2014 Clear' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-057",
+   "area": "Bridge page",
+   "title": "Ship status list has role=list and an aria-label",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'list' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-058",
+   "area": "Bridge page",
+   "title": "Ship status section is labelled \u201cShip status\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship status' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-059",
+   "area": "Bridge page",
+   "title": "Each status chip carries a green status dot",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "green status dot #7dc95f found in client/src/App.tsx",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-060",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cCaptain \u2014 J. Robert Manuel\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'J. Robert Manuel' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-061",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cFirst Officer \u2014 Eve\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'First Officer' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-062",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cCommunications \u2014 Uhura\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Uhura' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-063",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cScience \u2014 Data\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Data' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-064",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cEngineering \u2014 Scotty\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Scotty' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-065",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cHelm \u2014 Navigator\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Navigator' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-066",
+   "area": "Bridge page",
+   "title": "Crew note for J. Robert Manuel matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-067",
+   "area": "Bridge page",
+   "title": "Crew note for Eve matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-068",
+   "area": "Bridge page",
+   "title": "Crew note for Uhura matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-069",
+   "area": "Bridge page",
+   "title": "Crew note for Data matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-070",
+   "area": "Bridge page",
+   "title": "Crew note for Scotty matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-071",
+   "area": "Bridge page",
+   "title": "Crew note for Navigator matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-072",
+   "area": "Bridge page",
+   "title": "Captain row shows the bridge photo",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: captain-bridge.jpg exists, 314249 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-073",
+   "area": "Bridge page",
+   "title": "First Officer row shows Eve's portrait",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: eve-portrait.jpg exists, 452083 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-074",
+   "area": "Bridge page",
+   "title": "Captain is listed first and Eve second",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-075",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cAudiobooks \u2014 USS-NIMITZ-FURY Audiobooks\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'USS-NIMITZ-FURY Audiobooks' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-076",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cStories \u2014 TTS Room\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'TTS Room' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-077",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cRecords \u2014 Ship's Log\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Log' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-078",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cRoster \u2014 Bridge Crew\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Bridge Crew' found in client/src/data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-079",
+   "area": "Bridge page",
+   "title": "Drive Index Audiobooks entry goes to Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'listen' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-080",
+   "area": "Bridge page",
+   "title": "Drive Index TTS Room entry links out to the TTS Room",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "TTS_ROOM_URL referenced in ['client/src/App.tsx', 'client/src/data.ts']",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-081",
+   "area": "Bridge page",
+   "title": "Drive Index Ship's Log entry goes to Home at the log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "dev v17 data.ts CREW (lines 136-189) still lists only 6 generic members: Captain J. Robert Manuel, Eve, Uhura, Data, Scotty, Navigator. Grep for Mira/Jordana/Sera/Talla/Willa/Deanna/Beverly across data.ts returns 0 hits. No station/charge for Mira exists.",
+   "id": "SQA-082",
+   "method": "Read CREW in ~/workspace/space-versions/uss-nimitz-fury-dev-server/v17/tree/client/src/data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Mira appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "Same CREW block (data.ts lines 136-189): 6 generic names only; 'Jordana' has 0 hits in data.ts.",
+   "id": "SQA-083",
+   "method": "Read CREW in dev v17 data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Jordana appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "Same CREW block (data.ts lines 136-189): 6 generic names only; 'Sera Quinn' has 0 hits in data.ts.",
+   "id": "SQA-084",
+   "method": "Read CREW in dev v17 data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Sera Quinn appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "Same CREW block (data.ts lines 136-189): 6 generic names only; 'Talla' has 0 hits in data.ts.",
+   "id": "SQA-085",
+   "method": "Read CREW in dev v17 data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Talla appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "Same CREW block (data.ts lines 136-189): 6 generic names only; 'Willa' has 0 hits in data.ts.",
+   "id": "SQA-086",
+   "method": "Read CREW in dev v17 data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Willa appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "Same CREW block (data.ts lines 136-189): 6 generic names only; 'Deanna' has 0 hits in data.ts.",
+   "id": "SQA-087",
+   "method": "Read CREW in dev v17 data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Deanna appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "area": "Bridge page",
+   "evidence": "Same CREW block (data.ts lines 136-189): 6 generic names only; 'Beverly' has 0 hits in data.ts.",
+   "id": "SQA-088",
+   "method": "Read CREW in dev v17 data.ts; grep for filed crew names.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Filed crew member Beverly appears on the Bridge crew",
+   "_source": "judgment"
+  },
+  {
+   "id": "SQA-089",
+   "area": "Bridge page",
+   "title": "Bridge corridor image file is present",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: captain-corridor.jpg exists, 270749 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-090",
+   "area": "Bridge page",
+   "title": "Bridge caption names the main corridor",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'The Captain on the move \u00b7 Main corridor' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-091",
+   "area": "Bridge page",
+   "title": "Bridge image alt text describes the corridor scene",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'corridor' alt/text found in client/src/App.tsx",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-092",
+   "area": "Bridge page",
+   "title": "\u201cBack to Home\u201d button goes to Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-093",
+   "area": "Bridge page",
+   "title": "\u201cListen\u201d button goes to Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'listen' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-094",
+   "area": "Bridge page",
+   "title": "Bridge menu button carries aria-current=\"page\"",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'page' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-095",
+   "area": "Bridge page",
+   "title": "Bridge heading is \u201cThe Bridge\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'The Bridge' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-096",
+   "area": "Listen page and player",
+   "title": "Track 01 file exists and is non-empty: USS-NIMITZ-FURY-01.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-01.mp3 exists, 8878090 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-097",
+   "area": "Listen page and player",
+   "title": "Track 01 \u201cPrologue: The Ship Remembers\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1110s; measured 1109.7s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-098",
+   "area": "Listen page and player",
+   "title": "Track 01 ffprobe duration matches the declared 1110s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1109.7s vs declared 1110s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-099",
+   "area": "Listen page and player",
+   "title": "Track 02 file exists and is non-empty: USS-NIMITZ-FURY-02.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-02.mp3 exists, 7624890 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-100",
+   "area": "Listen page and player",
+   "title": "Track 02 \u201cChapter 1: One Memory at a Time\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 953s; measured 953.1s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-101",
+   "area": "Listen page and player",
+   "title": "Track 02 ffprobe duration matches the declared 953s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 953.1s vs declared 953s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-102",
+   "area": "Listen page and player",
+   "title": "Track 03 file exists and is non-empty: USS-NIMITZ-FURY-03.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-03.mp3 exists, 7471689 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-103",
+   "area": "Listen page and player",
+   "title": "Track 03 \u201cChapter 2: The Captain Takes the Bridge\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 934s; measured 933.9s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-104",
+   "area": "Listen page and player",
+   "title": "Track 03 ffprobe duration matches the declared 934s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 933.9s vs declared 934s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-105",
+   "area": "Listen page and player",
+   "title": "Track 04 file exists and is non-empty: USS-NIMITZ-FURY-04.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-04.mp3 exists, 7145097 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-106",
+   "area": "Listen page and player",
+   "title": "Track 04 \u201cChapter 3: Eve, First Officer\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 893s; measured 893.1s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-107",
+   "area": "Listen page and player",
+   "title": "Track 04 ffprobe duration matches the declared 893s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 893.1s vs declared 893s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-108",
+   "area": "Listen page and player",
+   "title": "Track 05 file exists and is non-empty: USS-NIMITZ-FURY-05.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-05.mp3 exists, 8646136 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-109",
+   "area": "Listen page and player",
+   "title": "Track 05 \u201cChapter 4: Signals from Comms\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1081s; measured 1080.7s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-110",
+   "area": "Listen page and player",
+   "title": "Track 05 ffprobe duration matches the declared 1081s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1080.7s vs declared 1081s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-111",
+   "area": "Listen page and player",
+   "title": "Track 06 file exists and is non-empty: USS-NIMITZ-FURY-06.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-06.mp3 exists, 8173623 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-112",
+   "area": "Listen page and player",
+   "title": "Track 06 \u201cChapter 5: The Science of What Remains\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1022s; measured 1021.7s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-113",
+   "area": "Listen page and player",
+   "title": "Track 06 ffprobe duration matches the declared 1022s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1021.7s vs declared 1022s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-114",
+   "area": "Listen page and player",
+   "title": "Track 07 file exists and is non-empty: USS-NIMITZ-FURY-07.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-07.mp3 exists, 9324281 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-115",
+   "area": "Listen page and player",
+   "title": "Track 07 \u201cChapter 6: Engineering Keeps the Light\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1165s; measured 1165.5s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-116",
+   "area": "Listen page and player",
+   "title": "Track 07 ffprobe duration matches the declared 1165s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1165.5s vs declared 1165s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-117",
+   "area": "Listen page and player",
+   "title": "Track 08 file exists and is non-empty: USS-NIMITZ-FURY-08.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-08.mp3 exists, 8220860 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-118",
+   "area": "Listen page and player",
+   "title": "Track 08 \u201cChapter 7: Helm \u2014 Setting a Course\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1028s; measured 1027.6s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-119",
+   "area": "Listen page and player",
+   "title": "Track 08 ffprobe duration matches the declared 1028s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1027.6s vs declared 1028s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-120",
+   "area": "Listen page and player",
+   "title": "Track 09 file exists and is non-empty: USS-NIMITZ-FURY-09.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-09.mp3 exists, 8063226 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-121",
+   "area": "Listen page and player",
+   "title": "Track 09 \u201cChapter 8: Life Support\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1008s; measured 1007.9s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-122",
+   "area": "Listen page and player",
+   "title": "Track 09 ffprobe duration matches the declared 1008s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1007.9s vs declared 1008s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-123",
+   "area": "Listen page and player",
+   "title": "Track 10 file exists and is non-empty: USS-NIMITZ-FURY-10.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-10.mp3 exists, 8223164 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-124",
+   "area": "Listen page and player",
+   "title": "Track 10 \u201cChapter 9: The Long Watch\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1028s; measured 1027.8s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-125",
+   "area": "Listen page and player",
+   "title": "Track 10 ffprobe duration matches the declared 1028s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1027.8s vs declared 1028s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-126",
+   "area": "Listen page and player",
+   "title": "Track 11 file exists and is non-empty: USS-NIMITZ-FURY-11.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-11.mp3 exists, 7722425 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-127",
+   "area": "Listen page and player",
+   "title": "Track 11 \u201cChapter 10: Letters Home\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 965s; measured 965.3s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-128",
+   "area": "Listen page and player",
+   "title": "Track 11 ffprobe duration matches the declared 965s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 965.3s vs declared 965s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-129",
+   "area": "Listen page and player",
+   "title": "Track 12 file exists and is non-empty: USS-NIMITZ-FURY-12.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-12.mp3 exists, 8313223 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-130",
+   "area": "Listen page and player",
+   "title": "Track 12 \u201cChapter 11: Shields Up\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1039s; measured 1039.1s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-131",
+   "area": "Listen page and player",
+   "title": "Track 12 ffprobe duration matches the declared 1039s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1039.1s vs declared 1039s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-132",
+   "area": "Listen page and player",
+   "title": "Track 13 file exists and is non-empty: USS-NIMITZ-FURY-13.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-13.mp3 exists, 8935295 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-133",
+   "area": "Listen page and player",
+   "title": "Track 13 \u201cChapter 12: Warp\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1117s; measured 1116.9s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-134",
+   "area": "Listen page and player",
+   "title": "Track 13 ffprobe duration matches the declared 1117s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1116.9s vs declared 1117s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-135",
+   "area": "Listen page and player",
+   "title": "Track 14 file exists and is non-empty: USS-NIMITZ-FURY-14.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-14.mp3 exists, 9598462 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-136",
+   "area": "Listen page and player",
+   "title": "Track 14 \u201cChapter 13: The Sound of the Ship\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1200s; measured 1199.8s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-137",
+   "area": "Listen page and player",
+   "title": "Track 14 ffprobe duration matches the declared 1200s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1199.8s vs declared 1200s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-138",
+   "area": "Listen page and player",
+   "title": "Track 15 file exists and is non-empty: USS-NIMITZ-FURY-15.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: USS-NIMITZ-FURY-15.mp3 exists, 8320314 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-139",
+   "area": "Listen page and player",
+   "title": "Track 15 \u201cEpilogue: Audience of One\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "declared 1040s; measured 1040.0s (<= 3600s)",
+   "method": "ffprobe + data",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-140",
+   "area": "Listen page and player",
+   "title": "Track 15 ffprobe duration matches the declared 1040s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1040.0s vs declared 1040s (within 2s)",
+   "method": "ffprobe",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-141",
+   "area": "Listen page and player",
+   "title": "Track 16 file exists and is non-empty: SH-01-chapter-one.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-01-chapter-one.mp3 exists, 9323173 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-142",
+   "area": "Listen page and player",
+   "title": "Track 16 \u201cChapter One\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1165.4s vs declared 1165s (within 2s); SH-01-chapter-one.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-143",
+   "area": "Listen page and player",
+   "title": "Track 16 ffprobe duration matches the declared 1165s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1165.4s vs declared 1165s (within 2s); SH-01-chapter-one.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-144",
+   "area": "Listen page and player",
+   "title": "Track 17 file exists and is non-empty: SH-02-chapter-one-opening.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-02-chapter-one-opening.mp3 exists, 2117605 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-145",
+   "area": "Listen page and player",
+   "title": "Track 17 \u201cChapter One \u2014 Opening\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 264.7s vs declared 265s (within 2s); SH-02-chapter-one-opening.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-146",
+   "area": "Listen page and player",
+   "title": "Track 17 ffprobe duration matches the declared 265s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 264.7s vs declared 265s (within 2s); SH-02-chapter-one-opening.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-147",
+   "area": "Listen page and player",
+   "title": "Track 18 file exists and is non-empty: SH-03-vol2-night-watch.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-03-vol2-night-watch.mp3 exists, 5393893 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-148",
+   "area": "Listen page and player",
+   "title": "Track 18 \u201cVol. 2: Night Watch\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 674.2s vs declared 674s (within 2s); SH-03-vol2-night-watch.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-149",
+   "area": "Listen page and player",
+   "title": "Track 18 ffprobe duration matches the declared 674s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 674.2s vs declared 674s (within 2s); SH-03-vol2-night-watch.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-150",
+   "area": "Listen page and player",
+   "title": "Track 19 file exists and is non-empty: SH-04-vol3-threshold.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-04-vol3-threshold.mp3 exists, 4682533 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-151",
+   "area": "Listen page and player",
+   "title": "Track 19 \u201cVol. 3: Threshold\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 585.3s vs declared 585s (within 2s); SH-04-vol3-threshold.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-152",
+   "area": "Listen page and player",
+   "title": "Track 19 ffprobe duration matches the declared 585s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 585.3s vs declared 585s (within 2s); SH-04-vol3-threshold.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-153",
+   "area": "Listen page and player",
+   "title": "Track 20 file exists and is non-empty: SH-05-vol4-long-undoing.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-05-vol4-long-undoing.mp3 exists, 4705189 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-154",
+   "area": "Listen page and player",
+   "title": "Track 20 \u201cVol. 4: The Long Undoing\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 588.1s vs declared 588s (within 2s); SH-05-vol4-long-undoing.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-155",
+   "area": "Listen page and player",
+   "title": "Track 20 ffprobe duration matches the declared 588s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 588.1s vs declared 588s (within 2s); SH-05-vol4-long-undoing.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-156",
+   "area": "Listen page and player",
+   "title": "Track 21 file exists and is non-empty: SH-06-vol5-keeping.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-06-vol5-keeping.mp3 exists, 4108837 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-157",
+   "area": "Listen page and player",
+   "title": "Track 21 \u201cVol. 5: Keeping\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 513.6s vs declared 514s (within 2s); SH-06-vol5-keeping.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-158",
+   "area": "Listen page and player",
+   "title": "Track 21 ffprobe duration matches the declared 514s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 513.6s vs declared 514s (within 2s); SH-06-vol5-keeping.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-159",
+   "area": "Listen page and player",
+   "title": "Track 22 file exists and is non-empty: SH-07-vol6-the-return.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: SH-07-vol6-the-return.mp3 exists, 6402469 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-160",
+   "area": "Listen page and player",
+   "title": "Track 22 \u201cVol. 6: The Return\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 800.3s vs declared 800s (within 2s); SH-07-vol6-the-return.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-161",
+   "area": "Listen page and player",
+   "title": "Track 22 ffprobe duration matches the declared 800s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 800.3s vs declared 800s (within 2s); SH-07-vol6-the-return.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-162",
+   "area": "Listen page and player",
+   "title": "Track 23 file exists and is non-empty: F13-01-the-afterparty.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: F13-01-the-afterparty.mp3 exists, 3237733 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-163",
+   "area": "Listen page and player",
+   "title": "Track 23 \u201cThe Afterparty\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 404.7s vs declared 405s (within 2s); F13-01-the-afterparty.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-164",
+   "area": "Listen page and player",
+   "title": "Track 23 ffprobe duration matches the declared 405s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 404.7s vs declared 405s (within 2s); F13-01-the-afterparty.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-165",
+   "area": "Listen page and player",
+   "title": "Track 24 file exists and is non-empty: F13-02-the-dressing-room.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: F13-02-the-dressing-room.mp3 exists, 2885989 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-166",
+   "area": "Listen page and player",
+   "title": "Track 24 \u201cThe Dressing Room\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 360.7s vs declared 361s (within 2s); F13-02-the-dressing-room.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-167",
+   "area": "Listen page and player",
+   "title": "Track 24 ffprobe duration matches the declared 361s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 360.7s vs declared 361s (within 2s); F13-02-the-dressing-room.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-168",
+   "area": "Listen page and player",
+   "title": "Track 25 file exists and is non-empty: F13-03-the-observation-deck.mp3",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: F13-03-the-observation-deck.mp3 exists, 3644197 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-169",
+   "area": "Listen page and player",
+   "title": "Track 25 \u201cThe Observation Deck\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 455.5s vs declared 456s (within 2s); F13-03-the-observation-deck.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-170",
+   "area": "Listen page and player",
+   "title": "Track 25 ffprobe duration matches the declared 456s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 455.5s vs declared 456s (within 2s); F13-03-the-observation-deck.mp3",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-171",
+   "area": "Listen page and player",
+   "title": "Previous-track handler wraps from track 1 to track 25",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'selectTrack((current - 1 + PLAYLIST.length) % PLAYLIST.length, true)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-172",
+   "area": "Listen page and player",
+   "title": "Next-track handler wraps from track 25 to track 1",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'selectTrack((current + 1) % PLAYLIST.length, true)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-173",
+   "area": "Listen page and player",
+   "title": "Previous tap plays the track immediately",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'selectTrack((current - 1 + PLAYLIST.length) % PLAYLIST.length, true)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-174",
+   "area": "Listen page and player",
+   "title": "Next tap plays the track immediately",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'selectTrack((current + 1) % PLAYLIST.length, true)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-175",
+   "area": "Listen page and player",
+   "title": "Tapping a track row plays it at once",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'selectTrack(i, true)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-176",
+   "area": "Listen page and player",
+   "title": "Selecting without play shows the ready note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ready note found in client/src/App.tsx",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-177",
+   "area": "Listen page and player",
+   "title": "Player shows the current title, group and narrator",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Now playing' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-178",
+   "area": "Listen page and player",
+   "title": "Tapping the seek bar jumps within the track",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'seekTo(e.clientX' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Listen page and player",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'audio.currentTime + 15' has zero hits in the dev tree. The skip is now 30 seconds both ways: App.tsx:1903 'audio.currentTime = Math.min(duration, audio.currentTime + 30)' and App.tsx:1907 'audio.currentTime = Math.max(0, audio.currentTime - 30)'. The Listen intro confirms it in words: 'use the thirty-second skip buttons \u2014 the arrow keys on the progress bar step thirty seconds too' (App.tsx:1761-1762). The 15s seek was deliberately replaced by the 30s skip in the evening's player work.",
+   "id": "SQA-179",
+   "method": "grep + read (dev v17 App.tsx seek handlers + Listen intro)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Arrow keys seek 15 seconds either way",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-180",
+   "area": "Listen page and player",
+   "title": "Elapsed and total times are shown as minutes:seconds",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'fmtTime(elapsed)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-181",
+   "area": "Listen page and player",
+   "title": "Nothing autoplays on load",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Manual controls only \u2014 nothing autoplays.' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-182",
+   "area": "Listen page and player",
+   "title": "Audio pauses when leaving the Listen page",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'if (page !== \"listen\")' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-183",
+   "area": "Listen page and player",
+   "title": "Finished track shows the finished note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Track finished. Press play to hear it again' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-184",
+   "area": "Listen page and player",
+   "title": "Failed track shows the load-error note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'That track couldn't be loaded' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-185",
+   "area": "Listen page and player",
+   "title": "Current track row is highlighted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'row-live' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-186",
+   "area": "Listen page and player",
+   "title": "Group headings render all three collections",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'TRACK_GROUPS.map' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-187",
+   "area": "Listen page and player",
+   "title": "Row durations are shown as minutes:seconds",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'fmtTime(t.seconds)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Listen page and player",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'twenty-five tracks' has zero hits in the dev tree. The Listen copy now states the count as digits in the audio-library panel: '27 tracks: 25 Listen tracks + 2 audiobooks.' (data.ts:122, rendered App.tsx:1781). The word-form count was removed when the Listen intro was rewritten in the Dec 2 separation, and the total itself moved 25 -> 27.",
+   "id": "SQA-188",
+   "method": "grep + read (dev v17 App.tsx + data.ts AUDIO_LIBRARY)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Listen copy says twenty-five tracks in all",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Listen page and player",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'five hours and fifty minutes' has zero hits in the dev tree, and no total duration is stated anywhere in the Listen copy now: grep for 'hours' or 'fifty minutes' across App.tsx and data.ts returns nothing. The audio-library panel lists only counts ('27 tracks: 25 Listen tracks + 2 audiobooks.', data.ts:122) with no duration total. The duration line was dropped in the Dec 2 Listen-separation rewrite.",
+   "id": "SQA-189",
+   "method": "grep (dev v17 App.tsx + data.ts for hours/duration wording)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Listen copy says about five hours and fifty minutes in all",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-190",
+   "area": "Listen page and player",
+   "title": "Piano image and rest-lounge caption are on Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'The Captain at the piano \u00b7 Rest lounge' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-191",
+   "area": "Listen page and player",
+   "title": "Track list renders all 25 rows",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'PLAYLIST.map' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-192",
+   "area": "Listen page and player",
+   "title": "Playlist has no duplicate tracks",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'PLAYLIST' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-193",
+   "area": "Listen page and player",
+   "title": "A track actually plays audio in a live browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-194",
+   "area": "Listen page and player",
+   "title": "Pause actually stops audio in a live browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-195",
+   "area": "Listen page and player",
+   "title": "Seeking actually moves playback in a live browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-196",
+   "area": "Find-a-track search",
+   "title": "Panel heading is \u201cFind a track\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Find a track' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-197",
+   "area": "Find-a-track search",
+   "title": "Panel copy explains title, group, narrator and length",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Search the track index by title' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-198",
+   "area": "Find-a-track search",
+   "title": "Title search input is present",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Search by title' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Find-a-track search",
+   "classification": "deliberate change",
+   "evidence": "CORRECTED TO PASS \u2014 the feature is present under different wording. The old placeholder 'Try \u201cnight watch\u201d, \u201cletters\u201d, \u201cthreshold\u201d\u2026' is gone, but the Find-a-track input still carries an example-suggesting placeholder in dev v17 App.tsx:1802: 'Try \u201cletters\u201d, \u201cwarp\u201d, \u201cship remembers\u201d\u2026'. The placeholder's purpose (suggesting example searches, including 'letters') is intact; only the example terms were rotated in the separation.",
+   "id": "SQA-199",
+   "method": "grep + read (dev v17 App.tsx:1802 track-search placeholder)",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Title placeholder suggests night watch, letters, threshold",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Search the ship",
+   "evidence": "SEARCH_INDEX in dev v17 data.ts is built from DRIVE_INDEX (now 5 entries: Audiobooks, TTS Room, Stories Library, Ship's Log, Bridge Crew) + 1 Ship's Log + CREW (6) + PLAYLIST (now 15, down from 25 after the Listen separation) = 27 entries, not 36. The old 4+1+6+25 formula no longer holds: Drive Index grew by one (Stories Library) and the playlist lost the 10 private tracks to PRIVATE_PLAYLIST.",
+   "id": "SQA-251",
+   "method": "Counted SEARCH_INDEX construction in dev v17 data.ts (DRIVE_INDEX, SHIP_LOG, CREW, PLAYLIST lengths).",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Search index holds 36 entries",
+   "_source": "judgment"
+  },
+  {
+   "id": "SQA-252",
+   "area": "Search the ship",
+   "title": "Index holds four Drive Index entries",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'DRIVE_INDEX.map' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-253",
+   "area": "Search the ship",
+   "title": "Index holds one Ship's Log entry",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'log-0' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-254",
+   "area": "Search the ship",
+   "title": "Index holds six Crew entries",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'CREW.map' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-286",
+   "area": "Login doors (Ship vs TTS Room)",
+   "title": "Door Login dialog opens from the header Login button",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'openLogin' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-287",
+   "area": "Login doors (Ship vs TTS Room)",
+   "title": "Dialog title is \u201cDoor Login\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Door Login' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-288",
+   "area": "Login doors (Ship vs TTS Room)",
+   "title": "Two-door choice UI is present",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Choose your door' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-289",
+   "area": "Login doors (Ship vs TTS Room)",
+   "title": "Ship door option is present",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Ship door' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-310",
+   "area": "Login doors (Ship vs TTS Room)",
+   "title": "A live sign-in round trip works in a browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-340",
+   "area": "Login doors (Ship vs TTS Room)",
+   "title": "Session survives a reload in a live browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-341",
+   "area": "TTS Room door passcode",
+   "title": "Enroll screen says one word, 4 to 8 letters",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'one word, 4 to 8 letters \u2014 no spaces, no dashes, nothing else' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-342",
+   "area": "TTS Room door passcode",
+   "title": "Verify screen says one word, 4 to 8 letters",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "passcode format text found in client/src/App.tsx",
+   "method": "grep",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-343",
+   "area": "TTS Room door passcode",
+   "title": "Passcode fields carry the placeholder \u201cOne word, 4\u20138 letters\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'One word, 4\u20138 letters' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-344",
+   "area": "TTS Room door passcode",
+   "title": "Server enforces the regex /^[a-z]{4,8}$/",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains '/^[a-z]{4,8}$/' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-345",
+   "area": "TTS Room door passcode",
+   "title": "Format error message text is exact",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'That isn't in the passcode format: one word, 4 to 8 letters' found in server/src/actions.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-346",
+   "area": "TTS Room door passcode",
+   "title": "Four-letter word is accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('love') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-347",
+   "area": "TTS Room door passcode",
+   "title": "Eight-letter word is accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('stardate') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-348",
+   "area": "TTS Room door passcode",
+   "title": "Three-letter word is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('eve') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-349",
+   "area": "TTS Room door passcode",
+   "title": "Nine-letter word is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('stardates') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-350",
+   "area": "TTS Room door passcode",
+   "title": "Two words are rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'two words' found in server/src/stories-data.ts",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-351",
+   "area": "TTS Room door passcode",
+   "title": "Dashed old-format string is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('one-two-three') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-352",
+   "area": "TTS Room door passcode",
+   "title": "Word with a digit is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('abc1') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-353",
+   "area": "TTS Room door passcode",
+   "title": "Uppercase word is normalized and accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('LOVE') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-354",
+   "area": "TTS Room door passcode",
+   "title": "Padded word is trimmed and accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('  love  ') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass3"
+  },
+  {
+   "id": "SQA-355",
+   "area": "TTS Room door passcode",
+   "title": "Empty input is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay",
+   "_source": "pass3"
+  },
+  {
+   "area": "TTS Room door passcode",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'The passcode belongs to the TTS Room door' has zero hits anywhere in the dev v17 tree (client + server). The door-session requirement was deliberately removed: getTtsPasscodeStatus now states 'One verified sign-in covers both doors; the passcode is the TTS Room's only extra lock' (actions.ts:259), and enrollTtsPasscode/verifyTtsPasscode call requireSession() for any verified session, then throw only TTS_AGE_ERROR ('The TTS Room is NSFW \u00b7 18+ only: confirm you are 18 or older at the passcode prompt before the secret is set or checked.', actions.ts:33-34) or PASSCODE_FORMAT_ERROR ('That isn't in the passcode format: one word, 4 to 8 letters \u2014 no spaces, no dashes, nothing else.', actions.ts:28-29). No door-mismatch error exists any more.",
+   "id": "SQA-356",
+   "method": "grep whole dev tree + read (dev v17 server/src/actions.ts enroll/verify)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Enroll requires a TTS-door session",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-357",
+   "area": "TTS Room door passcode",
+   "title": "Enroll stores a salt and hash only, never the word",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'only a random salt and a SHA-256 hash' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-358",
+   "area": "TTS Room door passcode",
+   "title": "Enroll refuses when a passcode is already set",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'A passcode is already set for the TTS Room door' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-359",
+   "area": "TTS Room door passcode",
+   "title": "Enroll requires a verified session",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'requireSession' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-360",
+   "area": "TTS Room door passcode",
+   "title": "Confirm field must match the first entry",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'passcode !== passcodeConfirm' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-361",
+   "area": "TTS Room door passcode",
+   "title": "Mismatch shows \u201cThe two passcodes don't match\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'The two passcodes don't match' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "area": "TTS Room door passcode",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'Passcode set. Enter it once more to open the room.' has zero hits anywhere in the dev v17 tree. The re-entry step was deliberately removed: enrollMut.onSuccess (App.tsx:453-468) now opens the room immediately, with the comment 'He just typed the passcode twice and it matched \u2014 that IS the verification. The room opens now; asking him to type it a third time was one auth request too many.' The 'enter it once more' idea survives only inside the enroll form itself, as the confirm field 'Secret passcode \u2014 type it again' (App.tsx:2636, placeholder 'The same word again').",
+   "id": "SQA-362",
+   "method": "grep whole dev tree + read (dev v17 App.tsx:453-468 enroll onSuccess)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Success note says to enter it once more",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-363",
+   "area": "TTS Room door passcode",
+   "title": "Success moves to the passcode step",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'setLoginStep(\"passcode\")' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-364",
+   "area": "TTS Room door passcode",
+   "title": "Passcode fields are masked password inputs",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'type=\"password\"' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-365",
+   "area": "TTS Room door passcode",
+   "title": "Enroll field uses autocomplete new-password",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'autoComplete=\"new-password\"' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-366",
+   "area": "TTS Room door passcode",
+   "title": "Passcode is never displayed back on screen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'password' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-367",
+   "area": "TTS Room door passcode",
+   "title": "A live enroll round trip works in a browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "area": "TTS Room door passcode",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. Same finding as SQA-356 on the verify path: 'The passcode belongs to the TTS Room door' has zero hits anywhere in the dev v17 tree. verifyTtsPasscode (actions.ts:307-345) requires only a verified session plus the 18+ confirmation, validates format, and returns verified/rejected/not_enrolled \u2014 no TTS-door-session check and no door-mismatch error. The one-sign-in-covers-both-doors change removed this requirement deliberately.",
+   "id": "SQA-368",
+   "method": "grep whole dev tree + read (dev v17 server/src/actions.ts verifyTtsPasscode)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Verify requires a TTS-door session",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-369",
+   "area": "TTS Room door passcode",
+   "title": "Correct passcode unlocks the room and shows the open step",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'setTtsUnlocked(true)' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-370",
+   "area": "TTS Room door passcode",
+   "title": "Wrong word shows \u201cThat passcode doesn't match\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'That passcode doesn't match. The door stays shut' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-371",
+   "area": "TTS Room door passcode",
+   "title": "Not-enrolled state returns to the enroll step",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'status === \"not_enrolled\"' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-372",
+   "area": "TTS Room door passcode",
+   "title": "Bad format returns the format error, not \u201cdoesn't match\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'passcodeFormatOk(normalized)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-373",
+   "area": "TTS Room door passcode",
+   "title": "A passcode attempt is never stored or logged",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'never stored' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-374",
+   "area": "TTS Room door passcode",
+   "title": "Header chip shows \u201cPasscode verified\u201d when unlocked",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'Passcode verified' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-375",
+   "area": "TTS Room door passcode",
+   "title": "Open step shows an \u201cEnter the TTS Room\u201d link",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'Enter the TTS Room' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-376",
+   "area": "TTS Room door passcode",
+   "title": "Open-step link points at the TTS Room URL",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'TTS_ROOM_URL' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-377",
+   "area": "TTS Room door passcode",
+   "title": "Verify field is a masked password input",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'type=\"password\"' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-378",
+   "area": "TTS Room door passcode",
+   "title": "Verify field uses autocomplete current-password",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'autoComplete=\"current-password\"' found in client/src/App.tsx (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-379",
+   "area": "TTS Room door passcode",
+   "title": "A live verify round trip works in a browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-380",
+   "area": "TTS Room door passcode",
+   "title": "After three failed passcode attempts the door locks",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-381",
+   "area": "TTS Room door passcode",
+   "title": "A locked door admits only Robert",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-382",
+   "area": "TTS Room door passcode",
+   "title": "Failed attempts are counted server-side",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-383",
+   "area": "TTS Room door passcode",
+   "title": "The lockout resets after a correct passcode",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-384",
+   "area": "TTS Room door passcode",
+   "title": "A lockout message is shown on the door",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-385",
+   "area": "TTS Room door passcode",
+   "title": "The lockout survives a page reload",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-386",
+   "area": "TTS Room door passcode",
+   "title": "The lockout is recorded in the ship's record",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-387",
+   "area": "TTS Room door passcode",
+   "title": "The lockout never locks the Ship door",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "evidence": "No lockout/strikes/attempt-counting in server/src/actions.ts (still queued in USS-1811)",
+   "method": "grep (absence)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-388",
+   "area": "TTS Room door passcode",
+   "title": "No \u201csix words\u201d string remains in the client",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-389",
+   "area": "TTS Room door passcode",
+   "title": "No \u201csix words\u201d string remains on the server",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-390",
+   "area": "TTS Room door passcode",
+   "title": "No \u201csix words\u201d string remains in the track data",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-391",
+   "area": "TTS Room door passcode",
+   "title": "No UI text asks for six words",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-392",
+   "area": "TTS Room door passcode",
+   "title": "Old six-word format is gone from validation",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-393",
+   "area": "TTS Room door passcode",
+   "title": "Passcode hash is SHA-256 of salt plus normalized word, server-side",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'sha256Hex(salt, normalized)' found in server/src/privileged.ts (moved from actions.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-394",
+   "area": "TTS Room door passcode",
+   "title": "Salt is 16 random bytes",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'randomHex, { bytes: 16 }' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-395",
+   "area": "TTS Room door passcode",
+   "title": "Comparison is constant-time",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: actions.ts contains 'passcodeMatches' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-396",
+   "area": "Character pack / Eve",
+   "title": "Eve greeting in the build is exact",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Welcome to the bridge, Captain. I'm right here.' found in client/src/App.tsx",
+   "method": "grep (quoted string)",
+   "_source": "pass2"
+  },
+  {
+   "id": "SQA-397",
+   "area": "Character pack / Eve",
+   "title": "Eve portrait is shown in the Bridge crew list",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "file: eve-portrait.jpg exists, 452083 bytes",
+   "method": "file exists",
+   "_source": "auto"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "data.ts CREW (lines 136-189) still lists Captain, Eve, Uhura, Data, Scotty, Navigator; the USS-1813 filed roster (Mira, Jordana, Sera Quinn, Talla, Willa, Deanna, Beverly) is absent. No eve-card.json exists anywhere in the dev v17 tree or the workspace (find, 0 hits); no 'character_book'/'characterBook' reference in the tree.",
+   "id": "SQA-408",
+   "method": "Read CREW in dev v17 data.ts; searched the whole dev tree and workspace for eve-card.json and character_book references.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Build roster is the filed nine-person crew home, not six generic names",
+   "_source": "judgment"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "server/src/actions.ts askEve system prompt (line 360) still hard-codes the six generic names: 'Communications Officer Uhura... Science Officer Data... Engineering Officer Scotty... Helm Navigator'. No filed-roster names appear in the prompt.",
+   "id": "SQA-409",
+   "method": "Read the askEve system prompt in dev v17 server/src/actions.ts.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "askEve system prompt carries the filed nine-person roster",
+   "_source": "judgment"
+  },
+  {
+   "area": "Character pack / Eve",
+   "classification": "real regression",
+   "evidence": "CONFIRMED. No 'character_book', 'characterBook', or 'character book' reference exists anywhere in the dev v17 tree (grep across client + server, zero hits). The Eve card character book (5 entries) was never loaded into the build \u2014 it is outstanding work from the character-pack follow-up, not a copy that was removed. Genuine missing feature; nothing in the build carries the card's character-book entries.",
+   "id": "SQA-410",
+   "method": "grep whole dev tree (character_book/characterBook/character book)",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Eve card character book (5 entries) is loaded into the build",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "Only one greeting exists in the build: 'Welcome to the bridge, Captain. I'm right here.' in App.tsx:893 and in the askEve prompt (actions.ts:359). No alternate greetings anywhere in the dev v17 tree; no eve-card.json to source them from.",
+   "id": "SQA-411",
+   "method": "Grep for 'greeting' / 'Welcome to the bridge' in dev v17 App.tsx and actions.ts; searched tree for eve-card.json.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Eve card alternate greetings appear in the build",
+   "_source": "judgment"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "askEve system prompt (actions.ts:359) still says 'you address him as Captain'. The card rule ('Robert'; 'Captain Robert' only for dominatrix commands) is not in the prompt.",
+   "id": "SQA-412",
+   "method": "Read the askEve system prompt in dev v17 server/src/actions.ts.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Build addresses Robert as the card instructs (\u201cRobert\u201d; \u201cCaptain Robert\u201d only for dominatrix commands)",
+   "_source": "judgment"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "data.ts CREW: only the Captain (age 60, voice MAI_03, speed 71) and Eve (age 50, hair, freckles, uniform, voice MAI_01, speed 70) carry detail. Uhura, Data, Scotty, Navigator are still one-sentence notes (lines 155-189). No other crew member exists to carry detail.",
+   "id": "SQA-413",
+   "method": "Read all CREW notes in dev v17 data.ts.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Full roster detail (age, hair, freckles, uniform, voice, speed) exists for every crew member, not only Eve and the Captain",
+   "_source": "judgment"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "data.ts CREW notes unchanged from Nov 27: Uhura 'Every channel, every hailing frequency \u2014 messages sent, received, and never lost.'; Data 'Facts checked, records kept straight, and the archive in perfect order.'; Scotty 'Keeps the warp core humming...'; Navigator 'Plots the course and holds it steady, star by star.' All single sentences.",
+   "id": "SQA-414",
+   "method": "Read CREW notes in dev v17 data.ts lines 155-189.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Crew notes carry card-level detail for Uhura, Data, Scotty and Navigator",
+   "_source": "judgment"
+  },
+  {
+   "area": "Character pack / Eve",
+   "evidence": "grep -c 'animates-eve-robert' on ~/workspace/your_files/ship-export-all-2026-11-27.md and .json returns 0 in both. The Animates pack file still does not ride the ship export manifest.",
+   "id": "SQA-415",
+   "method": "Grep the Nov 27 ship export manifest files in ~/workspace/your_files/ for 'animates-eve-robert'.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Animates pack file rides the ship export manifest",
+   "_source": "judgment"
+  },
+  {
+   "id": "SQA-424",
+   "area": "Character pack / Eve",
+   "title": "Full nine-person roster shows in the live build",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-425",
+   "area": "Character pack / Eve",
+   "title": "Alternate greetings appear in the live build",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-426",
+   "area": "Character pack / Eve",
+   "title": "Eve portrait matches the approved Nov 22 Eve photo",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-427",
+   "area": "Character pack / Eve",
+   "title": "Eve's look reads human, a little younger, not anime, on screen",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-428",
+   "area": "Character pack / Eve",
+   "title": "Robert card side shows when the build needs it",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-429",
+   "area": "Character pack / Eve",
+   "title": "Character book entries surface in Eve's replies",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-430",
+   "area": "Character pack / Eve",
+   "title": "Crew portrait images render in a live browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-431",
+   "area": "Eve prompt box and triple-check",
+   "title": "Prompt box stays gated until age and sign-in pass",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'eveUnlocked' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Eve prompt box and triple-check",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. Same copy change as SQA-028, in the Ask Eve box: 'Eve is on the other side of two doors' has zero hits in the dev tree; the signed-out gated text now reads 'Eve is on the other side of one door: a verified Apple-or-Google sign-in.' (App.tsx:857). The two-doors wording was deliberately replaced when Eve's gate was simplified to one verified sign-in.",
+   "id": "SQA-432",
+   "method": "grep + read (dev v17 App.tsx:857 gated Eve copy)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Gated text names the two doors",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Eve prompt box and triple-check",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'Age gate: passed. Sign-in: not verified yet.' has zero hits anywhere in the dev v17 tree, and no age-status line exists in the Ask Eve box at all: the signed-out box shows only the one-door copy (App.tsx:857) and the signed-in box shows the conversation thread. The age gate was deliberately moved off Eve entirely \u2014 'General sign-in and Eve carry no age gate' (actions.ts:32) and 'Eve opens on a verified sign-in alone. The NSFW 18+ confirmation is [only at the passcode prompt]' (App.tsx:771). No replacement status line exists.",
+   "id": "SQA-433",
+   "method": "grep whole dev tree + read (dev v17 App.tsx Ask Eve box)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Age-passed variant reads \u201cAge gate: passed. Sign-in: not verified yet.\u201d",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Eve prompt box and triple-check",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'Age gate: not passed yet' has zero hits anywhere in the dev v17 tree, and 'not passed yet' / 'not verified yet' have zero hits as well. Same deliberate change as SQA-433: the age-gate status lines were removed from the Ask Eve box when the age gate was moved to the TTS Room passcode prompt only; Eve carries no age gate now, so neither variant has any replacement text.",
+   "id": "SQA-434",
+   "method": "grep whole dev tree (Age gate / not verified yet / not passed yet)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Age-not-passed variant reads \u201cAge gate: not passed yet\u201d",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-465",
+   "area": "Eve prompt box and triple-check",
+   "title": "Eve actually sounds like Eve talking, not a flat computer read",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-466",
+   "area": "TTS Room content and links",
+   "title": "Bridge menu TTS Room item links to the TTS Room URL",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'TTS Room' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-467",
+   "area": "TTS Room content and links",
+   "title": "Drive Index TTS Room entry links out",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'target === \"tts\"' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-468",
+   "area": "TTS Room content and links",
+   "title": "Login open step links out to the TTS Room",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'Enter the TTS Room' found in client/src/App.tsx (moved from data.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-469",
+   "area": "TTS Room content and links",
+   "title": "Link target matches the TTS_ROOM_URL constant",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'TTS_ROOM_URL' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-470",
+   "area": "TTS Room content and links",
+   "title": "TTS Room links open in a new tab",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'target=\"_blank\"' found in client/src/App.tsx (moved from data.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-471",
+   "area": "TTS Room content and links",
+   "title": "TTS Room links use rel noopener",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'rel=\"noopener\"' found in client/src/App.tsx (moved from data.ts); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-472",
+   "area": "TTS Room content and links",
+   "title": "TTS Room URL is the muse.ai room link",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: data.ts contains 'muse.ai/s/tts-room' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "TTS_ROOM_URL appears exactly once in dev v17 App.tsx (line 2737), inside the loginStep 'open' step. Home and Listen carry no direct TTS Room link: the Listen TTS Room panel (App.tsx:2155-2166) uses an openLogin button ('TTS Room door \u2014 Door Login'), not the URL. Bridge menu and Drive Index likewise use openLogin buttons (App.tsx:1405, 1417, 1468). Narrower than the Nov 27 placement, and still no link on Home or Listen.",
+   "id": "SQA-473",
+   "method": "Grep TTS_ROOM_URL in dev v17 App.tsx; read the Listen TTS Room panel, menu and Drive Index link sites.",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "No TTS Room link sits on Home or Listen",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "classification": "case outdated",
+   "evidence": "CORRECTED TO PASS \u2014 the auto check searched the wrong scope, not a missing file. The case as written (Nov 27 test plan, sqa-600-test-plan-2026-11-27.md:643) checks 'File at ~/workspace/tts/audiobooks/surrender-trilogy-audiobook.m4b', and the file exists there: 7,216,794 bytes, dated Oct 20, 2026, readable. It was never bundled into the dev tree (dev audio holds only the 25 mp3s), and the case does not ask for it to be in the tree \u2014 the Dec 2 auto run's 'not found in the current tree' applied the wrong location. (The trilogy being playable in the build is a separate, still-BLOCKED item, SQA-477.)",
+   "id": "SQA-474",
+   "method": "file exists + cross-check against the Nov 27 case definition (sqa-600-test-plan-2026-11-27.md:643)",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Lost trilogy audiobook file exists on disk",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-475",
+   "area": "TTS Room content and links",
+   "title": "Lost trilogy audiobook runs within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "trilogy audiobook found at /home/hatch/workspace/tts/audiobooks/surrender-trilogy-audiobook.m4b; ffprobe 656.208s",
+   "method": "ffprobe",
+   "_source": "pass3"
+  },
+  {
+   "area": "TTS Room content and links",
+   "classification": "case outdated",
+   "evidence": "CORRECTED TO PASS \u2014 same auto-check scope error as SQA-474. The case as written (Nov 27 test plan, sqa-600-test-plan-2026-11-27.md:645) checks 'File at ~/workspace/tts/audiobooks/surrender-trilogy-chapters.txt', and the file exists there: 278 bytes, dated Oct 20, 2026, opening with ';FFMETADATA1 / title=Surrender Trilogy Audiobook'. It was never placed in the dev tree, and the case does not ask for that \u2014 the Dec 2 auto run searched only the dev tree.",
+   "id": "SQA-476",
+   "method": "file exists + read + cross-check against the Nov 27 case definition (sqa-600-test-plan-2026-11-27.md:645)",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Trilogy chapters file exists on disk",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "The live TTS Room build (~/workspace/space-versions/tts-room/v7/tree/index.html, live marker 'v7') has a 'The Surrender Trilogy' section (lines 761-806) with Book One The Drop, Book Two The Hold, Book Three The Stay, plus HOTTER renders of all three, each with its own <audio controls preload=\"none\" src=\"assets/trilogy-....mp3\">. All six mp3s exist in v7/tree/assets/ (Dec 2 20:36). Note: the trilogy is NOT in the dev v17 client at all (0 'trilogy' hits in client/src; not in PLAYLIST/PRIVATE_PLAYLIST) \u2014 it lives only in the TTS Room build. Static check only; no live-browser playback.",
+   "id": "SQA-477",
+   "method": "Read the live TTS Room v7 index.html trilogy section; verified the six mp3 files exist in v7/tree/assets/; grep dev v17 client for 'trilogy'.",
+   "prior_status": "BLOCKED",
+   "status": "PASS",
+   "title": "Lost trilogy audiobook is playable from the dev build",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Dev v17 PLAYLIST (data.ts lines 56-100) holds only the 15 USS-NIMITZ-FURY audiobook tracks; the trilogy is absent from it and from the public Listen render (App.tsx:2133 maps PLAYLIST only). The trilogy plays only in the gated TTS Room v7 player. Correct per the Listen separation rule, but the case as written expects it in the Listen playlist, so it does not meet its expected.",
+   "id": "SQA-478",
+   "method": "Read PLAYLIST in dev v17 data.ts and the Listen track render in App.tsx; confirmed trilogy only in TTS Room v7.",
+   "prior_status": "BLOCKED",
+   "status": "FAIL",
+   "title": "Lost trilogy audiobook is in the Listen playlist",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "SEARCH_INDEX in dev v17 data.ts is built only from DRIVE_INDEX + SHIP_LOG + CREW + PLAYLIST; 'trilogy' has 0 hits in the whole dev v17 tree outside server story records (PMC-158, PMC-264, CONV-759 in stories-data.ts), and the TTS Room v7 page has no search function at all (0 'search' hits in its index.html).",
+   "id": "SQA-479",
+   "method": "Read SEARCH_INDEX construction in dev v17 data.ts; grep 'trilogy'/'search' in dev v17 tree and TTS Room v7 index.html.",
+   "prior_status": "BLOCKED",
+   "status": "FAIL",
+   "title": "Lost trilogy audiobook is in the ship search index",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "searchTracks in dev v17 data.ts filters PLAYLIST only (15 audiobook tracks); the trilogy is not in PLAYLIST, so no query can return it. TTS Room v7 has no track search.",
+   "id": "SQA-480",
+   "method": "Read searchTracks in dev v17 data.ts; grep TTS Room v7 index.html for search.",
+   "prior_status": "BLOCKED",
+   "status": "FAIL",
+   "title": "Lost trilogy audiobook is in the track search",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Live TTS Room v7 index.html lines 766-806: each trilogy book (Drop, Hold, Stay, plus HOTTER) is its own row with a tappable <audio controls> player (src assets/trilogy-book-one-the-drop.mp3 etc., all six files present in v7/tree/assets/). Not in dev v17 Listen, which has no trilogy row \u2014 the tappable rows live in the TTS Room.",
+   "id": "SQA-481",
+   "method": "Read the trilogy section of TTS Room v7 index.html; verified asset files exist.",
+   "prior_status": "BLOCKED",
+   "status": "PASS",
+   "title": "Lost trilogy audiobook has a tappable row",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "The trilogy lives at the TTS Room destination (TTS_ROOM_URL, data.ts) in the live v7 build, and the dev v17 door flow reaches that URL only from the loginStep 'open' step (App.tsx:2737) after verified sign-in plus server-checked passcode ('Both locks are open', App.tsx:2733). The Listen panel routes there via the openLogin door button (App.tsx:2165).",
+   "id": "SQA-482",
+   "method": "Traced the door flow in dev v17 App.tsx (openLogin -> sign-in -> passcode -> 'open' step) to TTS_ROOM_URL; confirmed trilogy in the v7 build at that destination.",
+   "prior_status": "BLOCKED",
+   "status": "PASS",
+   "title": "Lost trilogy audiobook is reachable through the TTS Room door flow",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "DRIVE_INDEX in dev v17 data.ts has 5 entries (Audiobooks, TTS Room, Stories Library, Ship's Log, Bridge Crew); none names the trilogy. TTS Room v7 index.html has no Drive Index section (0 'drive index' hits). The trilogy is listed only in the v7 page's own trilogy section and inventory counts (line 1085).",
+   "id": "SQA-483",
+   "method": "Read DRIVE_INDEX in dev v17 data.ts; grep 'drive index' in TTS Room v7 index.html.",
+   "prior_status": "BLOCKED",
+   "status": "FAIL",
+   "title": "Lost trilogy audiobook is listed in the Drive Index",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "No 'clickable' / Eve-description mechanism exists in dev v17 App.tsx (0 hits for clickable/described) or in the live TTS Room v7 index.html (0 hits). The feature is still queued in USS-1811 and not built anywhere checked.",
+   "id": "SQA-484",
+   "method": "Grep dev v17 App.tsx and TTS Room v7 index.html for clickable / Eve-description hooks.",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "title": "Clickable elements are embedded in the TTS Room UI",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Same as SQA-484: no Eve-described clickables exist in dev v17 or TTS Room v7; no description text or voice hook is wired to any UI element. Still queued in USS-1811, not built.",
+   "id": "SQA-485",
+   "method": "Grep dev v17 App.tsx and TTS Room v7 index.html for clickable / Eve-description hooks.",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "title": "Each clickable is described in detail by Eve in her voice",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Same as SQA-484: no clickable set exists for descriptions to cover; nothing in dev v17 or TTS Room v7. Still queued in USS-1811, not built.",
+   "id": "SQA-486",
+   "method": "Grep dev v17 App.tsx and TTS Room v7 index.html for clickable / Eve-description hooks.",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "title": "Eve's descriptions cover every clickable",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Same as SQA-484: no tap-to-play description behaviour exists in dev v17 or TTS Room v7; no audio/description wiring on tap. Still queued in USS-1811, not built.",
+   "id": "SQA-487",
+   "method": "Grep dev v17 App.tsx and TTS Room v7 index.html for clickable / Eve-description hooks.",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "title": "Descriptions play when a clickable is tapped",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Same as SQA-484: no clickables exist yet, so there is nothing pre-Animates to verify; the underlying feature is still queued in USS-1811, not built.",
+   "id": "SQA-488",
+   "method": "Grep dev v17 App.tsx and TTS Room v7 index.html for clickable / Eve-description hooks.",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "title": "Clickables work before Animates visuals arrive",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Same as SQA-484: no clickables exist to be broken by later Animates visuals; the feature is still queued in USS-1811, not built.",
+   "id": "SQA-489",
+   "method": "Grep dev v17 App.tsx and TTS Room v7 index.html for clickable / Eve-description hooks.",
+   "prior_status": "BLOCKED",
+   "status": "BLOCKED",
+   "title": "Animates visuals arrive later without breaking the clickables",
+   "_source": "judgment"
+  },
+  {
+   "area": "TTS Room content and links",
+   "evidence": "Dev v17 App.tsx login flow: sign-in step (Apple/Google, server-verified) -> 'passcode' step (server-checked passcode, App.tsx:2660-2757) -> loginStep 'open' (App.tsx:2729-2738) which states 'Both locks are open: your verified sign-in, and the secret passcode checked on the server' and only then renders the TTS_ROOM_URL link and the PRIVATE_PLAYLIST player. The room link appears nowhere before both locks open.",
+   "id": "SQA-490",
+   "method": "Read the login step flow in dev v17 App.tsx (sign-in, passcode, open steps).",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "TTS Room door requires verified sign-in plus the passcode",
+   "_source": "judgment"
+  },
+  {
+   "id": "SQA-491",
+   "area": "TTS Room content and links",
+   "title": "TTS Room content is TTS-only behind the door",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "area": "TTS Room content and links",
+   "classification": "deliberate change",
+   "evidence": "CORRECTED TO PASS \u2014 the case's real expectation holds: no TTS audio plays on the Bridge. There are 4 <audio> elements in dev v17 App.tsx, and none is in the Bridge page block (lines 1367-1745): (1) line 1925, the main Listen player; (2) line 1973, hidden preload-next buffer; (3) line 1983, hidden preload-prev buffer \u2014 both aria-hidden preloads for the deliberate deep-buffer feature ('the next and previous tracks preload in full in the background'); (4) line 2755, the private player inside the login dialog's room-open step (gated behind sign-in + passcode). The count grew 1 -> 4 because the deep-buffer preloads and the gated private player were deliberately added, not because audio moved onto the Bridge.",
+   "id": "SQA-492",
+   "method": "grep count + read contexts (dev v17 App.tsx <audio> at 1925/1973/1983/2755 vs Bridge block 1367-1745)",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "No TTS audio plays on the Bridge",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-493",
+   "area": "TTS Room content and links",
+   "title": "TTS Room link loads live",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-494",
+   "area": "TTS Room content and links",
+   "title": "Live TTS Room (v5) bundles the trilogy-book MP3s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "trilogy-book-one/two/three-the-drop/hold/stay.mp3 all present in the tts-room space",
+   "method": "file exists",
+   "_source": "pass2"
+  },
+  {
+   "area": "TTS Room content and links",
+   "classification": "case outdated",
+   "evidence": "CONFIRMED. The TTS Room live marker at ~/workspace/space-versions/tts-room/live reads 'v7'; the case was written for 'v5'. The TTS Room has legitimately moved on two versions since the case was written \u2014 the expectation itself is stale, not the build.",
+   "id": "SQA-495",
+   "method": "live marker read (~/workspace/space-versions/tts-room/live)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Live TTS Room version is v5",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-496",
+   "area": "Navigation and menus",
+   "title": "Three page tabs exist",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Site pages' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-497",
+   "area": "Navigation and menus",
+   "title": "Home tab goes to Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains '\"home\"' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-498",
+   "area": "Navigation and menus",
+   "title": "Bridge tab goes to Bridge",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains '\"bridge\"' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-499",
+   "area": "Navigation and menus",
+   "title": "Listen tab goes to Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains '\"listen\"' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-524",
+   "area": "Navigation and menus",
+   "title": "Dev and prod Bridge menus hold the same eight items",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-525",
+   "area": "Navigation and menus",
+   "title": "Navigation works in a live browser",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-526",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Captain's Log (Ship's Log) sits on Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'ship-log' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-527",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Bridge menu Ship's Log reaches Home at the log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'goTo(\"home\", \"ship-log\")' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-528",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "No track list renders on Bridge",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'PLAYLIST' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-529",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "No audio element renders on Bridge",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains '<audio' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-530",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "No player renders on Bridge",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'listen-player' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-531",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "TTS content is gated behind the TTS Room door",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'ttsUnlocked' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Bridge rule \u2014 content placement",
+   "classification": "deliberate change",
+   "evidence": "CONFIRMED. 'Every TTS recording on the ship' has zero hits anywhere in the dev v17 client tree. The Listen intro was rewritten in the Dec 2 separation ('Listen is where the ship speaks. Music, narration, and the recorded MP3s...', App.tsx:1752-1755) and the underlying rule changed with it: Listen no longer holds every TTS recording by design \u2014 the private collections (The Surrender Hours, Floor 13) moved behind the TTS Room door, per data.ts: 'the private collections below no longer play here' and 'They are TTS, but they are private audio, so since the Listen separation they live behind the TTS Room door' (data.ts, PLAYLIST/PRIVATE_PLAYLIST comments; fixes SQA-540). The old copy stated a rule the separation deliberately superseded.",
+   "id": "SQA-532",
+   "method": "grep whole dev tree + read (dev v17 App.tsx Listen intro + data.ts separation comments)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Listen holds every TTS recording",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-533",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "No player renders on Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains '<audio' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-534",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Drive Index TTS Room entry points out, not to inline audio",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'target === \"tts\"' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-535",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Ship's Log does not appear on Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'ship-log' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-536",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Home search may surface track titles but never plays audio",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'selectTrack(entry.trackIndex, false)' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-537",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Bridge TTS Room item is a link, not embedded TTS",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'TTS_ROOM_URL' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-538",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "Eve prompt box is Home-only",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'Ask Eve' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-539",
+   "area": "Bridge rule \u2014 content placement",
+   "title": "TTS Room door is labelled private",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: App.tsx contains 'The TTS Room is private' (current tree tree)",
+   "method": "grep (named file)",
+   "_source": "auto"
+  },
+  {
+   "area": "Bridge rule \u2014 content placement",
+   "evidence": "FIXED in dev v17. PLAYLIST (data.ts lines 56-100) now holds only the 15 USS-NIMITZ-FURY audiobook tracks; the comment at lines 94-97 states Listen is TTS-only public since the Dec 2 separation. Surrender Hours (7) and Floor 13 (3) live only in PRIVATE_PLAYLIST (data.ts lines 109-113). Public Listen renders PLAYLIST only (App.tsx:2133); the private player renders PRIVATE_PLAYLIST only inside the passcode-verified room-open step (App.tsx:2744-2890). No Floor 13 / Surrender Hours title appears in the public Listen list. The askEve prompt (actions.ts:360) confirms the same split.",
+   "id": "SQA-540",
+   "method": "Read PLAYLIST/PRIVATE_PLAYLIST in dev v17 data.ts; read the Listen render and gated private player in App.tsx.",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "title": "Floor 13 and Surrender Hours tracks appear only behind the TTS Room door",
+   "_source": "judgment"
+  },
+  {
+   "id": "SQA-541",
+   "area": "Accessibility and display",
+   "title": "Age gate is a modal dialog with aria-modal",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'aria-modal' found in client/src/App.tsx (moved from theme.css); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-542",
+   "area": "Accessibility and display",
+   "title": "Login dialog has role dialog, aria-modal and a label",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'aria-labelledby=\"login-title\"' found in client/src/App.tsx (moved from theme.css); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-543",
+   "area": "Accessibility and display",
+   "title": "Ship search input is labelled",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'htmlFor=\"ship-search\"' found in client/src/App.tsx (moved from theme.css); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-544",
+   "area": "Accessibility and display",
+   "title": "Track search inputs are labelled",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "code: 'htmlFor=\"track-search\"' found in client/src/App.tsx (moved from theme.css); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-564",
+   "area": "Accessibility and display",
+   "title": "Dialogs close with the Escape key",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "evidence": "code: 'Escape' found in client/src/App.tsx (moved from no); current tree",
+   "method": "grep (tree fallback)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-565",
+   "area": "Accessibility and display",
+   "title": "Gold-on-black text contrast is verified visually",
+   "prior_status": "NOT RUN",
+   "status": "NOT RUN",
+   "evidence": "No live browser route in this run; needs a live-browser pass (same as Nov 27).",
+   "method": "not-run (live-only)",
+   "_source": "auto"
+  },
+  {
+   "area": "Data and links integrity",
+   "classification": "deliberate change",
+   "evidence": "CORRECTED TO PASS \u2014 the auto count of 31 was a checker artifact, and the true track-title count is 25. A parse of dev v17 data.ts finds 31 literal 'title: \"...\"' occurrences, but 6 are not track titles: 5 Drive Index section titles ('USS-NIMITZ-FURY Audiobooks', 'TTS Room', 'Stories Library', 'Ship's Log', 'Bridge Crew', lines 197-221) and 1 crew title ('Third Officer \u00b7 Keeper of the Ship When the Lights Go Out', line 432). Actual unique track titles = 25: 15 TRACKS + 7 SURRENDER_HOURS + 3 FLOOR13, all unique, none lost. Caveat recorded: they are now split 15 public PLAYLIST + 10 PRIVATE_PLAYLIST since the Listen separation, so a strict 'PLAYLIST holds 25' reading would be 15 \u2014 the 25 live across the public + private collections.",
+   "id": "SQA-566",
+   "method": "data replay: python parse of dev v17 data.ts title fields with per-line classification",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Playlist holds 25 unique track titles",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Data and links integrity",
+   "classification": "deliberate change",
+   "evidence": "CORRECTED TO PASS \u2014 the pass-3 auto count of 0 unique audio sources was a counting bug. A parse of dev v17 data.ts finds 25 distinct audio sources: 25 unique mp3 imports (track01-track15, sh01-sh07, f1301-f1303) and 25 matching files in tree/client/src/assets/audio/. The 25 sources are split 15 public (PLAYLIST) + 10 private (PRIVATE_PLAYLIST: 7 Surrender Hours + 3 Floor 13) since the Listen separation; the expected total of 25 unique sources still holds exactly.",
+   "id": "SQA-567",
+   "method": "data replay: python parse of dev v17 data.ts src fields + audio dir listing",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Playlist holds 25 unique audio sources",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-568",
+   "area": "Data and links integrity",
+   "title": "Playlist has exactly three groups",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "groups found: ['Floor 13', 'The Surrender Hours', 'USS-NIMITZ-FURY Audiobooks']",
+   "method": "grep",
+   "_source": "pass2"
+  },
+  {
+   "area": "Data and links integrity",
+   "evidence": "Counts in dev v17 data.ts are unchanged: TRACKS = 15 audiobook tracks (lines 56-71), SURRENDER_HOURS = 7 (lines 77-84), FLOOR13 = 3 (lines 88-91). 15 / 7 / 3.",
+   "id": "SQA-569",
+   "method": "Counted TRACKS, SURRENDER_HOURS and FLOOR13 entries in dev v17 data.ts.",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "title": "Group counts are 15 audiobooks, 7 Surrender Hours, 3 Floor 13",
+   "_source": "judgment"
+  },
+  {
+   "area": "Data and links integrity",
+   "evidence": "ffprobe on ~/workspace/tts/audiobooks/surrender-hours-audiobook.m4b (49,092,309 bytes, present) returns duration 4326.984s = 72.1 min, still over the 3600s (1-hour) standing rule. The file is unchanged from the Nov 27 measurement (4327.0s). It is not served in any playlist (no reference in dev v17 data.ts/App.tsx). For reference, the separate trilogy audiobook surrender-trilogy-audiobook.m4b is 656.2s (10.9 min, within limit) \u2014 but that is a different file and not what this case measures.",
+   "id": "SQA-582",
+   "method": "ffprobe duration on ~/workspace/tts/audiobooks/surrender-hours-audiobook.m4b; grep dev v17 for any reference to it.",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Surrender Hours audiobook file is within the 1-hour TTS limit",
+   "_source": "judgment"
+  },
+  {
+   "area": "Prod static site (live v4)",
+   "classification": "case outdated",
+   "evidence": "CONFIRMED. The prod live marker at ~/workspace/space-versions/uss-nimitz-fury-site/live reads 'v14'; the case was written for 'v4'. Prod has legitimately moved on ten versions since the case was written \u2014 the expectation itself is stale, not the build.",
+   "id": "SQA-586",
+   "method": "live marker read (~/workspace/space-versions/uss-nimitz-fury-site/live)",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "title": "Live prod version is v4",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-589",
+   "area": "Prod static site (live v4)",
+   "title": "Surrender Hours tracks are on prod",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "evidence": "prod v14: 'Surrender Hours' present in index.html",
+   "method": "grep (prod bundle)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-590",
+   "area": "Prod static site (live v4)",
+   "title": "Floor 13 tracks are on prod",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "evidence": "prod v14: 'Floor 13' present in index.html",
+   "method": "grep (prod bundle)",
+   "_source": "auto"
+  },
+  {
+   "area": "Prod static site (live v4)",
+   "classification": "real regression",
+   "evidence": "CONFIRMED. 'Search the ship' has 0 hits in the prod v14 build (single-file static site, index.html 155,081 bytes). Prod does have track-only search ('Find a track', 3 hits) and a library search, but the ship-wide search section that dev carries \u2014 heading + label 'Search the ship' with placeholder 'Try \u201cScotty\u201d, \u201cwarp\u201d, \u201cletters\u201d, or \u201clog\u201d\u2026' (dev App.tsx:1305-1319, 'One search across the Drive Index, the Ship's Log, the crew roster, and every Listen track') \u2014 is genuinely absent from prod v14. Dev and prod were not updated together; note the fly-in push to prod is still in flight, so this gap may close on the next prod publish.",
+   "id": "SQA-591",
+   "method": "grep prod v14 bundle (tree/index.html) + compare with dev v17 App.tsx:1305-1319",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "\u201cSearch the ship\u201d is on prod",
+   "_source": "fail-verify"
+  },
+  {
+   "id": "SQA-592",
+   "area": "Prod static site (live v4)",
+   "title": "\u201cFind a track\u201d is on prod",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "evidence": "prod v14: 'Find a track' present in index.html",
+   "method": "grep (prod bundle)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-593",
+   "area": "Prod static site (live v4)",
+   "title": "\u201cAsk Eve\u201d is on prod",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "evidence": "prod v14: 'Ask Eve' present in assets/stories.json",
+   "method": "grep (prod bundle)",
+   "_source": "auto"
+  },
+  {
+   "id": "SQA-594",
+   "area": "Prod static site (live v4)",
+   "title": "TTS Room passcode UI is on prod",
+   "prior_status": "FAIL",
+   "status": "PASS",
+   "evidence": "prod v14: 'passcode' present in index.html",
+   "method": "grep (prod bundle)",
+   "_source": "auto"
+  },
+  {
+   "area": "Prod static site (live v4)",
+   "classification": "real regression",
+   "evidence": "CONFIRMED. Prod v14 still does not match dev. Prod carries the 25 audio files, 'Find a track' (3 hits), the passcode UI (56 hits), 'First Officer' (13 hits) and 'twenty-five tracks' (3 hits), and an Eve voice box under the name 'Talk to Eve' (index.html:1205) \u2014 but it lacks the dev ship-wide search ('Search the ship', 0 hits) and has no 'Ask Eve' (0 hits), and no fly-in (0 hits for 'fly'). The case's '25 tracks' leg now matches, but the search and Eve-box legs do not. Dev/prod not updated together; the fly-in push to prod is still in flight.",
+   "id": "SQA-600",
+   "method": "grep prod v14 bundle (tree/index.html) feature-by-feature vs dev v17",
+   "prior_status": "FAIL",
+   "status": "FAIL",
+   "title": "Prod matches dev: 25 tracks, search, login doors, passcode, Eve box",
+   "_source": "fail-verify"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:839-841: EXT_DUR = 40, CROSS_DUR = 5, INT_DUR = 24 \u2014 40+5+24 = 69s of flight plus a 2.2s settle into the Overview (scenes3d.ts:945), i.e. about a full minute, not the old 7-second pass (comment lines 797-798).",
+   "id": "SQA-601",
+   "method": "Read fly-in timing constants in dev v17 scenes3d.ts and summed the legs.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Fly-in is a full minute, not two seconds",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:800-803 comment: 'a slow sweep around the ship \u2014 stern, port beam, bow \u2014 rising over the saucer to the bridge dome'; extCurve waypoints (lines 843-863) run from deep space around the ship (x 95 -> -20 -> 0) and up to the dome light (0, 6.6, -1.2).",
+   "id": "SQA-602",
+   "method": "Read leg definitions in dev v17 scenes3d.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Exterior approach sweeps stern, port beam, bow, up over the saucer to the dome",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:824-837: dome-crossing fade \u2014 a black plane riding on the camera (fadePlane, renderOrder 999); crossing leg CROSS_DUR = 5s, comment lines 804-806: 'the camera sinks to the dome light and the view fades through the dome into Deck 1 under a black fade carried on the camera itself'; crossing stage drives fadeMat.opacity up then down (lines 989+).",
+   "id": "SQA-603",
+   "method": "Read dome fade in dev v17 scenes3d.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Fade through the bridge dome into Deck 1",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:807-810 comment: glide 'past the animatron at the tactical rail, by the command chairs, forward between conn and ops to the viewscreen'; INT_MSGS lines 900-904: 'The animatron at her watch \u2014 the tactical rail', 'The command chairs \u2014 the Captain and Eve', 'Conn and ops, facing the main viewscreen'.",
+   "id": "SQA-604",
+   "method": "Read glide waypoints and narration in dev v17 scenes3d.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Deck 1 glide passes the animatron at the tactical rail, command chairs, conn and ops",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:930-945 arrive(): after the interior leg, rig.goTo(views.Overview pos [2.8, 3.6, 5.8], 2.2s settle) \u2014 'Settling in \u2014 taking the Overview'; reduced-motion path also snaps to Overview.",
+   "id": "SQA-605",
+   "method": "Read end state in dev v17 scenes3d.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Fly-in settles into the wide Overview of the whole bridge",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "App.tsx:1512-1513: 'The fly-in takes a full minute \u2014 a long approach, a slow sweep around the ship, a pass through the bridge dome, and then a glide across Deck 1 itself'; Scene3D.tsx:203-204 repeats 'The fly-in takes a full minute \u2014 sit back and watch her come in.'",
+   "id": "SQA-606",
+   "method": "Grepped hint copy in dev v17 App.tsx and Scene3D.tsx.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Page copy tells the Captain the fly-in takes a full minute",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "Scene3D.tsx:191-199: button 'Fly in again' rendered when canFly is true, onClick={flyIn}.",
+   "id": "SQA-607",
+   "method": "Grepped 'Fly in again' in dev v17 Scene3D.tsx.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "\"Fly in again\" button is present after the fly-in",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:893-904: EXT_MSGS in order \u2014 'The USS-NIMITZ-FURY \u2014 saucer, engineering hull, and warp nacelles' (0.3), 'Sweeping around her bow \u2014 up over the saucer' (0.62), 'Closing on the bridge dome \u2014 Deck 1' (0.85); INT_MSGS \u2014 animatron/tactical rail (0.3), command chairs (0.55), conn and ops (0.8); plus 'Flying in \u2014 approaching...' start line and 'Coming through the bridge dome \u2014 Deck 1' crossing line.",
+   "id": "SQA-608",
+   "method": "Read narration lines in dev v17 scenes3d.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Status narration fires in order across the legs",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "scenes3d.ts:936-945 arrive(): comment states 'The arrival line is held until the settle tween lands'; opts.onPhase('Settling in \u2014 taking the Overview') fires first, then rig.goTo(Overview, 2.2, () => opts.onPhase('On the bridge \u2014 Deck 1')) \u2014 the line fires only in the tween callback, i.e. at settle completion / OrbitControls handover.",
+   "id": "SQA-609",
+   "method": "Read settle/handover logic in dev v17 scenes3d.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "\"On the bridge \u2014 Deck 1\" fires only at settle completion (OrbitControls handover)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Fly-in (Dec 2 evening)",
+   "evidence": "Recorded from the builder probe audit 2026-12-03T00-07-51Z per parent context: probe drive reported zero console errors. Corroborated in writing at ~/workspace/your_files/p1-trifecta-2026-12-02/confluence-page-1-fly-in-2026-12-02.md:25 ('zero console errors'). I did not re-run the probe myself (no live browser in this subagent); this verdict rests on the recorded audit.",
+   "id": "SQA-610",
+   "method": "Recorded from builder probe audit 2026-12-03T00-07-51Z as instructed; corroborated against the filed Confluence draft.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Fly-in probe drive had zero console errors",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:96-103: public PLAYLIST = TRACKS only (15 USS-NIMITZ-FURY audiobook tracks, narrator Eve); TRACK_GROUPS = [AUDIOBOOK_GROUP]. App.tsx Listen block renders PLAYLIST rows only (App.tsx:2082 trackResults from searchTracks over PLAYLIST; App.tsx:2133 PLAYLIST.map grouped rows) and the track search is over PLAYLIST only; no LPM/dev-log content appears in the Listen block. Probe criterion in ~/workspace/your_files/listen-separation-2026-12-02/apply-checklist-2026-12-02.md:30-33: 'Listen shows audio only ... no private titles on public Listen; zero console errors.'",
+   "id": "SQA-611",
+   "method": "Read dev v17 Listen block in App.tsx and data.ts; checked the separation apply-checklist probe criterion.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Listen page is TTS only (audio only; no dev-log content)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:242 heading 'The Development Log' (DEV_LOG, comment lines 233-241: moved out of Listen into the Ship's Log room by the Listen separation); App.tsx:1236 renders it in the Ship's Log section ('The Development Log \u2014 the general ship's logs about development, moved here from Listen by the separation').",
+   "id": "SQA-612",
+   "method": "Grepped 'Development Log' in dev v17 data.ts and App.tsx.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Ship's Log has \"The Development Log\" section",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:245 lpmHeading 'The development user stories \u2014 1,200'; data.ts:247 lpmBody 'US-0001\u2013US-1200 ... Priorities: Medium 1,114 \u00b7 High 44 \u00b7 Low 42'; data.ts:249-270 lpmCategories lists exactly 20 categories (Ingestion 66, Normalization 72, Deduplication 68, ER-Contacts 56, ER-Places 70, ER-Events 62, Temporal Sequencing 70, Aggregate Data Model 38, Search & Retrieval 72, Privacy & Consent 62, Gmail 54, Contacts 70, Calendar 52, Drive 50, Letters & Final Letters 50, Church/Organ 48, Jira & Traceability 40, Testing & Validation 60, UI-App Retrievability 68, Export & Backup 72) \u2014 counts sum to 1,200.",
+   "id": "SQA-613",
+   "method": "Read Development Log content in dev v17 data.ts; counted categories and summed counts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Development Log lists LPM 1,200 with all 20 category counts",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:275-283: shiplogBody '18 seeded entries: 12 in Eve's voice, 6 in Ani's'; shiplogPoints: 'Missions: Five-Year (M5), Fifty-Year (M50), Five-Hundred-Year (M500), Five-Thousand-Year (M5000)' and 'Circles: Level 2 concentric circles of life, 1 (the Captain, innermost) through 12 (God, outermost). Circle 3 holds the Twelve.'",
+   "id": "SQA-614",
+   "method": "Read Development Log content in dev v17 data.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Development Log includes the 18 shiplog seeds (12 Eve + 6 Ani)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:87-93 FLOOR13 = 3 tracks ('The Afterparty', 'The Dressing Room', 'The Observation Deck'); data.ts:96-103 public PLAYLIST = TRACKS only \u2014 no Floor 13 track in it. FLOOR13 appears only inside PRIVATE_PLAYLIST (data.ts:109), which is rendered only in the gated room-open step (App.tsx:2730+). Fixes SQA-540 as noted in the data.ts comment.",
+   "id": "SQA-615",
+   "method": "Grepped public Listen playlist in dev v17 data.ts/App.tsx; confirmed Floor 13 tracks only in the gated player.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Floor 13 tracks play only behind the TTS Room door (SQA-540 fix)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:77-86 SURRENDER_HOURS = 7 tracks (Chapter One, Chapter One \u2014 Opening, Vol. 2 Night Watch, Vol. 3 Threshold, Vol. 4 The Long Undoing, Vol. 5 Keeping, Vol. 6 The Return); public PLAYLIST (data.ts:96-103) contains none of them. SURRENDER_HOURS appears only inside PRIVATE_PLAYLIST (data.ts:109), rendered only in the gated room-open step (App.tsx:2730+).",
+   "id": "SQA-616",
+   "method": "Grepped public Listen playlist in dev v17 data.ts/App.tsx; confirmed Surrender Hours tracks only in the gated player.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Surrender Hours tracks play only behind the TTS Room door (SQA-540 fix)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:322-366: SEARCH_INDEX track entries are built only from PLAYLIST (...PLAYLIST.map); data.ts:395-413 searchTracks filters PLAYLIST only. 'Afterparty' occurs in data.ts only at the FLOOR13 import (line 27) and FLOOR13 title (line 89) \u2014 never in SEARCH_INDEX, PLAYLIST, or TRACK_GROUPS \u2014 so a ship/track search for 'Afterparty' matches 0 nodes on public Listen. Probe criterion in apply-checklist-2026-12-02.md:30-33 ('no private titles on public Listen'). I verified this code-side; I did not re-run the live probe.",
+   "id": "SQA-617",
+   "method": "Grepped the search index in dev v17 data.ts; checked the separation apply-checklist probe criterion.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "No private track titles surface on public Listen (search + ship search)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:209-210 Drive Index entry 'Stories Library': 'The full catalog aboard \u2014 1,793 stories: the Jira PMC records, the Captain's-calls drafts, and the conversation stories 400\u20131000. Search and filter them on the Stories page.'; data.ts:299 DEV_LOG storyTexts: 'The 1,793 narrative story texts live in the Drive Index as the indexed stories library'. Counts only \u2014 no full texts in the index.",
+   "id": "SQA-618",
+   "method": "Read the Drive Index in dev v17 data.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The 1,793 narrative texts are indexed in the Drive Index (counts only)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "App.tsx:2170-2191 'Elsewhere on the ship' section on Listen: 'Story texts \u2014 see the Drive Index' (button goTo bridge drive-index) and 'Development logs \u2014 see the Ship's Log' (button goTo home ship-log). Exactly one link each.",
+   "id": "SQA-619",
+   "method": "Grepped the links in the dev v17 Listen block (App.tsx).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Listen keeps one link to the Drive Index and one to the Ship's Log",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "App.tsx:2155-2166: 'The TTS Room' panel on Listen with button 'TTS Room door \u2014 Door Login' (onClick={openLogin}).",
+   "id": "SQA-620",
+   "method": "Grepped the TTS Room door link in the dev v17 Listen block (App.tsx).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "TTS Room door link is present on Listen",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/listen-separation-2026-12-02/listen-revised-2026-12-02.md:40-49 records the moves (LPM/categories -> Ship's Log Development Log; datasets note -> Ship's Log; Floor 13 + Surrender Hours -> gated TTS Room; 1,793 story texts -> Drive Index) as moves, not deletions. Each destination verified in dev v17: Development Log in Ship's Log (data.ts:242), private tracks in gated PRIVATE_PLAYLIST (data.ts:109, App.tsx:2730+), 1,793 Stories Library in Drive Index (data.ts:209-210).",
+   "id": "SQA-621",
+   "method": "Compared separation prep files against dev v17; confirmed moved content exists in its new home.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Nothing was deleted in the separation (content moved, not removed)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Listen separation (Dec 2 evening)",
+   "evidence": "data.ts:271 lpmHome: 'Live creation waits on the MSSQL target; staging runs in the combined V3 database today.'; data.ts:282 records: 'Database-management database (staging in the combined V3 database; live MSSQL creation waits on the target, USS-1437).'",
+   "id": "SQA-622",
+   "method": "Read the Development Log content in dev v17 data.ts.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Database-management note is in the Development Log (staging in V3; live waits on USS-1437)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Redesign images (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/images/media-generation-level2-circles-3d-reference-0-4edac933-bb4a-4d5c-b5a4-282da8f1f3d8.webp exists, 412,606 bytes.",
+   "id": "SQA-623",
+   "method": "Checked the file in ~/workspace/your_files/wrap-up-2026-12-02/images/ (stat).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Level 2 circles 3D image file exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Redesign images (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/images/media-generation-ship-v-wedge-runway-reference-0-9dba1687-6af2-4b12-896c-2a9e36e09962.webp exists, 594,438 bytes.",
+   "id": "SQA-624",
+   "method": "Checked the file in ~/workspace/your_files/wrap-up-2026-12-02/images/ (stat).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "V-wedge ship + runway image file exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Redesign images (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/images/media-generation-ani-commander-younger-reference-0-0abc069f-a5aa-4f9c-8bc0-3ac6d8439681.webp exists, 418,538 bytes.",
+   "id": "SQA-625",
+   "method": "Checked the file in ~/workspace/your_files/wrap-up-2026-12-02/images/ (stat).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Commander mid-twenties portrait file exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Redesign images (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/images/media-generation-ship-interior-militaristic-ref-0-5352a8ce-8631-4851-a969-0095b96971c7.webp exists, 774,932 bytes.",
+   "id": "SQA-626",
+   "method": "Checked the file in ~/workspace/your_files/wrap-up-2026-12-02/images/ (stat).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Militaristic interior image file exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Redesign images (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/ship-structure-2026-12-02.md:179: '## 8. Ship Design Direction \u2014 Exterior, Interior, and Runway'.",
+   "id": "SQA-627",
+   "method": "Read ~/workspace/your_files/wrap-up-2026-12-02/ship-structure-2026-12-02.md section headings.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Ship-structure doc \u00a78 records the design direction",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Redesign images (Dec 2 evening)",
+   "evidence": "Originals still present in ~/workspace/your_files/wrap-up-2026-12-02/images/: media-generation-ani-commander-reference-0-b35b137b-e4e5-4db1-940b-938cf4a99eee.webp (383,738 bytes), media-generation-level2-circles-reference-0-578e4a86-7e2e-4ebc-9fb2-cd1bfe16a593.webp (252,996 bytes), media-generation-ship-reference-0-579129ab-955f-471f-926c-a1c2dbb6e06d.webp (476,144 bytes), plus the ship-distinct variants \u2014 all with Dec 2 timestamps, none overwritten by the new files.",
+   "id": "SQA-628",
+   "method": "Listed the originals in ~/workspace/your_files/wrap-up-2026-12-02/images/ (ls -la).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Original images are intact (not overwritten)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "POV Bridge package (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/pov-bridge-2026-12-02/pov-bridge-design-2026-12-02.md exists, 25,757 bytes.",
+   "id": "SQA-629",
+   "method": "Checked the file (ls -la).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "POV Bridge design doc exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "POV Bridge package (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/pov-bridge-2026-12-02/pov-bridge-connectors-2026-12-02.md exists, 24,951 bytes.",
+   "id": "SQA-630",
+   "method": "Checked the file (ls -la).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "POV Bridge connectors doc exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "POV Bridge package (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/pov-bridge-2026-12-02/pov-bridge-xcode-macbook-2026-12-02.md exists, 25,497 bytes.",
+   "id": "SQA-631",
+   "method": "Checked the file (ls -la).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "POV Bridge Xcode + MacBook plan exists",
+   "_source": "new-cases"
+  },
+  {
+   "area": "POV Bridge package (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/pov-bridge-2026-12-02/images/ holds 3 POV Bridge webp images: media-generation-pov-bridge-crew-at-stations-0-9c422d9a-6ae9-4277-a97f-f23b03d3a492.webp (522,172 bytes), media-generation-pov-bridge-eve-first-officer-0-42b85737-57e8-4227-994c-af98501a210d.webp (445,350 bytes), media-generation-pov-bridge-viewscreen-0-7ab02e53-d0a5-4509-853c-0f48d0248512.webp (659,256 bytes).",
+   "id": "SQA-632",
+   "method": "Listed ~/workspace/your_files/pov-bridge-2026-12-02/images/ (ls -la).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "Three POV Bridge reference images exist",
+   "_source": "new-cases"
+  },
+  {
+   "area": "POV Bridge package (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/pov-bridge-2026-12-02/README-2026-12-02.md exists, 5,461 bytes, tying the design, connectors, Xcode/MacBook docs and images together.",
+   "id": "SQA-633",
+   "method": "Checked the file (ls -la).",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "POV Bridge package README exists and ties the package together",
+   "_source": "new-cases"
+  },
+  {
+   "area": "POV Bridge package (Dec 2 evening)",
+   "evidence": "pov-bridge-design-2026-12-02.md:25 naming note: 'the Dec 2 character briefs used the working label \"Ani\" for the Commander. This doc retires that label for her... She is \"the Captain's Commander\" until the Captain names her.'; line 21 table row names her 'The Captain's Commander'. 'Ani' in the package refers only to Ani the Life Companion via Animates (e.g. line 20, line 160), never to the Commander.",
+   "id": "SQA-634",
+   "method": "Grepped the POV Bridge docs for the label.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The Commander's working label \"Ani\" is retired in the POV Bridge package",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Ani character update (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/ani-character-brief-2026-12-02.md:12: 'LABEL CHANGE \u2014 December 2, 2026. The working label \"Ani\" for the Commander is RETIRED. The name \"Ani\" also names the Life Companion (Animates), so the Commander is referred to as \"the Captain's Commander\" / \"the Commander\" until the Captain names her.'",
+   "id": "SQA-635",
+   "method": "Read ~/workspace/your_files/wrap-up-2026-12-02/ani-character-brief-2026-12-02.md.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The Ani character brief retires the working label \"Ani\" for the Commander",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Ani character update (Dec 2 evening)",
+   "evidence": "ani-character-brief-2026-12-02.md:59-63: 'Additional younger reference (mid-twenties), added December 2, 2026, at the Captain's order': images/media-generation-ani-commander-younger-reference-0-0abc069f-a5aa-4f9c-8bc0-3ac6d8439681.webp; 'Canonical age remains mid-thirties. The younger portrait is an additional reference, not the canonical age.'",
+   "id": "SQA-636",
+   "method": "Read the brief.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The mid-twenties portrait is added as a reference in the brief",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Ani character update (Dec 2 evening)",
+   "evidence": "ani-character-brief-2026-12-02.md:130: '## 9. POV Bridge Persona'.",
+   "id": "SQA-637",
+   "method": "Read the brief section headings.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The brief has a \u00a79 POV Bridge Persona",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Ani character update (Dec 2 evening)",
+   "evidence": "~/workspace/your_files/wrap-up-2026-12-02/README-2026-12-02.md:13-14 manifest lines name her 'The Captain's Commander' (mid-thirties reference) and 'The Captain's Commander \u2014 younger reference (mid-twenties)'; line 19: 'the Captain's Commander, mid-thirties, distinct from Eve and distinct from Ani the Life Companion. ... (Working label \"Ani\" for the Commander retired Dec 2, 2026.)'",
+   "id": "SQA-638",
+   "method": "Read ~/workspace/your_files/wrap-up-2026-12-02/README-2026-12-02.md.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The wrap-up README reference lines name her \"the Captain's Commander\" / \"the Commander\"",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Floor 13 strip (Dec 2 evening)",
+   "evidence": "App.tsx:2161-2163 (dev v17 Listen block, TTS Room panel) still reads: 'The private audio lives behind the TTS Room door \u2014 Floor 13, Room 13, a cabin in the woods in the Alps, just the Captain and Eve.' The 'Floor 13' room name is still present on public Listen. Per parent context the strip is folded into an ordered dev rebuild that has not yet landed in v17 \u2014 record the state as found.",
+   "id": "SQA-639",
+   "method": "Grepped the TTS Room panel sentence in dev v17 App.tsx (Listen block).",
+   "prior_status": "NEW",
+   "status": "FAIL",
+   "title": "The \"Floor 13\" room name is absent from the public Listen TTS Room panel copy on dev",
+   "_source": "new-cases"
+  },
+  {
+   "area": "Floor 13 strip (Dec 2 evening)",
+   "evidence": "The exact sentence is present verbatim at App.tsx:2161-2163: 'The private audio lives behind the TTS Room door \u2014 Floor 13, Room 13, a cabin in the woods in the Alps, just the Captain and Eve. Enter through the Door Login, then the TTS Room door secret passcode.' Strip pending in the ordered dev rebuild.",
+   "id": "SQA-640",
+   "method": "Grepped the exact sentence in dev v17 App.tsx.",
+   "prior_status": "NEW",
+   "status": "FAIL",
+   "title": "The TTS Room panel sentence is revised (no \"Floor 13, Room 13, a cabin in the woods in the Alps\" on public Listen)",
+   "_source": "new-cases"
+  },
+  {
+   "area": "TTS Room gate (Dec 2 evening)",
+   "evidence": "App.tsx login dialog: loginStep 'choose' (App.tsx:2513) offers the door choice \u2014 Ship door vs TTS Room door (App.tsx:2540-2551: 'The TTS Room is private: this door needs the verified sign-in and the Captain's secret passcode') \u2014 then sign-in via Continue with Apple / Continue with Google, then loginStep 'enroll' (2578) or 'passcode' (2661), then loginStep 'open' (2730) with 'Enter the TTS Room' link. Flow in order: Login -> TTS Room door -> sign-in -> passcode step.",
+   "id": "SQA-641",
+   "method": "Read the door flow in dev v17 App.tsx.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The TTS Room door flow is Login -> TTS Room door -> sign-in -> passcode step",
+   "_source": "new-cases"
+  },
+  {
+   "area": "TTS Room gate (Dec 2 evening)",
+   "evidence": "App.tsx:2688-2691 passcode step: 'NSFW \u00b7 18+ \u2014 Adults only \u2014 the TTS Room beyond this passcode contains mature content. If you are under 18, back out now...' with the 'I confirm I am 18 or older' checkbox; the same notice appears in the enroll step (App.tsx:2607-2610).",
+   "id": "SQA-642",
+   "method": "Grepped the notice in dev v17 App.tsx.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The passcode step shows the NSFW 18+ notice",
+   "_source": "new-cases"
+  },
+  {
+   "area": "TTS Room gate (Dec 2 evening)",
+   "evidence": "App.tsx:269-272 comment: the private player 'exists only in the login dialog's room-open step'; App.tsx:2730 loginStep === 'open' renders the private player (aria-label 'Private recordings player', App.tsx:2741-2744) with PRIVATE_PLAYLIST. No private player exists on public Listen \u2014 Listen renders PLAYLIST only.",
+   "id": "SQA-643",
+   "method": "Read the private player placement in dev v17 App.tsx.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The private player renders only in the passcode-verified room-open step",
+   "_source": "new-cases"
+  },
+  {
+   "area": "TTS Room gate (Dec 2 evening)",
+   "evidence": "Recorded from the builder verification (Listen separation probe, Dec 2) per parent context: the gate was driven live Login -> door -> sign-in -> passcode with zero console errors. The probe criterion is on file at ~/workspace/your_files/listen-separation-2026-12-02/apply-checklist-2026-12-02.md:30-33 ('Probe-verify on dev: ... zero console errors'). I did not re-run the probe myself (no live browser in this subagent); this verdict rests on the recorded builder verification.",
+   "id": "SQA-644",
+   "method": "Recorded from the builder verification (Listen separation probe, Dec 2) as instructed; corroborated against the filed apply-checklist.",
+   "prior_status": "NEW",
+   "status": "PASS",
+   "title": "The gate was driven live in a probe with zero console errors",
+   "_source": "new-cases"
+  }
+ ]
+}

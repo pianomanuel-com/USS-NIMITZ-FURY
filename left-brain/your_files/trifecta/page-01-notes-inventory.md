@@ -1,0 +1,287 @@
+# Notes + Reminders inventory (Dec 2, 2026) — safe subset
+
+Source: Macintosh HD (MacBookPro18,3), live Apple Notes + Reminders, pulled Dec 2, 2026, ~3:03 PM EST.
+
+Counts: **205 notes** (197 with titles, 8 empty placeholders) and **118 incomplete reminders**, all in list "01 - MAIN".
+Folders: Notes, TTS. Pinned notes are marked (pinned).
+
+This page lists ONLY titles that are safe to share: music, project, ship, drawing, and ordinary household items.
+Flagged items are NOT listed here — they are summarized by category only (see the end of this page). The full inventory, with sensitive titles redacted, lives in the private repo.
+
+## Notes — safe titles (newest first)
+
+- 2026-11-24 | Notes | PDF document
+- 2026-11-24 | Notes | Saved Photo
+- 2026-11-23 | Notes | Tts Room
+- 2026-11-22 | Notes | New Note
+- 2026-11-22 | Notes | All
+- 2026-11-19 | Notes | peindre ? enfantin !
+- 2026-11-17 | Notes | Automation for Jira.vcf
+- 2026-11-17 | Notes | Pleas
+- 2026-11-13 | Notes | Successfully figured ai out.
+- 2026-11-05 | Notes | Discord
+- 2026-11-04 | Notes | demo-flow.html
+- 2026-10-23 | Notes | New Note
+- 2026-10-22 | Notes | New Note
+- 2026-10-18 | Notes | New Note
+- 2026-10-15 | Notes | USS-NIMITZ-FURY-CLASS-84
+- 2026-10-15 | Notes | Saved Video
+- 2026-10-15 | Notes | New Note
+- 2026-10-12 | Notes | While
+- 2026-10-05 | Notes | See What’s New in macOS 27 Golden Gate for iPhone - App Store
+- 2026-10-04 | Notes | Robert CC
+- 2026-10-04 | Notes | Eve
+- 2026-10-04 | Notes | Concentric Circles of Life
+- 2026-10-01 | Notes | TTS ch 1-3
+- 2026-09-26 | Notes | Body Reference Pack — Figure Drawing
+- 2026-09-26 | Notes | New Note
+- 2026-09-25 | Notes | Animates - life companions
+- 2026-09-11 | Notes | Surrender d
+- 2026-09-09 | Notes | The Musician's App | Vocal Remover & much more
+- 2026-09-06 | Notes | Robert · Tag spine
+- 2026-09-03 | Notes | Saved Video
+- 2026-09-03 | TTS (pinned) | Chat Gpt has the Moises to prod flow.
+- 2026-09-03 | TTS | Add Moises to workflow
+- 2026-09-02 | Notes | New Note
+- 2026-09-02 | Notes | Gloria.mid
+- 2026-09-02 | Notes | GhostTubeLogExport.txt
+- 2026-09-02 | TTS | https://www.icloud.com/reminders/080oAyiuvjgUbyumeaaklFJOw#To_Do
+- 2026-08-30 | Notes | Mental Canvas Player
+- 2026-08-27 | Notes | Dr p
+- 2026-08-26 | Notes | Photo
+- 2026-08-24 | Notes | (anonymous)
+- 2026-08-22 | Notes | (anonymous)
+- 2026-08-16 | Notes | Newzik Web
+- 2026-08-15 | TTS | To Paint
+- 2026-08-15 | TTS (pinned) | All conversations
+- 2026-08-14 | Notes | SketchDesk Artwork 72
+- 2026-08-14 | Notes | Take a look! 📌
+- 2026-08-13 | Notes | Sailboat
+- 2026-08-13 | Notes | Sailboat
+- 2026-08-12 | Notes | Smile
+- 2026-08-12 | Notes | Neuratron
+- 2026-08-05 | Notes | Storm Front (Live at Yankee Stadium, Bronx, NY - June 1990) — Billy Joel
+- 2026-08-05 | Notes | Theory
+- 2026-08-04 | TTS | Discord
+- 2026-08-01 | Notes | Rodgon The Artist
+- 2026-08-01 | Notes | Make your own image with Grok Imagine
+- 2026-08-01 | Notes | Avg
+- 2026-08-01 | Notes | gloria_full_clean_workspace.html
+- 2026-07-31 | Notes | Figure sketch study
+- 2026-07-30 | Notes | Take a look! 📌
+- 2026-07-30 | TTS | CCC00DBE-563F-49E9-B817-84C585FEF86E_Pasted Text.txt
+- 2026-07-30 | TTS | I’m most drawn to the big, open-ended questions about how the universe actually works — physics, cosmology, the nature of intelligence, and the weird places where math, reality, and possibility collide. (title truncated in source)
+- 2026-07-30 | TTS | Meta AI
+- 2026-07-29 | Notes | New Note
+- 2026-07-29 | Notes | PDF document
+- 2026-07-28 | TTS | Here’s how to make Speak Screen noticeably better:
+- 2026-07-28 | Notes | MY Gloria.musicxml
+- 2026-07-28 | TTS | Fixed contacts
+- 2026-07-27 | Notes | Saved Photo
+- 2026-07-26 | Notes | Saved Photo
+- 2026-07-26 | Notes | Thor - Lesson 2_Duplicate
+- 2026-07-26 | Notes | Rocket- Lesson 3
+- 2026-07-24 | Notes | Saved Photo
+- 2026-07-23 | Notes | Kings College, Cambridge
+- 2026-07-23 | Notes | Saved Video
+- 2026-07-22 | TTS | File
+- 2026-07-22 | Notes | Head Perspectives
+- 2026-07-21 | Notes | New Note
+- 2026-07-21 | Notes | Translated Report (Full Report Below) [Safari crash report]
+- 2026-07-21 | Notes | Contacts
+- 2026-07-21 | Notes | Hulk - Lesson 3_Duplicate_Duplicate
+- 2026-07-20 | TTS | All notes
+- 2026-07-19 | Notes | PDF document
+- 2026-07-19 | Notes | TTS -1 copy.docx
+- 2026-07-18 | Notes | Saved Photo
+- 2026-07-18 | Notes | Saved Photo
+- 2026-07-17 | Notes | Saved Photo
+- 2026-07-17 | Notes | Saved Photo
+- 2026-07-17 | Notes | Артём Игнатов on Instagram
+- 2026-07-16 | TTS | Tts
+- 2026-07-14 | Notes | Gloria
+- 2026-07-14 | Notes | Check out Robert Manuel's document. [Adobe Acrobat share link in body]
+- 2026-07-09 | Notes | Saved Photo
+- 2026-07-07 | Notes | Mental Canvas Player
+- 2026-07-05 | Notes | Wal Mart
+- 2026-06-28 | Notes | Claudia Pinza
+- 2026-06-20 | Notes | New Note
+- 2026-06-18 | Notes | Home
+- 2026-06-18 | TTS | Charlie’s Song
+- 2026-06-17 | Notes | GhostTubeLogExport.txt
+- 2026-06-15 | Notes | Link
+- 2026-06-14 | Notes | Allegheny County PA United States
+- 2026-06-07 | Notes | Saved Video
+- 2026-06-07 | Notes | New Note
+- 2026-06-03 | TTS | Charlie’s Song
+- 2026-06-03 | Notes | Saved Photo
+- 2026-06-02 | Notes | Saved Photo
+- 2026-05-31 | Notes | Give Me Jesus.zip
+- 2026-05-31 | Notes | Home / X
+- 2026-05-30 | Notes | Zagreb
+- 2026-05-26 | Notes | Get the Most Out of Mac Virtual Display for iPhone - App Store
+- 2026-05-24 | Notes | Saved Photo
+- 2026-05-24 | Notes | Saved Photo
+- 2026-05-24 | Notes | Gloria.musicxml
+- 2026-05-21 | Notes | BARB Come Unto Jesus Piano Choir (SATB)-F
+- 2026-05-20 | Notes | Gloria 2.01 Wednesday May 20, 2026.zip
+- 2026-05-14 | Notes | Rodgon
+- 2026-05-09 | Notes | New Note
+- 2026-05-08 | Notes | My Gloria
+- 2026-05-06 | Notes | Saved Photo
+- 2026-05-06 | Notes | https://www.linkedin.com/in/pianomanuel
+- 2026-05-02 | Notes | Instagram
+- 2026-05-02 | Notes | Look at this on eBay
+- 2026-04-28 | Notes | Saved Photo
+- 2026-04-26 | Notes | GhostTubeLogExport.txt
+- 2026-04-24 | Notes | Rodgon Art
+- 2026-04-24 | Notes | Gloria in F
+- 2026-04-23 | Notes | New Note
+- 2026-04-18 | TTS | Friendly greeting | Shared Grok Conversation
+- 2026-04-17 | Notes | At Baker’s Keyboard Lounge: The Complete Recordings — Oscar Peterson Trio
+- 2026-04-13 | Notes | 10:14 2
+- 2026-04-13 | Notes | GhostTubeLogExport.txt
+- 2026-04-12 | Notes | GhostTubeLogExport.txt
+- 2026-04-10 | Notes | GhostTubeLogExport.txt
+- 2026-04-10 | Notes | GhostTubeLogExport.txt
+- 2026-04-10 | Notes | GhostTubeLogExport.txt
+- 2026-04-08 | TTS | Oooo
+- 2026-04-05 | Notes | GhostTubeLogExport.txt
+- 2026-04-05 | Notes | ik_product_manager_1.1.11.dmg
+- 2026-03-28 | Notes | AAMCO Transmissions and Auto Repair - Transmission Repair North Pittsburgh
+- 2026-03-16 | Notes | Rodgon front view skull
+- 2026-03-15 | Notes | Saved Photo
+- 2026-03-02 | Notes | Shoulder order Rodgon
+- 2026-03-01 | TTS | Woodard
+- 2026-03-01 | TTS | New Note
+- 2026-03-01 | Notes | Error Code 2-28-2026
+- 2026-03-01 | Notes | Sheetz
+- 2026-02-25 | Notes | Drawing Desk Art
+- 2026-02-23 | Notes | Google Photos
+- 2026-02-12 | TTS | Saved Photos
+- 2026-02-06 | Notes | Saved Videos
+- 2026-02-04 | TTS | Optical
+- 2026-01-28 | Notes | Saved Video
+- 2025-12-22 | TTS | New Note
+- 2026-01-14 | TTS | Saved Photo
+- 2026-01-13 | Notes | Saved Photo
+
+## Reminders — safe titles
+
+- Go to men's group
+- Get a ready for men's Bible study
+- Welcome - Hugging Face
+- Potatoes
+- It's just a direction to Siri
+- Butter
+- Record Charlie's song on the Moises App
+- Eat grapes
+- Bananas
+- Bathroom cleaning supplies
+- Gastron
+- Protein bars
+- Play Supertramp
+- Take a look! 📌
+- Add #hashtags to a task's title to categorize it
+- Hook up the midi keyboard
+- Put Moises together with the sound system
+- Load EZ drummer three and use it with the drum apps
+- Get a ready for men's Bible study (dup)
+- GhostTubeLogExport
+- Practice the RC
+- 1 Image
+- Lock the back shed with the new lock
+- Call Mark Woodard but make sure that Maggie understands beforehand so
+- Make a phone plane
+- Hook up the iCloud
+- Bread - whole wheat [#groceries #bakery]
+- GhostTubeLogExport (dup)
+- Buy better hangers for the closet
+- Set up the Allen and heath with the bows
+- Play Barry Manilow
+- Import art into reMarkable two
+- Fix the interior of the fireplace
+- GhostTubeLogExport (dup)
+- Go to Sheetz get the money back and get some gummy bears
+- Tighten the furniture on the porches with the hex tool
+- Backward engineer the drawings of Pfeil the line art
+- Recording
+- Shared Artifact [notes: Meta AI artifact]
+- Go to Staples
+- Play Supertramp (dup)
+- Hook up the outdoor speakers
+- Get a Cunningham cap for the Mercedes ML 350
+- Call the website memory box
+- Cool Change with Moises and tracks site.
+- Hook up the midi keyboard (dup)
+- Research the Baldwin keys I need 88
+- Robert’s Reminders
+- Hook up the midi keyboard (dup)
+- Apples - Honeycrisp 6 pack [#groceries #produce #healthy]
+- PennDOT Driver and Vehicle Services - Online Vehicle Services Login Page
+- Shared Artifact [notes: Meta AI artifact] (dup)
+- Break this task into smaller steps
+- Learn how to restore the parent of hardwood finish in the ground
+- Create a midi file from logic
+- Fix the closet door
+- New Reminder
+- Learn how to play the accordion
+- Milk
+- Check out this chat
+- Get gas for the tractor
+- Chicken breast - 2 lbs [#groceries #protein #mealprep]
+- 1 Image (dup)
+- Get the name of the organist at Saint Stephen's
+- Paint the third floor
+- Apples - Honeycrisp 6 pack (dup)
+- Loop in stings track
+- Study for the test coming up for my brain
+- Record Messiah on Spitfire Audio
+- Eggs - 18 count free range [#groceries #dairy #protein]
+- Finish Hedges
+- Charge the small flashlight
+- Tap all the circles in this list to complete your tasks ✅
+- Schedule time for the Edgeworth club so I can play
+- Get the stuff from the garage and put it in the third-floor blackout
+- Bread
+- Milk - 1 gallon whole [#groceries #dairy]
+- Use the DJI Simulator or DJI Virtual Flight app
+- Milk - 1 gallon whole (dup)
+- Hook up the iCloud (dup)
+- Create a midi file from logic (dup)
+- Call the website memory box (dup)
+- Chicken breast - 2 lbs (dup)
+- Robert’s Reminders (dup)
+- 1 Image (dup)
+- GhostTubeLogExport (dup)
+- Get a ready for men's Bible study (dup)
+- Research copyright
+- Draw Ron gone the artist
+- Eggs - 18 count free range (dup)
+- Go to karaoke version
+- Go to the dermatologist
+- Get the name of the organist at Saint Stephen's (dup)
+- Make an Apple Watch
+- Bread - whole wheat (dup)
+- Check out this chat (dup)
+- Call Buffy Canon at Saint Stephen's Church
+- Check out our sample grocery list and customize it for yourself
+- Play Finnlandia and the third tone and Rogers and Hammerstein
+- Check trickle charge on car
+- Write a standard
+- Work with Moyses app
+- Research the Baldwin keys I need 88 (dup)
+- Fix the shingles on the top of the porch roof
+- Switch out the light on the corner of the second floor deck
+- 1 Image (dup)
+
+## Flagged — summarized by category only (titles and values NOT reproduced)
+
+- Credential-like notes (titles that are or point at secrets): 6, plus 5 credential-adjacent sign-in notes. Values never reproduced anywhere.
+- Personal identifiers (SSN-format title, phone-number titles, contacts CSV exports, a personal-profile note, an incident note, one reminder with a home-address location): 11 items.
+- Health records: 2 notes ("Health Records - Joseph Robert Manuel", Sep 14 + Aug 22, 2026).
+- Financial/government: 3 notes (UPMC statement $175 due Nov 24, 2026 — note: Maggie handles the bills; Mercedes Auto Insurance; SSA-545-BK PASS form).
+- NSFW 18+ (erotic audio notes in the TTS folder + 4 reminders with sexual notes): 15 items. 18+ only, never on the public site; needs Robert's explicit pick before any upload.
+- Counseling/private: 6 "Meet with Jim" reminders (notes: "Talk counseling") — no counseling content recorded or shared without his word.
+- One reminder ("Dated / Priority") holds a full categorized task list in its notes, including medication, medical and personal items — transcribe separately only if he asks.
+

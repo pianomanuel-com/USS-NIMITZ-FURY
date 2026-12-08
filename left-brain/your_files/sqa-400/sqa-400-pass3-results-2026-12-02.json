@@ -1,0 +1,364 @@
+{
+ "results": [
+  {
+   "id": "SQA-010",
+   "area": "Home page",
+   "title": "Mission blockquote is exact",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "mission blockquote found in client/src/App.tsx",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-011",
+   "area": "Home page",
+   "title": "Intro copy states 25 tracks and play-on-tap only",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "evidence": "intro copy 'twenty-five tracks' absent (Listen intro copy changed in the separation)",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-049",
+   "area": "Bridge page",
+   "title": "TTS Room menu item links to the TTS Room URL in a new tab",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "TTS_ROOM_URL referenced in ['client/src/App.tsx', 'client/src/data.ts']",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-059",
+   "area": "Bridge page",
+   "title": "Each status chip carries a green status dot",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "green status dot #7dc95f found in client/src/App.tsx",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-080",
+   "area": "Bridge page",
+   "title": "Drive Index TTS Room entry links out to the TTS Room",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "TTS_ROOM_URL referenced in ['client/src/App.tsx', 'client/src/data.ts']",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-091",
+   "area": "Bridge page",
+   "title": "Bridge image alt text describes the corridor scene",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'corridor' alt/text found in client/src/App.tsx",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-142",
+   "area": "Listen page and player",
+   "title": "Track 16 \u201cChapter One\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1165.4s vs declared 1165s (within 2s); SH-01-chapter-one.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-143",
+   "area": "Listen page and player",
+   "title": "Track 16 ffprobe duration matches the declared 1165s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 1165.4s vs declared 1165s (within 2s); SH-01-chapter-one.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-145",
+   "area": "Listen page and player",
+   "title": "Track 17 \u201cChapter One \u2014 Opening\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 264.7s vs declared 265s (within 2s); SH-02-chapter-one-opening.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-146",
+   "area": "Listen page and player",
+   "title": "Track 17 ffprobe duration matches the declared 265s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 264.7s vs declared 265s (within 2s); SH-02-chapter-one-opening.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-148",
+   "area": "Listen page and player",
+   "title": "Track 18 \u201cVol. 2: Night Watch\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 674.2s vs declared 674s (within 2s); SH-03-vol2-night-watch.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-149",
+   "area": "Listen page and player",
+   "title": "Track 18 ffprobe duration matches the declared 674s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 674.2s vs declared 674s (within 2s); SH-03-vol2-night-watch.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-151",
+   "area": "Listen page and player",
+   "title": "Track 19 \u201cVol. 3: Threshold\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 585.3s vs declared 585s (within 2s); SH-04-vol3-threshold.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-152",
+   "area": "Listen page and player",
+   "title": "Track 19 ffprobe duration matches the declared 585s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 585.3s vs declared 585s (within 2s); SH-04-vol3-threshold.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-154",
+   "area": "Listen page and player",
+   "title": "Track 20 \u201cVol. 4: The Long Undoing\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 588.1s vs declared 588s (within 2s); SH-05-vol4-long-undoing.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-155",
+   "area": "Listen page and player",
+   "title": "Track 20 ffprobe duration matches the declared 588s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 588.1s vs declared 588s (within 2s); SH-05-vol4-long-undoing.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-157",
+   "area": "Listen page and player",
+   "title": "Track 21 \u201cVol. 5: Keeping\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 513.6s vs declared 514s (within 2s); SH-06-vol5-keeping.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-158",
+   "area": "Listen page and player",
+   "title": "Track 21 ffprobe duration matches the declared 514s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 513.6s vs declared 514s (within 2s); SH-06-vol5-keeping.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-160",
+   "area": "Listen page and player",
+   "title": "Track 22 \u201cVol. 6: The Return\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 800.3s vs declared 800s (within 2s); SH-07-vol6-the-return.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-161",
+   "area": "Listen page and player",
+   "title": "Track 22 ffprobe duration matches the declared 800s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 800.3s vs declared 800s (within 2s); SH-07-vol6-the-return.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-163",
+   "area": "Listen page and player",
+   "title": "Track 23 \u201cThe Afterparty\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 404.7s vs declared 405s (within 2s); F13-01-the-afterparty.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-164",
+   "area": "Listen page and player",
+   "title": "Track 23 ffprobe duration matches the declared 405s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 404.7s vs declared 405s (within 2s); F13-01-the-afterparty.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-166",
+   "area": "Listen page and player",
+   "title": "Track 24 \u201cThe Dressing Room\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 360.7s vs declared 361s (within 2s); F13-02-the-dressing-room.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-167",
+   "area": "Listen page and player",
+   "title": "Track 24 ffprobe duration matches the declared 361s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 360.7s vs declared 361s (within 2s); F13-02-the-dressing-room.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-169",
+   "area": "Listen page and player",
+   "title": "Track 25 \u201cThe Observation Deck\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 455.5s vs declared 456s (within 2s); F13-03-the-observation-deck.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-170",
+   "area": "Listen page and player",
+   "title": "Track 25 ffprobe duration matches the declared 456s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ffprobe 455.5s vs declared 456s (within 2s); F13-03-the-observation-deck.mp3",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-176",
+   "area": "Listen page and player",
+   "title": "Selecting without play shows the ready note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "ready note found in client/src/App.tsx",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-251",
+   "area": "Search the ship",
+   "title": "Search index holds 36 entries",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "index-entry count needs a data replay (src: fields=0); not auto-verified",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-342",
+   "area": "TTS Room door passcode",
+   "title": "Verify screen says one word, 4 to 8 letters",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "passcode format text found in client/src/App.tsx",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-351",
+   "area": "TTS Room door passcode",
+   "title": "Dashed old-format string is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('one-two-three') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-352",
+   "area": "TTS Room door passcode",
+   "title": "Word with a digit is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('abc1') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-353",
+   "area": "TTS Room door passcode",
+   "title": "Uppercase word is normalized and accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('LOVE') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-354",
+   "area": "TTS Room door passcode",
+   "title": "Padded word is trimmed and accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('  love  ') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-355",
+   "area": "TTS Room door passcode",
+   "title": "Empty input is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-473",
+   "area": "TTS Room content and links",
+   "title": "No TTS Room link sits on Home or Listen",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "TTS_ROOM_URL in ['client/src/App.tsx', 'client/src/data.ts']; whether Home/Listen carry the link needs a manual read",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-475",
+   "area": "TTS Room content and links",
+   "title": "Lost trilogy audiobook runs within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "trilogy audiobook found at /home/hatch/workspace/tts/audiobooks/surrender-trilogy-audiobook.m4b; ffprobe 656.208s",
+   "method": "ffprobe"
+  },
+  {
+   "id": "SQA-490",
+   "area": "TTS Room content and links",
+   "title": "TTS Room door requires verified sign-in plus the passcode",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "login gating needs a manual read of the login open step",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-492",
+   "area": "TTS Room content and links",
+   "title": "No TTS audio plays on the Bridge",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "evidence": "<audio> occurs 4 time(s) in App.tsx (expected 1, in the listen block)",
+   "method": "grep count"
+  },
+  {
+   "id": "SQA-567",
+   "area": "Data and links integrity",
+   "title": "Playlist holds 25 unique audio sources",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "evidence": "data.ts has 0 unique audio sources (expected 25)",
+   "method": "data count"
+  },
+  {
+   "id": "SQA-569",
+   "area": "Data and links integrity",
+   "title": "Group counts are 15 audiobooks, 7 Surrender Hours, 3 Floor 13",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "group counts in data.ts: {}; expected 15/7/3 \u2014 needs a manual read to confirm the grouping field",
+   "method": "manual"
+  }
+ ]
+}

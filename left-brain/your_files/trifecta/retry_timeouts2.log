@@ -1,0 +1,14 @@
+retrying 12 timed-out files with 120s each
+  OK /home/hatch/workspace/.jarvis/mac-archive-pull/Documents/Documents/MainDB/photos_main.db (3 tables)
+  OK /home/hatch/workspace/.jarvis/mac-archive-pull/Documents/MainDB/photos_main.db (3 tables)
+  OK /home/hatch/workspace/SANDBOX/quarantine-2026-10-10/your_files/database-handoff/all_databases.sqlite (493 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/eve/eve.db (2 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/links/eve.sqlite3 (2 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/links/photos.sqlite3 (4 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/links/repos.sqlite3 (2 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/eve/eve.db (2 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/links/eve.sqlite3 (2 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/links/repos.sqlite3 (2 tables)
+  OK /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/repos/repos.db (2 tables)
+  OK /home/hatch/workspace/backups/metadata-catalog/catalog.db (2 tables)
+fixed 12/12

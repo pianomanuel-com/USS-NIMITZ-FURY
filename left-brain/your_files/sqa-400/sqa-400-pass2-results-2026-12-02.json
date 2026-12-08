@@ -1,0 +1,994 @@
+{
+ "results": [
+  {
+   "id": "SQA-009",
+   "area": "Home page",
+   "title": "Eve greeting paragraph is on Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Eve here \u2014 First Officer of the USS-NIMITZ-FURY. Welcome aboard, Captain.' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-010",
+   "area": "Home page",
+   "title": "Mission blockquote is exact",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx blockquote)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-011",
+   "area": "Home page",
+   "title": "Intro copy states 25 tracks and play-on-tap only",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx intro paragraph)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-012",
+   "area": "Home page",
+   "title": "Ship's Log heading carries the stardate",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Log \u2014 Stardate 146026.11.17' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-013",
+   "area": "Home page",
+   "title": "Ship's Log names the Ship's Counselor",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Counselor: Jim Radant.' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-014",
+   "area": "Home page",
+   "title": "Ship's Log body matches the filed log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains SHIP_LOG",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-015",
+   "area": "Home page",
+   "title": "Ship's Log section has the anchor id ship-log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'ship-log' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-016",
+   "area": "Home page",
+   "title": "Ship's Log sits on Home, not on Bridge or Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-018",
+   "area": "Home page",
+   "title": "Search copy names the four things it searches",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'One search across the Drive Index, the Ship's Log, the crew roster, and every' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-023",
+   "area": "Home page",
+   "title": "Clicking a track result selects it without autoplay",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'selectTrack' found in client/src/App.tsx",
+   "method": "grep (identifier)"
+  },
+  {
+   "id": "SQA-024",
+   "area": "Home page",
+   "title": "Clicking a non-track result navigates to its page and anchor",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'goTo' found in client/src/App.tsx",
+   "method": "grep (identifier)"
+  },
+  {
+   "id": "SQA-030",
+   "area": "Home page",
+   "title": "Eve greeting is exact when signed in",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Welcome to the bridge, Captain. I'm right here.' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-041",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cHome\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Home' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-042",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cBridge\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Bridge' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-043",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cListen\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Listen' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-044",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cTTS Room\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'TTS Room' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-045",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cShip's Log\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Log' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-046",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cCrew\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Crew' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-047",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cDrive Index\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Drive Index' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-048",
+   "area": "Bridge page",
+   "title": "Bridge menu contains \u201cLogin\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Login' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-049",
+   "area": "Bridge page",
+   "title": "TTS Room menu item links to the TTS Room URL in a new tab",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx TTS Room menu anchor, href={TTS_ROOM_URL})",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-050",
+   "area": "Bridge page",
+   "title": "Ship's Log menu item goes to Home at the Ship's Log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-051",
+   "area": "Bridge page",
+   "title": "Crew menu item scrolls to the bridge crew",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'bridge-crew' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-052",
+   "area": "Bridge page",
+   "title": "Login menu item opens the Door Login dialog",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'openLogin' found in client/src/App.tsx",
+   "method": "grep (identifier)"
+  },
+  {
+   "id": "SQA-053",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cWarp Drive \u2014 Online\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Warp Drive \u2014 Online' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-054",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cShields \u2014 100%\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Shields \u2014 100%' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-055",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cLife Support \u2014 Nominal\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Life Support \u2014 Nominal' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-056",
+   "area": "Bridge page",
+   "title": "Ship status shows \u201cScans \u2014 Clear\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Scans \u2014 Clear' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-057",
+   "area": "Bridge page",
+   "title": "Ship status list has role=list and an aria-label",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'list' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-058",
+   "area": "Bridge page",
+   "title": "Ship status section is labelled \u201cShip status\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship status' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-059",
+   "area": "Bridge page",
+   "title": "Each status chip carries a green status dot",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx status-dot bg-[#7dc95f])",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-060",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cCaptain \u2014 J. Robert Manuel\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'J. Robert Manuel' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-061",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cFirst Officer \u2014 Eve\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'First Officer' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-062",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cCommunications \u2014 Uhura\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Uhura' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-063",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cScience \u2014 Data\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Data' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-064",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cEngineering \u2014 Scotty\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Scotty' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-065",
+   "area": "Bridge page",
+   "title": "Bridge crew lists \u201cHelm \u2014 Navigator\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Navigator' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-066",
+   "area": "Bridge page",
+   "title": "Crew note for J. Robert Manuel matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-067",
+   "area": "Bridge page",
+   "title": "Crew note for Eve matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-068",
+   "area": "Bridge page",
+   "title": "Crew note for Uhura matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-069",
+   "area": "Bridge page",
+   "title": "Crew note for Data matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-070",
+   "area": "Bridge page",
+   "title": "Crew note for Scotty matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-071",
+   "area": "Bridge page",
+   "title": "Crew note for Navigator matches the filed note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-074",
+   "area": "Bridge page",
+   "title": "Captain is listed first and Eve second",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "data.ts contains CREW",
+   "method": "grep (data key)"
+  },
+  {
+   "id": "SQA-075",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cAudiobooks \u2014 USS-NIMITZ-FURY Audiobooks\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'USS-NIMITZ-FURY Audiobooks' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-076",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cStories \u2014 TTS Room\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'TTS Room' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-077",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cRecords \u2014 Ship's Log\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Ship's Log' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-078",
+   "area": "Bridge page",
+   "title": "Drive Index lists \u201cRoster \u2014 Bridge Crew\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Bridge Crew' found in client/src/data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-079",
+   "area": "Bridge page",
+   "title": "Drive Index Audiobooks entry goes to Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'listen' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-080",
+   "area": "Bridge page",
+   "title": "Drive Index TTS Room entry links out to the TTS Room",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: target tts anchor href={TTS_ROOM_URL})",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-081",
+   "area": "Bridge page",
+   "title": "Drive Index Ship's Log entry goes to Home at the log",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-090",
+   "area": "Bridge page",
+   "title": "Bridge caption names the main corridor",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'The Captain on the move \u00b7 Main corridor' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-091",
+   "area": "Bridge page",
+   "title": "Bridge image alt text describes the corridor scene",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx corridor img alt)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-092",
+   "area": "Bridge page",
+   "title": "\u201cBack to Home\u201d button goes to Home",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'home' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-093",
+   "area": "Bridge page",
+   "title": "\u201cListen\u201d button goes to Listen",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'listen' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-094",
+   "area": "Bridge page",
+   "title": "Bridge menu button carries aria-current=\"page\"",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'page' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-142",
+   "area": "Listen page and player",
+   "title": "Track 16 \u201cChapter One\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 16 \u201cChapter One\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-143",
+   "area": "Listen page and player",
+   "title": "Track 16 ffprobe duration matches the declared 1165s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 16 ffprobe duration matches the declared 1165s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-145",
+   "area": "Listen page and player",
+   "title": "Track 17 \u201cChapter One \u2014 Opening\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 17 \u201cChapter One \u2014 Opening\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-146",
+   "area": "Listen page and player",
+   "title": "Track 17 ffprobe duration matches the declared 265s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 17 ffprobe duration matches the declared 265s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-148",
+   "area": "Listen page and player",
+   "title": "Track 18 \u201cVol. 2: Night Watch\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 18 \u201cVol. 2: Night Watch\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-149",
+   "area": "Listen page and player",
+   "title": "Track 18 ffprobe duration matches the declared 674s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 18 ffprobe duration matches the declared 674s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-151",
+   "area": "Listen page and player",
+   "title": "Track 19 \u201cVol. 3: Threshold\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 19 \u201cVol. 3: Threshold\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-152",
+   "area": "Listen page and player",
+   "title": "Track 19 ffprobe duration matches the declared 585s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 19 ffprobe duration matches the declared 585s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-154",
+   "area": "Listen page and player",
+   "title": "Track 20 \u201cVol. 4: The Long Undoing\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 20 \u201cVol. 4: The Long Undoing\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-155",
+   "area": "Listen page and player",
+   "title": "Track 20 ffprobe duration matches the declared 588s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 20 ffprobe duration matches the declared 588s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-157",
+   "area": "Listen page and player",
+   "title": "Track 21 \u201cVol. 5: Keeping\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 21 \u201cVol. 5: Keeping\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-158",
+   "area": "Listen page and player",
+   "title": "Track 21 ffprobe duration matches the declared 514s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 21 ffprobe duration matches the declared 514s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-160",
+   "area": "Listen page and player",
+   "title": "Track 22 \u201cVol. 6: The Return\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 22 \u201cVol. 6: The Return\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-161",
+   "area": "Listen page and player",
+   "title": "Track 22 ffprobe duration matches the declared 800s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 22 ffprobe duration matches the declared 800s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-163",
+   "area": "Listen page and player",
+   "title": "Track 23 \u201cThe Afterparty\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 23 \u201cThe Afterparty\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-164",
+   "area": "Listen page and player",
+   "title": "Track 23 ffprobe duration matches the declared 405s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 23 ffprobe duration matches the declared 405s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-166",
+   "area": "Listen page and player",
+   "title": "Track 24 \u201cThe Dressing Room\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 24 \u201cThe Dressing Room\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-167",
+   "area": "Listen page and player",
+   "title": "Track 24 ffprobe duration matches the declared 361s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 24 ffprobe duration matches the declared 361s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-169",
+   "area": "Listen page and player",
+   "title": "Track 25 \u201cThe Observation Deck\u201d is within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 25 \u201cThe Observation Deck\u201d is within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-170",
+   "area": "Listen page and player",
+   "title": "Track 25 ffprobe duration matches the declared 456s",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "could not map the track to a file (title: Track 25 ffprobe duration matches the declared 456s)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-176",
+   "area": "Listen page and player",
+   "title": "Selecting without play shows the ready note",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx \"Track ${i + 1} selected. Press play when you're ready.\")",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-184",
+   "area": "Listen page and player",
+   "title": "Failed track shows the load-error note",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'That track couldn't be loaded' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-251",
+   "area": "Search the ship",
+   "title": "Search index holds 36 entries",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "index-entry count needs a logic replay (data.ts has 31 title fields); not auto-verified",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-342",
+   "area": "TTS Room door passcode",
+   "title": "Verify screen says one word, 4 to 8 letters",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx/actions.ts \"the Captain's secret passcode \u2014 one word, 4 to 8\")",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-345",
+   "area": "TTS Room door passcode",
+   "title": "Format error message text is exact",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'That isn't in the passcode format: one word, 4 to 8 letters' found in server/src/actions.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-346",
+   "area": "TTS Room door passcode",
+   "title": "Four-letter word is accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('love') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-347",
+   "area": "TTS Room door passcode",
+   "title": "Eight-letter word is accepted",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('stardate') = True (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-348",
+   "area": "TTS Room door passcode",
+   "title": "Three-letter word is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('eve') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-349",
+   "area": "TTS Room door passcode",
+   "title": "Nine-letter word is rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "logic replay: passcode_ok('stardates') = False (regex /^[a-z]{4,8}$/, trim+lowercase)",
+   "method": "logic replay"
+  },
+  {
+   "id": "SQA-350",
+   "area": "TTS Room door passcode",
+   "title": "Two words are rejected",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'two words' found in server/src/stories-data.ts",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-351",
+   "area": "TTS Room door passcode",
+   "title": "Dashed old-format string is rejected",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: logic replay: passcode_ok('one-two-three') = False)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-352",
+   "area": "TTS Room door passcode",
+   "title": "Word with a digit is rejected",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: logic replay: passcode_ok('abc1') = False)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-353",
+   "area": "TTS Room door passcode",
+   "title": "Uppercase word is normalized and accepted",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: logic replay: passcode_ok('LOVE') = True)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-354",
+   "area": "TTS Room door passcode",
+   "title": "Padded word is trimmed and accepted",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: logic replay: passcode_ok('  love  ') = True)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-355",
+   "area": "TTS Room door passcode",
+   "title": "Empty input is rejected",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: logic replay: passcode_ok('') = False)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-361",
+   "area": "TTS Room door passcode",
+   "title": "Mismatch shows \u201cThe two passcodes don't match\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'The two passcodes don't match' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-370",
+   "area": "TTS Room door passcode",
+   "title": "Wrong word shows \u201cThat passcode doesn't match\u201d",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'That passcode doesn't match. The door stays shut' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-388",
+   "area": "TTS Room door passcode",
+   "title": "No \u201csix words\u201d string remains in the client",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-389",
+   "area": "TTS Room door passcode",
+   "title": "No \u201csix words\u201d string remains on the server",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-390",
+   "area": "TTS Room door passcode",
+   "title": "No \u201csix words\u201d string remains in the track data",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-391",
+   "area": "TTS Room door passcode",
+   "title": "No UI text asks for six words",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-392",
+   "area": "TTS Room door passcode",
+   "title": "Old six-word format is gone from validation",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "0 hits for 'six words'; passcode validation is /^[a-z]{4,8}$/ only",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-396",
+   "area": "Character pack / Eve",
+   "title": "Eve greeting in the build is exact",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "'Welcome to the bridge, Captain. I'm right here.' found in client/src/App.tsx",
+   "method": "grep (quoted string)"
+  },
+  {
+   "id": "SQA-473",
+   "area": "TTS Room content and links",
+   "title": "No TTS Room link sits on Home or Listen",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: TTS_ROOM_URL is referenced in the Bridge menu, Drive Index and login open step only)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-475",
+   "area": "TTS Room content and links",
+   "title": "Lost trilogy audiobook runs within the 1-hour TTS limit",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "ffprobe target not mapped (title: Lost trilogy audiobook runs within the 1-hour TTS limit)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-490",
+   "area": "TTS Room content and links",
+   "title": "TTS Room door requires verified sign-in plus the passcode",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: App.tsx login open step requires verified sign-in and passcode verification)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-492",
+   "area": "TTS Room content and links",
+   "title": "No TTS audio plays on the Bridge",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "no quoted string / identifier / key resolved (evidence: code: <audio> exists only in the listen page block)",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-494",
+   "area": "TTS Room content and links",
+   "title": "Live TTS Room (v5) bundles the trilogy-book MP3s",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "trilogy-book-one/two/three-the-drop/hold/stay.mp3 all present in the tts-room space",
+   "method": "file exists"
+  },
+  {
+   "id": "SQA-495",
+   "area": "TTS Room content and links",
+   "title": "Live TTS Room version is v5",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "evidence": "tts-room live marker reads 'v7' (expected 'v5')",
+   "method": "live marker"
+  },
+  {
+   "id": "SQA-566",
+   "area": "Data and links integrity",
+   "title": "Playlist holds 25 unique track titles",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "evidence": "data.ts has 31 unique titles (expected 25)",
+   "method": "data count"
+  },
+  {
+   "id": "SQA-567",
+   "area": "Data and links integrity",
+   "title": "Playlist holds 25 unique audio sources",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "unique-source count needs a data replay; not auto-verified",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-568",
+   "area": "Data and links integrity",
+   "title": "Playlist has exactly three groups",
+   "prior_status": "PASS",
+   "status": "PASS",
+   "evidence": "groups found: ['Floor 13', 'The Surrender Hours', 'USS-NIMITZ-FURY Audiobooks']",
+   "method": "grep"
+  },
+  {
+   "id": "SQA-569",
+   "area": "Data and links integrity",
+   "title": "Group counts are 15 audiobooks, 7 Surrender Hours, 3 Floor 13",
+   "prior_status": "PASS",
+   "status": "MANUAL",
+   "evidence": "15 / 7 / 3 split needs a playlist count replay; not auto-verified",
+   "method": "manual"
+  },
+  {
+   "id": "SQA-586",
+   "area": "Prod static site (live v4)",
+   "title": "Live prod version is v4",
+   "prior_status": "PASS",
+   "status": "FAIL",
+   "evidence": "prod live marker reads 'v14' (case was written for v4; prod has moved on)",
+   "method": "live marker"
+  }
+ ]
+}

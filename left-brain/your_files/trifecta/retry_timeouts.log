@@ -1,0 +1,38 @@
+retrying 12 timed-out files with 120s each
+  STILL FAILING /home/hatch/workspace/.jarvis/mac-archive-pull/Documents/Documents/MainDB/photos_main.db: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/.jarvis/mac-archive-pull/Documents/MainDB/photos_main.db: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/SANDBOX/quarantine-2026-10-10/your_files/database-handoff/all_databases.sqlite: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/eve/eve.db: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/links/eve.sqlite3: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/links/photos.sqlite3: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-05T014141Z/game-data/links/repos.sqlite3: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/eve/eve.db: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/links/eve.sqlite3: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/links/repos.sqlite3: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backup-mirror/mirror-2026-11-06T040717Z/game-data/repos/repos.db: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+  STILL FAILING /home/hatch/workspace/backups/metadata-catalog/catalog.db: File "<string>", line 2
+    import sqlite3, os, sys, json
+IndentationError: unexpected indent
+fixed 0/12
