@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/ship-build/intro-demo/b1-title.mp4'
+file '/home/hatch/workspace/ship-build/intro-demo/b2-crew.mp4'
+file '/home/hatch/workspace/ship-build/intro-demo/b3-patient.mp4'
+file '/home/hatch/workspace/ship-build/intro-demo/b4-reqs.mp4'
+file '/home/hatch/workspace/ship-build/intro-demo/b5-data.mp4'
+file '/home/hatch/workspace/ship-build/intro-demo/b6-approvals.mp4'
+file '/home/hatch/workspace/ship-build/intro-demo/b7-closing.mp4'

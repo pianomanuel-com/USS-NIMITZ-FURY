@@ -1,0 +1,2 @@
+Beat: tracking
+Angle: Sweep Gmail (and Outlook Mail) for what arrived overnight since Saturday's units: Grok/ManuelOps daily reports, SQA status emails from noreply@x.ai, and release-book editions. The paper already said the SQA email returned after two missing days and that the release book jumped from Edition 1 to 6; file only what arrived since, including whether the missing 8 PM build-check email ever landed.

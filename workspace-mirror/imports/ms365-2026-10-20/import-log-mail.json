@@ -1,0 +1,39 @@
+{
+ "started_utc": "2026-10-20T20:41:37Z",
+ "calls": [
+  {
+   "tag": "mail inbox page 1",
+   "ok": true
+  },
+  {
+   "tag": "mail inbox page 2",
+   "ok": true
+  },
+  {
+   "tag": "mail inbox page 3",
+   "ok": true
+  },
+  {
+   "tag": "mail sentitems page 1",
+   "ok": true
+  },
+  {
+   "tag": "mail drafts page 1",
+   "ok": true
+  },
+  {
+   "tag": "mail junkemail page 1",
+   "ok": true
+  },
+  {
+   "tag": "mail deleteditems page 1",
+   "ok": true
+  },
+  {
+   "tag": "mail archive page 1",
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "finished_utc": "2026-10-20T20:41:47Z"
+}

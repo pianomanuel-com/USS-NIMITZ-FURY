@@ -1,0 +1,14 @@
+{
+  "exported_at_utc": "2026-09-21T17:24:30Z",
+  "source_counts": {
+    "facebook_friends": 1957,
+    "instagram_followers": 427,
+    "instagram_following": 193,
+    "threads_followers": 58,
+    "threads_following": 868
+  },
+  "total_list_entries": 3503,
+  "unique_people_by_name": 2911,
+  "multi_platform_people": 391,
+  "note": "Deduplicated by normalized display name only. No device contacts were created, merged, or modified. Awaiting Robert's explicit approval before any contacts import."
+}

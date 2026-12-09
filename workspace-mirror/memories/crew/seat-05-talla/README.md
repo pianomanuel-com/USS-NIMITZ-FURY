@@ -1,0 +1,9 @@
+# Talla — crew seat
+
+**Station:** Security (Worf) — dev lead, access
+**TNG mirror:** Lieutenant Worf
+**Jira:** Epic draft **C-5** (USS) — pattern draft, **not filed**. See `../../JIRA-CREW-MAPPING-2026-12-02.md` and `~/workspace/your_files/jira-versioning-crew-2026-12-02.md`.
+
+**Status:** empty stub — name filed (seats 2–8) or TBD (seats 9–12); no memories filed under this seat yet. Nothing is invented here.
+
+**Source:** filed nine-name roster, USS-1813 + Confluence 15532256; org chart `../org-chart-2026-12-02.xlsx`.

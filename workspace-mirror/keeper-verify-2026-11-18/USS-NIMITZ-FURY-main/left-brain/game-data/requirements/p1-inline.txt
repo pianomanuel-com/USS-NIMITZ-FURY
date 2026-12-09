@@ -1,0 +1,10 @@
+1. Execute Priority-1 package now
+2. Encrypt all new deliverable files
+3. Dynamic resume - regenerate on demand (Word + PDF, password-protected)
+4. Crew database - names, rank, function, Left/Right brain labels
+5. Help-at-a-click console
+6. Sync checks: iCloud, Meta, Spotify, GitHub, Google
+7. Jira/GitHub/Confluence in tandem for regular AI login
+8. Dynamic calendar organization (read-only plan)
+9. Task-erase follow-up
+10. Fix duplicates + organize workspace

@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "observations": [],
+  "knowledge": [
+    {
+      "kind": "story",
+      "thread": "greyharbor-crossing",
+      "fragment_count": 2,
+      "text": "Story 'greyharbor-crossing': 2 fragment(s). Opens: DEMO: The spinnaker was quiet at 3am and the harbor lights were few.",
+      "source": "observation",
+      "distiller": "rule-based",
+      "distilled_at": 1790749475.6111007
+    }
+  ],
+  "meta": {
+    "created": 1790749475.6064823,
+    "learn_runs": 1,
+    "last_learn": 1790749475.6111057
+  }
+}

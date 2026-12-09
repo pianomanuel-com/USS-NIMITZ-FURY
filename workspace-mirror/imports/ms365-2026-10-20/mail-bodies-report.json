@@ -1,0 +1,32 @@
+{
+ "inbox": {
+  "attempted": 204,
+  "bodies_saved_total": 204,
+  "failed": []
+ },
+ "sentitems": {
+  "attempted": 71,
+  "bodies_saved_total": 71,
+  "failed": []
+ },
+ "drafts": {
+  "attempted": 6,
+  "bodies_saved_total": 6,
+  "failed": []
+ },
+ "junkemail": {
+  "attempted": 0,
+  "bodies_saved_total": 0,
+  "failed": []
+ },
+ "deleteditems": {
+  "attempted": 0,
+  "bodies_saved_total": 0,
+  "failed": []
+ },
+ "archive": {
+  "attempted": 9,
+  "bodies_saved_total": 9,
+  "failed": []
+ }
+}

@@ -1,0 +1,5 @@
+MACHINE-CHECK DRILL TARGET — this file exists so the tamper drill has
+something safe to flip. It is on the machine-check watchlist on purpose.
+The drill appends one byte, confirms the watchdog flags the hash change,
+then restores these exact bytes and confirms a clean run. Nothing else
+in the workspace is ever touched by a drill.

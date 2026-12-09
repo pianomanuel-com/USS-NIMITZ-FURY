@@ -1,0 +1,6 @@
+id: "custom.desktop-commander"
+title: "Desktop Commander MCP"
+description: "Run file operations, code search, and terminal commands on the local machine through the Desktop Commander MCP server."
+include_in_prompt: false
+require_auth: false
+aliases: ["Desktop Commander", "desktop-commander"]

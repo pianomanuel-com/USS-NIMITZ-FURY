@@ -1,0 +1,10 @@
+{
+  "audited_at": "2026-12-04T01:18:29.015257+00:00",
+  "audited_day": "2026-12-04",
+  "memory_sha256": "cc0b7691f6d4565c0f4a8697837368240d17a2320ac6ae48fa85c456b695b400",
+  "run_id": "sirun_486e9d4f21a94c3084e57342ebbbe586",
+  "user_audited_day": "2026-09-18",
+  "user_recheck_requested": true,
+  "user_sha256": "0c9daafc8d7178608427bafff1ed48588e2e2dc34709b4e3f45b27e83beda059",
+  "version": 2
+}

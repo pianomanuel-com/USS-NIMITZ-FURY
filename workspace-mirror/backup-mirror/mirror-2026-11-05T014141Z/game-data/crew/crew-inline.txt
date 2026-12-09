@@ -1,0 +1,8 @@
+CREW ROSTER — 19 entries (2026-09-29)
+Robert — Captain / Owner — RIGHT BRAIN (creative) — active
+Eve — Second in Command, Chief of Staff, CEO, First Officer Commander — LEFT BRAIN (structural) — active
+Dev team (17 working personas, not real people):
+Marcus Hale (EM) · Carol Benson (PM)
+Squad A: Dana Whitfield (lead), Rachel Donnelly, Tom Beckett, Joey Callahan, Megan Sloane, Cody Fletcher
+Squad B: Victor Salazar (lead), Alicia Grant, Sam Whitaker, Derek Vance, Holly Mercer, Abby Thornton
+QA: Ruth Calloway (Sr), Eddie Marsh · DevOps: Hank Delaney

@@ -1,0 +1,1 @@
+{"status": {"ok": true, "status": "connected"}, "metrics_weekly_all_history": [{"body_mass_kg": 85.72, "height_meters": 1.752, "record_count": 2, "week_start": "2026-09-21"}], "metrics_daily_2026-09-01_to_2026-10-20": [{"body_mass_kg": 85.72, "date": "2026-09-25", "height_meters": 1.752, "record_count": 2}], "sleep_2015_to_2026": [], "workouts_2015_to_2026": []}
