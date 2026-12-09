@@ -1,0 +1,16 @@
+OK: required commands found
+OK: input files found
+OK: prepared validation output directory: /home/hatch/workspace/your_files/weekly-standup-report/.src/validate
+size=104507 bytes
+Pages:           4
+Page size:       612 x 792 pts (letter)
+OK: PDF integrity and metadata look valid
+imgs=0 data-uri-srcs=0
+css-urls=0 css-data-uris=0
+OK: HTML image references are embedded
+/home/hatch/workspace/your_files/weekly-standup-report/.src/validate/page-1.png 276771 bytes
+/home/hatch/workspace/your_files/weekly-standup-report/.src/validate/page-2.png 351679 bytes
+/home/hatch/workspace/your_files/weekly-standup-report/.src/validate/page-3.png 279758 bytes
+/home/hatch/workspace/your_files/weekly-standup-report/.src/validate/page-4.png 262279 bytes
+OK: rendered 4 validation PNG(s) from the PDF
+PASS: mechanical PDF validation complete; inspect rendered PNGs before returning the artifact.

@@ -1,0 +1,14 @@
+ENCRYPTION KEY — contacts-post-dedupe exports
+================================================
+Passphrase: LEv-1YVZVbdP0JoGOYBHtYJ_gqy1lHh8
+
+Files this unlocks:
+- contacts-post-dedupe.sql.enc  (AES-256-CBC, PBKDF2)
+- contacts-post-dedupe.sqlite3.enc  (AES-256-CBC, PBKDF2)
+
+Decrypt:
+  openssl enc -d -aes-256-cbc -pbkdf2 \
+    -in contacts-post-dedupe.sql.enc -out contacts-post-dedupe.sql
+
+Keep this file in a safe place (password manager or iCloud Drive).
+Created 2026-09-16 by Eve for Robert Manuel.

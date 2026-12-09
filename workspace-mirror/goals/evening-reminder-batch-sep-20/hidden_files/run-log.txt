@@ -1,0 +1,4 @@
+2026-10-11 (delayed run; scheduled 2026-09-21 19:14 EDT)
+task: reminder-resume-photos
+check: picture resume delivered 2026-09-20 with only Sept 2026 selfie + 2 pencil head-study sheets; no music-life photos received since.
+action: reminder issued unchanged.

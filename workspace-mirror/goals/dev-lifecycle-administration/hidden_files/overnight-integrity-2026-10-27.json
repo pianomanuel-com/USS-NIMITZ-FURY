@@ -1,0 +1,289 @@
+{
+  "date": "2026-10-27",
+  "total": 56,
+  "pass": 55,
+  "fail": 0,
+  "skip": 1,
+  "results": [
+    {
+      "file": "action-log/private-books-action.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "alias/alias.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "alpha-normalized/alpha_normalized.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "audit/audit.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "balance/balance.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "big-picture-time/big_picture_time.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "build-instructions/build_instructions.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "cards/cards.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "care-circle/care_circle.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "caretaker/caretaker.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "check-ins/check_ins.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "church-spiritual-awareness/church-spiritual-awareness.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "circular-contacts/circular_contacts.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "comps/comps.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "crew/crew.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "docs/docs.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "emergency-responders/emergency_responders.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "employees/employees.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "file_transfers/file_transfers.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "finances/finances.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "financial-check/financial_check.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "fund/fund.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "health-records/records.db",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "hipaa-compliance/hipaa_compliance.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "home-safety/home_safety.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/drive.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/imessage.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/notes.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/photos.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/reminders.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/backups/pre-refresh-2026-09-30/drive.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/backups/pre-refresh-2026-09-30/imessage.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/backups/pre-refresh-2026-09-30/notes.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/backups/pre-refresh-2026-09-30/photos.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "icloud-phase2/backups/pre-refresh-2026-09-30/reminders.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "intake/intake.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "logs/logs.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "manuelops/manuelops-beta.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "medicare-home-health/medicare_home_health.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "memories/memories.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "mission-ops/mission_ops.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "organ-donation-end-of-life/organ_donation_end_of_life.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "patient-guidance/patient_guidance.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "phi/phi.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "photos/unified-photos.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "private-books/books.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "requirements/requirements.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "spirit/holy-spirit.db",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "spirit/spirit.db",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "staging/*.db",
+      "status": "SKIP",
+      "detail": "zero-byte file, not a database"
+    },
+    {
+      "file": "staging/staging.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "staging/photos-clean-2026-09-20/photos-clean-catalog.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "submissions/submissions.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "time/time.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "treasury/treasury.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    },
+    {
+      "file": "tx_journal/tx_journal.sqlite3",
+      "status": "PASS",
+      "detail": "integrity_check=[('ok',)] foreign_key_check_rows=0"
+    }
+  ]
+}

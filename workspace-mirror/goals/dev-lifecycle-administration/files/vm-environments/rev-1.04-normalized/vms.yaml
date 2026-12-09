@@ -1,0 +1,42 @@
+# ManuelOps VM fleet declaration — rev 1.04
+#
+# This file is the SINGLE SOURCE OF TRUTH for the test fleet.
+# Adding a 5th VM later = append one block under `vms:` (role, vm_name,
+# portion, description). No script changes needed.
+#
+# Schema (fixed; parsed by lib/config.sh — not general YAML):
+#   - 2-space indent, `key: value` pairs, single or double quotes optional
+#   - comments (#) and blank lines are ignored
+#   - defaults: resource_group, location, size, image, admin_user, public_ip_sku
+#   - each vms: entry: role, vm_name, portion, description
+
+rev: "1.04"
+
+defaults:
+  resource_group: manuelops-test-lab
+  location: eastus
+  size: Standard_B1s
+  image: Ubuntu2204
+  admin_user: manuelops
+  public_ip_sku: Basic
+
+vms:
+  - role: backup
+    vm_name: vm-tst-backup
+    portion: portions/vm-tst-backup.sh
+    description: "backups & encryption verification"
+
+  - role: mirrors
+    vm_name: vm-tst-mirrors
+    portion: portions/vm-tst-mirrors.sh
+    description: "cloud mirror checks"
+
+  - role: integr
+    vm_name: vm-tst-integr
+    portion: portions/vm-tst-integr.sh
+    description: "Jira/GitHub integration checks (read-only)"
+
+  - role: site
+    vm_name: vm-tst-site
+    portion: portions/vm-tst-site.sh
+    description: "site beta checks"

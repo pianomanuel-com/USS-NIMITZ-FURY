@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ManuelOps weekly stand-up and pre-release beta gate</title>
+<style>
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+:root { --ink:#172232; --muted:#5d6876; --line:#d7dce2; --paper:#fbfaf7; --navy:#17385f; --blue:#2f6e91; --teal:#198176; --green:#2e7d57; --amber:#a76b16; --red:#a0443f; --soft:#edf3f5; --warm:#f3eee4; }
+body { margin:0; background:#d9dde2; color:var(--ink); font-family:'Noto Sans', sans-serif; font-size:10.5pt; line-height:1.46; }
+.page { position:relative; width:8.5in; min-height:11in; margin:0 auto 14px; padding:0.62in 0.68in 0.58in; background:var(--paper); overflow:hidden; }
+.page::before { content:""; position:absolute; left:0; top:0; width:100%; height:8px; background:linear-gradient(90deg,var(--navy) 0 52%,var(--teal) 52% 78%,#c5964e 78%); }
+.header { display:flex; justify-content:space-between; align-items:flex-start; border-bottom:1px solid var(--line); padding-bottom:10px; margin-bottom:20px; }
+.kicker { color:var(--blue); font-weight:700; font-size:8.5pt; letter-spacing:.12em; text-transform:uppercase; }
+.meta { color:var(--muted); font-size:8.7pt; text-align:right; line-height:1.35; }
+h1,h2,h3 { font-family:'Noto Serif', serif; margin:0; color:var(--navy); }
+h1 { font-size:31pt; line-height:1.03; max-width:6.5in; letter-spacing:-.02em; }
+h2 { font-size:20pt; line-height:1.16; margin-bottom:8px; }
+h3 { font-size:12pt; line-height:1.25; margin-bottom:5px; }
+p { margin:0 0 10px; }
+.lede { font-family:'Noto Serif', serif; font-size:14.5pt; line-height:1.48; max-width:6.7in; margin:18px 0 22px; color:#273d52; }
+.callout { border-left:5px solid var(--teal); background:#eaf4f1; padding:14px 16px; margin:14px 0 20px; font-size:11pt; }
+.callout strong { color:#115e58; }
+.stat-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:18px 0 22px; }
+.stat { border-top:3px solid var(--blue); padding:10px 9px 9px; background:#f1f4f6; min-height:88px; }
+.stat .num { display:block; font-family:'Noto Serif', serif; color:var(--navy); font-size:25pt; font-weight:700; line-height:1; }
+.stat .label { display:block; margin-top:7px; color:var(--muted); font-size:8.7pt; line-height:1.3; }
+.status-row { display:grid; grid-template-columns:1.1fr 3.2fr .9fr; gap:12px; align-items:start; border-top:1px solid var(--line); padding:10px 0; }
+.status-row:first-child { border-top:0; }
+.status { font-size:8pt; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding-top:2px; }
+.pass { color:var(--green); } .partial { color:var(--amber); } .hold { color:var(--red); }
+.small { font-size:8.8pt; color:var(--muted); }
+.two-col { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.card { border:1px solid var(--line); background:#fff; padding:14px; min-height:128px; }
+.card p:last-child, .note p:last-child { margin-bottom:0; }
+ul { margin:6px 0 10px 19px; padding:0; }
+li { margin:0 0 5px; }
+.rule { height:1px; background:var(--line); margin:18px 0; }
+.footer { position:absolute; left:.68in; right:.68in; bottom:.28in; border-top:1px solid var(--line); padding-top:7px; display:flex; justify-content:space-between; color:var(--muted); font-size:8pt; }
+.timeline { margin:12px 0 0; }
+.event { display:grid; grid-template-columns:.78in 1fr; gap:12px; padding:10px 0; border-top:1px solid var(--line); }
+.event:first-child { border-top:0; }
+.day { color:var(--blue); font-weight:700; font-size:9pt; }
+.event strong { color:var(--navy); }
+.gate { border:1px solid var(--line); background:white; margin:10px 0; }
+.gate-head { display:grid; grid-template-columns:1fr 1.3in; gap:10px; background:var(--soft); padding:9px 12px; font-weight:700; }
+.gate-row { display:grid; grid-template-columns:1fr 1.3in; gap:10px; border-top:1px solid var(--line); padding:8px 12px; }
+.gate-row span:last-child { font-weight:700; }
+.checkbox { display:inline-block; width:14px; height:14px; border:1.5px solid #596574; margin-right:7px; vertical-align:-2px; background:white; }
+.signoff { border:2px solid var(--navy); background:#fff; padding:16px; margin-top:14px; }
+.sign-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+.line { border-bottom:1px solid #68717b; height:24px; }
+.release-box { background:var(--navy); color:#fff; padding:16px; margin:14px 0; }
+.release-box h3 { color:#fff; }
+.release-box p { color:#e7eef5; }
+.refs a { color:var(--blue); text-decoration:none; word-break:break-all; }
+.note { background:var(--warm); border-left:4px solid #c5964e; padding:11px 13px; }
+.no-break { break-inside:avoid; page-break-inside:avoid; }
+.compact { padding-top:.48in; padding-bottom:.48in; font-size:10pt; line-height:1.36; }
+.compact .header { margin-bottom:13px; padding-bottom:7px; }
+.compact h2 { font-size:18pt; margin-bottom:5px; }
+.compact h3 { font-size:11.3pt; margin-bottom:3px; }
+.compact .release-box { padding:10px 13px; margin:8px 0 10px; }
+.compact .gate { margin:6px 0 10px; }
+.compact .gate-row { padding:5px 10px; }
+.compact ol { margin:4px 0 8px 19px; padding:0; }
+.compact li { margin-bottom:3px; }
+.compact .signoff { padding:10px 12px; margin-top:8px; }
+.compact .sign-grid { margin-top:8px; }
+.compact .line { height:17px; }
+.compact .rule { margin:10px 0 7px; }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="header">
+    <div class="kicker">ManuelOps · weekly stand-up</div>
+    <div class="meta">Week to date<br>September 14-16, 2026</div>
+  </div>
+  <h1>The operating backbone is live. The final beta is ready for review, not yet promotion.</h1>
+  <p class="lede">This week moved pianomanuel.com from scattered setup into a governed system: Jira was rebuilt, GitHub was connected, quality ownership was assigned, encrypted backups were proved recoverable, and unattended checks were scheduled.</p>
+  <div class="callout"><strong>Congratulations, Robert.</strong> The work now has an owner, a quality lane, a recoverable data baseline, and a release gate. The right next move is the one you chose: manual review first, sign-off second, final beta push last.</div>
+  <div class="stat-grid">
+    <div class="stat"><span class="num">9</span><span class="label">SQA Level IV issues assigned to pianomanuel</span></div>
+    <div class="stat"><span class="num">2</span><span class="label">encrypted backup formats restored successfully</span></div>
+    <div class="stat"><span class="num">566</span><span class="label">contacts in the intended post-dedupe export</span></div>
+    <div class="stat"><span class="num">2</span><span class="label">unattended operating cadences enabled</span></div>
+  </div>
+  <h2>Stand-up headline</h2>
+  <div class="status-row">
+    <div><strong>Release posture</strong></div>
+    <div>Pre-release review is appropriate. Promotion remains intentionally blocked until the local site is manually checked and Robert signs off.</div>
+    <div class="status hold">Conditional hold</div>
+  </div>
+  <div class="status-row">
+    <div><strong>Platform</strong></div>
+    <div>Jira project <strong>pianomanuel.com (PMC)</strong> is live; GitHub for Atlassian is authorized for the pianomanuel account and ManuelOps.</div>
+    <div class="status pass">Configured</div>
+  </div>
+  <div class="status-row">
+    <div><strong>Quality</strong></div>
+    <div>Robert is assigned to the parent SQA issue #13 and all eight child dimensions, #16-#23.</div>
+    <div class="status pass">Owned</div>
+  </div>
+  <div class="status-row">
+    <div><strong>Data resilience</strong></div>
+    <div>SQL and SQLite encrypted exports both restore cleanly. Cloud replication is complete on Google Drive, partial on OneDrive, and pending on iCloud.</div>
+    <div class="status partial">Partial</div>
+  </div>
+  <div class="footer"><span>ManuelOps stand-up and beta gate</span><span>1 / 4</span></div>
+</section>
+<section class="page">
+  <div class="header">
+    <div class="kicker">What changed this week</div>
+    <div class="meta">Verified work and committed effects</div>
+  </div>
+  <h2>Setup became a managed development lifecycle</h2>
+  <div class="timeline">
+    <div class="event"><div class="day">Sep 14-15</div><div><strong>Account context was consolidated.</strong> Connected mail, calendar, Drive, contacts, and social channels were inventoried. Grok and ManuelOps history established the active SQA lane and site file set.</div></div>
+    <div class="event"><div class="day">Sep 15</div><div><strong>The contact problem was measured before deletion.</strong> A 1,601-record snapshot produced 489 exact-duplicate groups and six near-duplicate groups. Robert approved only the 1,035 exact duplicates; 900 deletions were verified and one further target was already absent.</div></div>
+    <div class="event"><div class="day">Sep 16</div><div><strong>Jira was rebuilt cleanly.</strong> The empty PIAN project was moved to trash with Jira's 60-day restore window. A new team-managed Scrum project, <strong>pianomanuel.com</strong>, key <strong>PMC</strong>, was created with an empty backlog.</div></div>
+    <div class="event"><div class="day">Sep 16</div><div><strong>GitHub and Jira were connected.</strong> The Atlassian app was installed for the pianomanuel GitHub account with access to ManuelOps. The six-month backfill was queued; Jira had not yet surfaced the repository on its Development page at the latest check.</div></div>
+    <div class="event"><div class="day">Sep 16</div><div><strong>SQA ownership became explicit.</strong> GitHub user <strong>pianomanuel</strong> was assigned to issue #13 and child issues #16-#23. No titles, bodies, labels, states, or repository files were changed during assignment.</div></div>
+  </div>
+  <div class="rule"></div>
+  <div class="two-col">
+    <div class="card">
+      <h3>The import project has a reviewable scaffold</h3>
+      <p>A local, version-ready structure now includes:</p>
+      <ul>
+        <li>Migration plan and Jira-to-GitHub field mapping</li>
+        <li>Version-controlled mapping configuration</li>
+        <li>Export, transform, load, and validation script stubs</li>
+        <li>Five issue templates and a failure-aware runbook</li>
+      </ul>
+      <p class="small">It has not been pushed as a new repository. Source scope must be resolved first: Robert named Meta's internal systems, which are not available through the current account access.</p>
+    </div>
+    <div class="card">
+      <h3>Unattended work now has boundaries</h3>
+      <p><strong>Daily AI sync:</strong> scheduled around 7:14 AM Eastern to prepare an Eve-Grok brief and update the shared context when repository access is available.</p>
+      <p><strong>Weekly holistic pass:</strong> scheduled Mondays around 6:14 AM Eastern to test backups, mirrors, integrations, and recent activity.</p>
+      <p class="small">Both jobs are configured; their first scheduled runs had not yet been observed at report time.</p>
+    </div>
+  </div>
+  <div class="footer"><span>ManuelOps stand-up and beta gate</span><span>2 / 4</span></div>
+</section>
+<section class="page">
+  <div class="header">
+    <div class="kicker">Verification and validation</div>
+    <div class="meta">Data integrity · backup posture · open gaps</div>
+  </div>
+  <h2>The backup baseline is recoverable; replication is not yet complete</h2>
+  <div class="two-col">
+    <div class="card">
+      <h3>Both encrypted exports passed restore tests</h3>
+      <ul>
+        <li>AES-256-CBC with PBKDF2 decrypted successfully for SQL and SQLite.</li>
+        <li>SQLite integrity check returned <strong>ok</strong>.</li>
+        <li>Restored counts: <strong>566 contacts</strong>, <strong>596 emails</strong>, <strong>711 phones</strong>.</li>
+        <li>The SQL dump contained all <strong>1,873 INSERT</strong> statements.</li>
+        <li>No plaintext export copies remained after validation.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Cloud status follows the three-platform boundary</h3>
+      <ul>
+        <li><strong>Google Drive:</strong> key note plus both encrypted exports verified in Keys.</li>
+        <li><strong>OneDrive:</strong> private Keys folder and key note verified; encrypted backup uploads remain pending because the Microsoft session expired.</li>
+        <li><strong>iCloud:</strong> key copy still requires Robert's manual move.</li>
+      </ul>
+      <p class="small">The passphrase is not stored in memory. It does appear in chat history, which cannot be erased.</p>
+    </div>
+  </div>
+  <div class="rule"></div>
+  <h2>Open gaps are visible and bounded</h2>
+  <div class="gate">
+    <div class="gate-head"><span>Item</span><span>Status</span></div>
+    <div class="gate-row"><span>Local pianomanuel.com page smoke test</span><span class="hold">Not verified</span></div>
+    <div class="gate-row"><span>Robert's manual pre-release review</span><span class="hold">Pending</span></div>
+    <div class="gate-row"><span>Jira Development view shows ManuelOps after backfill</span><span class="partial">Queued</span></div>
+    <div class="gate-row"><span>OneDrive contains both encrypted backup artifacts</span><span class="partial">Pending sign-in</span></div>
+    <div class="gate-row"><span>iCloud holds the approved key copy</span><span class="partial">Manual action</span></div>
+    <div class="gate-row"><span>Remaining exact duplicates removed from live iPad contacts</span><span class="partial">134 pending</span></div>
+    <div class="gate-row"><span>Six near-duplicate contact groups</span><span>Out of scope</span></div>
+  </div>
+  <div class="note"><p><strong>Important distinction:</strong> the encrypted database export reflects the intended post-dedupe state with all 1,035 approved duplicate IDs excluded. The live iPad contact store has not yet reached that state because 134 deletions remain unverified.</p></div>
+  <div class="footer"><span>ManuelOps stand-up and beta gate</span><span>3 / 4</span></div>
+</section>
+<section class="page compact">
+  <div class="header">
+    <div class="kicker">Pre-release beta gate</div>
+    <div class="meta">Manual acceptance before promotion</div>
+  </div>
+  <h2>One deliberate sign-off separates review from release</h2>
+  <div class="release-box">
+    <h3>Current recommendation: HOLD for manual review</h3>
+    <p>The system is organized enough to review, but the website itself has not been inspected from this environment. Do not call the beta complete until Robert has reviewed the local Mac-hosted build and accepted the release scope.</p>
+  </div>
+  <h3>Robert's pre-release review</h3>
+  <div class="gate">
+    <div class="gate-row"><span><span class="checkbox"></span>Open the local starting page on the Mac</span><span>Required</span></div>
+    <div class="gate-row"><span><span class="checkbox"></span>Verify navigation to board and 3D Jira pages</span><span>Required</span></div>
+    <div class="gate-row"><span><span class="checkbox"></span>Check layout in Safari, Chrome, and Edge</span><span>Required</span></div>
+    <div class="gate-row"><span><span class="checkbox"></span>Confirm no private data or key material is exposed</span><span>Required</span></div>
+    <div class="gate-row"><span><span class="checkbox"></span>Confirm the exact commit and release scope</span><span>Required</span></div>
+    <div class="gate-row"><span><span class="checkbox"></span>Record known issues accepted for beta</span><span>Required</span></div>
+  </div>
+  <h3>After explicit sign-off, the final beta push should</h3>
+  <ol>
+    <li>Freeze the reviewed commit and preserve the existing main branch state.</li>
+    <li>Create the repository's pre-release beta marker using the project's existing naming convention; do not invent a new convention without confirmation.</li>
+    <li>Push only the reviewed site and configuration scope. Exclude keys, decrypted data, temporary files, and local database artifacts.</li>
+    <li>Run the post-push smoke check, verify GitHub-to-Jira visibility, and record any failure without silently broadening the release.</li>
+  </ol>
+  <div class="signoff">
+    <h3>Manual sign-off</h3>
+    <p><span class="checkbox"></span><strong>GO:</strong> I approve the reviewed pre-release build for the final beta push.</p>
+    <p><span class="checkbox"></span><strong>HOLD:</strong> I am returning the build for changes listed below.</p>
+    <div class="sign-grid">
+      <div><span class="small">Reviewer / sign-off</span><div class="line"></div></div>
+      <div><span class="small">Date and time</span><div class="line"></div></div>
+    </div>
+    <div style="margin-top:12px"><span class="small">Accepted issues or requested changes</span><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="rule"></div>
+  <div class="refs small">
+    <strong>Working references</strong><br>
+    GitHub SQA parent: <a href="https://github.com/pianomanuel/ManuelOps/issues/13">https://github.com/pianomanuel/ManuelOps/issues/13</a><br>
+    Jira PMC backlog: <a href="https://pianomanuel.atlassian.net/jira/software/projects/PMC/boards/37/backlog">https://pianomanuel.atlassian.net/jira/software/projects/PMC/boards/37/backlog</a>
+  </div>
+  <div class="footer"><span>ManuelOps stand-up and beta gate</span><span>4 / 4</span></div>
+</section>
+</body>
+</html>

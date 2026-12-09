@@ -1,0 +1,234 @@
+{
+  "date": "2026-10-22",
+  "total": 56,
+  "pass": 55,
+  "fail": 0,
+  "skip": 1,
+  "results": [
+    {
+      "db": "treasury/treasury.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "church-spiritual-awareness/church-spiritual-awareness.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "comps/comps.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "alias/alias.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "caretaker/caretaker.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "emergency-responders/emergency_responders.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "fund/fund.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "submissions/submissions.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "medicare-home-health/medicare_home_health.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "financial-check/financial_check.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "care-circle/care_circle.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "organ-donation-end-of-life/organ_donation_end_of_life.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "check-ins/check_ins.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "home-safety/home_safety.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "employees/employees.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "finances/finances.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "intake/intake.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "file_transfers/file_transfers.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "tx_journal/tx_journal.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "docs/docs.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "phi/phi.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "hipaa-compliance/hipaa_compliance.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "audit/audit.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "cards/cards.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "staging/*.db",
+      "status": "SKIP",
+      "reason": "not a real database file (zero-byte or literal-name)"
+    },
+    {
+      "db": "staging/staging.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "staging/photos-clean-2026-09-20/photos-clean-catalog.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "photos/unified-photos.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "balance/balance.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "time/time.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "logs/logs.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "big-picture-time/big_picture_time.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "memories/memories.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "circular-contacts/circular_contacts.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "alpha-normalized/alpha_normalized.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "build-instructions/build_instructions.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "private-books/books.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "crew/crew.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "requirements/requirements.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/drive.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/imessage.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/notes.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/photos.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/reminders.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/backups/pre-refresh-2026-09-30/drive.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/backups/pre-refresh-2026-09-30/imessage.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/backups/pre-refresh-2026-09-30/notes.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/backups/pre-refresh-2026-09-30/photos.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "icloud-phase2/backups/pre-refresh-2026-09-30/reminders.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "patient-guidance/patient_guidance.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "mission-ops/mission_ops.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "action-log/private-books-action.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "manuelops/manuelops-beta.sqlite3",
+      "status": "PASS"
+    },
+    {
+      "db": "spirit/holy-spirit.db",
+      "status": "PASS"
+    },
+    {
+      "db": "spirit/spirit.db",
+      "status": "PASS"
+    },
+    {
+      "db": "health-records/records.db",
+      "status": "PASS"
+    }
+  ]
+}

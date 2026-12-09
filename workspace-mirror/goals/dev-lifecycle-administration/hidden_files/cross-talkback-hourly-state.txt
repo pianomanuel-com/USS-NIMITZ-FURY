@@ -1,0 +1,8 @@
+last_run=2026-12-08 19:55 ET
+grok_inbox=new_files=0 (empty; processed/ subdir only, empty)
+copilot_inbox=no inbox dir (outbox only, unchanged DIRECTIONS-2026-10-20 file)
+pigeon_db=briefings_max_id=153 responses_max_id=1 unacked_non_eve=0 new_rows_since_last_run=0 (newest 2026-10-20 20:42:51)
+keeper_repo=open_prs=0 open_issues=0 (no chatgpt-codex-connector PR) comments_anywhere=0 commits_new_since_last=0 (latest a60440e 2026-12-08T17:26:32Z "Populate: Nov 27 ship export (snapshot B, chunk 1/8)") check_via=github_connector
+mac_198.18.83.3_8444=open mac_198.18.83.3_8445=open localhost_8444=closed localhost_8445=closed
+loop_break_silence_since=2026-10-14 (reported Oct 14-16; silent until recovery)
+note=no hourly runs between 2026-10-28 12:55 and 2026-12-08 11:36; bottle-log not backfilled, only per-run entries appended

@@ -1,0 +1,22 @@
+{
+  "job_id": "service-collection-decision",
+  "run": "2026-10-14T09:14:00-04:00",
+  "state": "completed_escalate",
+  "verified_at": "2026-10-14T09:23:00-04:00..09:47:00-04:00",
+  "pages_checked": [
+    "org billing-preview (robert-manuel org 2adf90af-378b-44ef-9e9c-ff956b634dca)",
+    "Manage subscriptions (billing profile AC-4533-PA75-UVYK) - Active 9",
+    "Subscription detail pages (Premium E-453-JFP-V4A-JJY; Standard robert-manuel; Jira Product Discovery)",
+    "Payment methods: 'We don't have any payment methods on this account.'",
+    "Invoices: 'No tax invoices yet.'",
+    "Quotes: 'No quotes to display.'"
+  ],
+  "findings": {
+    "service_collection_premium_trial": "Ends Oct 17, 2026 (USS-NIMITZ-FURY org). USD 48.24/mo, 1 agent. Wording changed: now 'You'll be charged on this date' + banner 'payment method needed before Oct 17, 2026 otherwise subscription will be deactivated' — no longer 'lapses to Free'. No charge possible (no payment method); outcome = deactivation.",
+    "payment_method": "NONE on file. No invoices, no quotes (sales rep GROWTH-3477195 set up nothing visible).",
+    "jira_product_discovery": "Standard, 1 user. Banner: 'unpaid balances - add payment details before Oct 14, 2026 otherwise subscription will be canceled' + 'Pay now' (not clicked). Next renewal Nov 12, 2026, USD 4.05 estimate. Invoices page shows zero invoices. No payment method -> cancellation, no charge.",
+    "new_subscriptions": "None since Oct 8. Service Collection Standard 14-day trial under robert-manuel (ends Oct 15, 2026, USD 25.00/mo, 1 agent) predates Oct 8 (started ~Oct 1) but was not in the verdict; same charge/deactivate wording. Teamwork Collection Premium still ends Nov 2, 2026 (USD 9.60). Marketplace apps (BigPicture USD 0.00, Risk Register USD 2.45, ScriptRunner USD 0.00, Zephyr USD 4.57, Zephyr Essential USD 4.89) show monthly next-bill dates Oct 19-Nov 12 but cannot charge without payment method."
+  },
+  "read_only": true,
+  "actions_taken": "none — list/detail pages only; all action links observed but not clicked"
+}
