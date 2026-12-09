@@ -82,15 +82,16 @@ Publish in this order, by destination capability — not all at once:
 
 ## Published — GitHub (this pass)
 
-- Pushed the recommendation file (this file) to the keeper repo `pianomanuel/USS-NIMITZ-FURY`, branch `main`, path `publish-2026-12-08/publish-all-recommendation-2026-12-08.md`. Commit SHA recorded in the sync record (see report). Verified on the branch after push.
-- Pushed the 8 key Dec 8 deliverables to the keeper repo, same `publish-2026-12-08/` directory (see report for the list + SHAs).
+- Pushed the recommendation file (this file) + 8 key Dec 8 deliverables to the keeper repo `pianomanuel/USS-NIMITZ-FURY`, branch `main`, directory `publish-2026-12-08/`. Commit `b289c17429b520899753ba498daf709d57c74915` (verified live on the branch; file SHA `54520e2f4858c608b2d60d34e4409ff67b74eac1`). Recorded in `ship-export-staging-2026-11-27.muse-github-snapshot-sync.json`.
+- Files pushed: `publish-all-recommendation-2026-12-08.md`, `todo-list-2026-12-08.md`, `live-audit-2026-12-08.md`, `full-audit-2026-12-08.md`, `business-plan-uss-nimitz-fury-2026-12-08.md`, `trickle-marketing-fb-2026-12-08.md`, `wiki-publish-plan-2026-12-08.md`, `two-sprints-2026-12-08.md`, `epic-swimlane-merge-2026-12-08.md`.
 - The bulk workspace text push is owned by the workspace-mirror subagent (already running); this pass did NOT re-push its content, to avoid duplication and a push race on `main`.
 
 ## Published — Google Drive (this pass)
 
-- Created folder `USS-NIMITZ-FURY` (Dec 8, 2026 publish) in Google Drive (pianomanuel@gmail.com).
-- Uploaded the recommendation file + the 8 key Dec 8 deliverables into it (see report for file IDs/links).
-- Uploaded the linked-DB + V3 SQLite files (the only cloud copy of the actual databases) — see report for status. If any DB file exceeded the practical upload size, it is listed as remaining, not claimed.
+- Created folder `USS-NIMITZ-FURY — Publish Dec 8, 2026` in Google Drive (pianomanuel@gmail.com). Folder ID `1najAy15Pn_tts9KnHXiolnX-965W_jot`.
+- Uploaded the recommendation file + the 8 key Dec 8 deliverables into it (file IDs in the report; all verified by the upload responses).
+- Uploaded the linked-DB SQLite file `combined-2026-12-08-linked.db` (120 MB) — Drive file ID `1rn-8xqw8B17SXA8pGmNoggKU1VKlST3S`.
+- Uploaded the V3 database `combined-2026-11-26-v3.db` (955 MB) — Drive file ID `1MDvcP9BZKm9mRR7FvKgwlNZbVLzOP0sU`. Confirmed by the upload response. The Drive folder now holds 11 files (9 docs + 2 databases, ~1.25 GB total).
 - Did NOT upload: raw contacts/health databases, secrets, backups, `space-versions`, `ts-spaces`, photos, swift, TTS audio. See "Could not publish" below.
 
 ## Published — Google Sites (this pass)
