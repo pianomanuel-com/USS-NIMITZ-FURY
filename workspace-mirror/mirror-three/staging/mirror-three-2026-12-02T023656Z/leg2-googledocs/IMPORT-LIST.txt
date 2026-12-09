@@ -1,0 +1,9 @@
+Google Docs import list (one doc per file, same title as file, on Robert's tap):
+backlog-swim-lanes-2026-11-27.md
+combined-2026-11-26-v3.report.md
+new-stories-2026-11-29.md
+new-stories-batch2-2026-11-29.md
+rooms-index-2026-11-27.md
+site-stories-2026-12-01.manifest.md
+site-stories-2026-12-01.json
+# NOTE: the .json uploads to Drive as a file; the .md files import as Docs.

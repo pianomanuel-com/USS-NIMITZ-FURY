@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "inspection_id": "0f8dee99-3eed-4278-a6ed-07d607ac9415",
+  "slug": "uss-nimitz-fury-dev-server",
+  "verbatim_request": "Make the rest clickable as it only plays the first: on the Listen page, only the first track plays. Tapping tracks 02 through 15 (Chapter 1 through the end) does not play them — the player stays on the first track. Every track row must be tappable and load and play its own MP3.",
+  "diagnosis_outcome": "repair",
+  "state": "evidence_collected",
+  "created_at_ms": 1795818260391,
+  "inspector_agent_id": "c31e8e8f-d6e3-4311-97e6-36ba6430bcb6",
+  "inspector_message_id": "d85f316c-2c9d-4bb5-a19a-9ae427cdf339",
+  "snapshot": {
+    "slug": "uss-nimitz-fury-dev-server",
+    "current_build_id": "ddeea7d7-e5af-4abd-8dfa-a0649e6e554c",
+    "source_tree_fingerprint": "cd2d7cdb1fa08d39865ce9ad21596b694c649b9d1212bb1fbe1d4eb48192eaf6",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/assets/audio/USS-NIMITZ-FURY-01.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-02.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-03.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-04.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-05.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-06.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-07.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-08.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-09.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-10.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-11.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-12.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-13.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-14.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-15.mp3",
+      "client/src/data.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_sessions_passcode_and_external_sends.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/privileged.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "5cc8267a592fb4dbfa859eb9a83b01449a10ca469040fbe204c3e0bb2ef0e34c",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "76e72d3565c1a5b0e89bccdfa6b2d0e4fd224e4b52f9f8cb81af93628e90a558",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/evidence.json"
+}

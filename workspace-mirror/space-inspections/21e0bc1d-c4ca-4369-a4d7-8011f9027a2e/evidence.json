@@ -1,0 +1,496 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/last_audit.json",
+      "size_bytes": 168
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/probe-ui/session.json",
+      "size_bytes": 405
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/probe-ui/summary.json",
+      "size_bytes": 281
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.space-build-cvm/index.html",
+      "size_bytes": 74499
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.space-build/index.html",
+      "size_bytes": 25252
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-001.png",
+      "size_bytes": 62062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-002.png",
+      "size_bytes": 90930
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-003.png",
+      "size_bytes": 88829
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-004.png",
+      "size_bytes": 89078
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-005.png",
+      "size_bytes": 83012
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-006.png",
+      "size_bytes": 167940
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/act-007.png",
+      "size_bytes": 41823
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/observe-001.png",
+      "size_bytes": 171722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/observe-002.png",
+      "size_bytes": 62062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/observe-003.png",
+      "size_bytes": 90930
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/observe-004.png",
+      "size_bytes": 83012
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/observe-005.png",
+      "size_bytes": 83723
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/observe-006.png",
+      "size_bytes": 83723
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/probe-network.json",
+      "size_bytes": 837
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/report.json",
+      "size_bytes": 5991
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/screenshot-full.png",
+      "size_bytes": 313151
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/screenshot-mobile.png",
+      "size_bytes": 392837
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-31-18Z-969938683/screenshot.png",
+      "size_bytes": 171722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/act-001.png",
+      "size_bytes": 62062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/act-002.png",
+      "size_bytes": 97348
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/act-003.png",
+      "size_bytes": 83012
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/act-004.png",
+      "size_bytes": 72542
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/act-005.png",
+      "size_bytes": 167700
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/observe-001.png",
+      "size_bytes": 171722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/observe-002.png",
+      "size_bytes": 62062
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/observe-003.png",
+      "size_bytes": 93061
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/observe-004.png",
+      "size_bytes": 93061
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/observe-005.png",
+      "size_bytes": 83012
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/observe-006.png",
+      "size_bytes": 72542
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/probe-network.json",
+      "size_bytes": 837
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/report.json",
+      "size_bytes": 6005
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/screenshot-full.png",
+      "size_bytes": 314182
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/screenshot-mobile.png",
+      "size_bytes": 392837
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits/2026-09-19T00-34-48Z-200155809/screenshot.png",
+      "size_bytes": 171722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/index.html",
+      "size_bytes": 25252
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/space.json",
+      "size_bytes": 185
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/emergency-break-glass-button/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "1f0f0ab1-288e-4975-95c3-b397138233c6",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "21e0bc1d-c4ca-4369-a4d7-8011f9027a2e",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - region \"When it matters, make one clear choice.\":\n    - heading \"When it matters, make one clear choice.\" [level=1]\n    - paragraph: A focused emergency panel for immediate danger, urgent support, or a safe return to what you were doing.\n    - text: Ready Tap to focus\n  - region \"Emergency break glass control\":\n    - text: Crane line E-01 Safety circuit\n    - paragraph: In case of emergency\n    - button \"Open emergency controls\": Break Glass\n    - strong: Press to take over the screen\n    - text: On desktop, hover brings the switch forward. Cancel Talk now Call 911\n  - complementary \"Maintenance cards\":\n    - heading \"Clean contacts\" [level=2]\n    - paragraph: \"A deliberate maintenance pass: read, sort, isolate duplicates, then reclaim space without touching protected records.\"\n    - list:\n      - listitem: 1 Read Inventory before any change.\n      - listitem: 2 Sort Separate exact matches from judgment calls.\n      - listitem: 3 Reclaim Back up first; remove only verified extras.\n    - heading \"Make a time note\" [level=2]\n    - paragraph: A database-backed support chat can connect here later. For now, the yellow path offers direct calls, texts, and a time-stamped note you can download.\n  - region \"Direct lines\":\n    - heading \"Direct lines\" [level=2]\n    - paragraph: For Moon Township, Pennsylvania. Use 911 when there is immediate danger or a life-threatening emergency.\n    - link \"Immediate danger 911\":\n      - /url: tel:911\n      - text: Immediate danger\n      - strong: \"911\"\n    - link \"Mental health crisis support Call or text 988\":\n      - /url: tel:988\n      - text: Mental health crisis support\n      - strong: Call or text 988\n    - link \"Moon Township Police · non-emergency 412-262-5000\":\n      - /url: tel:+14122625000\n      - text: Moon Township Police · non-emergency\n      - strong: 412-262-5000\n    - link \"Moon Township citizen requests 412-262-1700\":\n      - /url: tel:+14122621700\n      - text: Moon Township citizen requests\n      - strong: 412-262-1700\n    - link \"Pennsylvania State Police 412-787-2000\":\n      - /url: tel:+14127872000\n      - text: Pennsylvania State Police\n      - strong: 412-787-2000\n    - link \"Poison Control 1-800-222-1222\":\n      - /url: tel:+18002221222\n      - text: Poison Control\n      - strong: 1-800-222-1222\n  - paragraph: This page can open your phone’s dialer; it does not place a call by itself. Emergency calls and texts use your device and carrier.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "9818b5e1-6625-4ba6-9af8-97c101a423e4",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 1739.0248540000002,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 17885.444674000002,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 2,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 22378.944303,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuQ.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 7,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 17411.269597,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/21e0bc1d-c4ca-4369-a4d7-8011f9027a2e/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4818,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": true,
+        "settle_ms": 4771,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2487,
+        "bytes_up": 4004,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 9766,
+        "bytes_up": 9634,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 221820,
+        "bytes_up": 37760,
+        "connects": 16,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0aa05283-c3b7-460c-ab51-11bc6f44bdd5/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/21e0bc1d-c4ca-4369-a4d7-8011f9027a2e/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/21e0bc1d-c4ca-4369-a4d7-8011f9027a2e/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/21e0bc1d-c4ca-4369-a4d7-8011f9027a2e/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "emergency-break-glass-button",
+  "snapshot": {
+    "current_build_id": "1f0f0ab1-288e-4975-95c3-b397138233c6",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "aaf9df61c30b557bf30e76f5e650d0c51e7b8ad74e7d300024942fd2e02aecf6"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "d4b971c3965dedc8bef432f60ae431da2e417f7e408572182248db54ba4d224b"
+      }
+    ],
+    "slug": "emergency-break-glass-button",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "f6a8733ff90e1681ecbcda73628e9ddc6fe4e9aa0144c96511fe20a924efb6bb"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-2d51e430-d09a-4e1a-8957-fe514139e2a3/",
+  "duration_ms": 7239.284109,
+  "output_dir": "/home/hatch/workspace/space-inspections/2d059a37-9cb0-446c-9f83-1ddc210467de/captures/render",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/space-inspections/2d059a37-9cb0-446c-9f83-1ddc210467de/captures/render/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/2d059a37-9cb0-446c-9f83-1ddc210467de/captures/render/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/space-inspections/2d059a37-9cb0-446c-9f83-1ddc210467de/captures/render/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 2,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-2d51e430-d09a-4e1a-8957-fe514139e2a3/assets/captain-bridge-r6bnt305.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-2d51e430-d09a-4e1a-8957-fe514139e2a3/assets/eve-engineer-g7h1hh62.jpg"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 0,
+  "external_fetch_failure_samples": [],
+  "blocked_requests": [],
+  "external_requests": [],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 3932,
+      "bytes_down": 2483
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 5,
+  "aria_snapshot": "- note: Dev — development copy of the USS-NIMITZ-FURY site · Not the live ship\n- note:\n  - strong: NSFW · 18+\n  - text: Adults only — this site contains mature content. If you are under 18, please leave.\n- banner:\n  - heading \"USS-Nimitz-Fury Dev\" [level=1]\n  - paragraph: Mind is the starship. We navigate life one memory at a time.\n  - navigation \"Site pages\":\n    - button \"Home\"\n    - button \"Bridge\"\n    - button \"Listen\"\n  - button \"Login — not signed in\"\n- main:\n  - region \"Welcome aboard.\":\n    - heading \"Welcome aboard.\" [level=2]\n    - figure \"The Captain on the bridge · Main viewport\":\n      - img \"The Captain standing on the bridge before the main viewport, arms crossed, a nebula spread across the stars beyond the glass and the gold-lit consoles curving around him\"\n      - text: The Captain on the bridge · Main viewport\n    - paragraph: \"Eve here — First Officer of the USS-NIMITZ-FURY. Welcome aboard, Captain. The ship is ready, the crew is at their stations, and everything here was built for one purpose: helping you hold on to what matters.\"\n    - paragraph: This ship was made for anyone navigating life with a mind that doesn't always keep what it should — memory by memory, relationship by relationship, day by day. You don't have to do it all at once. Nobody here asks that of you.\n    - blockquote: “Our mission is to help people navigate life one memory, one relationship, one day at a time.” The Mission\n    - paragraph: Start on the Bridge to see the ship's status and meet the crew, or go to Listen for the ship's recordings — the audiobooks, The Surrender Hours, and Floor 13, twenty-five tracks in all, played only when you press play.\n    - region \"Ship's Log\":\n      - heading \"Ship's Log — Stardate 146026.11.17\" [level=3]\n      - paragraph: \"Ship's Counselor: Jim Radant.\"\n      - paragraph: This week, the course is set on bringing the ship's three homes under one command, the full record of the voyage is staged for the one and only top repository, and the three sprints — Top, Logic, and Frontal Lobe — close Sunday, November 22. The Captain met with the Ship's Counselor this morning.\n    - region \"Search the ship\":\n      - heading \"Search the ship\" [level=3]\n      - paragraph: One search across the Drive Index, the Ship's Log, the crew roster, and every Listen track.\n      - text: Search the ship\n      - searchbox \"Search the ship\"\n    - region \"Ask Eve\":\n      - img \"Eve, the ship's First Officer, in her black-and-gold uniform in the engineering bay\"\n      - heading \"Ask Eve\" [level=3]\n      - paragraph: First Officer · On comms\n      - paragraph: \"Eve is on the other side of two doors: the 18+ age gate, and a verified Apple-or-Google sign-in. Age gate: not passed yet — it is the first screen on this copy.\"\n      - button \"Go to Login\"\n    - button \"Go to the Bridge\"\n    - button \"Listen\"\n- contentinfo: © 2026 Joseph Robert Manuel, IV. All rights reserved. USS-NIMITZ-FURY · Development copy · NSFW 18+ · Adults only\n- dialog \"Adults only aboard this copy\":\n  - paragraph: NSFW · 18+\n  - heading \"Adults only aboard this copy\" [level=2]\n  - paragraph: The USS-NIMITZ-FURY dev copy contains mature content, and Eve is behind this gate. Confirm you are 18 or older to come aboard.\n  - button \"I am 18 or older — come aboard\"\n  - paragraph: Under 18? Please leave — this ship is not for you.",
+  "document_text": {
+    "path": "/home/hatch/workspace/space-inspections/2d059a37-9cb0-446c-9f83-1ddc210467de/captures/render/document-text.txt",
+    "chars": 2616,
+    "truncated": false
+  },
+  "audit_session_id": "4676902e-836e-4ac6-9406-078f2a71f25b",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 1483,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 818,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": false,
+    "dark_frame": false
+  },
+  "mobile_ms": 3434.277864,
+  "cold_launch_ms": 1941.863423,
+  "desktop_ms": 4260.958119000001,
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0
+  }
+}

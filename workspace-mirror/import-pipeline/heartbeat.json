@@ -1,0 +1,43 @@
+{
+  "last_run_utc": "2026-12-08T161836Z",
+  "run_new": {
+    "sources": 0,
+    "conversations": 0,
+    "messages": 0,
+    "skipped_dup": 7
+  },
+  "store_totals": {
+    "chatgpt": {
+      "conversations": 2,
+      "messages": 3
+    },
+    "claude": {
+      "conversations": 1,
+      "messages": 2
+    },
+    "deepseek": {
+      "conversations": 1,
+      "messages": 2
+    },
+    "gemini": {
+      "conversations": 1,
+      "messages": 2
+    },
+    "generic": {
+      "conversations": 1,
+      "messages": 2
+    },
+    "grok": {
+      "conversations": 1,
+      "messages": 2
+    },
+    "muse_export": {
+      "conversations": 5,
+      "messages": 4958
+    },
+    "pasted": {
+      "conversations": 1,
+      "messages": 1579
+    }
+  }
+}

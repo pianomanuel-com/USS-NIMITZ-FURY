@@ -1,0 +1,4 @@
+To: pianomanuel@gmail.com
+Subject: Mirror-three 2026-12-02T023656Z — manifest + documents (third copy)
+Body: Attached manifest and text documents for mirror run 2026-12-02T023656Z.
+Files staged in leg3-gmail/ (this draft is NOT sent by the script).

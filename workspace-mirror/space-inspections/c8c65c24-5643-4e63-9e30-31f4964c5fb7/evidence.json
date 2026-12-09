@@ -1,0 +1,400 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/last_audit.json",
+      "size_bytes": 154
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/probe-ui/session.json",
+      "size_bytes": 377
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/probe-ui/summary.json",
+      "size_bytes": 267
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.space-build-cvm/index.html",
+      "size_bytes": 72744
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.space-build/index.html",
+      "size_bytes": 24491
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-46-20Z-265251518/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-46-20Z-265251518/report.json",
+      "size_bytes": 3690
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-46-20Z-265251518/screenshot-full.png",
+      "size_bytes": 42820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-46-20Z-265251518/screenshot-mobile.png",
+      "size_bytes": 107679
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-46-20Z-265251518/screenshot.png",
+      "size_bytes": 42820
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/act-001.png",
+      "size_bytes": 51088
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/observe-001.png",
+      "size_bytes": 45868
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/probe-network.json",
+      "size_bytes": 810
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/report.json",
+      "size_bytes": 3767
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/screenshot-full.png",
+      "size_bytes": 45868
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/screenshot-mobile.png",
+      "size_bytes": 121821
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits/2026-09-19T01-48-11Z-104906081/screenshot.png",
+      "size_bytes": 45868
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/index.html",
+      "size_bytes": 24491
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/space.json",
+      "size_bytes": 157
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/voice-recorder/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "3985d2a6-9d58-43ec-ab98-5b3d2ef62829",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "c8c65c24-5643-4e63-9e30-31f4964c5fb7",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - region \"Say it once.\":\n    - heading \"Say it once.\" [level=1]\n    - text: VOICE → LLM\n    - paragraph: One tap starts · silence finishes automatically\n    - button \"Start recording\": Record\n    - text: 00:00\n    - paragraph: Your microphone opens only after you tap Record. The recording ends after a short silence or at 60 seconds. Download the audio or copy the transcript before closing.\n- status",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "da79e98f-f516-4511-8664-21bacd0c7e13",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 1925.068481,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 12719.250889,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 18735.119665,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/l/font?kit=rP2-p2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopwDRUUHvP-6oMc49yvtf0DPCg&skey=cd068b3e1b767e51&v=v17"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 1,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 13626.733423,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/c8c65c24-5643-4e63-9e30-31f4964c5fb7/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2449,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 3252,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2490,
+        "bytes_up": 4068,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 8949,
+        "bytes_up": 9644,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 106472,
+        "bytes_up": 18977,
+        "connects": 8,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0c89d47b-27ae-4da4-bf2f-a64166a9fe1d/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/c8c65c24-5643-4e63-9e30-31f4964c5fb7/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/c8c65c24-5643-4e63-9e30-31f4964c5fb7/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/c8c65c24-5643-4e63-9e30-31f4964c5fb7/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "voice-recorder",
+  "snapshot": {
+    "current_build_id": "3985d2a6-9d58-43ec-ab98-5b3d2ef62829",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "ee54e13de9b1d7385e78f6622f4832e09d2ce1c4051dc8104929230b40b0d9a4"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "842ae8970e7c542e637269bdb84d1ab62714ed45abf9df2d26dca74b3d7018a9"
+      }
+    ],
+    "slug": "voice-recorder",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "cf91075bf20a93a7f90767477a52379b201363382dbca83401de8d332dedc079"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

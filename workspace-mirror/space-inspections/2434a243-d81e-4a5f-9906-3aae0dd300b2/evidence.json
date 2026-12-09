@@ -1,0 +1,648 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/last_audit.json",
+      "size_bytes": 177
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/probe-ui/session.json",
+      "size_bytes": 424
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/probe-ui/summary.json",
+      "size_bytes": 294
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.space-build-cvm/index.html",
+      "size_bytes": 71652
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.space-build/index.html",
+      "size_bytes": 23012
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-07-57Z-091250068/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-07-57Z-091250068/report.json",
+      "size_bytes": 10486
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-07-57Z-091250068/screenshot-full.png",
+      "size_bytes": 201581
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-07-57Z-091250068/screenshot-mobile.png",
+      "size_bytes": 399839
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-07-57Z-091250068/screenshot.png",
+      "size_bytes": 201581
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-001.png",
+      "size_bytes": 195024
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-002.png",
+      "size_bytes": 205115
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-003.png",
+      "size_bytes": 215924
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-004.png",
+      "size_bytes": 217050
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-005.png",
+      "size_bytes": 226917
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-006.png",
+      "size_bytes": 223768
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-007.png",
+      "size_bytes": 221703
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-008.png",
+      "size_bytes": 201661
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-009.png",
+      "size_bytes": 209859
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-010.png",
+      "size_bytes": 211379
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-011.png",
+      "size_bytes": 211719
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-012.png",
+      "size_bytes": 209993
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-013.png",
+      "size_bytes": 242616
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-014.png",
+      "size_bytes": 226955
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/act-015.png",
+      "size_bytes": 223787
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/observe-001.png",
+      "size_bytes": 195024
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/observe-002.png",
+      "size_bytes": 197263
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/observe-003.png",
+      "size_bytes": 197263
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/observe-004.png",
+      "size_bytes": 197263
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/observe-005.png",
+      "size_bytes": 214769
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/report.json",
+      "size_bytes": 3987
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/screenshot-full.png",
+      "size_bytes": 195024
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/screenshot-mobile.png",
+      "size_bytes": 385760
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-09-02Z-369380859/screenshot.png",
+      "size_bytes": 195024
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-12-54Z-475515228/observe-001.png",
+      "size_bytes": 194728
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-12-54Z-475515228/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-12-54Z-475515228/report.json",
+      "size_bytes": 6377
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-12-54Z-475515228/screenshot-full.png",
+      "size_bytes": 194728
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-12-54Z-475515228/screenshot-mobile.png",
+      "size_bytes": 385709
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-12-54Z-475515228/screenshot.png",
+      "size_bytes": 194728
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-001.png",
+      "size_bytes": 241487
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-002.png",
+      "size_bytes": 247535
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-003.png",
+      "size_bytes": 208858
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-004.png",
+      "size_bytes": 244504
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-005.png",
+      "size_bytes": 245717
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-006.png",
+      "size_bytes": 241475
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-007.png",
+      "size_bytes": 232550
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-008.png",
+      "size_bytes": 226788
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-009.png",
+      "size_bytes": 216767
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-010.png",
+      "size_bytes": 207798
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-011.png",
+      "size_bytes": 238827
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-012.png",
+      "size_bytes": 243979
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-013.png",
+      "size_bytes": 200673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-014.png",
+      "size_bytes": 213513
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-015.png",
+      "size_bytes": 224749
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-016.png",
+      "size_bytes": 227751
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-017.png",
+      "size_bytes": 241771
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-018.png",
+      "size_bytes": 236462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-019.png",
+      "size_bytes": 237695
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-020.png",
+      "size_bytes": 219164
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-021.png",
+      "size_bytes": 216072
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/act-022.png",
+      "size_bytes": 239013
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-001.png",
+      "size_bytes": 200673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-002.png",
+      "size_bytes": 199834
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-003.png",
+      "size_bytes": 203218
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-004.png",
+      "size_bytes": 194378
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-005.png",
+      "size_bytes": 217481
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-006.png",
+      "size_bytes": 219756
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-007.png",
+      "size_bytes": 223653
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-008.png",
+      "size_bytes": 215736
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-009.png",
+      "size_bytes": 215503
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-010.png",
+      "size_bytes": 207106
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-011.png",
+      "size_bytes": 200718
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-012.png",
+      "size_bytes": 199879
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-013.png",
+      "size_bytes": 200673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-014.png",
+      "size_bytes": 200673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-015.png",
+      "size_bytes": 206996
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-016.png",
+      "size_bytes": 215400
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-017.png",
+      "size_bytes": 215616
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-018.png",
+      "size_bytes": 223621
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-019.png",
+      "size_bytes": 219656
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-020.png",
+      "size_bytes": 217481
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-021.png",
+      "size_bytes": 192585
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/observe-022.png",
+      "size_bytes": 201480
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/report.json",
+      "size_bytes": 4467
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/screenshot-full.png",
+      "size_bytes": 200673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/screenshot-mobile.png",
+      "size_bytes": 396542
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits/2026-09-19T02-14-49Z-777439860/screenshot.png",
+      "size_bytes": 200673
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/index.html",
+      "size_bytes": 23012
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/space.json",
+      "size_bytes": 207
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/ai-exchange-concentric-circles-of-joy/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "582db0af-b1a5-40bc-95d8-b46fc94a9870",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "2434a243-d81e-4a5f-9906-3aae0dd300b2",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - text: Private beta · review copy 01 / 10\n  - region \"Concentric timeline explorer\":\n    - group \"Ten concentric rings, one for each joy moment\":\n      - 'button \"Open moment 10: Now\"'\n      - 'button \"Open moment 9: A great career\"'\n      - 'button \"Open moment 8: Studio era\"'\n      - 'button \"Open moment 7: After Evensong\"'\n      - 'button \"Open moment 6: Diane Bish\"'\n      - 'button \"Open moment 5: Miami to Australia\"'\n      - 'button \"Open moment 4: Snow walk\"'\n      - 'button \"Open moment 3: Water and wind\"'\n      - 'button \"Open moment 2: First music\"'\n      - 'button \"Open moment 1: Born\"'\n    - article:\n      - text: MOMENT 01 Baltimore\n      - heading \"Born\" [level=1]\n      - paragraph: \"Born: Baltimore General Hospital — Mom Linda Eve Manuel; Dad held sales leadership at Westinghouse and Bryant.\"\n      - text: AI exchange\n      - paragraph: The memory archive keeps this origin in Robert's own words. The AI exchange carries the people and place forward as grounded context, ready for private review before any future use on pianomanuel.com.\n      - button \"Previous\"\n      - button \"Next moment\"\n  - navigation \"Choose a joy moment\":\n    - 'button \"Open moment 1: Born\"': \"01\"\n    - 'button \"Open moment 2: First music\"': \"02\"\n    - 'button \"Open moment 3: Water and wind\"': \"03\"\n    - 'button \"Open moment 4: Snow walk\"': \"04\"\n    - 'button \"Open moment 5: Miami to Australia\"': \"05\"\n    - 'button \"Open moment 6: Diane Bish\"': \"06\"\n    - 'button \"Open moment 7: After Evensong\"': \"07\"\n    - 'button \"Open moment 8: Studio era\"': \"08\"\n    - 'button \"Open moment 9: A great career\"': \"09\"\n    - 'button \"Open moment 10: Now\"': \"10\"\n  - paragraph",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "055a22d2-a796-4afe-bb68-05648e735c3f",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 4272.812513000001,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 16128.532196,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 22237.941109000003,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 22,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 13797.473102,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/2434a243-d81e-4a5f-9906-3aae0dd300b2/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 814,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2084,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2488,
+        "bytes_up": 4100,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-89bd6c01-7f2e-4421-8e21-c209699a86d2/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/2434a243-d81e-4a5f-9906-3aae0dd300b2/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/2434a243-d81e-4a5f-9906-3aae0dd300b2/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/2434a243-d81e-4a5f-9906-3aae0dd300b2/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "ai-exchange-concentric-circles-of-joy",
+  "snapshot": {
+    "current_build_id": "582db0af-b1a5-40bc-95d8-b46fc94a9870",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "6606361a91d473077514aa8da4845186544514d4b81cbdcaf39589b1c419a624"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "36b8e3a91badf3099e7ccb8467fae5932b967d68f73e9ae8eac7b0afb0cf6853"
+      }
+    ],
+    "slug": "ai-exchange-concentric-circles-of-joy",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "7506a2ab02a2e9fce6ca73e4cb499bfa7fdfb32eaf1c0ba7adc085e1d9300c5f"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&display=swap" rel="stylesheet">
+  <title>Mind Box</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #d8d3c8;
+      --ink: #192328;
+      --muted: #566168;
+      --card: #f3efe7;
+      --card-2: #e5ded1;
+      --line: rgba(25,35,40,.18);
+      --accent: #087f91;
+      --accent-deep: #07505d;
+      --accent-soft: #d3f0ee;
+      --shadow: 0 30px 80px rgba(21,31,35,.22), 0 3px 12px rgba(21,31,35,.15);
+      --white: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #101719;
+        --ink: #f0eee7;
+        --muted: #acb8ba;
+        --card: #1b2528;
+        --card-2: #263235;
+        --line: rgba(235,245,244,.16);
+        --accent: #5bd1dd;
+        --accent-deep: #b9f2f3;
+        --accent-soft: #173c42;
+        --shadow: 0 30px 80px rgba(0,0,0,.5), 0 3px 12px rgba(0,0,0,.3);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { min-width: 320px; background: var(--page); }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, transparent 49.8%, rgba(255,255,255,.06) 50%, transparent 50.2%),
+        var(--page);
+      font-family: "IBM Plex Sans Condensed", sans-serif;
+    }
+    button { font: inherit; }
+    .page {
+      width: min(1180px, calc(100% - 32px));
+      min-height: 100dvh;
+      margin: 0 auto;
+      padding: clamp(20px, 4vw, 52px) 0 max(28px, env(safe-area-inset-bottom));
+      display: grid;
+      align-content: center;
+      gap: 18px;
+    }
+    .intro {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: end;
+      padding-inline: 3px;
+    }
+    h1 {
+      font-family: "Source Serif 4", serif;
+      font-size: clamp(34px, 5vw, 62px);
+      font-weight: 650;
+      line-height: .95;
+      letter-spacing: -.035em;
+      margin: 0;
+      max-width: 650px;
+    }
+    .intro p {
+      color: var(--muted);
+      margin: 0 0 2px;
+      max-width: 330px;
+      line-height: 1.45;
+      font-size: 16px;
+      text-align: right;
+    }
+    .room-card {
+      position: relative;
+      isolation: isolate;
+      min-height: 560px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px 26px 8px 8px;
+      background: #0e171b;
+      box-shadow: var(--shadow);
+    }
+    .room-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+      filter: saturate(.85) contrast(1.04);
+      transition: filter .35s ease, transform .7s ease;
+    }
+    .room-card[data-ambient="quiet"] .room-image {
+      filter: saturate(.62) brightness(.68) contrast(1.1) hue-rotate(8deg);
+      transform: scale(1.012);
+    }
+    .room-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(6,14,18,.16), transparent 48%, rgba(4,11,14,.72));
+      z-index: 1;
+    }
+    .scene-bar {
+      position: absolute;
+      z-index: 4;
+      inset: 16px 16px auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .scene-tag {
+      padding: 8px 11px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 4px;
+      background: rgba(6,19,23,.78);
+      color: #e8f8f7;
+      font-size: 13px;
+      letter-spacing: .04em;
+      backdrop-filter: blur(10px);
+    }
+    .ambient {
+      display: flex;
+      gap: 3px;
+      padding: 3px;
+      border-radius: 5px;
+      background: rgba(6,19,23,.78);
+      border: 1px solid rgba(255,255,255,.2);
+      backdrop-filter: blur(10px);
+    }
+    .ambient button {
+      border: 0;
+      border-radius: 3px;
+      padding: 6px 10px;
+      color: rgba(255,255,255,.68);
+      background: transparent;
+      cursor: pointer;
+    }
+    .ambient button[aria-pressed="true"] { background: #e8f8f7; color: #11282d; }
+    .hotspot {
+      position: absolute;
+      z-index: 3;
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(255,255,255,.72);
+      border-radius: 50%;
+      background: rgba(5,32,39,.76);
+      color: white;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 0 0 6px rgba(70,210,220,.13);
+      transition: background .2s ease, box-shadow .2s ease;
+    }
+    .hotspot::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #a9f6f4; }
+    .hotspot:hover, .hotspot:focus-visible, .hotspot[aria-expanded="true"] {
+      background: #087f91;
+      box-shadow: 0 0 0 9px rgba(70,210,220,.2);
+      outline: none;
+    }
+    .hotspot.box { left: 47.5%; top: 48%; }
+    .hotspot.desk { left: 69%; top: 24%; }
+    .hotspot.shelf { left: 31%; top: 23%; }
+    .hotspot.door { left: 16%; top: 72%; }
+    .caption {
+      position: absolute;
+      z-index: 3;
+      pointer-events: none;
+      left: clamp(18px, 3vw, 34px);
+      bottom: clamp(20px, 3vw, 32px);
+      width: min(540px, calc(100% - 36px));
+      color: white;
+    }
+    .caption .line {
+      width: 46px;
+      border-top: 2px solid #79e7ea;
+      margin-bottom: 12px;
+    }
+    .caption h2 {
+      margin: 0;
+      font: 650 clamp(27px, 4vw, 45px)/1.03 "Source Serif 4", serif;
+      letter-spacing: -.025em;
+    }
+    .caption p { margin: 9px 0 0; color: rgba(255,255,255,.82); font-size: 16px; }
+    .detail {
+      position: absolute;
+      z-index: 6;
+      right: 18px;
+      bottom: 18px;
+      width: min(320px, calc(100% - 36px));
+      padding: 20px;
+      color: var(--ink);
+      background: color-mix(in srgb, var(--card) 94%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 16px 48px rgba(0,0,0,.3);
+      backdrop-filter: blur(14px);
+      transform: translateY(14px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+    }
+    .detail.open { opacity: 1; visibility: visible; transform: translateY(0); }
+    .detail-top { display:flex; align-items:start; justify-content:space-between; gap:16px; }
+    .detail h3 { margin: 0; font: 650 25px/1.05 "Source Serif 4", serif; }
+    .detail p { margin: 10px 0 16px; line-height: 1.45; color: var(--muted); }
+    .detail blockquote { margin: 0; padding: 12px 0 2px; border-top: 1px solid var(--line); font: 500 17px/1.35 "Source Serif 4", serif; }
+    .close {
+      width: 30px; height: 30px; flex: 0 0 auto;
+      display:grid; place-items:center;
+      border: 0; border-radius: 50%;
+      color: var(--muted); background: var(--card-2); cursor:pointer;
+      font-size: 22px; line-height: 1;
+    }
+    .legend {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 0 3px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .legend strong { color: var(--ink); font-weight: 600; }
+    .key { display:inline-flex; align-items:center; gap:7px; }
+    .key-dot { width:10px; height:10px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
+    @media (max-width: 720px) {
+      .page { width: min(100% - 20px, 600px); padding-top: 18px; align-content: start; }
+      .intro { display:block; padding: 6px 4px 0; }
+      .intro p { margin-top: 10px; text-align: left; max-width: 470px; }
+      .room-card { min-height: min(710px, calc(100dvh - 190px)); border-radius: 7px 20px 7px 7px; }
+      .room-image { object-position: 50% center; }
+      .caption { bottom: 22px; }
+      .caption p { max-width: 85%; }
+      .hotspot.desk { left: 74%; top: 26%; }
+      .hotspot.shelf { left: 22%; top: 23%; }
+      .hotspot.door { left: 12%; top: 66%; }
+      .hotspot.box { left: 46%; top: 47%; }
+      .detail { left: 12px; right: 12px; bottom: 12px; width: auto; }
+      .legend { align-items:flex-start; }
+    }
+    @media (max-width: 430px) {
+      .scene-bar { inset: 10px 10px auto; }
+      .scene-tag { font-size: 12px; }
+      .ambient button { padding-inline: 8px; }
+      .caption p { font-size: 14px; }
+      .legend span:last-child { text-align:right; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="intro" aria-labelledby="room-heading">
+      <h1 id="room-heading">Step inside your thinking.</h1>
+      <p>A quiet room for examining an idea from every side. Begin at the glowing box, or explore the room.</p>
+    </section>
+
+    <section class="room-card" id="room" data-ambient="clear" aria-label="Mind Box room, viewed from above and over the visitor's shoulder">
+      <img class="room-image" src="assets/mind-box-room.jpg" alt="Top-down, over-the-shoulder view into a stone study with a glowing cube, writing desk and shelves" />
+      <div class="scene-bar">
+        <span class="scene-tag">Overlook · Room 01</span>
+        <div class="ambient" aria-label="Room atmosphere">
+          <button type="button" data-ambient="clear" aria-pressed="true">Clear</button>
+          <button type="button" data-ambient="quiet" aria-pressed="false">Quiet</button>
+        </div>
+      </div>
+
+      <button class="hotspot box" type="button" aria-label="Open the Mind Box" aria-expanded="false" data-key="box"></button>
+      <button class="hotspot desk" type="button" aria-label="Examine the desk" aria-expanded="false" data-key="desk"></button>
+      <button class="hotspot shelf" type="button" aria-label="Browse the shelf" aria-expanded="false" data-key="shelf"></button>
+      <button class="hotspot door" type="button" aria-label="Go to the door" aria-expanded="false" data-key="door"></button>
+
+      <div class="caption" id="caption">
+        <div class="line"></div>
+        <h2>The center holds one thought.</h2>
+        <p>Everything else in the room helps you see it clearly.</p>
+      </div>
+
+      <aside class="detail" id="detail" aria-live="polite" aria-hidden="true">
+        <div class="detail-top">
+          <h3 id="detail-title">The Mind Box</h3>
+          <button type="button" class="close" id="close-detail" aria-label="Close">×</button>
+        </div>
+        <p id="detail-copy"></p>
+        <blockquote id="detail-prompt"></blockquote>
+      </aside>
+    </section>
+
+    <div class="legend">
+      <span class="key"><span class="key-dot" aria-hidden="true"></span><strong>Four points to explore</strong></span>
+      <span>Nothing must be solved all at once.</span>
+    </div>
+  </main>
+
+  <script>
+    const room = document.getElementById('room');
+    const detail = document.getElementById('detail');
+    const title = document.getElementById('detail-title');
+    const copy = document.getElementById('detail-copy');
+    const prompt = document.getElementById('detail-prompt');
+    const hotspots = [...document.querySelectorAll('.hotspot')];
+
+    const rooms = {
+      box: {
+        title: 'The Mind Box',
+        copy: 'Place one idea here—not the whole plan. Turn it until its shape becomes visible.',
+        prompt: 'What is the smallest true version of the thought?'
+      },
+      desk: {
+        title: 'The Worktable',
+        copy: 'Make the thought concrete. Name its parts, tensions, and the next mark worth making.',
+        prompt: 'What can you put on paper in ten minutes?'
+      },
+      shelf: {
+        title: 'The Archive',
+        copy: 'Past knowledge belongs within reach, not in the way. Take only the reference this moment needs.',
+        prompt: 'What do you already know that changes this?'
+      },
+      door: {
+        title: 'The Threshold',
+        copy: 'A thought becomes useful when it can leave the room. Decide what deserves to travel with you.',
+        prompt: 'What is ready for the world outside?'
+      }
+    };
+
+    function openDetail(key) {
+      const item = rooms[key];
+      title.textContent = item.title;
+      copy.textContent = item.copy;
+      prompt.textContent = item.prompt;
+      detail.classList.add('open');
+      detail.setAttribute('aria-hidden', 'false');
+      hotspots.forEach(button => button.setAttribute('aria-expanded', String(button.dataset.key === key)));
+    }
+
+    hotspots.forEach(button => button.addEventListener('click', () => openDetail(button.dataset.key)));
+
+    document.getElementById('close-detail').addEventListener('click', () => {
+      detail.classList.remove('open');
+      detail.setAttribute('aria-hidden', 'true');
+      hotspots.forEach(button => button.setAttribute('aria-expanded', 'false'));
+    });
+
+    document.querySelectorAll('[data-ambient]').forEach(button => {
+      if (!button.closest('.ambient')) return;
+      button.addEventListener('click', () => {
+        room.dataset.ambient = button.dataset.ambient;
+        document.querySelectorAll('.ambient button').forEach(choice => {
+          choice.setAttribute('aria-pressed', String(choice === button));
+        });
+      });
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') document.getElementById('close-detail').click();
+    });
+  </script>
+</body>
+</html>

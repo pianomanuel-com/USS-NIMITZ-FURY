@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "inspection_id": "f29df7b1-0ae5-4ef7-89a2-4e4f578ff4d4",
+  "slug": "mind-box",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead. In mind-box, fix this confirmed defect only: the 'Go to the door' hotspot is occluded by the caption heading on desktop (harness hit-test flagged it occluded by the h2; clicks land on inert heading text so the Threshold detail panel never opens). Reposition the door hotspot clear of the caption (e.g., to the visible doorway artwork outside the caption's bounds) or set pointer-events:none on the caption container so clicks reach the hotspot. Keep the mobile layout passing (390px, no overflow), keep the other three hotspots and the Clear/Quiet toggle unchanged, and keep the room image and theming intact. Do not hand-edit .space-build/ — use the builder flow and re-audit to confirm unreachable_controls is empty on desktop and mobile.",
+  "diagnosis_outcome": "repair",
+  "state": "evidence_collected",
+  "created_at_ms": 1791513613518,
+  "inspector_agent_id": "cd046bbe-7c99-4a91-8342-4e7749340a7c",
+  "inspector_message_id": "071ac687-1b41-4e76-9900-d010a7d5529c",
+  "snapshot": {
+    "slug": "mind-box",
+    "current_build_id": "1f25f683-1cdb-4cbd-bbe1-e0ae05741599",
+    "source_tree_fingerprint": "4e134175da985807a36c207775aba67b7a0a5222cc4259497fc42b935ae3bcbf",
+    "source_files": [
+      "assets/mind-box-room.jpg",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "dfd846f3d6590d8a560822584e1966d68bb0b40f6cf971c51c7d163db2453004",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "87fbe0d3c9096df17f1b4f19ce0bed10b7ff6a5f86ba7bd7f0c049ce44668c98",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/f29df7b1-0ae5-4ef7-89a2-4e4f578ff4d4/evidence.json"
+}

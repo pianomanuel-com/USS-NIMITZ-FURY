@@ -1,0 +1,592 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/last_audit.json",
+      "size_bytes": 154
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/probe-ui/session.json",
+      "size_bytes": 378
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/probe-ui/summary.json",
+      "size_bytes": 270
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.space-build-cvm/index.html",
+      "size_bytes": 115584
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.space-build/index.html",
+      "size_bytes": 67946
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-50-41Z-691309454/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-50-41Z-691309454/report.json",
+      "size_bytes": 5218
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-50-41Z-691309454/screenshot-full.png",
+      "size_bytes": 228919
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-50-41Z-691309454/screenshot-mobile.png",
+      "size_bytes": 303556
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-50-41Z-691309454/screenshot.png",
+      "size_bytes": 175821
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-001.png",
+      "size_bytes": 123705
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-002.png",
+      "size_bytes": 118235
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-003.png",
+      "size_bytes": 107990
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-004.png",
+      "size_bytes": 109539
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-005.png",
+      "size_bytes": 116828
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-006.png",
+      "size_bytes": 117426
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-007.png",
+      "size_bytes": 118950
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-008.png",
+      "size_bytes": 121843
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-009.png",
+      "size_bytes": 113786
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-010.png",
+      "size_bytes": 120626
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/act-011.png",
+      "size_bytes": 114553
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-001.png",
+      "size_bytes": 177693
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-002.png",
+      "size_bytes": 123705
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-003.png",
+      "size_bytes": 106792
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-004.png",
+      "size_bytes": 121843
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-005.png",
+      "size_bytes": 113786
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-006.png",
+      "size_bytes": 120626
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/observe-007.png",
+      "size_bytes": 114553
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/probe-network.json",
+      "size_bytes": 834
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/report.json",
+      "size_bytes": 5174
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/screenshot-full.png",
+      "size_bytes": 235641
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/screenshot-mobile.png",
+      "size_bytes": 313579
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T01-51-41Z-864952386/screenshot.png",
+      "size_bytes": 177693
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-001.png",
+      "size_bytes": 161875
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-002.png",
+      "size_bytes": 165741
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-003.png",
+      "size_bytes": 164877
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-004.png",
+      "size_bytes": 170550
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-005.png",
+      "size_bytes": 170598
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-006.png",
+      "size_bytes": 170249
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-007.png",
+      "size_bytes": 170663
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-008.png",
+      "size_bytes": 170451
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-009.png",
+      "size_bytes": 170963
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/act-010.png",
+      "size_bytes": 170759
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-001.png",
+      "size_bytes": 161875
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-002.png",
+      "size_bytes": 165741
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-003.png",
+      "size_bytes": 165741
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-004.png",
+      "size_bytes": 170550
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-005.png",
+      "size_bytes": 170249
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-006.png",
+      "size_bytes": 170244
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-007.png",
+      "size_bytes": 170451
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/observe-008.png",
+      "size_bytes": 170759
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/report.json",
+      "size_bytes": 3287
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/screenshot-full.png",
+      "size_bytes": 154445
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/screenshot-mobile.png",
+      "size_bytes": 344614
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-03-51Z-529631692/screenshot.png",
+      "size_bytes": 154445
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-001.png",
+      "size_bytes": 161875
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-002.png",
+      "size_bytes": 165969
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-003.png",
+      "size_bytes": 166377
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-004.png",
+      "size_bytes": 182824
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-005.png",
+      "size_bytes": 158731
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-006.png",
+      "size_bytes": 101810
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-007.png",
+      "size_bytes": 101216
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-008.png",
+      "size_bytes": 99368
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-009.png",
+      "size_bytes": 97654
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/act-010.png",
+      "size_bytes": 154445
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/observe-001.png",
+      "size_bytes": 165969
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/observe-002.png",
+      "size_bytes": 165969
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/observe-003.png",
+      "size_bytes": 179026
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/observe-004.png",
+      "size_bytes": 107651
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/observe-005.png",
+      "size_bytes": 97654
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/report.json",
+      "size_bytes": 3294
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/screenshot-full.png",
+      "size_bytes": 154445
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/screenshot-mobile.png",
+      "size_bytes": 344614
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits/2026-09-19T02-07-24Z-313639239/screenshot.png",
+      "size_bytes": 154445
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/index.html",
+      "size_bytes": 67946
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/space.json",
+      "size_bytes": 157
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/family-connect/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "7cf13496-a8b8-4711-8b92-e15d5899f984",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9",
+  "render_capture": {
+    "aria_snapshot": "- region \"Secure entry\":\n  - heading \"Secure entry\" [level=1]\n  - paragraph: Begin with your device’s native security, then verify a time-based rolling code. Emergency calling remains available without unlocking.\n  - heading \"1. Verify this device\" [level=2]\n  - paragraph: Uses a passkey, fingerprint, face, or device PIN when the browser supports it.\n  - button \"Use native security\"\n  - paragraph: This is real device-local verification and real TOTP checking, but it is not server-backed account security. Anyone who can alter this page can bypass a client-only gate.\n  - paragraph: Immediate danger or serious health concern?\n  - link \"Call 911\":\n    - /url: tel:911\n- status",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "4ebdb9ea-91f6-4c8f-b208-3f9fe790aa46",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2223.3857569999996,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 12140.847305,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 17214.303788999998,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 2,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 10484.752104,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 496,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 1080,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2488,
+        "bytes_up": 4036,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-70d24ee4-4650-4b2a-badb-1fa47f99e2c8/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "family-connect",
+  "snapshot": {
+    "current_build_id": "7cf13496-a8b8-4711-8b92-e15d5899f984",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "f2631033065568f0e3ddcaa2a9580dbe3d9accf474dd99519b8b7e0a5b1e436c"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "8ad95cdea793000341caf96c1cff5a42c850f94c97937f2fd86a8cfccdfd94b9"
+      }
+    ],
+    "slug": "family-connect",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "71b1491a540e494a9a9fe094b3789bff28b328a1b33c83a5993bf32facf76ed5"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

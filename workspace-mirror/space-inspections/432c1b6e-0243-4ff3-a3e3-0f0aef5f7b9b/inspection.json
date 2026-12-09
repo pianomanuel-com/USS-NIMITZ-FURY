@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "inspection_id": "432c1b6e-0243-4ff3-a3e3-0f0aef5f7b9b",
+  "slug": "manuelops-release-event",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512028872,
+  "inspector_agent_id": "392906f5-1453-41ee-b46b-2006fe9ffb1d",
+  "inspector_message_id": "b9957381-1b5b-4cd8-9989-29b8497301bb",
+  "snapshot": {
+    "slug": "manuelops-release-event",
+    "current_build_id": "74f1add9-b642-4fb7-b5da-2bf30d8b4ef2",
+    "source_tree_fingerprint": "6db516d3e15627f48ad9fe3812a1f07c620069563ab4239b5685f5f911bfb32f",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "9918d9643ac12bf7116813aeec4499b859b26b689cffe6092cfce6c301a74a60",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "25fb8583eaa44dd85fe09fc93d419037d6ee6af97c8e157b3c7951d80dc8b8fc",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/432c1b6e-0243-4ff3-a3e3-0f0aef5f7b9b/evidence.json",
+  "diagnosis": {
+    "summary": "ManuelOps Release Event renders cleanly and its in-page links are intact. The artifact contains exactly one external hyperlink — \"Open Jira dashboard\" pointing at dashboards/10000 — and that is the only candidate for the \"dead hyperlink\" complaint. All other interactive controls (begin-briefing scroll, CSV downloads, owner-brief download, copy-template) are JavaScript-driven buttons, not hyperlinks, and all work per audit. No rendering errors, no broken assets, no console failures.",
+    "direct_observations": [
+      "The artifact's source is a single self-contained index.html (37,475 bytes) plus space.json; no server, database, or migrations — runtime is static, build succeeded, and both build manifests (.space-build and .space-build-cvm) have index.html as entrypoint with entrypoint_exists: true.",
+      "The freshest audit (2026-09-19T03-26-52Z) and the evidence render capture both show nav_status 200, ok: true, zero console errors, zero console warnings, zero broken assets, zero external fetch failures, and 9 interactive nodes with no unreachable controls on desktop or mobile.",
+      "The artifact contains exactly five hrefs: four in-page anchors (#snapshot, #story, #workbook, #handoff) and one external link (Open Jira dashboard -> https://pianomanuel.atlassian.net/jira/dashboards/10000, target _blank, rel noopener noreferrer).",
+      "All four anchor targets exist in the HTML: sections with id snapshot, story, workbook, and handoff. The chapter-nav anchor links are therefore functional.",
+      "The render capture's aria snapshot confirms all five links are exposed and reachable; the page screenshot shows the hero, nav, and CTAs rendering as designed on desktop and mobile (mobile layout verdict pass, 0px overflow).",
+      "The artifact is private (shared_publicly: false) and carries one stale datum worth noting: 'Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT' — a snapshot date 20 days old, though that is a data-freshness issue, not a broken link."
+    ],
+    "source_derived_hypotheses": [
+      "H1 — The single external hyperlink (Jira dashboards/10000) is the 'dead' link Robert hit. Dashboard id 10000 is the generic Jira placeholder/default-dashboard id; after the Oct 7-8 Jira Build Proof created the real PMC dashboard, the intended destination is almost certainly a different dashboard id. Clicking it would land on a generic or 'dashboard does not exist' page rather than the PMC build dashboard. (Confidence: probable — derived from source URL being the only external href; actual resolution not directly observed.)",
+      "H2 — Robert's broader complaint ('hyperlinks are dead' across artifacts) may also include links he expected this page to carry that were never built in (e.g., GitHub repo links, Confluence pages) — the page has no outbound links besides the Jira dashboard, so there is no silent failure of many links here, only one."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "The only plausible dead hyperlink in this artifact is the single outbound link, 'Open Jira dashboard' (https://pianomanuel.atlassian.net/jira/dashboards/10000). Id 10000 is a placeholder-style dashboard id; it almost certainly does not point at the current PMC build dashboard from the Oct 7-8 Build Proof, so clicking it lands on the wrong/missing dashboard. All in-page anchor links are verified functional (targets exist), and all other interactive controls are working JS buttons, not links.",
+      "evidence": [
+        "Source audit of index.html: the only external href in the entire artifact is https://pianomanuel.atlassian.net/jira/dashboards/10000.",
+        "Four in-page anchors all resolve: sections id='snapshot', id='story', id='workbook', id='handoff' present in source and in render aria snapshot.",
+        "Fresh render audit: nav 200, no console errors, no broken assets, 9/9 interactive nodes reachable — page itself is healthy, so the complaint is isolated to outbound-link destination, not rendering."
+      ]
+    },
+    "unavailable_evidence": [
+      "Whether https://pianomanuel.atlassian.net/jira/dashboards/10000 currently resolves to an existing, intended dashboard — verifying requires an authenticated Jira session in a live browser, which this subagent cannot operate.",
+      "The correct replacement dashboard id for the Oct 7-8 PMC Build Proof dashboard — held by the parent agent's session, not verifiable from this artifact's evidence.",
+      "Whether Robert clicked this Jira link or some other artifact's links when he reported 'hyperlinks are dead' — user intent context beyond the verbatim request was not available."
+    ],
+    "preservation_requirements": [
+      "Keep the artifact static and self-contained (single index.html, no server/data layer); do not add outbound calls or tracking.",
+      "Preserve all currently working interactions: Begin the briefing scroll, three workbook sheets + CSV downloads, owner-brief text download, copy-Jira-template, release-stage tabs.",
+      "Preserve the © 2026 Joseph Robert Manuel, IV. All rights reserved. footer line and the existing design tokens/color scheme.",
+      "Do not publish or share publicly — catalog shows shared_publicly: false and the page exposes operational state; any link replacement stays within the private artifact."
+    ],
+    "recommended_modification": "Replace the stale 'Open Jira dashboard' href (https://pianomanuel.atlassian.net/jira/dashboards/10000) with the real PMC build dashboard URL from the Oct 7-8 Build Proof (parent agent holds the correct dashboard id), or point it at the PMC project summary (https://pianomanuel.atlassian.net/jira/software/projects/PMC/summary) as a durable fallback. If no correct dashboard id is confirmed, remove the button's dead destination rather than leaving a broken link. Optionally refresh the 'Snapshot prepared Friday, September 18, 2026' stamp if a new edition is generated. Route this as a small edit task to the web-artifact builder (source-only change to index.html; do not hand-edit .space-build/)."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "Source audit of index.html: the only external href in the entire artifact is https://pianomanuel.atlassian.net/jira/dashboards/10000.",
+          "Four in-page anchors all resolve: sections id='snapshot', id='story', id='workbook', id='handoff' present in source and in render aria snapshot.",
+          "Fresh render audit: nav 200, no console errors, no broken assets, 9/9 interactive nodes reachable — page itself is healthy, so the complaint is isolated to outbound-link destination, not rendering."
+        ],
+        "summary": "The only plausible dead hyperlink in this artifact is the single outbound link, 'Open Jira dashboard' (https://pianomanuel.atlassian.net/jira/dashboards/10000). Id 10000 is a placeholder-style dashboard id; it almost certainly does not point at the current PMC build dashboard from the Oct 7-8 Build Proof, so clicking it lands on the wrong/missing dashboard. All in-page anchor links are verified functional (targets exist), and all other interactive controls are working JS buttons, not links."
+      },
+      "direct_observations": [
+        "The artifact's source is a single self-contained index.html (37,475 bytes) plus space.json; no server, database, or migrations — runtime is static, build succeeded, and both build manifests (.space-build and .space-build-cvm) have index.html as entrypoint with entrypoint_exists: true.",
+        "The freshest audit (2026-09-19T03-26-52Z) and the evidence render capture both show nav_status 200, ok: true, zero console errors, zero console warnings, zero broken assets, zero external fetch failures, and 9 interactive nodes with no unreachable controls on desktop or mobile.",
+        "The artifact contains exactly five hrefs: four in-page anchors (#snapshot, #story, #workbook, #handoff) and one external link (Open Jira dashboard -> https://pianomanuel.atlassian.net/jira/dashboards/10000, target _blank, rel noopener noreferrer).",
+        "All four anchor targets exist in the HTML: sections with id snapshot, story, workbook, and handoff. The chapter-nav anchor links are therefore functional.",
+        "The render capture's aria snapshot confirms all five links are exposed and reachable; the page screenshot shows the hero, nav, and CTAs rendering as designed on desktop and mobile (mobile layout verdict pass, 0px overflow).",
+        "The artifact is private (shared_publicly: false) and carries one stale datum worth noting: 'Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT' — a snapshot date 20 days old, though that is a data-freshness issue, not a broken link."
+      ],
+      "preservation_requirements": [
+        "Keep the artifact static and self-contained (single index.html, no server/data layer); do not add outbound calls or tracking.",
+        "Preserve all currently working interactions: Begin the briefing scroll, three workbook sheets + CSV downloads, owner-brief text download, copy-Jira-template, release-stage tabs.",
+        "Preserve the © 2026 Joseph Robert Manuel, IV. All rights reserved. footer line and the existing design tokens/color scheme.",
+        "Do not publish or share publicly — catalog shows shared_publicly: false and the page exposes operational state; any link replacement stays within the private artifact."
+      ],
+      "recommended_modification": "Replace the stale 'Open Jira dashboard' href (https://pianomanuel.atlassian.net/jira/dashboards/10000) with the real PMC build dashboard URL from the Oct 7-8 Build Proof (parent agent holds the correct dashboard id), or point it at the PMC project summary (https://pianomanuel.atlassian.net/jira/software/projects/PMC/summary) as a durable fallback. If no correct dashboard id is confirmed, remove the button's dead destination rather than leaving a broken link. Optionally refresh the 'Snapshot prepared Friday, September 18, 2026' stamp if a new edition is generated. Route this as a small edit task to the web-artifact builder (source-only change to index.html; do not hand-edit .space-build/).",
+      "source_derived_hypotheses": [
+        "H1 — The single external hyperlink (Jira dashboards/10000) is the 'dead' link Robert hit. Dashboard id 10000 is the generic Jira placeholder/default-dashboard id; after the Oct 7-8 Jira Build Proof created the real PMC dashboard, the intended destination is almost certainly a different dashboard id. Clicking it would land on a generic or 'dashboard does not exist' page rather than the PMC build dashboard. (Confidence: probable — derived from source URL being the only external href; actual resolution not directly observed.)",
+        "H2 — Robert's broader complaint ('hyperlinks are dead' across artifacts) may also include links he expected this page to carry that were never built in (e.g., GitHub repo links, Confluence pages) — the page has no outbound links besides the Jira dashboard, so there is no silent failure of many links here, only one."
+      ],
+      "summary": "ManuelOps Release Event renders cleanly and its in-page links are intact. The artifact contains exactly one external hyperlink — \"Open Jira dashboard\" pointing at dashboards/10000 — and that is the only candidate for the \"dead hyperlink\" complaint. All other interactive controls (begin-briefing scroll, CSV downloads, owner-brief download, copy-template) are JavaScript-driven buttons, not hyperlinks, and all work per audit. No rendering errors, no broken assets, no console failures.",
+      "unavailable_evidence": [
+        "Whether https://pianomanuel.atlassian.net/jira/dashboards/10000 currently resolves to an existing, intended dashboard — verifying requires an authenticated Jira session in a live browser, which this subagent cannot operate.",
+        "The correct replacement dashboard id for the Oct 7-8 PMC Build Proof dashboard — held by the parent agent's session, not verifiable from this artifact's evidence.",
+        "Whether Robert clicked this Jira link or some other artifact's links when he reported 'hyperlinks are dead' — user intent context beyond the verbatim request was not available."
+      ]
+    },
+    "inspection_id": "432c1b6e-0243-4ff3-a3e3-0f0aef5f7b9b",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "74f1add9-b642-4fb7-b5da-2bf30d8b4ef2",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "9918d9643ac12bf7116813aeec4499b859b26b689cffe6092cfce6c301a74a60"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "25fb8583eaa44dd85fe09fc93d419037d6ee6af97c8e157b3c7951d80dc8b8fc"
+        }
+      ],
+      "slug": "manuelops-release-event",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "6db516d3e15627f48ad9fe3812a1f07c620069563ab4239b5685f5f911bfb32f"
+    },
+    "space_slug": "manuelops-release-event",
+    "status": "success",
+    "summary": "ManuelOps Release Event renders cleanly and its in-page links are intact. The artifact contains exactly one external hyperlink — \"Open Jira dashboard\" pointing at dashboards/10000 — and that is the only candidate for the \"dead hyperlink\" complaint. All other interactive controls (begin-briefing scroll, CSV downloads, owner-brief download, copy-template) are JavaScript-driven buttons, not hyperlinks, and all work per audit. No rendering errors, no broken assets, no console failures."
+  }
+}

@@ -1,0 +1,822 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/icon_pool_selection.json",
+      "size_bytes": 285
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/last_audit.json",
+      "size_bytes": 157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/probe-ui/session.json",
+      "size_bytes": 354
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/probe-ui/summary.json",
+      "size_bytes": 271
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/01-midnight-echoes.mp3",
+      "size_bytes": 4249573
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/08-the-green-room.mp3",
+      "size_bytes": 3339301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/09-the-practice-room.mp3",
+      "size_bytes": 3575653
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/10-the-encore.mp3",
+      "size_bytes": 3849637
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/11-the-anniversary.mp3",
+      "size_bytes": 2571301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/12-rain-on-the-windows.mp3",
+      "size_bytes": 4053157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/13-pinned.mp3",
+      "size_bytes": 2373157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/14-nylons-alert.mp3",
+      "size_bytes": 9161133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/assets/15-surrender-hours-chapter-one.mp3",
+      "size_bytes": 9323173
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/index.html",
+      "size_bytes": 126183
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/01-midnight-echoes.mp3",
+      "size_bytes": 4249573
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/08-the-green-room.mp3",
+      "size_bytes": 3339301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/09-the-practice-room.mp3",
+      "size_bytes": 3575653
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/10-the-encore.mp3",
+      "size_bytes": 3849637
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/11-the-anniversary.mp3",
+      "size_bytes": 2571301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/12-rain-on-the-windows.mp3",
+      "size_bytes": 4053157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/13-pinned.mp3",
+      "size_bytes": 2373157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/14-nylons-alert.mp3",
+      "size_bytes": 9161133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/assets/15-surrender-hours-chapter-one.mp3",
+      "size_bytes": 9323173
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/index.html",
+      "size_bytes": 80056
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/01-midnight-echoes.mp3",
+      "size_bytes": 4249573
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/08-the-green-room.mp3",
+      "size_bytes": 3339301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/09-the-practice-room.mp3",
+      "size_bytes": 3575653
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/10-the-encore.mp3",
+      "size_bytes": 3849637
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/11-the-anniversary.mp3",
+      "size_bytes": 2571301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/12-rain-on-the-windows.mp3",
+      "size_bytes": 4053157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/13-pinned.mp3",
+      "size_bytes": 2373157
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/14-nylons-alert.mp3",
+      "size_bytes": 9161133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets/15-surrender-hours-chapter-one.mp3",
+      "size_bytes": 9323173
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-27-58Z-235211727/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-27-58Z-235211727/report.json",
+      "size_bytes": 4314
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-27-58Z-235211727/screenshot-full.png",
+      "size_bytes": 140271
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-27-58Z-235211727/screenshot-mobile.png",
+      "size_bytes": 270769
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-27-58Z-235211727/screenshot.png",
+      "size_bytes": 144031
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/act-001.png",
+      "size_bytes": 142268
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/act-002.png",
+      "size_bytes": 160797
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/observe-001.png",
+      "size_bytes": 142189
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/observe-002.png",
+      "size_bytes": 198595
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/observe-003.png",
+      "size_bytes": 192704
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/probe-network.json",
+      "size_bytes": 695
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/report.json",
+      "size_bytes": 4308
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/screenshot-full.png",
+      "size_bytes": 140271
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/screenshot-mobile.png",
+      "size_bytes": 295912
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-28-53Z-639175616/screenshot.png",
+      "size_bytes": 140269
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-001.png",
+      "size_bytes": 142070
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-002.png",
+      "size_bytes": 150736
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-003.png",
+      "size_bytes": 76351
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-004.png",
+      "size_bytes": 77473
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-005.png",
+      "size_bytes": 77546
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-006.png",
+      "size_bytes": 77110
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-007.png",
+      "size_bytes": 85328
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-008.png",
+      "size_bytes": 77054
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-009.png",
+      "size_bytes": 77489
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-010.png",
+      "size_bytes": 77213
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-011.png",
+      "size_bytes": 80461
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-012.png",
+      "size_bytes": 248518
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-013.png",
+      "size_bytes": 242290
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/act-014.png",
+      "size_bytes": 145189
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/observe-001.png",
+      "size_bytes": 185636
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/observe-002.png",
+      "size_bytes": 76351
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/observe-003.png",
+      "size_bytes": 80200
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/observe-004.png",
+      "size_bytes": 235370
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/observe-005.png",
+      "size_bytes": 245493
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/observe-006.png",
+      "size_bytes": 186298
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/probe-network.json",
+      "size_bytes": 695
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/report.json",
+      "size_bytes": 4322
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/screenshot-full.png",
+      "size_bytes": 140271
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/screenshot-mobile.png",
+      "size_bytes": 295912
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-31-01Z-465621756/screenshot.png",
+      "size_bytes": 140269
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-001.png",
+      "size_bytes": 142420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-002.png",
+      "size_bytes": 160964
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-003.png",
+      "size_bytes": 93976
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-004.png",
+      "size_bytes": 77047
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-005.png",
+      "size_bytes": 77726
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-006.png",
+      "size_bytes": 77208
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-007.png",
+      "size_bytes": 80438
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-008.png",
+      "size_bytes": 246472
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-009.png",
+      "size_bytes": 246280
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/act-010.png",
+      "size_bytes": 149028
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-001.png",
+      "size_bytes": 140271
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-002.png",
+      "size_bytes": 142189
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-003.png",
+      "size_bytes": 198595
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-004.png",
+      "size_bytes": 186913
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-005.png",
+      "size_bytes": 76351
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-006.png",
+      "size_bytes": 80438
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-007.png",
+      "size_bytes": 236999
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-008.png",
+      "size_bytes": 246958
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-009.png",
+      "size_bytes": 247084
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-010.png",
+      "size_bytes": 247101
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-011.png",
+      "size_bytes": 247013
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-012.png",
+      "size_bytes": 247002
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-013.png",
+      "size_bytes": 148013
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/observe-014.png",
+      "size_bytes": 148013
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/probe-network.json",
+      "size_bytes": 695
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/report.json",
+      "size_bytes": 4301
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/screenshot-full.png",
+      "size_bytes": 140271
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/screenshot-mobile.png",
+      "size_bytes": 295912
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T19-46-38Z-260966947/screenshot.png",
+      "size_bytes": 140269
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/act-001.png",
+      "size_bytes": 172444
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/act-002.png",
+      "size_bytes": 180219
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/act-003.png",
+      "size_bytes": 198940
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/act-004.png",
+      "size_bytes": 236218
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/act-005.png",
+      "size_bytes": 157097
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/act-006.png",
+      "size_bytes": 228569
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-001.png",
+      "size_bytes": 153747
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-002.png",
+      "size_bytes": 208279
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-003.png",
+      "size_bytes": 231847
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-004.png",
+      "size_bytes": 213560
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-005.png",
+      "size_bytes": 204990
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-006.png",
+      "size_bytes": 188380
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/observe-007.png",
+      "size_bytes": 211060
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/probe-network.json",
+      "size_bytes": 695
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/report.json",
+      "size_bytes": 4399
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/screenshot-full.png",
+      "size_bytes": 140277
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/screenshot-mobile.png",
+      "size_bytes": 325719
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits/2026-10-19T20-00-04Z-846467428/screenshot.png",
+      "size_bytes": 140274
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/index.html",
+      "size_bytes": 80056
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/space.json",
+      "size_bytes": 163
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/drizzle"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/bridge-login-flow/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "61e4d98f-2c3e-40fb-be93-270beada6d57",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "702bf7f0-76d7-4729-a463-55fecdeb551b",
+  "render_capture": {
+    "aria_snapshot": "- banner:\n  - button \"Ship's Menu\"\n  - text: EPIC PMC-644 · PROJECT IMPORT & POPULATE\n- navigation \"Flow progress\": 1 Login 2 The Bridge 3 Secret Room 4 Collection\n- text: ◆ ◆ ◆\n- heading \"NIMITZ FURY\" [level=1]\n- text: Bridge Access\n- separator\n- paragraph: “Nice to see you, Robert. We are one.”\n- text: Captain's callsign\n- textbox \"Captain's callsign\": Captain Robert Manuel\n- text: Login\n- textbox \"Login\": pianomanuel@gmail.com\n- button \"Board the Bridge\"\n- text: or continue with\n- button \"Google\"\n- button \"Apple\"\n- status\n- paragraph: Single sign-on only — no password kept on this ship.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "021f48b2-da3d-41bc-ad0a-b7bef526597c",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 1258.5291519999998,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 6820.405058,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 9074.004638,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M5kng.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/spectral/v15/rnCt-xNNww_2s0amA9M8onrmTA.woff2"
+      },
+      {
+        "headers": {
+          "referer": "https://fonts.googleapis.com/"
+        },
+        "method": "GET",
+        "resource_type": "font",
+        "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 6,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 6632.667851,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/702bf7f0-76d7-4729-a463-55fecdeb551b/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2804,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2900,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 10062,
+        "bytes_up": 8748,
+        "connects": 4,
+        "host": "fonts.googleapis.com",
+        "port": 443
+      },
+      {
+        "bytes_down": 182593,
+        "bytes_up": 29920,
+        "connects": 14,
+        "host": "fonts.gstatic.com",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-ecb8fa6f-80d8-4043-aae9-58eb84020be1/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/702bf7f0-76d7-4729-a463-55fecdeb551b/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/702bf7f0-76d7-4729-a463-55fecdeb551b/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/702bf7f0-76d7-4729-a463-55fecdeb551b/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "bridge-login-flow",
+  "snapshot": {
+    "current_build_id": "61e4d98f-2c3e-40fb-be93-270beada6d57",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "15ebbe137eab63aa7c36ad62e5cff9b92e9e26206813c5aa98f709c62b788995"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "e95dfca9859827f0e1a57afe82c4f6ca777cdaaf7ad3e8216e8618c7795c7351"
+      }
+    ],
+    "slug": "bridge-login-flow",
+    "source_files": [
+      "assets/01-midnight-echoes.mp3",
+      "assets/08-the-green-room.mp3",
+      "assets/09-the-practice-room.mp3",
+      "assets/10-the-encore.mp3",
+      "assets/11-the-anniversary.mp3",
+      "assets/12-rain-on-the-windows.mp3",
+      "assets/13-pinned.mp3",
+      "assets/14-nylons-alert.mp3",
+      "assets/15-surrender-hours-chapter-one.mp3",
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "529f0e706ad94a383c96e26d14ce50743bf19afe5a79a8b48e7237f46b2b8f07"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

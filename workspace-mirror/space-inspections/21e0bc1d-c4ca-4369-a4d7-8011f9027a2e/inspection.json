@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "inspection_id": "21e0bc1d-c4ca-4369-a4d7-8011f9027a2e",
+  "slug": "emergency-break-glass-button",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512001049,
+  "inspector_agent_id": "13e1832c-5ef2-4f70-b554-e35a95d3a639",
+  "inspector_message_id": "319125eb-fb88-4b8e-8f12-390889a55607",
+  "snapshot": {
+    "slug": "emergency-break-glass-button",
+    "current_build_id": "1f0f0ab1-288e-4975-95c3-b397138233c6",
+    "source_tree_fingerprint": "f6a8733ff90e1681ecbcda73628e9ddc6fe4e9aa0144c96511fe20a924efb6bb",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "aaf9df61c30b557bf30e76f5e650d0c51e7b8ad74e7d300024942fd2e02aecf6",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "d4b971c3965dedc8bef432f60ae431da2e417f7e408572182248db54ba4d224b",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/21e0bc1d-c4ca-4369-a4d7-8011f9027a2e/evidence.json",
+  "diagnosis": {
+    "summary": "Emergency Break-Glass Button: no fault found. The artifact is a healthy static page with zero http/https hyperlinks — all its links are tel:/sms: device-dialer links that cannot 404. The 'dead hyperlinks' complaint cannot originate here.",
+    "direct_observations": [
+      "Artifact is a static single-file page: index.html (25,252 bytes) + space.json; construction_status succeeded; shared_publicly false (private to Robert).",
+      "Complete link inventory from source: favicon data: URI; Google Fonts @import stylesheet; six responder links (tel:911, tel:988, tel:+14122625000, tel:+14122621700, tel:+14127872000, tel:+18002221222); overlay links (tel:988, sms:988, tel:+14122625000, tel:911); one dynamically created blob: URL for the downloadable note. No http/https hyperlinks.",
+      "Today's render capture shows a healthy page: HTTP 200, zero console errors or warnings, zero broken assets, zero unreachable controls, fonts loaded, mobile layout pass.",
+      "The .space-build-cvm bundle is the same source wrapped by a __tunnel security layer (setAttr/setUrlProp); it adds no new links.",
+      "The page already discloses dialer behavior in its footer: 'This page can open your phone's dialer; it does not place a call by itself.'"
+    ],
+    "source_derived_hypotheses": [
+      "Robert may have clicked a tel: link on a desktop/Mac with no registered dialer handler — the browser does nothing visible, which reads as a 'dead' link even though the markup is correct.",
+      "The request said 'update ALL artifacts' — the dead hyperlinks are likely in a different artifact that contains real http/https links; this artifact was inspected as part of the batch, not because its links fail."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "No dead hyperlinks exist in this artifact. It is a self-contained static page whose only links are tel:/sms: device-dialer links (which cannot 404) plus a Google Fonts stylesheet that loads successfully. The 'hyperlinks are dead' complaint does not originate here — it likely refers to another artifact in the batch or to tel: links being clicked on a desktop with no phone handler.",
+      "evidence": [
+        "Full source read of index.html (603 lines): every navigational link is tel: or sms: — tel:911, tel:988, tel:+14122625000, tel:+14122621700, tel:+14127872000, tel:+18002221222, sms:988. Zero http/https hyperlinks exist in the artifact, so there is no web link that can be dead.",
+        "Latest render capture (Oct 8, 2026): nav_status 200, console_errors [], console_warnings [], broken_assets [], unreachable_controls {desktop: [], mobile: []}, images verdict pass, mobile layout pass; Google Fonts fetched successfully (external_fetch_failures 0).",
+        "Sep 19 audit reports: fonts request flagged policy_denied by the audit sandbox egress lockdown; the same request succeeded in the Oct 8 capture — an environment restriction, not a dead link.",
+        "artifact.list_actions/web_artifacts.inspect_data not applicable: catalog has_server_actions=false, runtime static, data=null; no server actions or data layer exist."
+      ]
+    },
+    "unavailable_evidence": [
+      "Actual dialer behavior of tel:/sms: links cannot be exercised in audit environments; it depends on Robert's device and registered phone handler.",
+      "Responder phone numbers were not re-verified against live sources in this inspection (per the standing rule: never invent responder numbers; re-verify before live use). The trunk DB verification from Sep 18 stands.",
+      "No user-side repro of exactly what Robert clicked is available to confirm the perception hypothesis."
+    ],
+    "preservation_requirements": [
+      "Keep the artifact static and self-contained — no server, no data layer, no external dependencies beyond fonts.",
+      "Keep the tel:/sms: dialer links intact — they are the safety-critical function; never convert them to http: links or remove them.",
+      "Never change responder phone numbers without re-verifying against the emergency-responders trunk DB or official sources; do not invent numbers.",
+      "Keep the footer disclaimer about dialer behavior so users know the page opens the dialer but does not place calls itself.",
+      "Keep the artifact private/unshared — it is a personal emergency safety page."
+    ],
+    "recommended_modification": "No code change is required for this artifact — it works. If Robert's 'dead link' experience was clicking a tel: link on a desktop with no registered phone handler (nothing visibly happens), a builder could add a small inline 'opens your phone's dialer' label next to the responder links; the footer note already covers this. Otherwise close this inspection as no-fault-found and direct the dead-link remediation at the other artifacts in the batch, where http/https hyperlinks actually exist."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Full source read of index.html (603 lines): every navigational link is tel: or sms: — tel:911, tel:988, tel:+14122625000, tel:+14122621700, tel:+14127872000, tel:+18002221222, sms:988. Zero http/https hyperlinks exist in the artifact, so there is no web link that can be dead.",
+          "Latest render capture (Oct 8, 2026): nav_status 200, console_errors [], console_warnings [], broken_assets [], unreachable_controls {desktop: [], mobile: []}, images verdict pass, mobile layout pass; Google Fonts fetched successfully (external_fetch_failures 0).",
+          "Sep 19 audit reports: fonts request flagged policy_denied by the audit sandbox egress lockdown; the same request succeeded in the Oct 8 capture — an environment restriction, not a dead link.",
+          "artifact.list_actions/web_artifacts.inspect_data not applicable: catalog has_server_actions=false, runtime static, data=null; no server actions or data layer exist."
+        ],
+        "summary": "No dead hyperlinks exist in this artifact. It is a self-contained static page whose only links are tel:/sms: device-dialer links (which cannot 404) plus a Google Fonts stylesheet that loads successfully. The 'hyperlinks are dead' complaint does not originate here — it likely refers to another artifact in the batch or to tel: links being clicked on a desktop with no phone handler."
+      },
+      "direct_observations": [
+        "Artifact is a static single-file page: index.html (25,252 bytes) + space.json; construction_status succeeded; shared_publicly false (private to Robert).",
+        "Complete link inventory from source: favicon data: URI; Google Fonts @import stylesheet; six responder links (tel:911, tel:988, tel:+14122625000, tel:+14122621700, tel:+14127872000, tel:+18002221222); overlay links (tel:988, sms:988, tel:+14122625000, tel:911); one dynamically created blob: URL for the downloadable note. No http/https hyperlinks.",
+        "Today's render capture shows a healthy page: HTTP 200, zero console errors or warnings, zero broken assets, zero unreachable controls, fonts loaded, mobile layout pass.",
+        "The .space-build-cvm bundle is the same source wrapped by a __tunnel security layer (setAttr/setUrlProp); it adds no new links.",
+        "The page already discloses dialer behavior in its footer: 'This page can open your phone's dialer; it does not place a call by itself.'"
+      ],
+      "preservation_requirements": [
+        "Keep the artifact static and self-contained — no server, no data layer, no external dependencies beyond fonts.",
+        "Keep the tel:/sms: dialer links intact — they are the safety-critical function; never convert them to http: links or remove them.",
+        "Never change responder phone numbers without re-verifying against the emergency-responders trunk DB or official sources; do not invent numbers.",
+        "Keep the footer disclaimer about dialer behavior so users know the page opens the dialer but does not place calls itself.",
+        "Keep the artifact private/unshared — it is a personal emergency safety page."
+      ],
+      "recommended_modification": "No code change is required for this artifact — it works. If Robert's 'dead link' experience was clicking a tel: link on a desktop with no registered phone handler (nothing visibly happens), a builder could add a small inline 'opens your phone's dialer' label next to the responder links; the footer note already covers this. Otherwise close this inspection as no-fault-found and direct the dead-link remediation at the other artifacts in the batch, where http/https hyperlinks actually exist.",
+      "source_derived_hypotheses": [
+        "Robert may have clicked a tel: link on a desktop/Mac with no registered dialer handler — the browser does nothing visible, which reads as a 'dead' link even though the markup is correct.",
+        "The request said 'update ALL artifacts' — the dead hyperlinks are likely in a different artifact that contains real http/https links; this artifact was inspected as part of the batch, not because its links fail."
+      ],
+      "summary": "Emergency Break-Glass Button: no fault found. The artifact is a healthy static page with zero http/https hyperlinks — all its links are tel:/sms: device-dialer links that cannot 404. The 'dead hyperlinks' complaint cannot originate here.",
+      "unavailable_evidence": [
+        "Actual dialer behavior of tel:/sms: links cannot be exercised in audit environments; it depends on Robert's device and registered phone handler.",
+        "Responder phone numbers were not re-verified against live sources in this inspection (per the standing rule: never invent responder numbers; re-verify before live use). The trunk DB verification from Sep 18 stands.",
+        "No user-side repro of exactly what Robert clicked is available to confirm the perception hypothesis."
+      ]
+    },
+    "inspection_id": "21e0bc1d-c4ca-4369-a4d7-8011f9027a2e",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "1f0f0ab1-288e-4975-95c3-b397138233c6",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "aaf9df61c30b557bf30e76f5e650d0c51e7b8ad74e7d300024942fd2e02aecf6"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "d4b971c3965dedc8bef432f60ae431da2e417f7e408572182248db54ba4d224b"
+        }
+      ],
+      "slug": "emergency-break-glass-button",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "f6a8733ff90e1681ecbcda73628e9ddc6fe4e9aa0144c96511fe20a924efb6bb"
+    },
+    "space_slug": "emergency-break-glass-button",
+    "status": "success",
+    "summary": "Emergency Break-Glass Button: no fault found. The artifact is a healthy static page with zero http/https hyperlinks — all its links are tel:/sms: device-dialer links that cannot 404. The 'dead hyperlinks' complaint cannot originate here."
+  }
+}

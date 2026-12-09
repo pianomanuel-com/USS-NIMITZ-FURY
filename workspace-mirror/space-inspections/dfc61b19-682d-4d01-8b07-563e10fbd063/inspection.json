@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "inspection_id": "dfc61b19-682d-4d01-8b07-563e10fbd063",
+  "slug": "the-bridge",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512083600,
+  "inspector_agent_id": "2518efde-4c5b-4c5b-bf6d-d836f16a9343",
+  "inspector_message_id": "b0a8d64d-780d-4ef3-bf08-e15ced6c9048",
+  "snapshot": {
+    "slug": "the-bridge",
+    "current_build_id": "d04e6258-9d04-45f8-92ff-e4ddb7134a60",
+    "source_tree_fingerprint": "ed2a048893346c9c180cc9b034a35ffc88b2073a7a3353848b3a5064917178f9",
+    "source_files": [
+      "assets/sign-in-demo.html",
+      "assets/site-database-demo.html",
+      "assets/starship-voyage.html",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "fd5a97bd8a88a8941e3ed16689db87d1859557f78d25d07209c6b643bde40690",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "07b73faa09426469a59410ae8e122d045383aa5fccecca4e206c44c38ad5a236",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/dfc61b19-682d-4d01-8b07-563e10fbd063/evidence.json",
+  "diagnosis": {
+    "summary": "No dead hyperlinks were found in The Bridge. All six link affordances in the current source resolve to files present in both the source tree and the published bundle, and the served build renders clean (HTTP 200, zero console errors, zero broken assets). Robert's \"hyperlinks are dead\" report could not be reproduced for this artifact — the likely cause lies elsewhere (another artifact, share URLs, or popup blocking of the target=_blank station links). A genuine separate defect: the published build is stale — it still serves the pre-rename \"USS Phoenix Ascendant\" copy while the source tree carries the Sep 30 \"USS Surrender\" rename and the Dr. Val crew entries.",
+    "direct_observations": [
+      "Current source index.html contains exactly six link affordances: a SoundCloud anchor (https://soundcloud.com/pianomanuel, target=_blank), 'Review terms before sign-in' -> assets/sign-in-demo.html, an in-page anchor #promptDesk (matching id='promptDesk' exists in the DOM), three station cards -> assets/starship-voyage.html, assets/site-database-demo.html, assets/sign-in-demo.html (all target=_blank), and a JS window.open to the same SoundCloud URL on the MUSIC toggle.",
+      "All three asset files exist in the source tree AND in the published bundle: .space-build/assets/{sign-in-demo,site-database-demo,starship-voyage}.html are present, and the build manifest records asset_count: 3.",
+      "The Oct 8 render capture of the served build loaded with HTTP 200, 0 console errors, 0 console warnings, 0 broken assets; the aria snapshot shows every link present with its correct URL (SoundCloud URL, #promptDesk, all three assets/*.html paths).",
+      "The 'Return to the Bridge' backlink in assets/starship-voyage.html (href='../index.html') resolves correctly to the artifact root index when assets are served from the /assets/ subpath.",
+      "Served content does NOT match the current source: the served page's status rail and hero identity read 'USS Phoenix Ascendant' and the crew list has 5 entries, while the source on disk reads 'USS Surrender' with 6 crew entries (adds Ship's Counselor Dr. Val). The last build/audit is 2026-09-30 01:35 UTC; the Surrender rename happened later on Sep 30 — the published build predates the source edits.",
+      "The artifact is not shared publicly (catalog shared_publicly: false); the Google Fonts dependency loaded successfully in the live render capture, and the font-fetch failures seen in audits are an artifact of the audit environment's egress lockdown, not a link defect."
+    ],
+    "source_derived_hypotheses": [
+      "The 'dead hyperlinks' experience most likely originates outside this artifact's page content: a different artifact, stale share URLs, or the artifact's non-public share state — not broken hrefs in The Bridge.",
+      "The station links use target='_blank'. If Robert opened The Bridge inside a sandboxed viewer/iframe that blocks popups, those clicks would silently do nothing and appear 'dead' — consistent with his report while the markup itself is correct.",
+      "The stale published build (pre-rename 'USS Phoenix Ascendant' copy, missing Dr. Val) is a real defect but does not break links; it would still confuse Robert because it contradicts the ship name he set on Sep 30."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "No link defect exists in The Bridge's source, published bundle, or served render: every hyperlink target resolves and the page loads clean. The reported dead-link symptom is not reproducible from this artifact's evidence; plausible in-artifact contributors are popup-blocking of the target=_blank station links in a sandboxed viewer, or the user encountering a different artifact/share URL. Separately, the published build is stale relative to source (missing the USS Surrender rename and the Dr. Val crew entries), which warrants a rebuild.",
+      "evidence": [
+        "All href targets verified present in source tree and in .space-build/assets/ (asset_count: 3).",
+        "Oct 8 render capture: HTTP 200, 0 console errors, 0 broken assets, all links present in aria snapshot with correct URLs.",
+        "Served copy vs source copy diverge on 'USS Phoenix Ascendant' vs 'USS Surrender' and 5 vs 6 crew entries; last build 2026-09-30T01:35:32Z predates the Sep 30 rename."
+      ]
+    },
+    "unavailable_evidence": [
+      "Click-through verification of assets/*.html in the served environment — no audit ever navigated to the asset pages after clicking a station link.",
+      "Current liveness of https://soundcloud.com/pianomanuel — this session has no web-fetch tool; last verified live on Sep 29, 2026 per the user's memory record.",
+      "Behavior in Robert's actual client (his phone/Mac) — whether popups/new tabs are blocked where he viewed the artifact.",
+      "Which specific hyperlink Robert clicked when he said 'hyperlinks are dead' — his request was a blanket instruction across all artifacts, and this inspection covers only the-bridge."
+    ],
+    "preservation_requirements": [
+      "Keep the staged-demo disclosures ('Staged demo · Not published') and the mock sign-in terms gate — a fix must not wire real authentication, credentials, or network calls.",
+      "Keep permission-gated behavior: camera, microphone, and location stay off until the user asks; the Captain's prompt desk stays session-only with no data sent anywhere.",
+      "Keep staged data as-is (Jira 144-issue staged snapshot, site.db staged snapshot of 4 pages / 10 memories / 2 works) — do not invent or inject live data.",
+      "Keep the 'USS Surrender' ship name and the Dr. Val crew entries when rebuilding — do not revert to the stale 'Phoenix Ascendant' copy.",
+      "Per the artifact's own AGENTS.md: do not hand-edit anything under .space-build/; rebuild only through the web-artifact builder interface.",
+      "Keep the copyright line '© 2026 Joseph Robert Manuel. Piano Manuel™. All rights reserved. Never for sale.'"
+    ],
+    "recommended_modification": "Rebuild the-bridge through the web-artifact builder flow so the published build picks up the current source (the USS Surrender rename and the Dr. Val crew entries). As part of the rebuild, run a click-through link audit against the served build: open each station link, confirm HTTP 200 on each asset page, and confirm the voyage page's 'Return to the Bridge' backlink lands on the bridge index. Consider removing target=\"_blank\" from the three station links so the asset pages open in the same tab — that works inside sandboxed artifact viewers where popups may be blocked and removes the most plausible 'dead link' appearance. Re-verify https://soundcloud.com/pianomanuel is live before shipping."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "All href targets verified present in source tree and in .space-build/assets/ (asset_count: 3).",
+          "Oct 8 render capture: HTTP 200, 0 console errors, 0 broken assets, all links present in aria snapshot with correct URLs.",
+          "Served copy vs source copy diverge on 'USS Phoenix Ascendant' vs 'USS Surrender' and 5 vs 6 crew entries; last build 2026-09-30T01:35:32Z predates the Sep 30 rename."
+        ],
+        "summary": "No link defect exists in The Bridge's source, published bundle, or served render: every hyperlink target resolves and the page loads clean. The reported dead-link symptom is not reproducible from this artifact's evidence; plausible in-artifact contributors are popup-blocking of the target=_blank station links in a sandboxed viewer, or the user encountering a different artifact/share URL. Separately, the published build is stale relative to source (missing the USS Surrender rename and the Dr. Val crew entries), which warrants a rebuild."
+      },
+      "direct_observations": [
+        "Current source index.html contains exactly six link affordances: a SoundCloud anchor (https://soundcloud.com/pianomanuel, target=_blank), 'Review terms before sign-in' -> assets/sign-in-demo.html, an in-page anchor #promptDesk (matching id='promptDesk' exists in the DOM), three station cards -> assets/starship-voyage.html, assets/site-database-demo.html, assets/sign-in-demo.html (all target=_blank), and a JS window.open to the same SoundCloud URL on the MUSIC toggle.",
+        "All three asset files exist in the source tree AND in the published bundle: .space-build/assets/{sign-in-demo,site-database-demo,starship-voyage}.html are present, and the build manifest records asset_count: 3.",
+        "The Oct 8 render capture of the served build loaded with HTTP 200, 0 console errors, 0 console warnings, 0 broken assets; the aria snapshot shows every link present with its correct URL (SoundCloud URL, #promptDesk, all three assets/*.html paths).",
+        "The 'Return to the Bridge' backlink in assets/starship-voyage.html (href='../index.html') resolves correctly to the artifact root index when assets are served from the /assets/ subpath.",
+        "Served content does NOT match the current source: the served page's status rail and hero identity read 'USS Phoenix Ascendant' and the crew list has 5 entries, while the source on disk reads 'USS Surrender' with 6 crew entries (adds Ship's Counselor Dr. Val). The last build/audit is 2026-09-30 01:35 UTC; the Surrender rename happened later on Sep 30 — the published build predates the source edits.",
+        "The artifact is not shared publicly (catalog shared_publicly: false); the Google Fonts dependency loaded successfully in the live render capture, and the font-fetch failures seen in audits are an artifact of the audit environment's egress lockdown, not a link defect."
+      ],
+      "preservation_requirements": [
+        "Keep the staged-demo disclosures ('Staged demo · Not published') and the mock sign-in terms gate — a fix must not wire real authentication, credentials, or network calls.",
+        "Keep permission-gated behavior: camera, microphone, and location stay off until the user asks; the Captain's prompt desk stays session-only with no data sent anywhere.",
+        "Keep staged data as-is (Jira 144-issue staged snapshot, site.db staged snapshot of 4 pages / 10 memories / 2 works) — do not invent or inject live data.",
+        "Keep the 'USS Surrender' ship name and the Dr. Val crew entries when rebuilding — do not revert to the stale 'Phoenix Ascendant' copy.",
+        "Per the artifact's own AGENTS.md: do not hand-edit anything under .space-build/; rebuild only through the web-artifact builder interface.",
+        "Keep the copyright line '© 2026 Joseph Robert Manuel. Piano Manuel™. All rights reserved. Never for sale.'"
+      ],
+      "recommended_modification": "Rebuild the-bridge through the web-artifact builder flow so the published build picks up the current source (the USS Surrender rename and the Dr. Val crew entries). As part of the rebuild, run a click-through link audit against the served build: open each station link, confirm HTTP 200 on each asset page, and confirm the voyage page's 'Return to the Bridge' backlink lands on the bridge index. Consider removing target=\"_blank\" from the three station links so the asset pages open in the same tab — that works inside sandboxed artifact viewers where popups may be blocked and removes the most plausible 'dead link' appearance. Re-verify https://soundcloud.com/pianomanuel is live before shipping.",
+      "source_derived_hypotheses": [
+        "The 'dead hyperlinks' experience most likely originates outside this artifact's page content: a different artifact, stale share URLs, or the artifact's non-public share state — not broken hrefs in The Bridge.",
+        "The station links use target='_blank'. If Robert opened The Bridge inside a sandboxed viewer/iframe that blocks popups, those clicks would silently do nothing and appear 'dead' — consistent with his report while the markup itself is correct.",
+        "The stale published build (pre-rename 'USS Phoenix Ascendant' copy, missing Dr. Val) is a real defect but does not break links; it would still confuse Robert because it contradicts the ship name he set on Sep 30."
+      ],
+      "summary": "No dead hyperlinks were found in The Bridge. All six link affordances in the current source resolve to files present in both the source tree and the published bundle, and the served build renders clean (HTTP 200, zero console errors, zero broken assets). Robert's \"hyperlinks are dead\" report could not be reproduced for this artifact — the likely cause lies elsewhere (another artifact, share URLs, or popup blocking of the target=_blank station links). A genuine separate defect: the published build is stale — it still serves the pre-rename \"USS Phoenix Ascendant\" copy while the source tree carries the Sep 30 \"USS Surrender\" rename and the Dr. Val crew entries.",
+      "unavailable_evidence": [
+        "Click-through verification of assets/*.html in the served environment — no audit ever navigated to the asset pages after clicking a station link.",
+        "Current liveness of https://soundcloud.com/pianomanuel — this session has no web-fetch tool; last verified live on Sep 29, 2026 per the user's memory record.",
+        "Behavior in Robert's actual client (his phone/Mac) — whether popups/new tabs are blocked where he viewed the artifact.",
+        "Which specific hyperlink Robert clicked when he said 'hyperlinks are dead' — his request was a blanket instruction across all artifacts, and this inspection covers only the-bridge."
+      ]
+    },
+    "inspection_id": "dfc61b19-682d-4d01-8b07-563e10fbd063",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "d04e6258-9d04-45f8-92ff-e4ddb7134a60",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "fd5a97bd8a88a8941e3ed16689db87d1859557f78d25d07209c6b643bde40690"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "07b73faa09426469a59410ae8e122d045383aa5fccecca4e206c44c38ad5a236"
+        }
+      ],
+      "slug": "the-bridge",
+      "source_files": [
+        "assets/sign-in-demo.html",
+        "assets/site-database-demo.html",
+        "assets/starship-voyage.html",
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "ed2a048893346c9c180cc9b034a35ffc88b2073a7a3353848b3a5064917178f9"
+    },
+    "space_slug": "the-bridge",
+    "status": "success",
+    "summary": "No dead hyperlinks were found in The Bridge. All six link affordances in the current source resolve to files present in both the source tree and the published bundle, and the served build renders clean (HTTP 200, zero console errors, zero broken assets). Robert's \"hyperlinks are dead\" report could not be reproduced for this artifact — the likely cause lies elsewhere (another artifact, share URLs, or popup blocking of the target=_blank station links). A genuine separate defect: the published build is stale — it still serves the pre-rename \"USS Phoenix Ascendant\" copy while the source tree carries the Sep 30 \"USS Surrender\" rename and the Dr. Val crew entries."
+  }
+}

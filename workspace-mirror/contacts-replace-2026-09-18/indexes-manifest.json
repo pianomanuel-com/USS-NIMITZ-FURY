@@ -1,0 +1,15 @@
+{
+  "built_at_utc": "2026-09-18T21:47:09.669280+00:00",
+  "purpose": "Lookup indexes for the iPhone-master contacts replace (Outlook + Google)",
+  "stores": {
+    "iphone": 2638,
+    "google": 8,
+    "outlook": 0
+  },
+  "index_sizes": {
+    "by_email": 634,
+    "by_phone": 160,
+    "by_name": 2552
+  },
+  "cross_store_email_dupes": 0
+}

@@ -1,0 +1,44 @@
+{
+ "total": 1200,
+ "empty_title": 0,
+ "empty_id": 0,
+ "dup_titles_in_lpm": 0,
+ "dup_title_extra_rows": 0,
+ "dup_ids_in_lpm": 0,
+ "exact_overlap": 0,
+ "ci_only_overlap": 0,
+ "new_titles": 1200,
+ "categories": {
+  "Ingestion": 66,
+  "Normalization": 72,
+  "Deduplication": 68,
+  "Entity Resolution - Contacts": 56,
+  "Entity Resolution - Places": 70,
+  "Entity Resolution - Events": 62,
+  "Temporal Sequencing": 70,
+  "Aggregate Data Model": 38,
+  "Search & Retrieval": 72,
+  "Privacy & Consent": 62,
+  "Gmail Integration": 54,
+  "Contacts Integration": 70,
+  "Calendar Integration": 52,
+  "Drive Integration": 50,
+  "Letters & Final Letters": 50,
+  "Church / Organ Context": 48,
+  "Jira & Traceability": 40,
+  "Testing & Validation": 60,
+  "UI - App Retrievability": 68,
+  "Export & Backup": 72
+ },
+ "priorities": {
+  "Low": 42,
+  "High": 44,
+  "Medium": 1114
+ },
+ "lpm_sources": {
+  "Logical Progressive Memory Capture": 1200
+ },
+ "id_first": "US-0001",
+ "id_last": "US-1200",
+ "dec1_count": 1793
+}

@@ -1,0 +1,28 @@
+recovery test — mirror-three-2026-12-02T023656Z
+method: per leg, copy staged files to scratch, sha256 vs manifest, cmp vs original source
+  PASS leg1-onedrive/site-stories-2026-12-01.json (hash + byte-identical)
+  PASS leg1-onedrive/site-stories-2026-12-01.manifest.md (hash + byte-identical)
+  PASS leg1-onedrive/rooms-index-2026-11-27.md (hash + byte-identical)
+  PASS leg1-onedrive/backlog-swim-lanes-2026-11-27.md (hash + byte-identical)
+  PASS leg1-onedrive/combined-2026-11-26-v3.report.md (hash + byte-identical)
+  PASS leg1-onedrive/new-stories-2026-11-29.md (hash + byte-identical)
+  PASS leg1-onedrive/new-stories-batch2-2026-11-29.md (hash + byte-identical)
+leg_result: leg1-onedrive ok=7 bad=0
+  PASS leg2-googledocs/site-stories-2026-12-01.json (hash + byte-identical)
+  PASS leg2-googledocs/site-stories-2026-12-01.manifest.md (hash + byte-identical)
+  PASS leg2-googledocs/rooms-index-2026-11-27.md (hash + byte-identical)
+  PASS leg2-googledocs/backlog-swim-lanes-2026-11-27.md (hash + byte-identical)
+  PASS leg2-googledocs/combined-2026-11-26-v3.report.md (hash + byte-identical)
+  PASS leg2-googledocs/new-stories-2026-11-29.md (hash + byte-identical)
+  PASS leg2-googledocs/new-stories-batch2-2026-11-29.md (hash + byte-identical)
+leg_result: leg2-googledocs ok=7 bad=0
+  PASS leg3-gmail/site-stories-2026-12-01.json (hash + byte-identical)
+  PASS leg3-gmail/site-stories-2026-12-01.manifest.md (hash + byte-identical)
+  PASS leg3-gmail/rooms-index-2026-11-27.md (hash + byte-identical)
+  PASS leg3-gmail/backlog-swim-lanes-2026-11-27.md (hash + byte-identical)
+  PASS leg3-gmail/combined-2026-11-26-v3.report.md (hash + byte-identical)
+  PASS leg3-gmail/new-stories-2026-11-29.md (hash + byte-identical)
+  PASS leg3-gmail/new-stories-batch2-2026-11-29.md (hash + byte-identical)
+leg_result: leg3-gmail ok=7 bad=0
+  PASS leg1-onedrive/manifest.txt identical
+  PASS leg3-gmail/manifest.txt identical

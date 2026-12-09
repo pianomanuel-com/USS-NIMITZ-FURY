@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "inspection_id": "270f376b-1be5-4faf-97d4-e1f04d61fd47",
+  "slug": "uss-nimitz-fury-dev",
+  "verbatim_request": "Check the basic login and test all internal search servers and all encompassing data link to the home page and allow a ai to be the user facing input. Check-only: verify the Ship Door Login dialog (email + Captain's code fields, Apple/Google sign-in buttons, the two doors Ship and TTS Room) renders and responds without submitting any credentials; find and test every search function inside the site (Drive Index search, any ship search) with a real query; check every data link on the home page (Drive Index, Ship's Log, Crew, stories, TTS links) and report which work and which are broken. Do not change anything.",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1795815658458,
+  "inspector_agent_id": "0b450305-4876-4ee8-b273-8d7c6d0eb08a",
+  "inspector_message_id": "344429b0-b1a2-4094-a5ab-9d2aaec26704",
+  "snapshot": {
+    "slug": "uss-nimitz-fury-dev",
+    "current_build_id": "9735cacd-1019-4493-8b3f-687c1503e6b8",
+    "source_tree_fingerprint": "e280b193d18632cf2873981f1f68c55ffd979d8c7abe9eea7c725ea53f454f03",
+    "source_files": [
+      "assets/audio/USS-NIMITZ-FURY-01.mp3",
+      "assets/audio/USS-NIMITZ-FURY-02.mp3",
+      "assets/audio/USS-NIMITZ-FURY-03.mp3",
+      "assets/audio/USS-NIMITZ-FURY-04.mp3",
+      "assets/audio/USS-NIMITZ-FURY-05.mp3",
+      "assets/audio/USS-NIMITZ-FURY-06.mp3",
+      "assets/audio/USS-NIMITZ-FURY-07.mp3",
+      "assets/audio/USS-NIMITZ-FURY-08.mp3",
+      "assets/audio/USS-NIMITZ-FURY-09.mp3",
+      "assets/audio/USS-NIMITZ-FURY-10.mp3",
+      "assets/audio/USS-NIMITZ-FURY-11.mp3",
+      "assets/audio/USS-NIMITZ-FURY-12.mp3",
+      "assets/audio/USS-NIMITZ-FURY-13.mp3",
+      "assets/audio/USS-NIMITZ-FURY-14.mp3",
+      "assets/audio/USS-NIMITZ-FURY-15.mp3",
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "eea3f1de74fcd76c86c643135a805cd77734ff83b7ef181cc5e706189d9c27db",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "9e3de885816feac3c00c164a2c7aff8ab5b1c9173d0daf572d525e3e3a9ec645",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/270f376b-1be5-4faf-97d4-e1f04d61fd47/evidence.json",
+  "diagnosis": {
+    "summary": "Dev copy is a static three-page site (Home/Bridge/Listen) whose Ship Door Login renders and responds check-only, but it has no search function, no search server, no Apple/Google sign-in, no door choice, and no AI user-facing input. All home-page internal links are present in code and the capture rendered Home with HTTP 200 and no console errors; the two external TTS Room links share one muse.ai URL whose live availability was not tested in this origin-locked capture.",
+    "direct_observations": [
+      "Single-file static artifact: space.json runtime=static, entry=index.html; catalog has_server_actions=false; artifact.list_actions failed as client-only (no server actions); inspect_data found no app.db/data layer.",
+      "Render capture: nav_status 200, ok=true, 0 console errors/warnings, 0 broken assets, mobile overflow 0px, 5 interactive nodes on Home, no unreachable controls.",
+      "Ship Door Login exists in source: hidden #loginOverlay with role=dialog, title 'Ship — Door Login', note 'You came in through the Ship door. One key opens both doors — the Ship and the TTS Room.', email input (type=email, placeholder you@example.com) and Captain's code input (type=password), Sign in submit + Cancel buttons. Opened only by the Bridge-menu Login button ([data-open-login]); closes via Cancel, clicking the overlay backdrop, or Escape, and focuses the email field on open.",
+      "Login submit handler calls preventDefault, validates empty email/code with an inline message, and otherwise only sets the message 'Check only — this page doesn't send or store sign-ins. On the live ship, this key is verified before the door opens.' No fetch/XHR/auth endpoint, storage, or credential submission exists in the file; no credentials were submitted in this inspection.",
+      "No Apple or Google sign-in button exists anywhere in index.html — no 'Sign in with Apple/Google' control, OAuth handler, or provider link. No separate Ship vs TTS Room door selector exists either; the two doors are mentioned only in the dialog's explanatory sentence.",
+      "No search function exists: no <input type=search>, search box, filter, query handler, or search endpoint in index.html, and no server action or database to query. The Drive Index is a static 4-item list (Audiobooks, Stories, Records, Roster) with no search/filter control. Therefore no real search query could be run against any internal search server — there is none to test.",
+      "No AI user-facing input exists: no chat box, textarea, prompt field, AI endpoint, fetch call, or server action in the artifact. 'Eve here — First Officer...' on Home is static welcome copy, not an interactive AI input.",
+      "Home-page internal navigation is present in code: Home buttons 'Go to the Bridge' and 'Listen' use data-goto=bridge/listen; showPage() toggles .page.active and aria-current. Ship's Log is an inline Home section (#ship-log, 'Ship's Log — Stardate 146026.11.17', Ship's Counselor: Jim Radant), not an outbound link. Bridge menu provides in-page jumps to Crew (#bridge-crew, 6 roles) and Drive Index (#drive-index) and a Home+scroll jump to Ship's Log; Drive Index Audiobooks->Listen, Records->Ship's Log, Roster->Crew are internal buttons.",
+      "TTS/stories links: exactly two external links, both to the same URL https://muse.ai/s/tts-room-vxv6eixpfxi5xjxx/qXHRAi3IQTZgczsZnZTiDuf0JsU0p_NZ3Wa0li9pZpE (Bridge menu 'TTS Room' and Drive Index 'Stories' -> 'TTS Room'), both target=_blank rel=noopener. No other home-page data links exist; there is no separate stories page or link in this artifact.",
+      "Listen player data is present locally: 15 MP3 files under assets/audio/ (USS-NIMITZ-FURY-01.mp3 through -15.mp3, ~7-9 MB each) wired to TRACKS in script with manual play/pause/next/prev/seek and no autoplay."
+    ],
+    "source_derived_hypotheses": [
+      "The login dialog appears intentionally check-only by design (its own message says the live ship verifies the key), so the missing authentication is a scope gap, not a broken submit — the dialog code itself is complete for its stated check-only purpose.",
+      "The requested Apple/Google buttons and two-door choice were likely expected from the prod/live-ship design or a later build, not from this dev copy: this file contains no trace of them, so they were never implemented here rather than removed or broken by a regression.",
+      "The two identical TTS Room links are a deliberate handoff to the already-published TTS Room (per the parent build note), not a duplicated/broken link — but that also means stories/TTS content is not searchable or hosted inside this artifact."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "The artifact is a static, check-only dev mirror with no backend: login is a non-submitting dialog, and search, Apple/Google sign-in, door selection, and AI input were never implemented in this copy, so they cannot pass a functional test. Internal home-page navigation is wired in code; external TTS availability is the only link status left unproven.",
+      "evidence": [
+        "Exhaustive read of the sole source file index.html (37,558 bytes): login dialog, its preventDefault check-only submit handler, and absence of any search input/handler, Apple/Google control, door selector, AI input, fetch, or auth endpoint.",
+        "space.json runtime=static and catalog has_server_actions=false; artifact.list_actions returned client-only/no server actions and inspect_data found no database, confirming no search server or data layer exists to test.",
+        "Render capture for this build: HTTP 200, no console errors, no broken assets, Home aria snapshot shows only Home/Bridge/Listen buttons plus Go to the Bridge/Listen."
+      ]
+    },
+    "unavailable_evidence": [
+      "Live-browser interaction was not performed in this subagent (no live browser available): dialog open/close, page switching, and track playback were verified from source handlers and the prior build/audit capture only, not by clicking in a live browser.",
+      "Live availability of the external TTS Room URL https://muse.ai/s/tts-room-vxv6eixpfxi5xjxx/qXHRAi3IQTZgczsZnZTiDuf0JsU0p_NZ3Wa0li9pZpE was not tested — the capture was origin-locked/egress-locked (external_requests=0) and its unavailable-evidence note states off-origin availability was not tested, so that link is 'href present and well-formed' only, not 'confirmed working live'.",
+      "No server logs, auth provider configuration, or prod/live-ship implementation were in the evidence bundle to compare against; whether Apple/Google and the two-door flow exist on prod could not be checked here.",
+      "No isolated database existed (inspect_data: no app.db), so no Drive Index / log / crew rows could be queried independently of the static HTML."
+    ],
+    "preservation_requirements": [
+      "Preserve the check-only login behaviour: do not wire the dev dialog to submit or store real credentials, and keep its 'doesn't send or store sign-ins' message until a real verified auth flow is built.",
+      "Preserve the DEV markings (top DEV banner, DEV tag, 'Development copy' footer/title) so this copy cannot be mistaken for the live ship, and do not touch prod.",
+      "Preserve the existing working behaviour: three-page Home/Bridge/Listen navigation, inline Ship's Log, Crew roster, Drive Index internal jumps, and the 15 local MP3 tracks with manual-only playback (no autoplay).",
+      "Preserve the two existing TTS Room hrefs exactly as written; do not reconstruct or shorten the muse.ai URL."
+    ],
+    "recommended_modification": "Add, as one scoped build, the three missing user-facing capabilities behind the existing UI rather than faking them in the dialog: (1) a real client-side search box over the Drive Index, Ship's Log text, Crew roster, and 15 track titles (with a visible 'no results' state), since there is no server/database to host a search server; (2) a genuine login path — Apple/Google sign-in buttons plus an explicit Ship vs TTS Room door choice, wired to a server action that verifies the Captain's code/email off-page, replacing the check-only message only when verification actually happens; and (3) an AI input (Eve chat/prompt field) backed by a server action, or explicitly mark the dev copy as 'no AI input yet' if that is out of scope. Until then, report the login as check-only and search/AI as not implemented, and have a live-browser pass click the TTS Room link to confirm it opens."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Exhaustive read of the sole source file index.html (37,558 bytes): login dialog, its preventDefault check-only submit handler, and absence of any search input/handler, Apple/Google control, door selector, AI input, fetch, or auth endpoint.",
+          "space.json runtime=static and catalog has_server_actions=false; artifact.list_actions returned client-only/no server actions and inspect_data found no database, confirming no search server or data layer exists to test.",
+          "Render capture for this build: HTTP 200, no console errors, no broken assets, Home aria snapshot shows only Home/Bridge/Listen buttons plus Go to the Bridge/Listen."
+        ],
+        "summary": "The artifact is a static, check-only dev mirror with no backend: login is a non-submitting dialog, and search, Apple/Google sign-in, door selection, and AI input were never implemented in this copy, so they cannot pass a functional test. Internal home-page navigation is wired in code; external TTS availability is the only link status left unproven."
+      },
+      "direct_observations": [
+        "Single-file static artifact: space.json runtime=static, entry=index.html; catalog has_server_actions=false; artifact.list_actions failed as client-only (no server actions); inspect_data found no app.db/data layer.",
+        "Render capture: nav_status 200, ok=true, 0 console errors/warnings, 0 broken assets, mobile overflow 0px, 5 interactive nodes on Home, no unreachable controls.",
+        "Ship Door Login exists in source: hidden #loginOverlay with role=dialog, title 'Ship — Door Login', note 'You came in through the Ship door. One key opens both doors — the Ship and the TTS Room.', email input (type=email, placeholder you@example.com) and Captain's code input (type=password), Sign in submit + Cancel buttons. Opened only by the Bridge-menu Login button ([data-open-login]); closes via Cancel, clicking the overlay backdrop, or Escape, and focuses the email field on open.",
+        "Login submit handler calls preventDefault, validates empty email/code with an inline message, and otherwise only sets the message 'Check only — this page doesn't send or store sign-ins. On the live ship, this key is verified before the door opens.' No fetch/XHR/auth endpoint, storage, or credential submission exists in the file; no credentials were submitted in this inspection.",
+        "No Apple or Google sign-in button exists anywhere in index.html — no 'Sign in with Apple/Google' control, OAuth handler, or provider link. No separate Ship vs TTS Room door selector exists either; the two doors are mentioned only in the dialog's explanatory sentence.",
+        "No search function exists: no <input type=search>, search box, filter, query handler, or search endpoint in index.html, and no server action or database to query. The Drive Index is a static 4-item list (Audiobooks, Stories, Records, Roster) with no search/filter control. Therefore no real search query could be run against any internal search server — there is none to test.",
+        "No AI user-facing input exists: no chat box, textarea, prompt field, AI endpoint, fetch call, or server action in the artifact. 'Eve here — First Officer...' on Home is static welcome copy, not an interactive AI input.",
+        "Home-page internal navigation is present in code: Home buttons 'Go to the Bridge' and 'Listen' use data-goto=bridge/listen; showPage() toggles .page.active and aria-current. Ship's Log is an inline Home section (#ship-log, 'Ship's Log — Stardate 146026.11.17', Ship's Counselor: Jim Radant), not an outbound link. Bridge menu provides in-page jumps to Crew (#bridge-crew, 6 roles) and Drive Index (#drive-index) and a Home+scroll jump to Ship's Log; Drive Index Audiobooks->Listen, Records->Ship's Log, Roster->Crew are internal buttons.",
+        "TTS/stories links: exactly two external links, both to the same URL https://muse.ai/s/tts-room-vxv6eixpfxi5xjxx/qXHRAi3IQTZgczsZnZTiDuf0JsU0p_NZ3Wa0li9pZpE (Bridge menu 'TTS Room' and Drive Index 'Stories' -> 'TTS Room'), both target=_blank rel=noopener. No other home-page data links exist; there is no separate stories page or link in this artifact.",
+        "Listen player data is present locally: 15 MP3 files under assets/audio/ (USS-NIMITZ-FURY-01.mp3 through -15.mp3, ~7-9 MB each) wired to TRACKS in script with manual play/pause/next/prev/seek and no autoplay."
+      ],
+      "preservation_requirements": [
+        "Preserve the check-only login behaviour: do not wire the dev dialog to submit or store real credentials, and keep its 'doesn't send or store sign-ins' message until a real verified auth flow is built.",
+        "Preserve the DEV markings (top DEV banner, DEV tag, 'Development copy' footer/title) so this copy cannot be mistaken for the live ship, and do not touch prod.",
+        "Preserve the existing working behaviour: three-page Home/Bridge/Listen navigation, inline Ship's Log, Crew roster, Drive Index internal jumps, and the 15 local MP3 tracks with manual-only playback (no autoplay).",
+        "Preserve the two existing TTS Room hrefs exactly as written; do not reconstruct or shorten the muse.ai URL."
+      ],
+      "recommended_modification": "Add, as one scoped build, the three missing user-facing capabilities behind the existing UI rather than faking them in the dialog: (1) a real client-side search box over the Drive Index, Ship's Log text, Crew roster, and 15 track titles (with a visible 'no results' state), since there is no server/database to host a search server; (2) a genuine login path — Apple/Google sign-in buttons plus an explicit Ship vs TTS Room door choice, wired to a server action that verifies the Captain's code/email off-page, replacing the check-only message only when verification actually happens; and (3) an AI input (Eve chat/prompt field) backed by a server action, or explicitly mark the dev copy as 'no AI input yet' if that is out of scope. Until then, report the login as check-only and search/AI as not implemented, and have a live-browser pass click the TTS Room link to confirm it opens.",
+      "source_derived_hypotheses": [
+        "The login dialog appears intentionally check-only by design (its own message says the live ship verifies the key), so the missing authentication is a scope gap, not a broken submit — the dialog code itself is complete for its stated check-only purpose.",
+        "The requested Apple/Google buttons and two-door choice were likely expected from the prod/live-ship design or a later build, not from this dev copy: this file contains no trace of them, so they were never implemented here rather than removed or broken by a regression.",
+        "The two identical TTS Room links are a deliberate handoff to the already-published TTS Room (per the parent build note), not a duplicated/broken link — but that also means stories/TTS content is not searchable or hosted inside this artifact."
+      ],
+      "summary": "Dev copy is a static three-page site (Home/Bridge/Listen) whose Ship Door Login renders and responds check-only, but it has no search function, no search server, no Apple/Google sign-in, no door choice, and no AI user-facing input. All home-page internal links are present in code and the capture rendered Home with HTTP 200 and no console errors; the two external TTS Room links share one muse.ai URL whose live availability was not tested in this origin-locked capture.",
+      "unavailable_evidence": [
+        "Live-browser interaction was not performed in this subagent (no live browser available): dialog open/close, page switching, and track playback were verified from source handlers and the prior build/audit capture only, not by clicking in a live browser.",
+        "Live availability of the external TTS Room URL https://muse.ai/s/tts-room-vxv6eixpfxi5xjxx/qXHRAi3IQTZgczsZnZTiDuf0JsU0p_NZ3Wa0li9pZpE was not tested — the capture was origin-locked/egress-locked (external_requests=0) and its unavailable-evidence note states off-origin availability was not tested, so that link is 'href present and well-formed' only, not 'confirmed working live'.",
+        "No server logs, auth provider configuration, or prod/live-ship implementation were in the evidence bundle to compare against; whether Apple/Google and the two-door flow exist on prod could not be checked here.",
+        "No isolated database existed (inspect_data: no app.db), so no Drive Index / log / crew rows could be queried independently of the static HTML."
+      ]
+    },
+    "inspection_id": "270f376b-1be5-4faf-97d4-e1f04d61fd47",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "9735cacd-1019-4493-8b3f-687c1503e6b8",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "eea3f1de74fcd76c86c643135a805cd77734ff83b7ef181cc5e706189d9c27db"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "9e3de885816feac3c00c164a2c7aff8ab5b1c9173d0daf572d525e3e3a9ec645"
+        }
+      ],
+      "slug": "uss-nimitz-fury-dev",
+      "source_files": [
+        "assets/audio/USS-NIMITZ-FURY-01.mp3",
+        "assets/audio/USS-NIMITZ-FURY-02.mp3",
+        "assets/audio/USS-NIMITZ-FURY-03.mp3",
+        "assets/audio/USS-NIMITZ-FURY-04.mp3",
+        "assets/audio/USS-NIMITZ-FURY-05.mp3",
+        "assets/audio/USS-NIMITZ-FURY-06.mp3",
+        "assets/audio/USS-NIMITZ-FURY-07.mp3",
+        "assets/audio/USS-NIMITZ-FURY-08.mp3",
+        "assets/audio/USS-NIMITZ-FURY-09.mp3",
+        "assets/audio/USS-NIMITZ-FURY-10.mp3",
+        "assets/audio/USS-NIMITZ-FURY-11.mp3",
+        "assets/audio/USS-NIMITZ-FURY-12.mp3",
+        "assets/audio/USS-NIMITZ-FURY-13.mp3",
+        "assets/audio/USS-NIMITZ-FURY-14.mp3",
+        "assets/audio/USS-NIMITZ-FURY-15.mp3",
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "e280b193d18632cf2873981f1f68c55ffd979d8c7abe9eea7c725ea53f454f03"
+    },
+    "space_slug": "uss-nimitz-fury-dev",
+    "status": "success",
+    "summary": "Dev copy is a static three-page site (Home/Bridge/Listen) whose Ship Door Login renders and responds check-only, but it has no search function, no search server, no Apple/Google sign-in, no door choice, and no AI user-facing input. All home-page internal links are present in code and the capture rendered Home with HTTP 200 and no console errors; the two external TTS Room links share one muse.ai URL whose live availability was not tested in this origin-locked capture."
+  }
+}

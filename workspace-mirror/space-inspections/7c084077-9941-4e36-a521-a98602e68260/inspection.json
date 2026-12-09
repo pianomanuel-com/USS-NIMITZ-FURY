@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "inspection_id": "7c084077-9941-4e36-a521-a98602e68260",
+  "slug": "amble",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791511957797,
+  "inspector_agent_id": "b4535c55-948d-4b80-a6f7-01bbdaebedbd",
+  "inspector_message_id": "f9b0bd7b-43e3-4af9-b543-9dc76a3d431d",
+  "snapshot": {
+    "slug": "amble",
+    "current_build_id": "2dce2b06-8e28-444a-a3ef-edc4565afb70",
+    "source_tree_fingerprint": "c7288532512d3433c3c870ee2bae2ebd08c9c0793c6eca8a3078fae509180b51",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_create_amble_road.sql",
+      "drizzle/0003_remove_fabricated_self_memories.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "085daef8444b0ff57c14b0ee7b9e0e344a4a9c05654cdd2cdcce76542148ac29",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "f8745cee53514c88cab0c099183f89132ab38e9fc7b428e4d628ad6579670eeb",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/7c084077-9941-4e36-a521-a98602e68260/evidence.json",
+  "diagnosis": {
+    "summary": "Amble has no dead hyperlinks because it has no hyperlinks at all. The entire UI is button-driven (3 interactive nodes: the Your road / Sources / SQA tab buttons) with typed server-action RPCs and zero external requests — verified in App.tsx, main.tsx, index.html, and the render capture (0 external requests, 0 images, no console errors). The app loads (nav 200) and its six published actions are all present. One real symptom observed: in the fresh render capture the desktop viewport stalled on the \"Finding your place on the road…\" spinner — the getRoad RPC never settled within ~20s — while the mobile viewport resolved to \"Your road is ready.\" Also by design, the release is in \"released\" state (v1.0), so memory creation is rejected with \"This released road accepts SQA notes only\" — which can look like \"it doesn't work\" to someone trying to add a memory.",
+    "direct_observations": [
+      "No <a href> or external URLs exist anywhere in the artifact's client source (App.tsx, main.tsx, api.ts, client/index.html). The only link element is an inline data:, favicon in index.html.",
+      "Render capture confirms: interactive_nodes=3 (the three tab buttons), external_requests=0, external_fetch_failures=0, broken_assets=[], images total=0, console_errors=[], console_warnings=[], nav_status=200.",
+      "Fresh capture: mobile viewport rendered the released empty-road state ('Your road is ready.'); desktop viewport stayed on the loading spinner ('Finding your place on the road…') — desktop readiness settled=false after 8170ms with network_idle=false, meaning the getRoad RPC did not settle in that viewport within ~20s. The Sep 19, 2026 audit rendered fully in ~3s, so the hang is intermittent, not a persistent break.",
+      "Data state: memories=0 rows, sqa_notes=0 rows, release_state is id=1, status='released', version='1.0', released_at 1789763724000. source_snapshots has 4 rows (instagram, facebook, threads, tiktok), all status='snapshot', with populated counts and detail text.",
+      "All six published actions exist: addsqanote, creatememory, getroad, resolvesqanote, setmemorystate, updatememory.",
+      "By code in server/src/actions.ts, createMemory/updateMemory/setMemoryState all reject with 'This released road accepts SQA notes only' while release_state.status='released' — so every add/edit/favorite/archive attempt from the UI currently fails by design.",
+      "The sources detail text contains no URLs to the social profiles — there is nothing in the UI that could even be clicked as a hyperlink."
+    ],
+    "source_derived_hypotheses": [
+      "Robert's 'hyperlinks are dead' most plausibly refers to the artifact's own access URL (the link that opens the artifact) failing to load, not to links inside the app — because there are no in-app links to be dead. He made the request while juggling several artifacts (USS Surrender Bridge dashboard, Jira, GitHub), so it may also refer to a different artifact entirely; this inspection covers amble only.",
+      "The desktop-viewport spinner hang suggests a getRoad RPC round-trip can stall on cold load in the hosting/capture layer: no app-side error surfaced and the ErrorState retry UI was never triggered because the query stayed pending rather than failing. Without a user repro I cannot say whether this affects Robert's real session.",
+      "If Robert opened Amble and tried to add a memory, the deliberate post-release rejection notice ('This released road accepts SQA notes only') could be read as the app being broken — but that behavior matches the intended post-release SQA-only lane agreed for this app."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "No dead hyperlinks exist inside the Amble artifact — its UI contains zero hyperlinks, so the 'hyperlinks are dead' complaint cannot be a defect in this artifact's pages. The symptom Robert hit is either the artifact's access URL failing to open from his side, or a report about a different artifact.",
+      "evidence": [
+        "Full client source reviewed: no anchor tags, no external URLs, no outbound fetch calls in App.tsx, main.tsx, api.ts, index.html.",
+        "Render capture: external_requests=0, external_fetch_failures=0, broken_assets=[], images total=0 — nothing to 404.",
+        "The only links Robert could click are the three nav tab buttons; audits report unreachable_controls empty and blocked_affordances empty."
+      ]
+    },
+    "unavailable_evidence": [
+      "A live repro of what Robert actually clicked when he said 'hyperlinks are dead' — whether it was this artifact's access URL, a different artifact, or a link list elsewhere (no evidence bundle covers his browser session).",
+      "Whether the desktop-viewport getRoad stall reproduces in Robert's real session (his browser console/network timing were not captured).",
+      "The full text of the freshness of the built bundle vs source — source fingerprint and published manifests are consistent, so build staleness was ruled out."
+    ],
+    "preservation_requirements": [
+      "Keep release_state row untouched (status='released', version='1.0') — the post-release SQA-only lane is the artifact's agreed operating mode.",
+      "Do not hand-edit .space-build/ or .space-build-cvm/ bundles and do not add memory rows manually — memories/sqa_notes must change only through the app's own published actions.",
+      "Keep the 4 source_snapshot rows (instagram/facebook/threads/tiktok) as-is; their detail text is the only verified provenance for the snapshot counts."
+    ],
+    "recommended_modification": "Report back to Robert that Amble itself has no hyperlinks to be dead; ask which link he clicked that failed (this artifact's URL or another artifact's) so the right target gets diagnosed. If he wants clickable links in Amble, add optional verified profile URLs to the Sources tab details — but those URLs must come from him or verified records, never guessed. Separately, add a query timeout/error path to the getRoad call so a stalled RPC surfaces the existing ErrorState retry UI instead of an endless 'Finding your place on the road…' spinner, since one viewport in the fresh capture hung there with no error surfaced."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "Full client source reviewed: no anchor tags, no external URLs, no outbound fetch calls in App.tsx, main.tsx, api.ts, index.html.",
+          "Render capture: external_requests=0, external_fetch_failures=0, broken_assets=[], images total=0 — nothing to 404.",
+          "The only links Robert could click are the three nav tab buttons; audits report unreachable_controls empty and blocked_affordances empty."
+        ],
+        "summary": "No dead hyperlinks exist inside the Amble artifact — its UI contains zero hyperlinks, so the 'hyperlinks are dead' complaint cannot be a defect in this artifact's pages. The symptom Robert hit is either the artifact's access URL failing to open from his side, or a report about a different artifact."
+      },
+      "direct_observations": [
+        "No <a href> or external URLs exist anywhere in the artifact's client source (App.tsx, main.tsx, api.ts, client/index.html). The only link element is an inline data:, favicon in index.html.",
+        "Render capture confirms: interactive_nodes=3 (the three tab buttons), external_requests=0, external_fetch_failures=0, broken_assets=[], images total=0, console_errors=[], console_warnings=[], nav_status=200.",
+        "Fresh capture: mobile viewport rendered the released empty-road state ('Your road is ready.'); desktop viewport stayed on the loading spinner ('Finding your place on the road…') — desktop readiness settled=false after 8170ms with network_idle=false, meaning the getRoad RPC did not settle in that viewport within ~20s. The Sep 19, 2026 audit rendered fully in ~3s, so the hang is intermittent, not a persistent break.",
+        "Data state: memories=0 rows, sqa_notes=0 rows, release_state is id=1, status='released', version='1.0', released_at 1789763724000. source_snapshots has 4 rows (instagram, facebook, threads, tiktok), all status='snapshot', with populated counts and detail text.",
+        "All six published actions exist: addsqanote, creatememory, getroad, resolvesqanote, setmemorystate, updatememory.",
+        "By code in server/src/actions.ts, createMemory/updateMemory/setMemoryState all reject with 'This released road accepts SQA notes only' while release_state.status='released' — so every add/edit/favorite/archive attempt from the UI currently fails by design.",
+        "The sources detail text contains no URLs to the social profiles — there is nothing in the UI that could even be clicked as a hyperlink."
+      ],
+      "preservation_requirements": [
+        "Keep release_state row untouched (status='released', version='1.0') — the post-release SQA-only lane is the artifact's agreed operating mode.",
+        "Do not hand-edit .space-build/ or .space-build-cvm/ bundles and do not add memory rows manually — memories/sqa_notes must change only through the app's own published actions.",
+        "Keep the 4 source_snapshot rows (instagram/facebook/threads/tiktok) as-is; their detail text is the only verified provenance for the snapshot counts."
+      ],
+      "recommended_modification": "Report back to Robert that Amble itself has no hyperlinks to be dead; ask which link he clicked that failed (this artifact's URL or another artifact's) so the right target gets diagnosed. If he wants clickable links in Amble, add optional verified profile URLs to the Sources tab details — but those URLs must come from him or verified records, never guessed. Separately, add a query timeout/error path to the getRoad call so a stalled RPC surfaces the existing ErrorState retry UI instead of an endless 'Finding your place on the road…' spinner, since one viewport in the fresh capture hung there with no error surfaced.",
+      "source_derived_hypotheses": [
+        "Robert's 'hyperlinks are dead' most plausibly refers to the artifact's own access URL (the link that opens the artifact) failing to load, not to links inside the app — because there are no in-app links to be dead. He made the request while juggling several artifacts (USS Surrender Bridge dashboard, Jira, GitHub), so it may also refer to a different artifact entirely; this inspection covers amble only.",
+        "The desktop-viewport spinner hang suggests a getRoad RPC round-trip can stall on cold load in the hosting/capture layer: no app-side error surfaced and the ErrorState retry UI was never triggered because the query stayed pending rather than failing. Without a user repro I cannot say whether this affects Robert's real session.",
+        "If Robert opened Amble and tried to add a memory, the deliberate post-release rejection notice ('This released road accepts SQA notes only') could be read as the app being broken — but that behavior matches the intended post-release SQA-only lane agreed for this app."
+      ],
+      "summary": "Amble has no dead hyperlinks because it has no hyperlinks at all. The entire UI is button-driven (3 interactive nodes: the Your road / Sources / SQA tab buttons) with typed server-action RPCs and zero external requests — verified in App.tsx, main.tsx, index.html, and the render capture (0 external requests, 0 images, no console errors). The app loads (nav 200) and its six published actions are all present. One real symptom observed: in the fresh render capture the desktop viewport stalled on the \"Finding your place on the road…\" spinner — the getRoad RPC never settled within ~20s — while the mobile viewport resolved to \"Your road is ready.\" Also by design, the release is in \"released\" state (v1.0), so memory creation is rejected with \"This released road accepts SQA notes only\" — which can look like \"it doesn't work\" to someone trying to add a memory.",
+      "unavailable_evidence": [
+        "A live repro of what Robert actually clicked when he said 'hyperlinks are dead' — whether it was this artifact's access URL, a different artifact, or a link list elsewhere (no evidence bundle covers his browser session).",
+        "Whether the desktop-viewport getRoad stall reproduces in Robert's real session (his browser console/network timing were not captured).",
+        "The full text of the freshness of the built bundle vs source — source fingerprint and published manifests are consistent, so build staleness was ruled out."
+      ]
+    },
+    "inspection_id": "7c084077-9941-4e36-a521-a98602e68260",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "2dce2b06-8e28-444a-a3ef-edc4565afb70",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "085daef8444b0ff57c14b0ee7b9e0e344a4a9c05654cdd2cdcce76542148ac29"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "f8745cee53514c88cab0c099183f89132ab38e9fc7b428e4d628ad6579670eeb"
+        }
+      ],
+      "slug": "amble",
+      "source_files": [
+        "bun.lock",
+        "bunfig.toml",
+        "client/build.mjs",
+        "client/index.html",
+        "client/src/App.tsx",
+        "client/src/api.ts",
+        "client/src/globals.d.ts",
+        "client/src/main.tsx",
+        "client/src/theme.css",
+        "client/tsconfig.json",
+        "drizzle/0001_initial.sql",
+        "drizzle/0002_create_amble_road.sql",
+        "drizzle/0003_remove_fabricated_self_memories.sql",
+        "drizzle/meta/_journal.json",
+        "package.json",
+        "server/src/actions.ts",
+        "server/src/schema.ts",
+        "server/tsconfig.json",
+        "space.json",
+        "tsconfig.base.json"
+      ],
+      "source_tree_fingerprint": "c7288532512d3433c3c870ee2bae2ebd08c9c0793c6eca8a3078fae509180b51"
+    },
+    "space_slug": "amble",
+    "status": "success",
+    "summary": "Amble has no dead hyperlinks because it has no hyperlinks at all. The entire UI is button-driven (3 interactive nodes: the Your road / Sources / SQA tab buttons) with typed server-action RPCs and zero external requests — verified in App.tsx, main.tsx, index.html, and the render capture (0 external requests, 0 images, no console errors). The app loads (nav 200) and its six published actions are all present. One real symptom observed: in the fresh render capture the desktop viewport stalled on the \"Finding your place on the road…\" spinner — the getRoad RPC never settled within ~20s — while the mobile viewport resolved to \"Your road is ready.\" Also by design, the release is in \"released\" state (v1.0), so memory creation is rejected with \"This released road accepts SQA notes only\" — which can look like \"it doesn't work\" to someone trying to add a memory."
+  }
+}

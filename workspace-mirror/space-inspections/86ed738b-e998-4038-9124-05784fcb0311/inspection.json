@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "inspection_id": "86ed738b-e998-4038-9124-05784fcb0311",
+  "slug": "eve-voice-companion",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512000991,
+  "inspector_agent_id": "3387678b-c254-4530-bb94-89712259cc64",
+  "inspector_message_id": "b4f8e970-8afa-47f9-91a4-ac7723b5782b",
+  "snapshot": {
+    "slug": "eve-voice-companion",
+    "current_build_id": "4d6cb6f7-803f-4ed0-805e-6a620f8f72c0",
+    "source_tree_fingerprint": "58c25a69ed93981aabdfd631cc17c8f317a783bb985c07a2d1055f520a3e8411",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "79ed6a3e8c1d25a5457640c21c21d1d0b77bc718fcbc1803eaf2a94ea34a6920",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "ff896dc31bce71561579af1fcd3c7446430f08fe124ad6ca0cc882325942faec",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/86ed738b-e998-4038-9124-05784fcb0311/evidence.json",
+  "diagnosis": {
+    "summary": "Eve Voice Companion is healthy and contains no hyperlinks at all — the \"dead hyperlinks\" complaint does not apply to this artifact. It is a static single-page bring-your-own-key voice-chat client that loads with HTTP 200, zero console errors, zero broken assets, and passes desktop/mobile layout checks. No code fix is needed for this artifact.",
+    "direct_observations": [
+      "Source tree contains only index.html (28,939 bytes) and space.json; runtime is 'static', construction_status 'succeeded', has_server_actions false.",
+      "The page contains zero <a> hyperlink elements. Verified by reading the full body and script sections of index.html (lines 1–468). There is no internal or external link to be dead.",
+      "Only external URLs in the page: a Google Fonts @import (fonts.googleapis.com CSS + fonts.gstatic.com woff2) and a non-clickable default endpoint value 'https://api.openai.com/v1/chat/completions' prefilled in the settings sheet's editable text field (not a link).",
+      "Inspection render capture: nav_status 200, ok=true, 9 interactive nodes, zero unreachable controls, console_errors=[], console_warnings=[], broken_assets=[], images verdict pass, mobile layout pass (390/390, no overflow), color scheme declared dark, no horizontal scrollers.",
+      "Google Fonts requests succeeded in the inspection render (fonts.googleapis.com returned bytes, fonts.gstatic.com 212KB down). The Sep 20 audit showed ERR_SOCKS_CONNECTION_FAILED for fonts.googleapis.com, but transport ledger marks that as policy_denied in the sandbox (egress_lockdown=true), an environment artifact, not a broken asset; the page degrades gracefully to system-ui/Georgia fallback fonts.",
+      "The Sep 20 probe-UI run (session cb1a4df5) completed 4/4 acts OK with no findings; both Sep 20 audit reports are ok=true with no dead-link or blocked-affordance findings.",
+      "By design, the app does nothing conversational until the user opens Connection settings and pastes their own API key, endpoint, and model; the page states 'Connection details last for this open session only' and 'The key and conversation stay in memory for this open tab and are cleared when the page reloads or closes.'"
+    ],
+    "source_derived_hypotheses": [
+      "The 'hyperlinks are dead' complaint most plausibly originates from one or more of Robert's other artifacts in the 'update all artifacts' sweep (he cited a dead MacBook-hosted site and an expired pianomanuel.com domain earlier in the conversation), not from Eve Voice Companion, which has no hyperlinks to break. Confidence: probable.",
+      "Robert may have experienced the app as 'not working' because it sits on the 'Connect your model' empty state until he pastes an API key — the correct BYOK behavior, but it could read as broken to someone expecting it to work out of the box. Confidence: probable.",
+      "The Sep 20 font-fetch blip could momentarily render the page in fallback fonts in restricted networks; this is cosmetic and self-healing, not a dead link. Confidence: probable."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "No defect in this artifact: Eve Voice Companion contains no hyperlinks, loads cleanly, and all controls function. The 'dead hyperlinks' symptom reported by the user comes from elsewhere (other artifacts/sites), not this one.",
+      "evidence": [
+        "Full source read of index.html shows zero <a> elements.",
+        "Inspection render: HTTP 200, ok=true, no console errors, no broken assets, all 9 controls reachable.",
+        "Two Sep 20 audits both ok=true with no link findings.",
+        "Only external URLs are Google Fonts (fetch succeeded) and a user-editable default endpoint string, not a link."
+      ]
+    },
+    "unavailable_evidence": [
+      "Live test of the chat-completions call path: requires the user's own API key, which is by design never embedded in the artifact and was not provisioned for this inspection.",
+      "Whether the other artifacts in Robert's 'update all artifacts' request have dead hyperlinks — each artifact needs its own inspection; this diagnosis covers eve-voice-companion only."
+    ],
+    "preservation_requirements": [
+      "Keep the bring-your-own-key design: never embed an API key, endpoint credential, or provider account in the artifact.",
+      "Keep the session-only key storage behavior and the privacy notice text ('key and conversation stay in memory for this open tab') — Robert's standing privacy posture.",
+      "Keep the user-editable endpoint and model fields; do not hardcode a single provider.",
+      "Preserve the existing dark theme, typography, and layout that passed the mobile/desktop audits."
+    ],
+    "recommended_modification": "None required for this artifact — no code change needed. If the parent wants to reduce the 'it looks broken' first impression, the lowest-risk builder change would be adding a one-line hint under the endpoint field explaining that any OpenAI-compatible chat-completions endpoint works and that the model must match the key's provider; do not add a constructed provider URL without Robert supplying one. Otherwise, direct the 'dead hyperlinks' fix effort at the other artifacts/sites (e.g., the MacBook-hosted site, which was offline, and expired pianomanuel.com), where the symptom actually lives."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "Full source read of index.html shows zero <a> elements.",
+          "Inspection render: HTTP 200, ok=true, no console errors, no broken assets, all 9 controls reachable.",
+          "Two Sep 20 audits both ok=true with no link findings.",
+          "Only external URLs are Google Fonts (fetch succeeded) and a user-editable default endpoint string, not a link."
+        ],
+        "summary": "No defect in this artifact: Eve Voice Companion contains no hyperlinks, loads cleanly, and all controls function. The 'dead hyperlinks' symptom reported by the user comes from elsewhere (other artifacts/sites), not this one."
+      },
+      "direct_observations": [
+        "Source tree contains only index.html (28,939 bytes) and space.json; runtime is 'static', construction_status 'succeeded', has_server_actions false.",
+        "The page contains zero <a> hyperlink elements. Verified by reading the full body and script sections of index.html (lines 1–468). There is no internal or external link to be dead.",
+        "Only external URLs in the page: a Google Fonts @import (fonts.googleapis.com CSS + fonts.gstatic.com woff2) and a non-clickable default endpoint value 'https://api.openai.com/v1/chat/completions' prefilled in the settings sheet's editable text field (not a link).",
+        "Inspection render capture: nav_status 200, ok=true, 9 interactive nodes, zero unreachable controls, console_errors=[], console_warnings=[], broken_assets=[], images verdict pass, mobile layout pass (390/390, no overflow), color scheme declared dark, no horizontal scrollers.",
+        "Google Fonts requests succeeded in the inspection render (fonts.googleapis.com returned bytes, fonts.gstatic.com 212KB down). The Sep 20 audit showed ERR_SOCKS_CONNECTION_FAILED for fonts.googleapis.com, but transport ledger marks that as policy_denied in the sandbox (egress_lockdown=true), an environment artifact, not a broken asset; the page degrades gracefully to system-ui/Georgia fallback fonts.",
+        "The Sep 20 probe-UI run (session cb1a4df5) completed 4/4 acts OK with no findings; both Sep 20 audit reports are ok=true with no dead-link or blocked-affordance findings.",
+        "By design, the app does nothing conversational until the user opens Connection settings and pastes their own API key, endpoint, and model; the page states 'Connection details last for this open session only' and 'The key and conversation stay in memory for this open tab and are cleared when the page reloads or closes.'"
+      ],
+      "preservation_requirements": [
+        "Keep the bring-your-own-key design: never embed an API key, endpoint credential, or provider account in the artifact.",
+        "Keep the session-only key storage behavior and the privacy notice text ('key and conversation stay in memory for this open tab') — Robert's standing privacy posture.",
+        "Keep the user-editable endpoint and model fields; do not hardcode a single provider.",
+        "Preserve the existing dark theme, typography, and layout that passed the mobile/desktop audits."
+      ],
+      "recommended_modification": "None required for this artifact — no code change needed. If the parent wants to reduce the 'it looks broken' first impression, the lowest-risk builder change would be adding a one-line hint under the endpoint field explaining that any OpenAI-compatible chat-completions endpoint works and that the model must match the key's provider; do not add a constructed provider URL without Robert supplying one. Otherwise, direct the 'dead hyperlinks' fix effort at the other artifacts/sites (e.g., the MacBook-hosted site, which was offline, and expired pianomanuel.com), where the symptom actually lives.",
+      "source_derived_hypotheses": [
+        "The 'hyperlinks are dead' complaint most plausibly originates from one or more of Robert's other artifacts in the 'update all artifacts' sweep (he cited a dead MacBook-hosted site and an expired pianomanuel.com domain earlier in the conversation), not from Eve Voice Companion, which has no hyperlinks to break. Confidence: probable.",
+        "Robert may have experienced the app as 'not working' because it sits on the 'Connect your model' empty state until he pastes an API key — the correct BYOK behavior, but it could read as broken to someone expecting it to work out of the box. Confidence: probable.",
+        "The Sep 20 font-fetch blip could momentarily render the page in fallback fonts in restricted networks; this is cosmetic and self-healing, not a dead link. Confidence: probable."
+      ],
+      "summary": "Eve Voice Companion is healthy and contains no hyperlinks at all — the \"dead hyperlinks\" complaint does not apply to this artifact. It is a static single-page bring-your-own-key voice-chat client that loads with HTTP 200, zero console errors, zero broken assets, and passes desktop/mobile layout checks. No code fix is needed for this artifact.",
+      "unavailable_evidence": [
+        "Live test of the chat-completions call path: requires the user's own API key, which is by design never embedded in the artifact and was not provisioned for this inspection.",
+        "Whether the other artifacts in Robert's 'update all artifacts' request have dead hyperlinks — each artifact needs its own inspection; this diagnosis covers eve-voice-companion only."
+      ]
+    },
+    "inspection_id": "86ed738b-e998-4038-9124-05784fcb0311",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "4d6cb6f7-803f-4ed0-805e-6a620f8f72c0",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "79ed6a3e8c1d25a5457640c21c21d1d0b77bc718fcbc1803eaf2a94ea34a6920"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "ff896dc31bce71561579af1fcd3c7446430f08fe124ad6ca0cc882325942faec"
+        }
+      ],
+      "slug": "eve-voice-companion",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "58c25a69ed93981aabdfd631cc17c8f317a783bb985c07a2d1055f520a3e8411"
+    },
+    "space_slug": "eve-voice-companion",
+    "status": "success",
+    "summary": "Eve Voice Companion is healthy and contains no hyperlinks at all — the \"dead hyperlinks\" complaint does not apply to this artifact. It is a static single-page bring-your-own-key voice-chat client that loads with HTTP 200, zero console errors, zero broken assets, and passes desktop/mobile layout checks. No code fix is needed for this artifact."
+  }
+}

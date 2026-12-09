@@ -1,0 +1,542 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/last_audit.json",
+      "size_bytes": 163
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/probe-ui/session.json",
+      "size_bytes": 395
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/probe-ui/summary.json",
+      "size_bytes": 280
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.space-build-cvm/index.html",
+      "size_bytes": 77449
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.space-build-cvm/manifest.json",
+      "size_bytes": 261
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.space-build/index.html",
+      "size_bytes": 37078
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-34-48Z-050974254/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-34-48Z-050974254/report.json",
+      "size_bytes": 12292
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-34-48Z-050974254/screenshot-full.png",
+      "size_bytes": 682707
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-34-48Z-050974254/screenshot-mobile.png",
+      "size_bytes": 216960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-34-48Z-050974254/screenshot.png",
+      "size_bytes": 98133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/act-001.png",
+      "size_bytes": 93964
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/act-002.png",
+      "size_bytes": 72169
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/act-003.png",
+      "size_bytes": 105045
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/act-004.png",
+      "size_bytes": 99821
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/act-005.png",
+      "size_bytes": 131086
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/act-006.png",
+      "size_bytes": 107481
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-001.png",
+      "size_bytes": 98133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-002.png",
+      "size_bytes": 93964
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-003.png",
+      "size_bytes": 104023
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-004.png",
+      "size_bytes": 105045
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-005.png",
+      "size_bytes": 99821
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-006.png",
+      "size_bytes": 125755
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-007.png",
+      "size_bytes": 125755
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/observe-008.png",
+      "size_bytes": 81936
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/report.json",
+      "size_bytes": 11469
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/screenshot-full.png",
+      "size_bytes": 682707
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/screenshot-mobile.png",
+      "size_bytes": 216960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-35-55Z-768665461/screenshot.png",
+      "size_bytes": 98133
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-39-31Z-533437830/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-39-31Z-533437830/report.json",
+      "size_bytes": 11452
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-39-31Z-533437830/screenshot-full.png",
+      "size_bytes": 681752
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-39-31Z-533437830/screenshot-mobile.png",
+      "size_bytes": 217640
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-39-31Z-533437830/screenshot.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-40-39Z-309372150/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-40-39Z-309372150/report.json",
+      "size_bytes": 11463
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-40-39Z-309372150/screenshot-full.png",
+      "size_bytes": 685304
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-40-39Z-309372150/screenshot-mobile.png",
+      "size_bytes": 217640
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-40-39Z-309372150/screenshot.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-001.png",
+      "size_bytes": 95755
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-002.png",
+      "size_bytes": 86739
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-003.png",
+      "size_bytes": 103051
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-004.png",
+      "size_bytes": 99433
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-005.png",
+      "size_bytes": 129935
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-006.png",
+      "size_bytes": 117764
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-007.png",
+      "size_bytes": 104693
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-008.png",
+      "size_bytes": 99524
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-009.png",
+      "size_bytes": 98003
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/act-010.png",
+      "size_bytes": 109420
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-001.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-002.png",
+      "size_bytes": 95755
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-003.png",
+      "size_bytes": 83080
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-004.png",
+      "size_bytes": 85315
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-005.png",
+      "size_bytes": 99433
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-006.png",
+      "size_bytes": 131092
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-007.png",
+      "size_bytes": 125755
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-008.png",
+      "size_bytes": 28391
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-009.png",
+      "size_bytes": 46041
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-010.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-011.png",
+      "size_bytes": 12067
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-012.png",
+      "size_bytes": 101840
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-013.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-014.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/observe-015.png",
+      "size_bytes": 79469
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/report.json",
+      "size_bytes": 11469
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/screenshot-full.png",
+      "size_bytes": 685304
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/screenshot-mobile.png",
+      "size_bytes": 217640
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits/2026-09-19T02-41-23Z-066540832/screenshot.png",
+      "size_bytes": 98160
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/index.html",
+      "size_bytes": 37078
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/space.json",
+      "size_bytes": 175
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/manuelops-release-event/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "6b17c8f8-5aca-47e9-bf9a-0622b04a9a42",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": false
+  },
+  "data": null,
+  "inspection_id": "be843aeb-64f8-4e78-b135-b3a983ea1fc3",
+  "render_capture": {
+    "aria_snapshot": "- banner:\n  - paragraph: Release 2026.09 · Owner briefing\n  - heading \"Build. Verify. Decide.\" [level=1]\n  - paragraph: \"One clear release story for ManuelOps: what shipped, what passed V&V, what remains blocked, and the exact owner decisions that move the trunk forward.\"\n  - link \"Begin the briefing\":\n    - /url: \"#snapshot\"\n  - button \"Download owner brief\"\n  - paragraph: Snapshot prepared Friday, September 18, 2026 · 10:39 PM EDT\n- navigation \"Report chapters\":\n  - strong: Release briefing\n  - link \"Snapshot\":\n    - /url: \"#snapshot\"\n  - link \"Story\":\n    - /url: \"#story\"\n  - link \"Workbook\":\n    - /url: \"#workbook\"\n  - link \"Handoff\":\n    - /url: \"#handoff\"\n- main:\n  - paragraph: Executive snapshot\n  - heading \"The signal, not the noise.\" [level=2]\n  - paragraph: This edition separates completed evidence from work still in flight. Counts below come from the final SDLC package, the Jira inventory, and the last consolidated security audit.\n  - article: 121 Jira issues confirmed open after the change-request batch Source checked\n  - article: 49 / 50 planned change requests created; the duplicate was linked instead 49 created · 1 linked\n  - article: 13 time-dated events in the append-only audit database Integrity checked\n  - article: 0 / 0 critical / high findings in the last consolidated security audit One medium remains\n  - article:\n    - text: V&V lane selected\n    - heading \"Verification is now the release contract.\" [level=3]\n    - paragraph: Every deliverable must be shown to be built right and built for the right purpose. Documentation, evidence, integrity checks, and rollback intent travel with the work.\n  - article:\n    - text: Trunk defined\n    - heading \"GitHub, Microsoft-compatible.\" [level=3]\n    - paragraph: The ManuelOps repository is the chosen trunk. The daily build design passed dry-run, but a local checkout is still required before a real push can occur.\n  - paragraph: Release story\n  - heading \"Three acts. One operating rhythm.\" [level=2]\n  - paragraph: Choose a chapter to see the release gate. This is the same story the team should hear at stand-up, retro, and owner review.\n  - tablist \"Release stages\":\n    - tab \"01 Document One SDLC, one help library, one audit trail.\" [selected]:\n      - text: \"01\"\n      - heading \"Document\" [level=3]\n      - paragraph: One SDLC, one help library, one audit trail.\n    - tab \"02 Verify V&V evidence, integrity checks, and explicit boundaries.\":\n      - text: \"02\"\n      - heading \"Verify\" [level=3]\n      - paragraph: V&V evidence, integrity checks, and explicit boundaries.\n    - tab \"03 Release Quarterly majors, biweekly minors, daily trunk readiness.\":\n      - text: \"03\"\n      - heading \"Release\" [level=3]\n      - paragraph: Quarterly majors, biweekly minors, daily trunk readiness.\n  - heading \"The operating system is written down.\" [level=3]\n  - paragraph: Eight SDLC phases, a 12-page help library, release documentation, Jira and GitHub reports, and an append-only audit database now describe how work moves.\n  - text: Complete\n  - paragraph: Embedded workbook\n  - heading \"The report behaves like a spreadsheet.\" [level=2]\n  - paragraph: Switch sheets to inspect blockers, releases, and security. Each view reflows for phone screens and can be exported as CSV for Excel.\n  - heading \"Major blockers\" [level=3]\n  - button \"Download this sheet for Excel\"\n  - tablist \"Workbook sheets\":\n    - tab \"Blockers\" [selected]\n    - tab \"Releases\"\n    - tab \"Security\"\n  - table:\n    - rowgroup:\n      - row \"Item Area State Next action\":\n        - columnheader \"Item\"\n        - columnheader \"Area\"\n        - columnheader \"State\"\n        - columnheader \"Next action\"\n    - rowgroup:\n      - row \"PMC-66 Burn Down Jira Ready Keep at top of trunk queue\":\n        - cell \"PMC-66 Burn Down\"\n        - cell \"Jira\"\n        - cell \"Ready\"\n        - cell \"Keep at top of trunk queue\"\n      - row \"Local repo checkout GitHub Hold Create checkout before first push\":\n        - cell \"Local repo checkout\"\n        - cell \"GitHub\"\n        - cell \"Hold\"\n        - cell \"Create checkout before first push\"\n      - row \"Azure subscription Infrastructure Hold Confirm active subscription\":\n        - cell \"Azure subscription\"\n        - cell \"Infrastructure\"\n        - cell \"Hold\"\n        - cell \"Confirm active subscription\"\n      - row \"Microsoft connection Identity Hold Connect personal account for mirrors\":\n        - cell \"Microsoft connection\"\n        - cell \"Identity\"\n        - cell \"Hold\"\n        - cell \"Connect personal account for mirrors\"\n      - row \"Apple Account Identity Watch Complete account unlock\":\n        - cell \"Apple Account\"\n        - cell \"Identity\"\n        - cell \"Watch\"\n        - cell \"Complete account unlock\"\n      - row \"Private auth flows Application Hold Verify provider-backed login\":\n        - cell \"Private auth flows\"\n        - cell \"Application\"\n        - cell \"Hold\"\n        - cell \"Verify provider-backed login\"\n      - row \"iOS token validation Security Watch Require token validation before ship\":\n        - cell \"iOS token validation\"\n        - cell \"Security\"\n        - cell \"Watch\"\n        - cell \"Require token validation before ship\"\n      - row \"Contacts sync anomaly Data Watch Compare live count to verified backup\":\n        - cell \"Contacts sync anomaly\"\n        - cell \"Data\"\n        - cell \"Watch\"\n        - cell \"Compare live count to verified backup\"\n      - row \"FDA-style package Regulatory Ready Keep documentation-only; do not file\":\n        - cell \"FDA-style package\"\n        - cell \"Regulatory\"\n        - cell \"Ready\"\n        - cell \"Keep documentation-only; do not file\"\n  - text: 9 rows · release snapshot CSV opens in Excel, Numbers, or Google Sheets\n  - paragraph: Jira release template\n  - heading \"Every ticket tells the whole truth.\" [level=2]\n  - paragraph: A reusable change-request shape that carries intent, acceptance criteria, V&V evidence, rollback, and the release gate in one place.\n  - article:\n    - text: PMC-XXX · CHANGE REQUEST\n    - heading \"[Area] Clear outcome in user language\" [level=3]\n    - text: Intent As a [user], I need [capability] so that [measurable outcome]. Acceptance Given / When / Then criteria with mobile, desktop, failure, and empty states. V&V Build evidence, validation evidence, source provenance, and test identifiers. Security Normalized input, secure container boundary, least privilege, and no secret logging. Rollback Explicit restore point, owner, trigger, and verification after rollback.\n    - button \"Copy Jira template\"\n    - status\n  - complementary:\n    - heading \"Definition of release-ready\" [level=3]\n    - list:\n      - listitem:\n        - text: ✓\n        - strong: Intent is traceable\n        - text: The requested outcome and owner decision are explicit.\n      - listitem:\n        - text: ✓\n        - strong: Evidence is attached\n        - text: Functional, security, integrity, and negative-path checks are named.\n      - listitem:\n        - text: ✓\n        - strong: Data is honest\n        - text: Real, synthetic, empty, and unavailable states are unmistakable.\n      - listitem:\n        - text: ✓\n        - strong: Rollback is possible\n        - text: The build can return to the last verified state without guessing.\n      - listitem:\n        - text: ✓\n        - strong: Owner gate is preserved\n        - text: No spend, publish, legal filing, or irreversible action is automatic.\n  - paragraph: Owner handoff\n  - heading \"Ready for the next call.\" [level=2]\n  - paragraph: \"The work is organized. The important distinction is now visible: verified deliverables can move, while infrastructure-dependent work remains held at explicit gates.\"\n  - list:\n    - listitem: Create the local ManuelOps checkout before enabling real daily pushes.\n    - listitem: Confirm the Microsoft connection before activating OneDrive and Teams mirrors.\n    - listitem: Re-run the consolidated security audit after the latest private-app changes.\n    - listitem: Review the 49 created Jira change requests; keep the linked duplicate out of the queue.\n  - paragraph:\n    - strong: \"Release posture:\"\n    - text: documentation and dry-run automation are ready; production gates remain owner-controlled.\n  - link \"Open Jira dashboard\":\n    - /url: https://pianomanuel.atlassian.net/jira/dashboards/10000\n- contentinfo: \"© 2026 Joseph Robert Manuel, IV. All rights reserved. Snapshot sources: Jira inventory, V&V records, security audit, and local SDLC documentation.\"\n- status",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "fd9ad421-30ac-4208-a7d4-9581f43e4247",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 4961.106328,
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 3657.050901999999,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 9443.638027,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 9,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 2542.46613,
+    "nav_status": 200,
+    "notary_mint_ms": 300,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/be843aeb-64f8-4e78-b135-b3a983ea1fc3/captures/render",
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 3536,
+        "bytes_up": 4022,
+        "connects": 2,
+        "host": "f09f07fd-c924-441d-a5a3-cb0386b6cb07.metaaivm.com",
+        "port": 4431
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://f09f07fd-c924-441d-a5a3-cb0386b6cb07.metaaivm.com:4431/spaces/v2/hatch-audit-b4d46d12-97dd-4361-80dc-77036bf4afb9/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/be843aeb-64f8-4e78-b135-b3a983ea1fc3/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/be843aeb-64f8-4e78-b135-b3a983ea1fc3/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/be843aeb-64f8-4e78-b135-b3a983ea1fc3/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "manuelops-release-event",
+  "snapshot": {
+    "current_build_id": "6b17c8f8-5aca-47e9-bf9a-0622b04a9a42",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "cca23a7998b29b872caaca52bb9c26bb05382523f0d31168abbc371a158d8a19"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "5d1c0112e539f8f770f5cd10e7a0c9b1c7170785ce1c5b1112ce6567d55c9042"
+      }
+    ],
+    "slug": "manuelops-release-event",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "8b9be94bb44307b5caec352753a5be1dbc67f641ff880f39c2733c6ef2041223"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

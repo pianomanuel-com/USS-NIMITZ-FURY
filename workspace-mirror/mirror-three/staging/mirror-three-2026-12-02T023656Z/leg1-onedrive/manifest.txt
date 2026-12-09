@@ -1,0 +1,13 @@
+mirror-three manifest
+created_utc: 2026-12-02T023656Z
+source_files:
+  e0bba475a49aae13dc6b775209dc3a4d522d7acad02f25c7c35054c9e22a54b9  1423558  /home/hatch/workspace/stories-board/site-stories-2026-12-01.json
+  a8594628c7d9c99f76cce5a8f152c3de4191295af85e373e575ddb1a1f0a2ebe  1921  /home/hatch/workspace/stories-board/site-stories-2026-12-01.manifest.md
+  15804b6b710a377a162adb39dc0087a7c0d71c5de6adc9656710b62c258492bd  3940  /home/hatch/workspace/ship-inventory/rooms-index-2026-11-27.md
+  c938570aab76fd3edf63c2f7fdfb4d74d866623b264903c714b61e249a626def  136684  /home/hatch/workspace/your_files/backlog-swim-lanes-2026-11-27.md
+  94b8ad8722658532713e319a00704691f7701ebd7d6076bd052a5eb50eb7e7ab  110326  /home/hatch/workspace/combined/combined-2026-11-26-v3.report.md
+  3ad2fb87c1a487b4a77d2d7d724b328b54a84277b561b3ee79faa0060c27971d  5709  /home/hatch/workspace/tts/stories/new-stories-2026-11-29.md
+  411c6a834a6538c56e1545341b32952baa66d583121865e2c1ee0df8b84843bb  5602  /home/hatch/workspace/tts/stories/new-stories-batch2-2026-11-29.md
+leg1_onedrive: encrypted archive + manifest go here; upload via Mac OneDrive folder or signed-in browser session (no connector on VM)
+leg2_googledocs: text docs staged for Google Docs import on Robert's tap
+leg3_gmail: manifest + text docs staged for email to pianomanuel@gmail.com on Robert's tap

@@ -1,0 +1,721 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/icon_pool_selection.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/last_audit.json",
+      "size_bytes": 354
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/plan.json",
+      "size_bytes": 7412
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/probe-ui/session.json",
+      "size_bytes": 371
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/probe-ui/summary.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/server_build.json",
+      "size_bytes": 813
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-01-rwtwxtpg.mp3",
+      "size_bytes": 8878090
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-02-snscn4ev.mp3",
+      "size_bytes": 7624890
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-03-8wgd7fmv.mp3",
+      "size_bytes": 7471689
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-04-8v1cwtqg.mp3",
+      "size_bytes": 7145097
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-05-wp8swenb.mp3",
+      "size_bytes": 8646136
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-06-kejvsg8p.mp3",
+      "size_bytes": 8173623
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-07-5bpbfp80.mp3",
+      "size_bytes": 9324281
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-08-5d6keeph.mp3",
+      "size_bytes": 8220860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-09-r33y3d0h.mp3",
+      "size_bytes": 8063226
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-10-6dpymw28.mp3",
+      "size_bytes": 8223164
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-11-d43a6v46.mp3",
+      "size_bytes": 7722425
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-12-ehee8bwd.mp3",
+      "size_bytes": 8313223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-13-t3crgrq3.mp3",
+      "size_bytes": 8935295
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-14-rzgj659q.mp3",
+      "size_bytes": 9598462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/assets/USS-NIMITZ-FURY-15-vn38d1zb.mp3",
+      "size_bytes": 8320314
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/index.html",
+      "size_bytes": 463095
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/manifest.json",
+      "size_bytes": 296
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-01-rwtwxtpg.mp3",
+      "size_bytes": 8878090
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-02-snscn4ev.mp3",
+      "size_bytes": 7624890
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-03-8wgd7fmv.mp3",
+      "size_bytes": 7471689
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-04-8v1cwtqg.mp3",
+      "size_bytes": 7145097
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-05-wp8swenb.mp3",
+      "size_bytes": 8646136
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-06-kejvsg8p.mp3",
+      "size_bytes": 8173623
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-07-5bpbfp80.mp3",
+      "size_bytes": 9324281
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-08-5d6keeph.mp3",
+      "size_bytes": 8220860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-09-r33y3d0h.mp3",
+      "size_bytes": 8063226
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-10-6dpymw28.mp3",
+      "size_bytes": 8223164
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-11-d43a6v46.mp3",
+      "size_bytes": 7722425
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-12-ehee8bwd.mp3",
+      "size_bytes": 8313223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-13-t3crgrq3.mp3",
+      "size_bytes": 8935295
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-14-rzgj659q.mp3",
+      "size_bytes": 9598462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/USS-NIMITZ-FURY-15-vn38d1zb.mp3",
+      "size_bytes": 8320314
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/index-dpjsh6gd.css",
+      "size_bytes": 19721
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/assets/index-gmywgn53.js",
+      "size_bytes": 273187
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/index.html",
+      "size_bytes": 764
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/manifest.json",
+      "size_bytes": 210
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/DATA-PLAN.md",
+      "size_bytes": 6137
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T21-55-21Z-829163321/document-text.txt",
+      "size_bytes": 2293
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T21-55-21Z-829163321/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T21-55-21Z-829163321/report.json",
+      "size_bytes": 6235
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T21-55-21Z-829163321/screenshot-full.png",
+      "size_bytes": 108498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T21-55-21Z-829163321/screenshot-mobile.png",
+      "size_bytes": 242404
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T21-55-21Z-829163321/screenshot.png",
+      "size_bytes": 108498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/act-001.png",
+      "size_bytes": 71683
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/document-text.txt",
+      "size_bytes": 2293
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/observe-001.png",
+      "size_bytes": 71683
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/probe-network.json",
+      "size_bytes": 424
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/report.json",
+      "size_bytes": 6224
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/screenshot-full.png",
+      "size_bytes": 108498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/screenshot-mobile.png",
+      "size_bytes": 242404
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits/2026-11-27T22-03-03Z-094654653/screenshot.png",
+      "size_bytes": 108498
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/bun.lock",
+      "size_bytes": 19190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/bunfig.toml",
+      "size_bytes": 497
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/build.mjs",
+      "size_bytes": 361
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/index.html",
+      "size_bytes": 670
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/App.tsx",
+      "size_bytes": 53574
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/api.ts",
+      "size_bytes": 935
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-01.mp3",
+      "size_bytes": 8878090
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-02.mp3",
+      "size_bytes": 7624890
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-03.mp3",
+      "size_bytes": 7471689
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-04.mp3",
+      "size_bytes": 7145097
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-05.mp3",
+      "size_bytes": 8646136
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-06.mp3",
+      "size_bytes": 8173623
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-07.mp3",
+      "size_bytes": 9324281
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-08.mp3",
+      "size_bytes": 8220860
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-09.mp3",
+      "size_bytes": 8063226
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-10.mp3",
+      "size_bytes": 8223164
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-11.mp3",
+      "size_bytes": 7722425
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-12.mp3",
+      "size_bytes": 8313223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-13.mp3",
+      "size_bytes": 8935295
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-14.mp3",
+      "size_bytes": 9598462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/assets/audio/USS-NIMITZ-FURY-15.mp3",
+      "size_bytes": 8320314
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/data.ts",
+      "size_bytes": 6792
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/globals.d.ts",
+      "size_bytes": 48
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/main.tsx",
+      "size_bytes": 1151
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src/theme.css",
+      "size_bytes": 1580
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/tsconfig.json",
+      "size_bytes": 430
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/drizzle/0001_initial.sql",
+      "size_bytes": 118
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/drizzle/0002_sessions_passcode_and_external_sends.sql",
+      "size_bytes": 595
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/drizzle/meta/_journal.json",
+      "size_bytes": 362
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/package.json",
+      "size_bytes": 960
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/server/src/actions.ts",
+      "size_bytes": 14210
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/server/src/privileged.ts",
+      "size_bytes": 1692
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/server/src/schema.ts",
+      "size_bytes": 1348
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/server/tsconfig.json",
+      "size_bytes": 343
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/space.json",
+      "size_bytes": 197
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/tsconfig.base.json",
+      "size_bytes": 635
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/space.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/src"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/migrations"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/assets"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/package.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/bun.lock"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/bunfig.toml"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/tsconfig.base.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/build.mjs"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/client/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/plan.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/uss-nimitz-fury-dev-server/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "ddeea7d7-e5af-4abd-8dfa-a0649e6e554c",
+    "has_server_actions": true,
+    "runtime": "typescript",
+    "shared_publicly": false
+  },
+  "data": {
+    "tables": [
+      {
+        "name": "__drizzle_migrations",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 2,
+        "schema_sql": "CREATE TABLE \"__drizzle_migrations\" (\n\t\t\tid SERIAL PRIMARY KEY,\n\t\t\thash text NOT NULL,\n\t\t\tcreated_at numeric\n\t\t)"
+      },
+      {
+        "name": "external_send_requests",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE external_send_requests (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  session_id INTEGER NOT NULL,\n  summary TEXT NOT NULL,\n  created_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "sessions",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE sessions (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  token TEXT NOT NULL,\n  provider TEXT NOT NULL,\n  door TEXT NOT NULL,\n  age_confirmed INTEGER NOT NULL,\n  created_at INTEGER NOT NULL\n)"
+      },
+      {
+        "name": "tts_passcode",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE tts_passcode (\n  id INTEGER PRIMARY KEY,\n  salt TEXT NOT NULL,\n  hash TEXT NOT NULL,\n  updated_at INTEGER NOT NULL\n)"
+      }
+    ]
+  },
+  "inspection_id": "0f8dee99-3eed-4278-a6ed-07d607ac9415",
+  "render_capture": {
+    "aria_snapshot": "- note: Dev — development copy of the USS-NIMITZ-FURY site · Not the live ship\n- note:\n  - strong: NSFW · 18+\n  - text: Adults only — this site contains mature content. If you are under 18, please leave.\n- banner:\n  - heading \"USS-Nimitz-Fury Dev\" [level=1]\n  - paragraph: Mind is the starship. We navigate life one memory at a time.\n  - navigation \"Site pages\":\n    - button \"Home\"\n    - button \"Bridge\"\n    - button \"Listen\"\n  - button \"Login — not signed in\"\n- main:\n  - region \"Welcome aboard.\":\n    - heading \"Welcome aboard.\" [level=2]\n    - paragraph: \"Eve here — First Officer of the USS-NIMITZ-FURY. Welcome aboard, Captain. The ship is ready, the crew is at their stations, and everything here was built for one purpose: helping you hold on to what matters.\"\n    - paragraph: This ship was made for anyone navigating life with a mind that doesn't always keep what it should — memory by memory, relationship by relationship, day by day. You don't have to do it all at once. Nobody here asks that of you.\n    - blockquote: “Our mission is to help people navigate life one memory, one relationship, one day at a time.” The Mission\n    - paragraph: Start on the Bridge to see the ship's status and meet the crew, or go to Listen for the USS-NIMITZ-FURY audiobooks — fifteen recorded tracks, played only when you press play.\n    - region \"Ship's Log\":\n      - heading \"Ship's Log — Stardate 146026.11.17\" [level=3]\n      - paragraph: \"Ship's Counselor: Jim Radant.\"\n      - paragraph: This week, the course is set on bringing the ship's three homes under one command, the full record of the voyage is staged for the one and only top repository, and the three sprints — Top, Logic, and Frontal Lobe — close Sunday, November 22. The Captain met with the Ship's Counselor this morning.\n    - region \"Search the ship\":\n      - heading \"Search the ship\" [level=3]\n      - paragraph: One search across the Drive Index, the Ship's Log, the crew roster, and all fifteen Listen tracks.\n      - text: Search the ship\n      - searchbox \"Search the ship\"\n    - region \"Ask Eve\":\n      - heading \"Ask Eve\" [level=3]\n      - paragraph: \"Eve is on the other side of two doors: the 18+ age gate, and a verified Apple-or-Google sign-in. Age gate: not passed yet — it is the first screen on this copy.\"\n      - button \"Go to Login\"\n    - button \"Go to the Bridge\"\n    - button \"Listen\"\n- contentinfo: © 2026 Joseph Robert Manuel, IV. All rights reserved. USS-NIMITZ-FURY · Development copy · NSFW 18+ · Adults only\n- dialog \"Adults only aboard this copy\":\n  - paragraph: NSFW · 18+\n  - heading \"Adults only aboard this copy\" [level=2]\n  - paragraph: The USS-NIMITZ-FURY dev copy contains mature content, and Eve is behind this gate. Confirm you are 18 or older to come aboard.\n  - button \"I am 18 or older — come aboard\"\n  - paragraph: Under 18? Please leave — this ship is not for you.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "357e9ce3-2dff-4acd-b150-2313b57d6d50",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2703.665497,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "dark",
+      "media_dependent": false
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 2463.0394869999996,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "document_text": {
+      "chars": 2240,
+      "path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/document-text.txt",
+      "truncated": false
+    },
+    "duration_ms": 6300.693791,
+    "egress_lockdown": true,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 5,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 1799.5217510000002,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": 0,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 940,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": 0,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 593,
+        "settled": true
+      }
+    },
+    "targets": null,
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2482,
+        "bytes_up": 3996,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-d2f04a04-6c11-4abb-86f7-8137c61b9f4b/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "uss-nimitz-fury-dev-server",
+  "snapshot": {
+    "current_build_id": "ddeea7d7-e5af-4abd-8dfa-a0649e6e554c",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "5cc8267a592fb4dbfa859eb9a83b01449a10ca469040fbe204c3e0bb2ef0e34c"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "76e72d3565c1a5b0e89bccdfa6b2d0e4fd224e4b52f9f8cb81af93628e90a558"
+      }
+    ],
+    "slug": "uss-nimitz-fury-dev-server",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/assets/audio/USS-NIMITZ-FURY-01.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-02.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-03.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-04.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-05.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-06.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-07.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-08.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-09.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-10.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-11.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-12.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-13.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-14.mp3",
+      "client/src/assets/audio/USS-NIMITZ-FURY-15.mp3",
+      "client/src/data.ts",
+      "client/src/globals.d.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_sessions_passcode_and_external_sends.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/privileged.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "source_tree_fingerprint": "cd2d7cdb1fa08d39865ce9ad21596b694c649b9d1212bb1fbe1d4eb48192eaf6"
+  },
+  "unavailable_evidence": [
+    "This origin-locked inspection capture refused off-origin resources by design. Missing images or fonts in screenshots and external fetch failures do not establish a published-page defect; the resources' published availability was not tested. Capture diagnostics: render_capture.images.external_blocked and render_capture.external_fetch_failure_samples."
+  ],
+  "version": 1
+}

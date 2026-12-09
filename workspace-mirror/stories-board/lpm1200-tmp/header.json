@@ -1,0 +1,8 @@
+{
+"majorDimension": "ROWS",
+"range": "Sheet1!A1:Z1",
+"retrieved_at": {"user_local": "2026-12-02T15:00:40.291-05:00", "user_timezone": "America/New_York", "utc": "2026-12-02T20:00:40.291Z"},
+"values": [
+["ID", "Category", "Title", "As a", "I want", "So that", "Acceptance Criteria", "Testable Metric", "Priority", "Source"]
+]
+}

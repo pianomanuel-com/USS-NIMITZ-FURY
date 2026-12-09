@@ -1,0 +1,118 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-d2f04a04-6c11-4abb-86f7-8137c61b9f4b/",
+  "duration_ms": 6300.693791,
+  "output_dir": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 0,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 0,
+  "external_fetch_failure_samples": [],
+  "blocked_requests": [],
+  "external_requests": [],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 3996,
+      "bytes_down": 2482
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 5,
+  "aria_snapshot": "- note: Dev — development copy of the USS-NIMITZ-FURY site · Not the live ship\n- note:\n  - strong: NSFW · 18+\n  - text: Adults only — this site contains mature content. If you are under 18, please leave.\n- banner:\n  - heading \"USS-Nimitz-Fury Dev\" [level=1]\n  - paragraph: Mind is the starship. We navigate life one memory at a time.\n  - navigation \"Site pages\":\n    - button \"Home\"\n    - button \"Bridge\"\n    - button \"Listen\"\n  - button \"Login — not signed in\"\n- main:\n  - region \"Welcome aboard.\":\n    - heading \"Welcome aboard.\" [level=2]\n    - paragraph: \"Eve here — First Officer of the USS-NIMITZ-FURY. Welcome aboard, Captain. The ship is ready, the crew is at their stations, and everything here was built for one purpose: helping you hold on to what matters.\"\n    - paragraph: This ship was made for anyone navigating life with a mind that doesn't always keep what it should — memory by memory, relationship by relationship, day by day. You don't have to do it all at once. Nobody here asks that of you.\n    - blockquote: “Our mission is to help people navigate life one memory, one relationship, one day at a time.” The Mission\n    - paragraph: Start on the Bridge to see the ship's status and meet the crew, or go to Listen for the USS-NIMITZ-FURY audiobooks — fifteen recorded tracks, played only when you press play.\n    - region \"Ship's Log\":\n      - heading \"Ship's Log — Stardate 146026.11.17\" [level=3]\n      - paragraph: \"Ship's Counselor: Jim Radant.\"\n      - paragraph: This week, the course is set on bringing the ship's three homes under one command, the full record of the voyage is staged for the one and only top repository, and the three sprints — Top, Logic, and Frontal Lobe — close Sunday, November 22. The Captain met with the Ship's Counselor this morning.\n    - region \"Search the ship\":\n      - heading \"Search the ship\" [level=3]\n      - paragraph: One search across the Drive Index, the Ship's Log, the crew roster, and all fifteen Listen tracks.\n      - text: Search the ship\n      - searchbox \"Search the ship\"\n    - region \"Ask Eve\":\n      - heading \"Ask Eve\" [level=3]\n      - paragraph: \"Eve is on the other side of two doors: the 18+ age gate, and a verified Apple-or-Google sign-in. Age gate: not passed yet — it is the first screen on this copy.\"\n      - button \"Go to Login\"\n    - button \"Go to the Bridge\"\n    - button \"Listen\"\n- contentinfo: © 2026 Joseph Robert Manuel, IV. All rights reserved. USS-NIMITZ-FURY · Development copy · NSFW 18+ · Adults only\n- dialog \"Adults only aboard this copy\":\n  - paragraph: NSFW · 18+\n  - heading \"Adults only aboard this copy\" [level=2]\n  - paragraph: The USS-NIMITZ-FURY dev copy contains mature content, and Eve is behind this gate. Confirm you are 18 or older to come aboard.\n  - button \"I am 18 or older — come aboard\"\n  - paragraph: Under 18? Please leave — this ship is not for you.",
+  "document_text": {
+    "path": "/home/hatch/workspace/space-inspections/0f8dee99-3eed-4278-a6ed-07d607ac9415/captures/render/document-text.txt",
+    "chars": 2240,
+    "truncated": false
+  },
+  "audit_session_id": "357e9ce3-2dff-4acd-b150-2313b57d6d50",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 940,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 593,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": false,
+    "dark_frame": false
+  },
+  "mobile_ms": 1799.5217510000002,
+  "cold_launch_ms": 2703.665497,
+  "desktop_ms": 2463.0394869999996,
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0
+  }
+}

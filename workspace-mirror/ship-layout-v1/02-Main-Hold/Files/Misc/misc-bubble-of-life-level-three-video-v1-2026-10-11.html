@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>Bubble of Life — Level Three</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --void:#03050a;
+      --ink:#f7f9ff;
+      --muted:#aab4c8;
+      --cyan:#8ff5ee;
+      --gold:#edbd74;
+      --violet:#a8a7ff;
+      --panel:rgba(7,12,22,.76);
+      --line:rgba(255,255,255,.17);
+      --soft:rgba(255,255,255,.07);
+      --shadow:rgba(0,0,0,.5);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --void:#070a12;
+        --ink:#fff;
+        --muted:#bac3d4;
+        --panel:rgba(9,15,27,.79);
+        --line:rgba(255,255,255,.2);
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;min-height:100%;background:var(--void);color:var(--ink);font-family:"Avenir Next","Segoe UI",sans-serif;overflow-x:hidden}
+    body{min-height:100svh}
+    button{font:inherit}
+    .stage{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(circle at 52% 42%,#12203d 0,#080d1b 33%,var(--void) 72%)}
+    #stars{position:absolute;inset:0;width:100%;height:100%;display:block}
+    .vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 42%,rgba(0,0,0,.52) 100%)}
+    .horizon{position:absolute;left:50%;top:49%;width:min(96vw,1100px);aspect-ratio:1;transform:translate(-50%,-50%);filter:drop-shadow(0 40px 70px rgba(0,0,0,.6));transition:transform 1.7s cubic-bezier(.2,.8,.2,1),filter 1.2s ease}
+    .bubble{position:absolute;inset:12%;border-radius:50%;background:
+      radial-gradient(circle at 35% 24%,rgba(255,255,255,.78) 0 2%,transparent 9%),
+      radial-gradient(circle at 68% 72%,rgba(126,255,244,.26),transparent 33%),
+      radial-gradient(circle at 42% 44%,rgba(60,117,162,.24),rgba(7,25,47,.24) 46%,rgba(4,9,19,.86) 72%);
+      border:1px solid rgba(193,255,251,.64);
+      box-shadow:inset -28px -34px 90px rgba(2,5,18,.75),inset 18px 15px 56px rgba(173,255,250,.23),0 0 90px rgba(87,240,225,.13);
+      animation:breathe 7s ease-in-out infinite;
+    }
+    .bubble::before{content:"";position:absolute;inset:2%;border-radius:50%;border-top:3px solid rgba(255,255,255,.62);border-left:1px solid rgba(156,248,243,.45);transform:rotate(-28deg);filter:blur(.3px)}
+    .bubble::after{content:"";position:absolute;left:27%;top:19%;width:22%;height:9%;border-radius:50%;background:rgba(255,255,255,.28);filter:blur(7px);transform:rotate(-22deg)}
+    .world{position:absolute;inset:31%;border-radius:50%;background:radial-gradient(circle at 37% 27%,#d9f5ef 0 2%,#5ac0b8 13%,#126d74 37%,#12384f 63%,#081421 82%);box-shadow:0 0 34px rgba(91,245,228,.31);overflow:hidden;transform:translateZ(30px)}
+    .world::before,.world::after{content:"";position:absolute;background:rgba(7,29,43,.64);border-radius:48% 52% 63% 37%/48% 38% 62% 52%;filter:blur(1px)}
+    .world::before{width:58%;height:33%;left:-7%;top:30%;transform:rotate(21deg)}
+    .world::after{width:43%;height:29%;right:-3%;bottom:20%;transform:rotate(-19deg)}
+    .orbit{position:absolute;inset:5%;border:1px solid rgba(255,255,255,.19);border-radius:50%;transform:rotateX(70deg) rotateZ(-12deg);animation:orbit 16s linear infinite}
+    .orbit::after{content:"";position:absolute;top:48%;left:-7px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 22px var(--gold)}
+    .ring{position:absolute;inset:22%;border:1px solid rgba(181,255,247,.22);border-radius:50%;transform:rotateX(68deg) rotateY(18deg)}
+    .level-mark{position:absolute;right:3%;top:52%;display:flex;align-items:center;gap:10px;transform:rotate(-7deg)}
+    .level-mark i{display:block;width:66px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+    .level-mark span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+    @keyframes breathe{50%{transform:scale(1.018);box-shadow:inset -28px -34px 100px rgba(2,5,18,.78),inset 18px 15px 62px rgba(173,255,250,.28),0 0 110px rgba(87,240,225,.18)}}
+    @keyframes orbit{to{transform:rotateX(70deg) rotateZ(348deg)}}
+
+    .chrome{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:max(18px,env(safe-area-inset-top)) max(20px,calc(env(safe-area-inset-right) + 20px)) max(18px,env(safe-area-inset-bottom)) max(20px,calc(env(safe-area-inset-left) + 20px));pointer-events:none}
+    .topline{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+    .seal{display:flex;align-items:center;gap:8px}
+    .seal-dot{width:7px;height:7px;border-radius:50%;background:#61e8c8;box-shadow:0 0 13px #61e8c8}
+    .sound{pointer-events:auto;border:1px solid var(--line);background:rgba(0,0,0,.32);color:var(--ink);padding:9px 12px;border-radius:999px;cursor:pointer;display:flex;align-items:center;gap:8px}
+    .sound svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8}
+    .copy{width:min(620px,94vw);margin:0 auto 4vh;text-align:center;text-shadow:0 2px 22px var(--shadow);transition:opacity .6s ease,transform .6s ease}
+    .kicker{margin:0 0 13px;color:var(--gold);font:500 12px/1.4 "SFMono-Regular",Consolas,monospace;letter-spacing:.16em;text-transform:uppercase}
+    h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,7vw,82px);line-height:.95;font-weight:400;letter-spacing:-.04em}
+    .lede{margin:18px auto 0;max-width:510px;font-size:clamp(15px,2.1vw,19px);line-height:1.55;color:#d6deeb}
+    .start{pointer-events:auto;margin:25px auto 0;padding:13px 19px;border:1px solid rgba(255,255,255,.5);border-radius:2px;background:rgba(5,9,16,.62);color:#fff;cursor:pointer;letter-spacing:.04em;transition:background .25s,border-color .25s}
+    .start:hover,.start:focus-visible{background:#fff;color:#07101b;border-color:#fff;outline:none}
+
+    .sequence{position:absolute;left:50%;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);display:none;align-items:center;gap:8px;pointer-events:auto}
+    .sequence button{width:38px;height:3px;border:0;background:rgba(255,255,255,.24);padding:0;cursor:pointer}
+    .sequence button.active{background:var(--gold)}
+    .skip{position:absolute;right:max(20px,calc(env(safe-area-inset-right) + 20px));bottom:max(18px,env(safe-area-inset-bottom));display:none;background:none;border:0;color:var(--muted);font-size:12px;pointer-events:auto;cursor:pointer}
+
+    .story{position:relative;z-index:3;background:#060910;border-top:1px solid var(--line);padding:76px max(20px,5vw) 90px}
+    .story-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,7vw,96px);align-items:start}
+    .story h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(33px,5vw,58px);font-weight:400;line-height:1.02;margin:0 0 18px}
+    .story p{color:#c0c9d8;line-height:1.7;margin:0}
+    .tenets{list-style:none;margin:5px 0 0;padding:0;border-top:1px solid var(--line)}
+    .tenets li{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+    .tenets b{font:500 12px/1.5 "SFMono-Regular",Consolas,monospace;color:var(--gold);letter-spacing:.08em}
+    .tenets strong{display:block;font-size:18px;margin-bottom:5px;font-weight:500}
+    .tenets span{display:block;color:var(--muted);font-size:14px;line-height:1.55}
+    footer{max-width:1100px;margin:58px auto 0;display:flex;justify-content:space-between;gap:20px;color:#788399;font-size:12px}
+
+    @media(max-width:720px){
+      .horizon{width:128vw;top:43%}
+      .chrome{padding-left:16px;padding-right:16px}
+      .topline{font-size:9px}
+      .copy{margin-bottom:8vh}
+      .lede{max-width:340px}
+      .story{padding-top:58px}
+      .story-grid{grid-template-columns:1fr}
+      .tenets li{grid-template-columns:58px 1fr}
+      footer{flex-direction:column}
+      .level-mark{right:13%;top:79%}
+      .level-mark i{width:38px}
+    }
+    @media(prefers-reduced-motion:reduce){.bubble,.orbit{animation:none}.horizon,.copy{transition:none}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="stage" id="stage" aria-label="Interactive cinematic introduction">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="horizon" id="horizon" aria-hidden="true">
+        <div class="bubble"></div>
+        <div class="orbit"></div>
+        <div class="ring"></div>
+        <div class="world"></div>
+        <div class="level-mark"><i></i><span>Level Three</span></div>
+      </div>
+      <div class="vignette"></div>
+      <div class="chrome">
+        <div class="topline">
+          <div class="seal"><span class="seal-dot"></span><span>Pre-screened experience</span></div>
+          <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Turn ambient sound on">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v6h4l5 4V5L9 9H5Z"/><path d="M17 9.5c1.2 1.4 1.2 3.6 0 5"/></svg>
+            <span>Sound off</span>
+          </button>
+        </div>
+        <div class="copy" id="copy">
+          <p class="kicker" id="kicker">A cinematic first look</p>
+          <h1 id="headline">The bubble<br>remembers.</h1>
+          <p class="lede" id="lede">A life carries more than a body. At Level Three, memory, meaning, and the same traveler continue beyond the edge of the known world.</p>
+          <button class="start" id="start" type="button">Begin the sequence</button>
+        </div>
+      </div>
+      <div class="sequence" id="sequence" aria-label="Sequence progress"></div>
+      <button class="skip" id="skip" type="button">Skip sequence</button>
+    </section>
+
+    <section class="story" id="about">
+      <div class="story-grid">
+        <div>
+          <p class="kicker">The Level Three connection</p>
+          <h2>One traveler.<br>The same self.</h2>
+          <p>This visual prototype connects the Bubble of Life to Post Mortality: a gentler world where what was loved is not erased. The experience is contemplative, not predictive—a cinematic expression of a personal cosmology.</p>
+        </div>
+        <ol class="tenets">
+          <li><b>01 / EARTH</b><div><strong>Life is embodied.</strong><span>The traveler begins among time, place, music, people, and the physical world.</span></div></li>
+          <li><b>02 / CLOUD</b><div><strong>Synchronicity gathers.</strong><span>Patterns may be surfaced only after pre-screening and agreement across three independent AI reviews.</span></div></li>
+          <li><b>03 / BEYOND</b><div><strong>Memory becomes the road.</strong><span>Level Three holds legacy, remembrance, peace, and the continuing identity of the traveler.</span></div></li>
+        </ol>
+      </div>
+      <footer><span>Original visual prototype · © 2026 Joseph Robert Manuel, IV</span><span>No live AI claims are made by this static experience.</span></footer>
+    </section>
+  </main>
+  <script>
+    const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
+    let stars=[],w=0,h=0,raf=0,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function size(){const d=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*d;canvas.height=h*d;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(d,0,0,d,0,0);stars=Array.from({length:Math.min(240,Math.floor(w*h/4200))},()=>({x:Math.random()*w,y:Math.random()*h,z:Math.random()*1+.15,r:Math.random()*1.4+.15,p:Math.random()*6.28}));}
+    function draw(t=0){ctx.clearRect(0,0,w,h);for(const s of stars){const a=.2+.65*(.5+.5*Math.sin(t*.0007*s.z+s.p));ctx.fillStyle=`rgba(226,238,255,${a})`;ctx.beginPath();ctx.arc(s.x,s.y,s.r*s.z,0,Math.PI*2);ctx.fill();if(!reduced){s.y+=.015+s.z*.025;if(s.y>h){s.y=0;s.x=Math.random()*w}}}raf=requestAnimationFrame(draw)}
+    addEventListener('resize',size,{passive:true});size();draw();
+
+    const scenes=[
+      {k:'A cinematic first look',h:'The bubble<br>remembers.',l:'A life carries more than a body. At Level Three, memory, meaning, and the same traveler continue beyond the edge of the known world.',z:'scale(1)',f:'drop-shadow(0 40px 70px rgba(0,0,0,.6))'},
+      {k:'Level One · Earth',h:'Every life<br>begins inside.',l:'Time, place, touch, and music form the first world—the beautiful, physical beginning.',z:'scale(1.28) translateY(4%)',f:'drop-shadow(0 42px 90px rgba(0,0,0,.72))'},
+      {k:'Level Two · Synchronicity',h:'Patterns gather<br>at the edge.',l:'A connection enters only after it is pre-screened and three independent AI reviews agree. Unanimity is the gate.',z:'scale(.86) rotate(-4deg)',f:'drop-shadow(0 38px 88px rgba(73,235,221,.18))'},
+      {k:'Level Three · Post Mortality',h:'What remains<br>becomes the road.',l:'The body falls away. The traveler does not. Memory, legacy, peace, and the Beyond open ahead.',z:'scale(1.52) translateY(-2%)',f:'drop-shadow(0 45px 120px rgba(153,156,255,.23))'},
+      {k:'The Bubble of Life',h:'Same traveler.<br>Still becoming.',l:'Look from the outside and the whole journey is visible at once—Earth, synchronicity, and the world beyond.',z:'scale(.72) translateY(-3%)',f:'drop-shadow(0 50px 130px rgba(236,189,116,.22))'}
+    ];
+    let index=0,timer=null,playing=false;
+    const copy=document.getElementById('copy'),horizon=document.getElementById('horizon'),headline=document.getElementById('headline'),lede=document.getElementById('lede'),kicker=document.getElementById('kicker'),start=document.getElementById('start'),seq=document.getElementById('sequence'),skip=document.getElementById('skip');
+    scenes.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.ariaLabel='Scene '+(i+1);b.onclick=()=>show(i);seq.appendChild(b)});
+    function show(i){index=i;copy.style.opacity='0';copy.style.transform='translateY(8px)';setTimeout(()=>{const s=scenes[i];kicker.textContent=s.k;headline.innerHTML=s.h;lede.textContent=s.l;start.style.display='none';horizon.style.transform=`translate(-50%,-50%) ${s.z}`;horizon.style.filter=s.f;[...seq.children].forEach((b,n)=>b.classList.toggle('active',n===i));copy.style.opacity='1';copy.style.transform='translateY(0)'},420)}
+    function next(){if(index<scenes.length-1)show(index+1);else{clearInterval(timer);timer=null;setTimeout(()=>document.getElementById('about').scrollIntoView({behavior:reduced?'auto':'smooth'}),1600)}}
+    start.onclick=()=>{playing=true;seq.style.display='flex';skip.style.display='block';show(0);setTimeout(next,2400);timer=setInterval(next,5200);if(!audioOn)toggleAudio()};
+    skip.onclick=()=>{clearInterval(timer);timer=null;show(scenes.length-1);setTimeout(()=>document.getElementById('about').scrollIntoView({behavior:reduced?'auto':'smooth'}),650)};
+
+    let audioOn=false,audioCtx=null,master=null,audioTimer=null;
+    const sound=document.getElementById('sound');
+    function tone(freq,when,dur,gain=.035){const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.setValueAtTime(freq,when);g.gain.setValueAtTime(.0001,when);g.gain.exponentialRampToValueAtTime(gain,when+.08);g.gain.exponentialRampToValueAtTime(.0001,when+dur);o.connect(g).connect(master);o.start(when);o.stop(when+dur+.05)}
+    function phrase(){if(!audioCtx)return;const t=audioCtx.currentTime+.05;[[146.83,0,2.8],[220,1.1,2.6],[293.66,2.2,3.1],[246.94,4.2,2.8]].forEach(n=>tone(n[0],t+n[1],n[2]));}
+    function toggleAudio(){if(!audioCtx){audioCtx=new (window.AudioContext||window.webkitAudioContext)();master=audioCtx.createGain();master.gain.value=.55;master.connect(audioCtx.destination)}audioCtx.resume();audioOn=!audioOn;master.gain.setTargetAtTime(audioOn?.55:.0001,audioCtx.currentTime,.08);sound.querySelector('span').textContent=audioOn?'Sound on':'Sound off';sound.setAttribute('aria-pressed',audioOn);sound.setAttribute('aria-label',audioOn?'Turn ambient sound off':'Turn ambient sound on');if(audioOn){phrase();audioTimer=setInterval(phrase,7200)}else{clearInterval(audioTimer)}}
+    sound.onclick=toggleAudio;
+  </script>
+</body>
+</html>

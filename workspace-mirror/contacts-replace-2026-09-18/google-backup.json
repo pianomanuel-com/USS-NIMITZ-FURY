@@ -1,0 +1,183 @@
+[
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDFkyZDVaTWJQc2dNPQ==",
+  "names": [
+   {
+    "displayName": "Fidelity Investments",
+    "displayNameLastFirst": "Investments, Fidelity",
+    "familyName": "Investments",
+    "givenName": "Fidelity",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "50c85f32129409a7",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Fidelity Investments"
+   }
+  ],
+  "phoneNumbers": [
+   {
+    "formattedType": "Other",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "50c85f32129409a7",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "type": "other",
+    "value": "36726"
+   }
+  ],
+  "resourceName": "people/c5821007187041061287"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDFlEY0RkUG9EYTMwPQ==",
+  "names": [
+   {
+    "displayName": "Pam Gregg",
+    "displayNameLastFirst": "Gregg, Pam",
+    "familyName": "Gregg",
+    "givenName": "Pam",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "35eca31b0b7e0f38",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Pam Gregg"
+   }
+  ],
+  "resourceName": "people/c3885659915066150712"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDFNJOFFWUkZ6VmlZPQ==",
+  "names": [
+   {
+    "displayName": "Geneva College",
+    "displayNameLastFirst": "Geneva College",
+    "givenName": "Geneva College",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "3638c94a8d1e107c",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Geneva College"
+   }
+  ],
+  "resourceName": "people/c3907093998776225916"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDFFXc3MzL1M2ekNBPQ==",
+  "names": [
+   {
+    "displayName": "Nina Macio",
+    "displayNameLastFirst": "Macio, Nina",
+    "familyName": "Macio",
+    "givenName": "Nina",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "4b308e790d4fcb40",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Nina Macio"
+   }
+  ],
+  "resourceName": "people/c5417987002292226880"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDC9vZ2g2eGx4SzRnPQ==",
+  "names": [
+   {
+    "displayName": "Paula Scriva-Jersey",
+    "displayNameLastFirst": "Scriva-Jersey, Paula",
+    "familyName": "Scriva-Jersey",
+    "givenName": "Paula",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "51bef15c8ec0419a",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Paula Scriva-Jersey"
+   }
+  ],
+  "resourceName": "people/c5890410742481437082"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDGxDSkJsU2NIZGxZPQ==",
+  "names": [
+   {
+    "displayName": "Diane Melodia",
+    "displayNameLastFirst": "Melodia, Diane",
+    "familyName": "Melodia",
+    "givenName": "Diane",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "17544bfd0d178eb3",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Diane Melodia"
+   }
+  ],
+  "resourceName": "people/c1681052111134494387"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDDZQOVIwRlRsWGp3PQ==",
+  "names": [
+   {
+    "displayName": "Thom McGlaughlin",
+    "displayNameLastFirst": "McGlaughlin, Thom",
+    "familyName": "McGlaughlin",
+    "givenName": "Thom",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "63bb4f3d0b69961f",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Thom McGlaughlin"
+   }
+  ],
+  "resourceName": "people/c7186424754002826783"
+ },
+ {
+  "etag": "%EgkBAgkLLjc9Pj8aBAECBQciDHBENXVwNWY5WHdRPQ==",
+  "names": [
+   {
+    "displayName": "Sewickley Academy",
+    "displayNameLastFirst": "Sewickley Academy",
+    "givenName": "Sewickley Academy",
+    "metadata": {
+     "primary": true,
+     "source": {
+      "id": "7847e46b8e3188f0",
+      "type": "CONTACT"
+     },
+     "sourcePrimary": true
+    },
+    "unstructuredName": "Sewickley Academy"
+   }
+  ],
+  "resourceName": "people/c8667147158496053488"
+ }
+]

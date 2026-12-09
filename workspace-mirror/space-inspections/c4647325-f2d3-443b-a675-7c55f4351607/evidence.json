@@ -1,0 +1,368 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/last_audit.json",
+      "size_bytes": 172
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/probe-ui/session.json",
+      "size_bytes": 413
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/probe-ui/summary.json",
+      "size_bytes": 285
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.space-build-cvm/index.html",
+      "size_bytes": 66592
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.space-build/index.html",
+      "size_bytes": 16190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/act-001.png",
+      "size_bytes": 695457
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/act-002.png",
+      "size_bytes": 717648
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/act-003.png",
+      "size_bytes": 658904
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/act-004.png",
+      "size_bytes": 348369
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/observe-001.png",
+      "size_bytes": 715526
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/observe-002.png",
+      "size_bytes": 704525
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/observe-003.png",
+      "size_bytes": 702483
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/observe-004.png",
+      "size_bytes": 271214
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/observe-005.png",
+      "size_bytes": 312239
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/probe-network.json",
+      "size_bytes": 450
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/report.json",
+      "size_bytes": 4129
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/screenshot-full.png",
+      "size_bytes": 785625
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/screenshot-mobile.png",
+      "size_bytes": 1188832
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/screenshot.png",
+      "size_bytes": 698055
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits/2026-09-19T00-21-52Z-297317440/space-preview-card-og_1200x630.jpg",
+      "size_bytes": 56070
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/index.html",
+      "size_bytes": 16190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/space.json",
+      "size_bytes": 197
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/bubble-of-life-level-three-video/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "1d9a1de4-a28e-4446-98ba-7c0ef1b12f44",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": true
+  },
+  "data": null,
+  "inspection_id": "c4647325-f2d3-443b-a675-7c55f4351607",
+  "render_capture": {
+    "aria_snapshot": "- main:\n  - region \"Interactive cinematic introduction\":\n    - text: Pre-screened experience\n    - button \"Turn ambient sound on\": Sound off\n    - paragraph: A cinematic first look\n    - heading \"The bubble remembers.\" [level=1]\n    - paragraph: A life carries more than a body. At Level Three, memory, meaning, and the same traveler continue beyond the edge of the known world.\n    - button \"Begin the sequence\"\n  - paragraph: The Level Three connection\n  - heading \"One traveler. The same self.\" [level=2]\n  - paragraph: \"This visual prototype connects the Bubble of Life to Post Mortality: a gentler world where what was loved is not erased. The experience is contemplative, not predictive—a cinematic expression of a personal cosmology.\"\n  - list:\n    - listitem:\n      - text: 01 / EARTH\n      - strong: Life is embodied.\n      - text: The traveler begins among time, place, music, people, and the physical world.\n    - listitem:\n      - text: 02 / CLOUD\n      - strong: Synchronicity gathers.\n      - text: Patterns may be surfaced only after pre-screening and agreement across three independent AI reviews.\n    - listitem:\n      - text: 03 / BEYOND\n      - strong: Memory becomes the road.\n      - text: Level Three holds legacy, remembrance, peace, and the continuing identity of the traveler.\n  - text: Original visual prototype · © 2026 Joseph Robert Manuel, IV No live AI claims are made by this static experience.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "8c75e18d-02cf-450e-b170-7d14096f4b10",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 4273.561978,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 22097.783173,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "duration_ms": 31986.083849,
+    "egress_lockdown": false,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 2,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 26223.513337999997,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/c4647325-f2d3-443b-a675-7c55f4351607/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 129,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 98,
+        "settled": true
+      }
+    },
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2489,
+        "bytes_up": 3940,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-baa3794e-0adc-4071-8f82-71ae0f0e94cf/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/c4647325-f2d3-443b-a675-7c55f4351607/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/c4647325-f2d3-443b-a675-7c55f4351607/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/c4647325-f2d3-443b-a675-7c55f4351607/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "bubble-of-life-level-three-video",
+  "snapshot": {
+    "current_build_id": "1d9a1de4-a28e-4446-98ba-7c0ef1b12f44",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "ed30aac779585b96bb308160262fdbcd79207fd33d1ecdf5789a6fdfc6fc2854"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "a5e82604658ea0d78880bec7ce477024ad593aa6491167b6f89cc238cd4222f3"
+      }
+    ],
+    "slug": "bubble-of-life-level-three-video",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "9f15467df3b36cee759441e7a9383828f355372985816be8d6373fe0c56124d0"
+  },
+  "unavailable_evidence": [],
+  "version": 1
+}

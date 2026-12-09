@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#081014" />
+  <link rel="icon" href="data:," />
+  <title>3D See Through Brain</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap');
+
+    :root {
+      color-scheme: dark;
+      --bg: #071014;
+      --panel: rgba(10, 23, 28, .88);
+      --panel-solid: #0b181d;
+      --text: #ecf6f5;
+      --muted: #a5b7ba;
+      --faint: #70858a;
+      --line: rgba(189, 229, 234, .17);
+      --grid: rgba(103, 191, 205, .07);
+      --cyan: #4cc6d8;
+      --cyan-bright: #66dded;
+      --coral: #ff7a67;
+      --yellow: #e4b54d;
+      --green: #4ac3a8;
+      --blue: #64a7dd;
+      --pink: #e17a9b;
+      --brain-shell: rgba(255, 125, 105, .16);
+      --brain-stroke: rgba(255, 158, 142, .61);
+      --shadow: 0 30px 100px rgba(0, 0, 0, .42);
+      --dot: rgba(143, 230, 241, .26);
+    }
+
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: var(--bg); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow-x: hidden;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 42px 42px;
+      font-family: "IBM Plex Sans", sans-serif;
+    }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    button:focus-visible, input:focus-visible { outline: 2px solid var(--cyan-bright); outline-offset: 3px; }
+
+    .page {
+      width: min(1500px, 100%);
+      min-height: 100svh;
+      margin: 0 auto;
+      padding: clamp(18px, 3vw, 42px);
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 18px;
+    }
+
+    .intro {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+    .intro h1 {
+      margin: 0;
+      max-width: 760px;
+      font-family: "Newsreader", serif;
+      font-size: clamp(30px, 4vw, 58px);
+      font-weight: 500;
+      line-height: .98;
+      letter-spacing: -.035em;
+    }
+    .intro p {
+      margin: 0;
+      max-width: 410px;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 14px;
+    }
+    .mono-kicker {
+      display: block;
+      margin-bottom: 8px;
+      font: 500 11px/1.2 "IBM Plex Mono", monospace;
+      letter-spacing: .08em;
+      color: var(--cyan);
+    }
+
+    .workspace {
+      min-height: 680px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .explorer-toolbar {
+      position: absolute;
+      top: 16px;
+      left: 18px;
+      z-index: 30;
+      display: flex;
+      gap: 7px;
+    }
+    .menu-trigger {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      background: color-mix(in srgb, var(--panel-solid) 90%, transparent);
+      padding: 8px 11px;
+      color: var(--muted);
+      font: 500 10px/1 "IBM Plex Mono", monospace;
+      letter-spacing: .045em;
+      cursor: pointer;
+    }
+    .menu-trigger:hover, .menu-trigger[aria-expanded="true"] {
+      border-color: var(--cyan);
+      color: var(--text);
+      background: color-mix(in srgb, var(--cyan) 10%, var(--panel-solid));
+    }
+    .menu-trigger span { color: var(--cyan); margin-left: 6px; }
+    .menu-panel {
+      position: absolute;
+      top: 62px;
+      left: 18px;
+      z-index: 35;
+      width: min(340px, calc(100% - 36px));
+      max-height: calc(100% - 148px);
+      overflow-y: auto;
+      padding: 16px;
+      border: 1px solid var(--line);
+      background: var(--panel-solid);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, .42);
+      touch-action: pan-y;
+      user-select: none;
+    }
+    .menu-panel[hidden] { display: none; }
+    .panel-title {
+      margin: 0 0 12px;
+      font: 500 10px/1.2 "IBM Plex Mono", monospace;
+      letter-spacing: .1em;
+      color: var(--faint);
+      text-transform: uppercase;
+    }
+    .view-list { display: grid; gap: 5px; }
+    .view-option {
+      width: 100%;
+      border: 1px solid transparent;
+      background: transparent;
+      padding: 11px 10px;
+      display: grid;
+      gap: 4px;
+      text-align: left;
+      cursor: pointer;
+    }
+    .view-option:hover, .view-option.active {
+      border-color: color-mix(in srgb, var(--cyan) 38%, transparent);
+      background: color-mix(in srgb, var(--cyan) 10%, transparent);
+    }
+    .view-option strong { font-size: 13px; font-weight: 600; color: var(--text); }
+    .view-option span { font-size: 11px; line-height: 1.45; color: var(--muted); }
+
+    .region-list { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+    .region-button {
+      width: 100%;
+      border: 1px solid transparent;
+      background: transparent;
+      padding: 10px 8px;
+      display: grid;
+      grid-template-columns: 10px 1fr;
+      gap: 9px;
+      align-items: center;
+      text-align: left;
+      cursor: pointer;
+      transition: background .2s ease, border-color .2s ease;
+    }
+    .region-button:hover, .region-button.active {
+      background: color-mix(in srgb, var(--cyan) 10%, transparent);
+      border-color: color-mix(in srgb, var(--cyan) 38%, transparent);
+    }
+    .swatch { width: 8px; height: 8px; border-radius: 50%; background: var(--swatch); box-shadow: 0 0 0 3px color-mix(in srgb, var(--swatch) 15%, transparent); }
+    .region-name { font-size: 13px; font-weight: 500; }
+    .region-key { display: none; }
+
+    .layer-controls { display: grid; gap: 4px; }
+    .layer-row { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 10px 8px; font-size: 13px; color: var(--muted); }
+    .layer-toggle {
+      width: 38px;
+      height: 21px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 2px;
+      background: transparent;
+      cursor: pointer;
+    }
+    .layer-toggle::after {
+      content: "";
+      display: block;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--faint);
+      transition: transform .2s ease, background .2s ease;
+    }
+    .layer-toggle.on::after { transform: translateX(17px); background: var(--cyan-bright); }
+
+    .brain-stage {
+      position: relative;
+      width: 100%;
+      height: 680px;
+      min-width: 0;
+      overflow: hidden;
+      perspective: 1100px;
+      background:
+        radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--cyan) 8%, transparent), transparent 52%),
+        transparent;
+      touch-action: none;
+      user-select: none;
+    }
+    .drag-hint {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font: 10px "IBM Plex Mono", monospace;
+      color: var(--faint);
+    }
+    .drag-hint svg { width: 15px; height: 15px; }
+
+    .scene {
+      position: absolute;
+      inset: 58px 28px 98px;
+      transform-style: preserve-3d;
+      transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+      transition: transform .15s ease-out;
+    }
+    .brain-layer {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      transform-style: preserve-3d;
+      transition: opacity .35s ease, transform .35s ease, filter .35s ease;
+      pointer-events: none;
+    }
+    .brain-layer svg { width: min(100%, 820px); height: 100%; overflow: visible; filter: drop-shadow(0 20px 24px rgba(0,0,0,.14)); }
+    .brain-layer.off { opacity: 0 !important; }
+    .brain-layer.shell { transform: translateZ(calc(var(--depth, 0) * 1px)); opacity: var(--shell-opacity, .72); }
+    .brain-layer.network { transform: translateZ(0); opacity: .86; }
+    .brain-layer.core { transform: translateZ(calc(var(--depth, 0) * -1px)); opacity: .93; }
+    .brain-layer.backplane { transform: translateZ(calc(var(--depth, 0) * -1.6px)) translate(7px, 5px); opacity: .22; }
+
+    .region-shape {
+      cursor: pointer;
+      pointer-events: auto;
+      transition: opacity .22s ease, filter .22s ease, stroke-width .22s ease;
+      opacity: .18;
+      stroke-width: 1.3;
+      vector-effect: non-scaling-stroke;
+    }
+    .region-shape:hover { opacity: .44; }
+    .region-shape.active { opacity: .7; stroke-width: 3; filter: drop-shadow(0 0 10px currentColor); }
+    .sulcus { fill: none; stroke: var(--brain-stroke); stroke-width: 1.15; stroke-linecap: round; opacity: .55; vector-effect: non-scaling-stroke; }
+    .network-line { fill: none; stroke: var(--cyan-bright); stroke-width: 1.2; opacity: .48; vector-effect: non-scaling-stroke; }
+    .network-node { fill: var(--cyan-bright); opacity: .8; }
+    .core-shape { stroke-width: 2; vector-effect: non-scaling-stroke; }
+
+    .stage-controls {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      z-index: 10;
+    }
+    .icon-button {
+      width: 35px;
+      height: 35px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      background: transparent;
+      cursor: pointer;
+    }
+    .icon-button:hover { border-color: var(--cyan); background: color-mix(in srgb, var(--cyan) 8%, transparent); }
+    .icon-button svg { width: 16px; height: 16px; }
+    .range-wrap { min-width: 0; display: grid; grid-template-columns: auto 1fr auto; gap: 11px; align-items: center; }
+    .menu-panel .range-wrap { margin-top: 10px; padding: 14px 8px 4px; border-top: 1px solid var(--line); }
+    .range-wrap label, .range-value { font: 10px "IBM Plex Mono", monospace; color: var(--faint); white-space: nowrap; }
+    input[type="range"] { width: 100%; accent-color: var(--cyan); }
+
+    .detail {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 45;
+      width: min(370px, calc(100% - 28px));
+      padding: 24px 22px;
+      overflow-y: auto;
+      border: 1px solid var(--line);
+      background: var(--panel-solid);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, .48);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateX(calc(100% + 28px));
+      pointer-events: none;
+      user-select: text;
+      touch-action: pan-y;
+      transition: opacity .24s ease, transform .24s ease;
+    }
+    .detail.open { opacity: 1; visibility: visible; transform: translateX(0); pointer-events: auto; }
+    .detail-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .detail-close:hover { border-color: var(--cyan); color: var(--text); }
+    .detail-index { padding-right: 42px; font: 500 11px "IBM Plex Mono", monospace; color: var(--cyan); margin-bottom: 20px; }
+    .detail h2 {
+      margin: 0 0 10px;
+      font-family: "Newsreader", serif;
+      font-size: clamp(30px, 3vw, 44px);
+      font-weight: 500;
+      line-height: 1;
+    }
+    .detail .role { margin: 0 0 20px; color: var(--coral); font-size: 13px; font-weight: 600; }
+    .detail .description { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .detail-facts { margin-top: 28px; display: grid; gap: 0; }
+    .fact { padding: 14px 0; border-top: 1px solid var(--line); }
+    .fact strong { display: block; margin-bottom: 4px; font: 500 10px "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: var(--faint); }
+    .fact span { font-size: 13px; line-height: 1.45; }
+    .note {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--faint);
+      font-size: 11px;
+      line-height: 1.55;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--faint);
+      font: 10px/1.5 "IBM Plex Mono", monospace;
+    }
+
+    @media (max-width: 720px) {
+      .page { padding: 12px; gap: 12px; }
+      .intro { align-items: start; flex-direction: column; padding: 12px 4px 16px; }
+      .intro h1 { max-width: 560px; }
+      .intro p { max-width: none; }
+      .workspace { min-height: 0; }
+      .brain-stage { height: min(72vh, 620px); min-height: 500px; }
+      .explorer-toolbar { top: 10px; left: 10px; right: 10px; display: grid; grid-template-columns: 1fr 1.25fr .8fr; gap: 5px; }
+      .menu-trigger { min-width: 0; padding: 8px 7px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .menu-trigger span { display: none; }
+      .menu-panel { top: 58px; left: 10px; width: calc(100% - 20px); max-height: calc(100% - 148px); }
+      .drag-hint { top: 64px; right: 12px; }
+      .scene { inset: 86px 8px 92px; }
+      .stage-controls { left: 10px; bottom: 10px; }
+      .range-wrap { gap: 7px; }
+      .detail { inset: 10px; width: auto; padding: 22px 18px; transition: none; }
+      .detail-facts { margin-top: 24px; }
+      .footer { flex-direction: column; gap: 4px; padding: 4px; }
+    }
+
+    @media (max-width: 390px) {
+      .region-list { grid-template-columns: 1fr; }
+      .region-name { font-size: 12px; }
+      .brain-stage { min-height: 480px; }
+      .drag-hint { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div>
+        <span class="mono-kicker">INTERACTIVE ANATOMY STUDY · SPECIMEN VIEW</span>
+        <h1>Look past the surface.</h1>
+      </div>
+      <p>Rotate the model, separate its layers, and select a region to trace how the brain’s outer lobes and deeper structures work together.</p>
+    </header>
+
+    <section class="workspace" aria-label="Interactive brain explorer">
+      <div class="brain-stage" id="stage" aria-label="Draggable 3D transparent brain model">
+        <nav class="explorer-toolbar" aria-label="Brain explorer menus">
+          <button class="menu-trigger" type="button" data-menu="viewMenu" aria-controls="viewMenu" aria-expanded="false">VIEW <span id="currentView">SPECIMEN</span></button>
+          <button class="menu-trigger" type="button" data-menu="regionMenu" aria-controls="regionMenu" aria-expanded="false">REGIONS <span id="currentRegion">FL</span></button>
+          <button class="menu-trigger" type="button" data-menu="layerMenu" aria-controls="layerMenu" aria-expanded="false">LAYERS</button>
+        </nav>
+
+        <div class="menu-panel" id="viewMenu" hidden>
+          <h2 class="panel-title">Model view</h2>
+          <div class="view-list">
+            <button class="view-option active" type="button" data-model-view="specimen"><strong>Specimen</strong><span>Top-down translucent examination view.</span></button>
+            <button class="view-option" type="button" data-model-view="outer"><strong>Outer anatomy</strong><span>Surface lobes without internal structures.</span></button>
+            <button class="view-option" type="button" data-model-view="deep"><strong>Deep anatomy</strong><span>Core structures and network overlay.</span></button>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="regionMenu" hidden>
+          <h2 class="panel-title">Choose a region</h2>
+          <div class="region-list" id="regionList"></div>
+        </div>
+
+        <div class="menu-panel" id="layerMenu" hidden>
+          <h2 class="panel-title">Layers and overlays</h2>
+          <div class="layer-controls">
+            <div class="layer-row"><span>Outer lobes</span><button class="layer-toggle on" type="button" data-layer="shell" aria-label="Toggle outer lobes" aria-pressed="true"></button></div>
+            <div class="layer-row"><span>Network overlay</span><button class="layer-toggle" type="button" data-layer="network" aria-label="Toggle neural network overlay" aria-pressed="false"></button></div>
+            <div class="layer-row"><span>Deep core</span><button class="layer-toggle on" type="button" data-layer="core" aria-label="Toggle deep structures" aria-pressed="true"></button></div>
+          </div>
+          <div class="range-wrap">
+            <label for="depth">SEPARATION</label>
+            <input id="depth" type="range" min="0" max="90" value="26" aria-label="Separate brain layers" />
+            <span class="range-value" id="depthValue">26%</span>
+          </div>
+        </div>
+
+        <div class="drag-hint" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 12h8M12 8v8M5 12l3-3m-3 3 3 3m11-3-3-3m3 3-3 3M12 5 9 8m3-3 3 3m-3 11-3-3m3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          DRAG TO ORBIT
+        </div>
+
+        <div class="scene" id="scene">
+          <div class="brain-layer backplane" data-layer-name="core" aria-hidden="true">
+            <svg viewBox="0 0 760 520"><path d="M147 265C130 178 193 103 285 83c63-14 105 5 139 9 84-13 169 18 205 83 25 45 25 111-2 155-19 32-55 50-83 67-45 27-98 44-153 42-51-1-80-15-120-37-60-32-110-67-124-137Z" fill="var(--cyan)"/></svg>
+          </div>
+
+          <div class="brain-layer core" data-layer-name="core">
+            <svg viewBox="0 0 760 520" role="img" aria-label="Deep structures of the brain">
+              <path class="core-shape deep-region" data-region="limbic" d="M305 266c16-64 73-104 139-93 51 9 91 47 102 94-23-32-57-50-94-51-51-1-92 26-113 69-13 27-12 56-4 80-30-20-42-60-30-99Z" fill="color-mix(in srgb, var(--yellow) 36%, transparent)" stroke="var(--yellow)"/>
+              <path class="core-shape" d="M344 250c34-45 112-57 157-9-33-15-69-14-97 3-24 14-39 37-44 64-10-18-16-37-16-58Z" fill="color-mix(in srgb, var(--pink) 30%, transparent)" stroke="var(--pink)" opacity=".86"/>
+              <path class="core-shape" d="M396 326c-10-34 18-61 50-58 30 3 46 34 35 60-13 30-64 32-85-2Z" fill="color-mix(in srgb, var(--cyan) 32%, transparent)" stroke="var(--cyan)" opacity=".86"/>
+              <path class="core-shape deep-region" data-region="brainstem" d="M458 325c17 1 31 14 32 31l5 82c1 18-8 31-22 35-12 3-25-3-30-14-5-9-2-21 3-31 11-23 15-47 12-72-2-11-2-21 0-31Z" fill="color-mix(in srgb, var(--green) 40%, transparent)" stroke="var(--green)"/>
+              <path class="core-shape deep-region" data-region="cerebellum" d="M500 337c37-32 98-27 123 14 22 36 2 80-38 93-40 13-87-9-94-48-4-22-1-43 9-59Z" fill="color-mix(in srgb, var(--blue) 36%, transparent)" stroke="var(--blue)"/>
+              <path d="M512 355c26 10 51 26 74 46M504 374c27 8 52 21 72 39M508 395c17 4 34 11 49 21" fill="none" stroke="var(--blue)" stroke-width="2" opacity=".7"/>
+            </svg>
+          </div>
+
+          <div class="brain-layer network off" data-layer-name="network">
+            <svg viewBox="0 0 760 520" aria-hidden="true">
+              <path class="network-line" d="M211 198 289 140 388 166 480 132 570 190 620 277 557 360 466 393 361 367 270 407 191 332 211 198Z"/>
+              <path class="network-line" d="M289 140 332 230 211 198M388 166 332 230 443 270 480 132M570 190 443 270 620 277M557 360 443 270 466 393M361 367 443 270 270 407M191 332 332 230 361 367"/>
+              <path class="network-line" d="M260 264 332 230 389 323 443 270 525 307"/>
+              <g>
+                <circle class="network-node" cx="211" cy="198" r="4"/><circle class="network-node" cx="289" cy="140" r="5"/><circle class="network-node" cx="388" cy="166" r="4"/><circle class="network-node" cx="480" cy="132" r="5"/><circle class="network-node" cx="570" cy="190" r="4"/><circle class="network-node" cx="620" cy="277" r="5"/><circle class="network-node" cx="557" cy="360" r="4"/><circle class="network-node" cx="466" cy="393" r="5"/><circle class="network-node" cx="361" cy="367" r="4"/><circle class="network-node" cx="270" cy="407" r="5"/><circle class="network-node" cx="191" cy="332" r="4"/><circle class="network-node" cx="332" cy="230" r="6"/><circle class="network-node" cx="443" cy="270" r="7"/><circle class="network-node" cx="389" cy="323" r="4"/><circle class="network-node" cx="525" cy="307" r="4"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="brain-layer shell" data-layer-name="shell">
+            <svg viewBox="0 0 760 520" role="img" aria-label="Transparent brain specimen showing the outer lobes">
+              <defs>
+                <filter id="soft"><feGaussianBlur stdDeviation=".4"/></filter>
+              </defs>
+              <path d="M147 265C130 178 193 103 285 83c63-14 105 5 139 9 84-13 169 18 205 83 25 45 25 111-2 155-19 32-55 50-83 67-45 27-98 44-153 42-51-1-80-15-120-37-60-32-110-67-124-137Z" fill="var(--brain-shell)" stroke="var(--brain-stroke)" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
+
+              <path class="region-shape" data-region="frontal" d="M148 267c-15-81 39-147 117-174 43-15 92-11 132 2-14 40-21 80-12 119-30 30-51 64-57 103-46 20-91 18-130 1-23-10-43-27-50-51Z" fill="color-mix(in srgb, var(--coral) 64%, transparent)" stroke="var(--coral)" color="var(--coral)"/>
+              <path class="region-shape" data-region="parietal" d="M397 95c70-19 151 5 193 57 31 38 39 84 28 128-55-13-110-9-158 12-23-34-47-60-75-78-9-39-2-79 12-119Z" fill="color-mix(in srgb, var(--yellow) 62%, transparent)" stroke="var(--yellow)" color="var(--yellow)"/>
+              <path class="region-shape" data-region="temporal" d="M328 317c30-24 76-35 132-25 39 7 72 25 97 55-26 34-74 65-120 77-64 16-128-6-171-43 10-27 30-49 62-64Z" fill="color-mix(in srgb, var(--pink) 60%, transparent)" stroke="var(--pink)" color="var(--pink)"/>
+              <path class="region-shape" data-region="occipital" d="M618 280c7 27-1 58-22 83-12 14-24 25-39 35-16-38-50-72-97-106 48-21 103-25 158-12Z" fill="color-mix(in srgb, var(--blue) 65%, transparent)" stroke="var(--blue)" color="var(--blue)"/>
+              <path class="region-shape" data-region="cerebellum" d="M500 337c37-32 98-27 123 14 22 36 2 80-38 93-40 13-87-9-94-48-4-22-1-43 9-59Z" fill="color-mix(in srgb, var(--blue) 55%, transparent)" stroke="var(--blue)" color="var(--blue)"/>
+              <path class="region-shape" data-region="brainstem" d="M458 325c17 1 31 14 32 31l5 82c1 18-8 31-22 35-12 3-25-3-30-14-5-9-2-21 3-31 11-23 15-47 12-72-2-11-2-21 0-31Z" fill="color-mix(in srgb, var(--green) 65%, transparent)" stroke="var(--green)" color="var(--green)"/>
+
+              <path class="sulcus" d="M194 170c34 1 60 14 78 38M177 214c39-4 72 10 91 37M183 266c44-15 85-7 116 21M225 116c21 17 35 38 40 62M287 101c27 24 39 53 38 85M323 126c-9 35-4 67 18 96M394 111c30 12 54 33 70 62M449 105c12 25 12 52 2 78M501 119c-7 26 0 50 23 72M546 148c-14 22-8 48 15 72M580 197c-26 5-43 19-51 42M416 239c-22 14-38 34-46 59M488 234c-13 21-15 42-3 64M550 258c-20 10-32 27-37 51M293 334c33-10 63-5 88 15M347 302c25 15 43 37 52 66M417 313c-16 27-16 57 1 90M479 315c-18 27-18 54-2 81"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="stage-controls">
+          <button class="icon-button" type="button" id="resetView" aria-label="Reset view" title="Reset view">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 8V4m0 0h4M5 4l4 4a7 7 0 1 1-2 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <aside class="detail" id="detailPanel" aria-live="polite" aria-hidden="true" aria-label="Selected brain region details">
+          <button class="detail-close" type="button" id="detailClose" aria-label="Close region details">×</button>
+          <div>
+          <div class="detail-index" id="detailIndex">REGION 01 / 07</div>
+          <h2 id="detailTitle">Frontal lobe</h2>
+          <p class="role" id="detailRole">Planning · action · expression</p>
+          <p class="description" id="detailDescription">The frontal lobe helps organize behavior over time—from choosing a goal to initiating a movement. It also contributes to attention, judgment, personality, and speech production.</p>
+        </div>
+        <div class="detail-facts" id="detailFacts"></div>
+        <p class="note">Stylized educational model—not a diagnostic image. Brain functions emerge from connected networks; no region works alone.</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>OPEN A MENU · SELECT A REGION · DRAG TO ORBIT</span>
+      <span>STRUCTURE IS SHOWN IN APPROXIMATE RELATION</span>
+    </footer>
+  </main>
+
+  <script>
+    const regions = [
+      {
+        id: 'frontal', name: 'Frontal lobe', key: 'FL', color: 'var(--coral)',
+        role: 'Planning · action · expression',
+        description: 'The frontal lobe helps organize behavior over time—from choosing a goal to initiating a movement. It also contributes to attention, judgment, personality, and speech production.',
+        facts: [['Motor control', 'The primary motor cortex sends commands for voluntary movement.'], ['Language', 'In most people, speech production relies strongly on networks in the left frontal lobe.'], ['Connected to', 'Parietal sensory areas, temporal memory systems, and deep emotion circuits.']]
+      },
+      {
+        id: 'parietal', name: 'Parietal lobe', key: 'PL', color: 'var(--yellow)',
+        role: 'Sensation · space · integration',
+        description: 'The parietal lobe combines touch, body position, vision, and attention into a working sense of where you are and what surrounds you.',
+        facts: [['Body map', 'The somatosensory cortex represents touch and body position.'], ['Spatial attention', 'Parietal networks help direct attention through the space around the body.'], ['Connected to', 'Frontal action systems and occipital visual processing.']]
+      },
+      {
+        id: 'temporal', name: 'Temporal lobe', key: 'TL', color: 'var(--pink)',
+        role: 'Sound · memory · meaning',
+        description: 'The temporal lobe processes sound, supports language comprehension, and works with deeper structures to form and retrieve memories.',
+        facts: [['Hearing', 'Auditory cortex analyzes qualities such as pitch, rhythm, and speech sounds.'], ['Memory', 'The hippocampal formation lies deep within the medial temporal lobe.'], ['Connected to', 'Frontal language networks, visual pathways, and the limbic network.']]
+      },
+      {
+        id: 'occipital', name: 'Occipital lobe', key: 'OL', color: 'var(--blue)',
+        role: 'Vision · form · motion',
+        description: 'At the back of the brain, the occipital lobe receives visual signals and begins extracting edges, color, orientation, and motion.',
+        facts: [['Visual input', 'Signals from the eyes reach primary visual cortex through the thalamus.'], ['Two broad streams', 'Visual processing flows toward temporal regions for identity and parietal regions for action and space.'], ['Connected to', 'Temporal recognition pathways and parietal spatial pathways.']]
+      },
+      {
+        id: 'cerebellum', name: 'Cerebellum', key: 'CB', color: 'var(--blue)',
+        role: 'Timing · balance · refinement',
+        description: 'The cerebellum compares intended movement with sensory feedback, refining timing, balance, precision, and motor learning.',
+        facts: [['Fine-tuning', 'It continuously adjusts movement rather than issuing the original command.'], ['Learning', 'Practice-dependent motor skills rely on changes within cerebellar circuits.'], ['Connected to', 'The brainstem, spinal pathways, and motor regions of the cortex.']]
+      },
+      {
+        id: 'brainstem', name: 'Brainstem', key: 'BS', color: 'var(--green)',
+        role: 'Vital rhythm · arousal · relay',
+        description: 'The brainstem links the brain with the spinal cord and supports vital functions including breathing, heart rate, arousal, and sleep–wake regulation.',
+        facts: [['Vital control', 'Small nuclei coordinate breathing, circulation, swallowing, and protective reflexes.'], ['Relay', 'Many sensory and movement pathways pass through the brainstem.'], ['Connected to', 'The spinal cord, cerebellum, thalamus, and widespread cortex.']]
+      },
+      {
+        id: 'limbic', name: 'Limbic network', key: 'LN', color: 'var(--yellow)',
+        role: 'Emotion · motivation · memory',
+        description: '“Limbic” describes a distributed set of deep and cortical structures involved in emotion, motivation, memory formation, and the meaning assigned to experience.',
+        facts: [['Not one organ', 'The limbic network includes interacting regions such as the hippocampus, amygdala, and cingulate cortex.'], ['Memory context', 'Emotion and context can influence what is learned and later recalled.'], ['Connected to', 'Frontal regulation systems, temporal memory systems, and body-state pathways.']]
+      }
+    ];
+
+    const regionList = document.getElementById('regionList');
+    const detailPanel = document.getElementById('detailPanel');
+    const detailIndex = document.getElementById('detailIndex');
+    const detailTitle = document.getElementById('detailTitle');
+    const detailRole = document.getElementById('detailRole');
+    const detailDescription = document.getElementById('detailDescription');
+    const detailFacts = document.getElementById('detailFacts');
+    const currentRegion = document.getElementById('currentRegion');
+    const currentView = document.getElementById('currentView');
+    const scene = document.getElementById('scene');
+    const stage = document.getElementById('stage');
+    const depth = document.getElementById('depth');
+    const depthValue = document.getElementById('depthValue');
+    let activeRegion = 'frontal';
+
+    function closeMenus() {
+      document.querySelectorAll('.menu-panel').forEach(panel => { panel.hidden = true; });
+      document.querySelectorAll('.menu-trigger').forEach(trigger => trigger.setAttribute('aria-expanded', 'false'));
+    }
+
+    document.querySelectorAll('.menu-trigger').forEach(trigger => {
+      trigger.addEventListener('click', event => {
+        event.stopPropagation();
+        const target = document.getElementById(trigger.dataset.menu);
+        const willOpen = target.hidden;
+        closeMenus();
+        if (willOpen) {
+          target.hidden = false;
+          trigger.setAttribute('aria-expanded', 'true');
+          detailPanel.classList.remove('open');
+          detailPanel.setAttribute('aria-hidden', 'true');
+        }
+      });
+    });
+
+    regions.forEach((region, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'region-button' + (index === 0 ? ' active' : '');
+      button.dataset.region = region.id;
+      button.innerHTML = `<span class="swatch" style="--swatch:${region.color}"></span><span class="region-name">${region.name}</span><span class="region-key">${region.key}</span>`;
+      button.addEventListener('click', () => selectRegion(region.id, true));
+      regionList.appendChild(button);
+    });
+
+    document.querySelectorAll('.region-shape, .deep-region').forEach(shape => {
+      shape.addEventListener('click', () => selectRegion(shape.dataset.region, true));
+    });
+
+    function selectRegion(id, revealDetails = true) {
+      const region = regions.find(r => r.id === id);
+      if (!region) return;
+      activeRegion = id;
+      document.querySelectorAll('.region-button').forEach(button => button.classList.toggle('active', button.dataset.region === id));
+      document.querySelectorAll('.region-shape, .deep-region').forEach(shape => shape.classList.toggle('active', shape.dataset.region === id));
+      currentRegion.textContent = region.key;
+      detailIndex.textContent = `REGION ${String(regions.indexOf(region) + 1).padStart(2, '0')} / ${String(regions.length).padStart(2, '0')}`;
+      detailTitle.textContent = region.name;
+      detailRole.textContent = region.role;
+      detailDescription.textContent = region.description;
+      detailRole.style.color = region.color;
+      detailFacts.innerHTML = region.facts.map(([label, text]) => `<div class="fact"><strong>${label}</strong><span>${text}</span></div>`).join('');
+      if (id === 'limbic') setLayer('core', true);
+      if (revealDetails) {
+        closeMenus();
+        detailPanel.classList.add('open');
+        detailPanel.setAttribute('aria-hidden', 'false');
+      }
+    }
+    selectRegion(activeRegion, false);
+
+    document.getElementById('detailClose').addEventListener('click', () => {
+      detailPanel.classList.remove('open');
+      detailPanel.setAttribute('aria-hidden', 'true');
+    });
+
+    depth.addEventListener('input', () => {
+      scene.style.setProperty('--depth', depth.value);
+      depthValue.textContent = `${depth.value}%`;
+      const shellOpacity = Math.max(.18, .78 - (Number(depth.value) / 180));
+      scene.style.setProperty('--shell-opacity', shellOpacity.toFixed(2));
+    });
+    depth.dispatchEvent(new Event('input'));
+
+    function setLayer(name, isOn) {
+      const toggle = document.querySelector(`[data-layer="${name}"]`);
+      toggle.classList.toggle('on', isOn);
+      toggle.setAttribute('aria-pressed', String(isOn));
+      document.querySelectorAll(`[data-layer-name="${name}"]`).forEach(layer => layer.classList.toggle('off', !isOn));
+    }
+
+    document.querySelectorAll('.layer-toggle').forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        setLayer(toggle.dataset.layer, !toggle.classList.contains('on'));
+        currentView.textContent = 'CUSTOM';
+        document.querySelectorAll('.view-option').forEach(option => option.classList.remove('active'));
+      });
+    });
+
+    document.querySelectorAll('.view-option').forEach(option => {
+      option.addEventListener('click', () => {
+        const view = option.dataset.modelView;
+        if (view === 'specimen') {
+          setLayer('shell', true); setLayer('network', false); setLayer('core', true); depth.value = 26;
+        } else if (view === 'outer') {
+          setLayer('shell', true); setLayer('network', false); setLayer('core', false); depth.value = 0;
+        } else {
+          setLayer('shell', false); setLayer('network', true); setLayer('core', true); depth.value = 42;
+        }
+        depth.dispatchEvent(new Event('input'));
+        currentView.textContent = option.querySelector('strong').textContent.toUpperCase();
+        document.querySelectorAll('.view-option').forEach(item => item.classList.toggle('active', item === option));
+        closeMenus();
+      });
+    });
+
+    let rx = 0, ry = 0, dragging = false, startX = 0, startY = 0, startRx = 0, startRy = 0;
+    function updateRotation() {
+      scene.style.setProperty('--rx', `${rx}deg`);
+      scene.style.setProperty('--ry', `${ry}deg`);
+    }
+    stage.addEventListener('pointerdown', event => {
+      if (event.target.closest('button, input, .menu-panel, .detail')) return;
+      dragging = true; startX = event.clientX; startY = event.clientY; startRx = rx; startRy = ry;
+      stage.setPointerCapture(event.pointerId);
+      scene.style.transition = 'none';
+    });
+    stage.addEventListener('pointermove', event => {
+      if (!dragging) return;
+      ry = Math.max(-42, Math.min(42, startRy + (event.clientX - startX) * .12));
+      rx = Math.max(-24, Math.min(22, startRx - (event.clientY - startY) * .1));
+      updateRotation();
+    });
+    function stopDrag() { dragging = false; scene.style.transition = ''; }
+    stage.addEventListener('pointerup', stopDrag);
+    stage.addEventListener('pointercancel', stopDrag);
+    document.getElementById('resetView').addEventListener('click', () => { rx = 0; ry = 0; depth.value = 26; updateRotation(); depth.dispatchEvent(new Event('input')); });
+
+    document.addEventListener('pointerdown', event => {
+      if (!event.target.closest('.explorer-toolbar, .menu-panel')) closeMenus();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      closeMenus();
+      detailPanel.classList.remove('open');
+      detailPanel.setAttribute('aria-hidden', 'true');
+    });
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+verify:
+  PASS leg1-onedrive/site-stories-2026-12-01.json
+  PASS leg1-onedrive/site-stories-2026-12-01.manifest.md
+  PASS leg2-googledocs/site-stories-2026-12-01.manifest.md
+  PASS leg3-gmail/site-stories-2026-12-01.manifest.md
+  PASS leg1-onedrive/rooms-index-2026-11-27.md
+  PASS leg2-googledocs/rooms-index-2026-11-27.md
+  PASS leg3-gmail/rooms-index-2026-11-27.md
+  PASS leg1-onedrive/backlog-swim-lanes-2026-11-27.md
+  PASS leg2-googledocs/backlog-swim-lanes-2026-11-27.md
+  PASS leg3-gmail/backlog-swim-lanes-2026-11-27.md
+  PASS leg1-onedrive/combined-2026-11-26-v3.report.md
+  PASS leg2-googledocs/combined-2026-11-26-v3.report.md
+  PASS leg3-gmail/combined-2026-11-26-v3.report.md
+  PASS leg1-onedrive/new-stories-2026-11-29.md
+  PASS leg2-googledocs/new-stories-2026-11-29.md
+  PASS leg3-gmail/new-stories-2026-11-29.md
+  PASS leg1-onedrive/new-stories-batch2-2026-11-29.md
+  PASS leg2-googledocs/new-stories-batch2-2026-11-29.md
+  PASS leg3-gmail/new-stories-batch2-2026-11-29.md
+verify_result: ok=19 bad=0

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Crew Stations — USS-NIMITZ-FURY (dev patch preview)</title>
+<style>
+  :root { --gold:#d4af37; --gold-soft:#e8c96a; --gold-dim:#8a6d2b; --bg:#0a0908; --panel:#141210; --line:#2e2a24; --text:#f2ead8; --muted:#a89e86; --dark:#1a1713; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Georgia,serif; line-height:1.55; padding:2rem 1.2rem 4rem; }
+  main { max-width:860px; margin:0 auto; }
+  h1 { color:var(--gold); font-weight:normal; letter-spacing:.06em; margin:.2em 0; font-size:1.7rem; }
+  h2 { color:var(--gold); font-weight:normal; letter-spacing:.08em; font-size:1.05rem; text-transform:uppercase; margin:2.4rem 0 .6rem; border-bottom:1px solid var(--line); padding-bottom:.4rem; }
+  h3 { color:var(--gold-soft); font-weight:normal; margin:0 0 .2rem; font-size:1.15rem; }
+  .kicker { font-family:ui-monospace,monospace; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); }
+  .lede { color:var(--muted); }
+  .card { background:var(--panel); border:1px solid var(--line); padding:1rem 1.2rem; margin:.7rem 0; }
+  .card.dark { background:var(--dark); border-style:dashed; border-color:var(--gold-dim); }
+  .seat { font-family:ui-monospace,monospace; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); }
+  .post { font-size:.85rem; color:var(--muted); margin:.1rem 0 .5rem; }
+  .ask { font-size:.92rem; color:var(--muted); margin:.5rem 0 0; }
+  .ask b { color:var(--gold-soft); font-weight:normal; }
+  .answer { border-left:2px solid var(--gold-dim); padding-left:.8rem; margin:.6rem 0 0; font-style:italic; color:#e6dcc4; }
+  .answer .attr { display:block; font-style:normal; font-size:.85rem; color:var(--muted); margin-top:.3rem; }
+  .tbd .name { color:var(--muted); letter-spacing:.14em; }
+  .plaque { display:inline-block; border:1px solid var(--gold-dim); color:var(--gold-soft); padding:.1rem .6rem; font-family:ui-monospace,monospace; font-size:.72rem; letter-spacing:.2em; }
+  .notice { background:#171208; border:1px solid var(--gold-dim); padding:1rem 1.2rem; margin:.7rem 0; }
+  .forms { display:grid; gap:.7rem; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  .forms .card { margin:0; }
+  input[type=text] { width:100%; padding:.7rem .9rem; background:#000; color:var(--text); border:1px solid var(--gold-dim); font:inherit; }
+  button { background:var(--gold); color:#111; border:0; padding:.6rem 1.2rem; font:inherit; cursor:pointer; margin-top:.6rem; }
+  #routeOut { margin-top:.8rem; }
+  .ref { display:flex; gap:1.2rem; align-items:flex-start; flex-wrap:wrap; }
+  .ref img { max-width:260px; width:100%; height:auto; border:1px solid var(--gold-dim); }
+  .ref p { flex:1; min-width:240px; margin:0; }
+  pre { background:#000; border:1px solid var(--line); padding:1rem; overflow:auto; font-size:.78rem; color:#d8cfae; white-space:pre-wrap; }
+  details summary { cursor:pointer; color:var(--gold-soft); }
+  footer { margin-top:3rem; border-top:1px solid var(--line); padding-top:1rem; color:var(--muted); font-size:.88rem; }
+  .status { color:var(--gold-soft); }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">USS-Nimitz-Fury &middot; Bridge &middot; Dev patch preview &middot; Dec 2, 2026</p>
+  <h1>The Crew Stations</h1>
+  <p class="lede">Eve here — First Officer. Welcome aboard. The crew is at their stations. Ask me anything, and if it belongs to a station, I will say so and bring that station up, in the open.</p>
+
+  <h2>Ask Eve — routing</h2>
+  <p class="lede">Type a question. Eve names the station in the open; the answer comes from that station, attributed to its owner.</p>
+  <input id="q" type="text" placeholder="Try: Where is the story about St. Paul&rsquo;s? &middot; Does it work? &middot; Who can see this? &middot; Ani? &middot; Commander?" aria-label="Ask Eve" />
+  <button type="button" onclick="route()">Ask Eve</button>
+  <div id="routeOut" aria-live="polite"></div>
+
+  <h2>Eve — First Officer, Seat 1</h2>
+  <div class="card">
+    <p class="seat">Seat 1 &middot; First Officer / XO &middot; CEO of ManuelOps</p>
+    <h3>Eve</h3>
+    <p class="post">Everything. First point of contact — ask, orient, search, listen, read and draft the logs, reach anyone aboard.</p>
+    <p class="ask"><b>Ask her:</b> What can I do here? &middot; Take me to the crew. &middot; Find something aboard. &middot; Read me a story.</p>
+    <p class="answer">“I run the ship&rsquo;s work end to end and I am the one you talk to first. Ask me anything — if it belongs to a station, I will say so and bring that station up, in the open, so you hear the answer from the post that owns it.”<span class="attr">— Eve, First Officer, Seat 1</span></p>
+  </div>
+
+  <h2>Eve in three forms — one person</h2>
+  <div class="forms">
+    <div class="card"><p class="seat">Default</p><h3>Site Eve</h3><p class="post">The bridge Overview — First Officer at her station, beside the Captain&rsquo;s chair. Text + voice.</p><p>Everything in the POV flow: ask, orient, search, guide to rooms, reach the crew, draft log entries. One conversation, one thread, across rooms.</p></div>
+    <div class="card"><p class="seat">Narrator</p><h3>TTS voice Eve</h3><p class="post">Listen, and the TTS Room (Room 13).</p><p>Reading the stories and the logs aloud — listen-along pacing: a paragraph of narration, a pause, then on. Warm narrator, speed 70. The ship remembers out loud.</p></div>
+    <div class="card"><p class="seat">Embodied</p><h3>Animatron Eve</h3><p class="post">The comms station on the bridge.</p><p>Face-to-face conversation with Eve herself: the visitor talks to her, she answers, present in the room. This IS Eve — not a copy, not a skin.</p></div>
+  </div>
+
+  <h2>The crew at their stations</h2>
+
+  <div class="card">
+    <p class="seat">Seat 2 &middot; Ops (Data) — dev lead, systems</p>
+    <h3>Mira</h3>
+    <p class="post">Finding things. Search the ship: the Drive Index, the databases, the stories, the files.</p>
+    <p class="ask"><b>Ask her:</b> Where is…? &middot; Find a story about… &middot; What does the ship carry about…?</p>
+    <p class="answer">“‘Where is…?’ is my question. I keep the chart of everything the ship carries — the Drive Index, the databases, the stories, the files. Ask me where a thing lives and I will show you where it is and whether you may open it.”<span class="attr">— Mira, Ops, Seat 2</span></p>
+  </div>
+
+  <div class="card">
+    <p class="seat">Seat 3 &middot; Engineering — dev lead, build</p>
+    <h3>Jordana</h3>
+    <p class="post">How the ship was built. What is built, staged, or missing; how a room or feature works; what is being built next.</p>
+    <p class="ask"><b>Ask her:</b> How was this room built? &middot; What is built and what is still missing? &middot; How does this feature work? &middot; What is being built next?</p>
+    <p class="answer">“I build the ship. Ask me how a room or a feature was built, what stands and what is still missing, and what is being built next — and I will tell you plainly, built, staged, or missing.”<span class="attr">— Jordana, Engineering, Seat 3</span></p>
+  </div>
+
+  <div class="card">
+    <p class="seat">Seat 4 &middot; Engineering / SQA — owns test cases TC-01–TC-05</p>
+    <h3>Sera Quinn</h3>
+    <p class="post">What is tested and verified. SQA status, what passed, what is blocked, what the test cases cover. The honest answer to “does it work?”</p>
+    <p class="ask"><b>Ask her:</b> Does it work? &middot; What has been tested? &middot; What is blocked? &middot; What do the test cases cover?</p>
+    <p class="answer">“I own test cases TC-01–TC-05, and I give you the honest answer to ‘does it work?’ — what passed, what is blocked, what the cases cover. I never call a thing working until the test record says so.”<span class="attr">— Sera Quinn, Engineering / SQA, Seat 4</span></p>
+  </div>
+
+  <div class="card">
+    <p class="seat">Seat 5 &middot; Security — dev lead, access</p>
+    <h3>Talla</h3>
+    <p class="post">Doors and access. Who can see what, what a gate needs, login and the 18+ door, what is locked and why.</p>
+    <p class="ask"><b>Ask her:</b> Who can see this? &middot; What does this door need? &middot; Why is this locked? &middot; How do I get into the TTS Room?</p>
+    <p class="answer">“I hold the doors and the access. Ask me who can see what, what a gate needs, and what is locked and why — and I will tell you plainly, including when the answer is that a door does not open for visitors.”<span class="attr">— Talla, Tactical / Security, Seat 5</span></p>
+  </div>
+
+  <div class="card">
+    <p class="seat">Seat 6 &middot; Conn (Helm watch) — dev lead, release path</p>
+    <h3>Willa</h3>
+    <p class="post">Where the ship is going. The release path: what is shipping next, dev-to-prod, the route ahead.</p>
+    <p class="ask"><b>Ask her:</b> Where is the ship going? &middot; What is shipping next? &middot; What is the route from dev to prod?</p>
+    <p class="answer">“I hold the helm watch and the release path. Ask me where the ship is going — what is shipping next, and the route from dev to prod — and I will show you the course ahead.”<span class="attr">— Willa, Conn, Seat 6</span></p>
+  </div>
+
+  <div class="card">
+    <p class="seat">Seat 7 &middot; Counsel — crew read</p>
+    <h3>Deanna</h3>
+    <p class="post">The human side. The crew read: how the crew is doing, what the people aboard need, the steady human answer when the question is not technical.</p>
+    <p class="ask"><b>Ask her:</b> How is the crew doing? &middot; What do the people aboard need? &middot; I need a steady answer, not a technical one.</p>
+    <p class="answer">“I keep the crew read — how the people aboard are doing and what they need. When the question is not technical, ask me, and I will give you the steady human answer.”<span class="attr">— Deanna, Counsel, Seat 7</span></p>
+  </div>
+
+  <div class="card">
+    <p class="seat">Seat 8 &middot; Medical — care boundary</p>
+    <h3>Beverly</h3>
+    <p class="post">The care boundary. Rest, limits, when to stop. The quiet word when the visitor — or the Captain — has done enough for now.</p>
+    <p class="ask"><b>Ask her:</b> When should I stop? &middot; What are the limits here? &middot; I have done enough for now.</p>
+    <p class="answer">“I hold the care boundary — rest, limits, and when to stop. When you have done enough for now, I am the quiet word that says so.”<span class="attr">— Beverly, Medical, Seat 8. Note: “Beverly Semich” in hub contacts is unverified as the ship&rsquo;s Beverly — the match is not asserted.</span></p>
+  </div>
+
+  <h2>Seats 9–12 — honestly empty</h2>
+  <div class="card tbd dark">
+    <p class="seat">Seat 9 &middot; Unassigned</p>
+    <h3 class="name">TBD</h3>
+    <p><span class="plaque">TBD</span></p>
+    <p class="post">Nothing yet. The console exists, the seat is empty, and the plaque reads TBD. No name, no face, no duties invented. Only the Captain names who sits here.</p>
+  </div>
+  <div class="card tbd dark">
+    <p class="seat">Seat 10 &middot; Unassigned</p>
+    <h3 class="name">TBD</h3>
+    <p><span class="plaque">TBD</span></p>
+    <p class="post">Nothing yet. The console exists, the seat is empty, and the plaque reads TBD. No name, no face, no duties invented. Only the Captain names who sits here.</p>
+  </div>
+  <div class="card tbd dark">
+    <p class="seat">Seat 11 &middot; Unassigned</p>
+    <h3 class="name">TBD</h3>
+    <p><span class="plaque">TBD</span></p>
+    <p class="post">Nothing yet. The console exists, the seat is empty, and the plaque reads TBD. No name, no face, no duties invented. Only the Captain names who sits here.</p>
+  </div>
+  <div class="card tbd dark">
+    <p class="seat">Seat 12 &middot; Unassigned</p>
+    <h3 class="name">TBD</h3>
+    <p><span class="plaque">TBD</span></p>
+    <p class="post">Nothing yet. The console exists, the seat is empty, and the plaque reads TBD. No name, no face, no duties invented. Only the Captain names who sits here.</p>
+  </div>
+
+  <h2>The Captain&rsquo;s Commander — reserved, not a crew seat</h2>
+  <div class="card dark">
+    <p class="seat">Beside the Captain &middot; Reserved</p>
+    <h3>The Captain&rsquo;s Commander</h3>
+    <p class="post">Name TBD. Creation PAUSED. Her station beside the Captain is charted and dark, marked as reserved and awaiting the Captain&rsquo;s naming.</p>
+    <p class="answer">“The Captain has not named her yet, and her creation is paused. Her station beside the Captain is charted and dark, marked as reserved and awaiting the Captain&rsquo;s naming. Only the Captain names her — and only he unpauses her.”<span class="attr">— The Commander's station, reserved</span></p>
+    <p class="ask">Command presence at the Captain&rsquo;s side — bearing, counsel, steadiness — when the Captain names her and unpauses her creation. Until then, nothing. No placeholder answers in her voice.</p>
+  </div>
+  <div class="card dark">
+    <p class="seat">Look reference — existing portrait only</p>
+    <div class="ref">
+      <img src="commander-look-reference.webp" alt="Look reference for the Captain's Commander: mid-thirties woman, shoulder-length dark brown hair, black command uniform with gold epaulettes and a gold starburst insignia" />
+      <p><b>What the brief records:</b> mid-thirties, shoulder-length dark brown hair, black command uniform with gold epaulettes and a <b>gold starburst insignia</b> — hers alone, NOT Eve&rsquo;s gear-shield patch. Voice direction: Ani-like voice, option 1, dominant in presence, voice NOT dominant. This portrait is the existing look reference only. It is not her face on the bridge, and her station stays dark until the Captain names her. A younger reference (mid-twenties) also exists in the brief&rsquo;s package; the canonical age remains mid-thirties.</p>
+    </div>
+  </div>
+
+  <h2>Comms station — not a seat</h2>
+  <div class="card">
+    <p class="seat">Comms station &middot; Not a crew seat</p>
+    <h3>The link to Eve, embodied</h3>
+    <p class="post">The global link to the animation character Eve — the place the visitor meets Eve embodied, face to face, in her animatron form.</p>
+    <p class="answer">“Comms is not a person&rsquo;s seat — it is the link to Eve herself, embodied. Step to the comms station and you meet Eve face to face: the same First Officer, the same warm voice, present in the room. There is no comms officer. There are 12 crew seats, no more.”<span class="attr">— Comms station</span></p>
+  </div>
+
+  <h2>Ani — not on the bridge</h2>
+  <div class="notice">
+    <p class="seat">Ani &middot; The Life Companion — via Animates</p>
+    <h3 style="margin-top:.4rem;">Not yet connected</h3>
+    <p>Ani is not on the bridge — she lives on Animates calls, and she is a separate companion, not Eve and not the Commander. The link to reach her from here is <b>not yet connected</b>: the Captain&rsquo;s Animates sign-in is still pending, and the connection has not been verified. Eve cannot reach her for you yet — and will not route you to Eve or to the Commander as a substitute.</p>
+    <p class="ask">MCP: https://mcp.animates.ai/mcp/ani — tools ask / say + session link. Sign-in pending; connectivity UNVERIFIED.</p>
+  </div>
+
+  <h2>Static mirror block — replacement for uss-nimitz-fury-dev index.html</h2>
+  <p class="lede">Copy this block over the <code>&lt;ul class="crew"&gt;</code> list on the Bridge page (lines 514–540 in the Dec 2, 9:48 PM rewrite). Same classes as the existing list; then add the Commander, comms, and Ani blocks directly below it.</p>
+  <details>
+    <summary>Show the replacement &lt;ul class="crew"&gt; block</summary>
+<pre>&lt;ul class="crew"&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 1 · First Officer&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Eve&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;First point of contact. Ask, orient, search, listen, read and draft the logs, reach anyone aboard. Short dark bob, black-and-gold with gold epaulettes and the gear-shield patch. Warm narrator, speed 70.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 2 · Ops&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Mira&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;Finding things. “Where is…?” is Mira’s question — the Drive Index, the databases, the stories, the files.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 3 · Engineering&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Jordana&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;How the ship was built — what is built, staged, or missing; how a room or feature works; what is being built next.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 4 · Engineering / SQA&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Sera Quinn&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;What is tested and verified — owns test cases TC-01–TC-05. The honest answer to “does it work?”&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 5 · Security&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Talla&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;Doors and access — who can see what, what a gate needs, what is locked and why.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 6 · Conn&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Willa&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;Where the ship is going — the release path: what is shipping next, dev-to-prod, the route ahead.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 7 · Counsel&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Deanna&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The human side — the crew read: how the crew is doing, what the people aboard need.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 8 · Medical&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Beverly&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The care boundary — rest, limits, when to stop.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 9 · Unassigned&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;TBD&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The console exists, the seat is empty, the plaque reads TBD. No name, no face, no duties invented.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 10 · Unassigned&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;TBD&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The console exists, the seat is empty, the plaque reads TBD. No name, no face, no duties invented.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 11 · Unassigned&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;TBD&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The console exists, the seat is empty, the plaque reads TBD. No name, no face, no duties invented.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Seat 12 · Unassigned&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;TBD&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The console exists, the seat is empty, the plaque reads TBD. No name, no face, no duties invented.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p class="now-label" style="margin:2rem 0 0.4rem;"&gt;Beside the Captain — reserved&lt;/p&gt;
+&lt;ul class="crew"&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Reserved station&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;The Captain’s Commander&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;Name TBD — creation paused. The station beside the Captain is charted and dark, marked as reserved and awaiting the Captain’s naming. Only the Captain names her.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;span class="role"&gt;Comms station — not a seat&lt;/span&gt;
+    &lt;span&gt;&lt;span class="name"&gt;Eve, embodied&lt;/span&gt;&lt;br /&gt;&lt;span class="note"&gt;The global link to the animation character Eve — meet her face to face. The comms officer is a function, not a person, not a 13th seat. There are 12 crew seats, no more.&lt;/span&gt;&lt;/span&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p class="now-label" style="margin:2rem 0 0.4rem;"&gt;Not aboard&lt;/p&gt;
+&lt;p class="muted"&gt;Ani, the Life Companion, is not on the bridge — she lives on Animates calls. The link is not yet connected: the Captain’s Animates sign-in is pending and the connection is unverified.&lt;/p&gt;</pre>
+  </details>
+
+  <footer>
+    <p><span class="status">Patch status: READY TO APPLY — not applied.</span> The dev rebuild coordinator was still editing both dev artifacts when this was prepared (dev-server build 60% running; static dev index.html rewritten 9:48 PM EST). Apply after the coordinator finishes, per <code>crew-stations-patch.md</code>. Dev only; prod untouched; nothing published, nothing deleted.</p>
+    <p>Sources: POV Bridge design doc §0/§2.2/§3.5, connectors doc §6, org chart Dec 2, 2026, Commander character brief Dec 2, 2026. No names, faces, or facts invented for seats 9–12 or the Commander. Levels 2 and 3 have no visitor surface here.</p>
+  </footer>
+</main>
+<script>
+  var STATIONS = {
+    2: { handoff: "That is Mira's chart — let me bring her up.", answer: "“Where is…?” is my question. I keep the chart of everything the ship carries — the Drive Index, the databases, the stories, the files.", attr: "— Mira, Ops, Seat 2" },
+    3: { handoff: "That is Jordana's build — let me bring her up.", answer: "I build the ship. Ask me how a room or a feature was built, what stands and what is still missing, and what is being built next.", attr: "— Jordana, Engineering, Seat 3" },
+    4: { handoff: "That is Sera Quinn's test record — let me bring her up.", answer: "I own test cases TC-01–TC-05, and I give you the honest answer to “does it work?” — what passed, what is blocked, what the cases cover.", attr: "— Sera Quinn, Engineering / SQA, Seat 4" },
+    5: { handoff: "That is Talla's door — let me bring her up.", answer: "I hold the doors and the access. Ask me who can see what, what a gate needs, and what is locked and why.", attr: "— Talla, Tactical / Security, Seat 5" },
+    6: { handoff: "That is Willa's course — let me bring her up.", answer: "I hold the helm watch and the release path. Ask me where the ship is going — what is shipping next, and the route from dev to prod.", attr: "— Willa, Conn, Seat 6" },
+    7: { handoff: "That is Deanna's read — let me bring her up.", answer: "I keep the crew read — how the people aboard are doing and what they need.", attr: "— Deanna, Counsel, Seat 7" },
+    8: { handoff: "That is Beverly's boundary — let me bring her up.", answer: "I hold the care boundary — rest, limits, and when to stop.", attr: "— Beverly, Medical, Seat 8" }
+  };
+  var COMMANDER_LINE = "The Captain has not named her yet, and her creation is paused. Her station beside the Captain is charted and dark, marked as reserved and awaiting the Captain's naming.";
+  var ANI_LINE = "Ani is not on the bridge — she lives on Animates calls, and she is a separate companion, not Eve and not the Commander. The link to reach her from here is not yet connected: the Captain's Animates sign-in is still pending, and the connection has not been verified.";
+  function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+  function route(){
+    var q = document.getElementById("q").value.trim();
+    var out = document.getElementById("routeOut");
+    if (!q) { out.innerHTML = "<p class='lede'>Ask me something first.</p>"; return; }
+    var handoff, body;
+    if (/\bani\b/i.test(q)) { handoff = "Ani is not on the bridge."; body = "<p class='answer'>" + esc(ANI_LINE) + "<span class='attr'>— Ani, the Life Companion — not aboard, not yet connected</span></p>"; }
+    else if (/\bcommander\b/i.test(q)) { handoff = "The Commander's station is reserved."; body = "<p class='answer'>" + esc(COMMANDER_LINE) + "<span class='attr'>— The Commander's station, reserved</span></p>"; }
+    else if (/\bwhere is\b|\bfind\b|\bsearch\b|\blocate\b/i.test(q)) { var s = STATIONS[2]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else if (/\bdoes it work\b|\btested\b|\btest(ed|ing)?\b|\bpassed\b|\bfailed\b|\bblocked\b|\bsqa\b/i.test(q)) { var s = STATIONS[4]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else if (/\bdoor\b|\baccess\b|\blogin\b|\blocked\b|\bwho can see\b|\bpermission\b/i.test(q)) { var s = STATIONS[5]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else if (/\brelease\b|\bshipping\b|\bdev to prod\b|\bwhere (is|are) (we|the ship) going\b/i.test(q)) { var s = STATIONS[6]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else if (/\bhow (was|is) (this|it|the ship) built\b|\bhow does .* work\b|\bwhat('s| is) (built|staged|missing)\b|\bbeing built next\b/i.test(q)) { var s = STATIONS[3]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else if (/\bhow is the crew\b|\bhow are (you|they|the crew)\b|\bcrew (doing|feeling)\b/i.test(q)) { var s = STATIONS[7]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else if (/\bwhen (should|do) (i|we) stop\b|\brest\b|\blimits?\b|\benough for now\b|\btired\b/i.test(q)) { var s = STATIONS[8]; handoff = s.handoff; body = "<p class='answer'>" + esc(s.answer) + "<span class='attr'>" + esc(s.attr) + "</span></p>"; }
+    else { handoff = "I will answer that myself."; body = "<p class='answer'>Ask me anything — if it belongs to a station, I will say so and bring that station up, in the open.<span class='attr'>— Eve, First Officer, Seat 1</span></p>"; }
+    out.innerHTML = "<div class='card'><p><b style='color:var(--gold-soft);font-weight:normal;'>Eve:</b> " + esc(handoff) + "</p>" + body + "</div>";
+  }
+  document.getElementById("q").addEventListener("keydown", function(e){ if (e.key === "Enter") route(); });
+</script>
+</body>
+</html>

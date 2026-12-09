@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "inspection_id": "5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9",
+  "slug": "family-connect",
+  "verbatim_request": "update all artifacts to work, hyperlinks are dead",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1791512028860,
+  "inspector_agent_id": "f4f30017-cc53-4b0a-888a-3680db743a43",
+  "inspector_message_id": "1450bce4-6d64-49ca-ab58-3f5ec958481e",
+  "snapshot": {
+    "slug": "family-connect",
+    "current_build_id": "7cf13496-a8b8-4711-8b92-e15d5899f984",
+    "source_tree_fingerprint": "71b1491a540e494a9a9fe094b3789bff28b328a1b33c83a5993bf32facf76ed5",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "f2631033065568f0e3ddcaa2a9580dbe3d9accf474dd99519b8b7e0a5b1e436c",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "8ad95cdea793000341caf96c1cff5a42c850f94c97937f2fd86a8cfccdfd94b9",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9/evidence.json",
+  "diagnosis": {
+    "summary": "Family Connect is not failing to load (200, no console errors, clean audits) — its 'hyperlinks' are dead because every one of them is a device-protocol deep link (tel:, sms:, facetime:, otpauth:) that does nothing when clicked on a desktop browser, and all of them are hidden behind the Secure entry gate until passkey+TOTP verification passes. The 'Open authenticator' link additionally ships with a literally dead href='#' placeholder. Recommended fix: desktop fallbacks (copy-number affordances, copyable TOTP key), fix the malformed 'sms:&body=' to 'sms:?body=', gate-aware guidance copy, then a builder-flow rebuild and re-audit — without touching the privacy posture, the gate security, or the emergency paths.",
+    "direct_observations": [
+      "At load, only the 'Secure entry' gate renders (screenshot verified): heading, device-verification button, disclaimer paragraph, and a single 'Call 911' link (tel:911). The main shell with the Support/Connect/Nearby/Setup/Emergency tabs and their links is display:none until data-access='open'.",
+      "Complete anchor inventory in the current source: href='data:,' (favicon, not a user link); 'Open authenticator' href='#' (placeholder until JS replaces it); gate 'Call 911' href='tel:911'; 'Open Messages' href='sms:' initial, replaced by JS with 'sms:&body=<invitation>'; emergency panel 'Call 911' href='tel:911', 'Call 988 (U.S.)' href='tel:988', 'Text 988 (U.S.)' href='sms:988'. No http(s) hrefs exist anywhere in static markup.",
+      "The 'Open connection' flow never exposes a visible hyperlink: it builds a hidden <a> in JS and calls .click() on it (zoom → https://zoom.us URL in new tab; facetime → facetime: URI; phone → tel: URI). If validation fails, only a status message appears.",
+      "Current build is healthy per audits: HTTP 200, no console errors/warnings, no broken assets/images, mobile layout pass, egress lockdown respected, no external fetch failures (the earlier Google Fonts fetch failure from the first audit run is gone from the current source — no external references remain).",
+      "The enrollment flow that unlocks the gate requires adding a TOTP key to an authenticator app and typing a rolling code; 'Open authenticator' (otpauth://) does nothing visible on browsers without an authenticator handler, and the manual key is the only working path there."
+    ],
+    "source_derived_hypotheses": [
+      "The 'Open Messages' link uses the non-standard form 'sms:&body=' (ampersand, no recipient). RFC 5724 and Apple/Google docs use 'sms:?body='; on iOS/Android the '&' form may open an empty compose or fail to prefill — worth verifying on Robert's iPhone.",
+      "The 'Open connection' handler fires a synthetic .click() on a dynamically created hidden anchor for tel:/facetime: schemes and target=_blank for Zoom. When the artifact is served inside the viewer's iframe, popup/sandbox policy may silently swallow those clicks — the serving/sandbox context was not available in this inspection.",
+      "If Robert cannot complete the gate (no platform passkey on his browser, or the TOTP round-trip is too cumbersome), every main-content link is unreachable and the page appears to consist of one dead 'Call 911' link — this would fully match the 'update all artifacts to work, hyperlinks are dead' complaint.",
+      "The first audit run (01-50-41Z) captured an older gate-less build that attempted a Google Fonts fetch which the egress policy denied; that failure mode is gone from the current source, so it is not the cause — but it shows this artifact has previously shipped with dead external references, and any re-introduced CDN reference would break again under egress lockdown."
+    ],
+    "cause": {
+      "confidence": "probable",
+      "summary": "The artifact's 'hyperlinks' are not 404s — they are device-protocol deep links (tel:, sms:, facetime:, otpauth:) that are no-ops in a desktop browser without registered handlers, and all of them sit behind the Secure entry gate, which hides the main content until passkey/TOTP verification passes. Clicking any of them on a computer does visibly nothing, which reads as 'hyperlinks are dead.' One anchor ('Open authenticator') additionally ships with a literally dead href='#' placeholder before enrollment.",
+      "evidence": [
+        "Source index.html (67,946 bytes, matches served .space-build entrypoint sha 1614239e...) contains zero http(s) hyperlinks; every anchor uses a device-protocol scheme: tel:911 (gate + emergency panel), tel:988, sms:988, otpauth:// (assigned at runtime in beginCodeEnrollment), sms:&body=... (assigned at runtime in updateInvite), facetime: (created at runtime by the 'Open connection' handler), and zoom.us https URLs (only created programmatically when a valid Zoom URL is pasted).",
+        "CSS rule 'body[data-access=\"locked\"] .shell { display: none }' hides all main-content links until the passkey+TOTP gate passes; the render-capture aria snapshot and all three post-gate audits (2026-09-19T02-03-51Z, 2026-09-19T02-07-24Z, current evidence capture) show only the gate with its single tel:911 link at load — confirmed visually in captures/render/screenshot.png.",
+        "The 'Open authenticator' anchor ships with a literal dead href='#' (scrolls to top, does nothing) and only gets a real otpauth:// URI after beginCodeEnrollment() runs; on desktop browsers with no otpauth: handler the click is a visible no-op.",
+        "Audit reports show nav_status 200, zero console errors, zero broken assets, and empty blocked_affordances — the page is healthy, so the 'dead' experience is not a load failure but inert link targets."
+      ]
+    },
+    "unavailable_evidence": [
+      "Live click-testing of the links (no live-browser capability in this session) — handler behavior for tel:/sms:/facetime:/otpauth: on Robert's actual devices was not observed.",
+      "The published serving context of the artifact URL (iframe sandbox flags, popup/navigation policy) — relevant to whether the synthetic .click() in 'Open connection' is silently blocked.",
+      "Whether Robert reached the main content at all, i.e. whether he completed the gate or was stuck on it — no usage telemetry exists for this client-only page.",
+      "Server actions and data layer: none exist for this artifact (has_server_actions=false, data=null), so artifact.list_actions and web_artifacts.inspect_data were not applicable."
+    ],
+    "preservation_requirements": [
+      "Preserve the client-only, nothing-saved privacy posture — it is the artifact's core promise; fixes must not introduce servers, storage, or analytics.",
+      "Keep the Secure entry gate, the passkey-first flow, the TOTP rolling-code verification, and the 5-failure lockout intact and functional; do not weaken them to make links 'work'.",
+      "Keep the emergency links (Call 911, tel:988, sms:988) prominent, behind-or-outside the gate exactly as designed, and never auto-place calls.",
+      "Never invent contact, meeting, or map links — the artifact's 'we will never invent one' rule for invitation URLs must stand.",
+      "Per the artifact's AGENTS.md, do not hand-edit files under .space-build/; any fix must go through the builder plan→build→audit→submit flow and be re-audited."
+    ],
+    "recommended_modification": "[\"Give every device-scheme link a graceful desktop fallback so no click is ever a silent no-op: (a) 'Open authenticator' — keep the visible manual setup key (already present) and make the button copy it, replacing the dead href='#' placeholder so the link never renders inert; (b) tel:/sms: links — add a 'Copy number' affordance next to each and label them as needing a phone (e.g. 'Call 911 — on a computer, dial from your phone'); (c) 'Open Messages' — fix the malformed 'sms:&body=' form to the standard 'sms:?body=' so it prefills on iOS/Android.\",\"Add gate-aware guidance: a line on the gate explaining that the family-call and message links live behind unlock, so users don't perceive the gate itself as the whole (broken) app.\",\"After the fix, rebuild and re-audit through the builder interface; the audit should include a click-through of the gate on a desktop browser to confirm no link is a silent no-op.\"]"
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "probable",
+        "evidence": [
+          "Source index.html (67,946 bytes, matches served .space-build entrypoint sha 1614239e...) contains zero http(s) hyperlinks; every anchor uses a device-protocol scheme: tel:911 (gate + emergency panel), tel:988, sms:988, otpauth:// (assigned at runtime in beginCodeEnrollment), sms:&body=... (assigned at runtime in updateInvite), facetime: (created at runtime by the 'Open connection' handler), and zoom.us https URLs (only created programmatically when a valid Zoom URL is pasted).",
+          "CSS rule 'body[data-access=\"locked\"] .shell { display: none }' hides all main-content links until the passkey+TOTP gate passes; the render-capture aria snapshot and all three post-gate audits (2026-09-19T02-03-51Z, 2026-09-19T02-07-24Z, current evidence capture) show only the gate with its single tel:911 link at load — confirmed visually in captures/render/screenshot.png.",
+          "The 'Open authenticator' anchor ships with a literal dead href='#' (scrolls to top, does nothing) and only gets a real otpauth:// URI after beginCodeEnrollment() runs; on desktop browsers with no otpauth: handler the click is a visible no-op.",
+          "Audit reports show nav_status 200, zero console errors, zero broken assets, and empty blocked_affordances — the page is healthy, so the 'dead' experience is not a load failure but inert link targets."
+        ],
+        "summary": "The artifact's 'hyperlinks' are not 404s — they are device-protocol deep links (tel:, sms:, facetime:, otpauth:) that are no-ops in a desktop browser without registered handlers, and all of them sit behind the Secure entry gate, which hides the main content until passkey/TOTP verification passes. Clicking any of them on a computer does visibly nothing, which reads as 'hyperlinks are dead.' One anchor ('Open authenticator') additionally ships with a literally dead href='#' placeholder before enrollment."
+      },
+      "direct_observations": [
+        "At load, only the 'Secure entry' gate renders (screenshot verified): heading, device-verification button, disclaimer paragraph, and a single 'Call 911' link (tel:911). The main shell with the Support/Connect/Nearby/Setup/Emergency tabs and their links is display:none until data-access='open'.",
+        "Complete anchor inventory in the current source: href='data:,' (favicon, not a user link); 'Open authenticator' href='#' (placeholder until JS replaces it); gate 'Call 911' href='tel:911'; 'Open Messages' href='sms:' initial, replaced by JS with 'sms:&body=<invitation>'; emergency panel 'Call 911' href='tel:911', 'Call 988 (U.S.)' href='tel:988', 'Text 988 (U.S.)' href='sms:988'. No http(s) hrefs exist anywhere in static markup.",
+        "The 'Open connection' flow never exposes a visible hyperlink: it builds a hidden <a> in JS and calls .click() on it (zoom → https://zoom.us URL in new tab; facetime → facetime: URI; phone → tel: URI). If validation fails, only a status message appears.",
+        "Current build is healthy per audits: HTTP 200, no console errors/warnings, no broken assets/images, mobile layout pass, egress lockdown respected, no external fetch failures (the earlier Google Fonts fetch failure from the first audit run is gone from the current source — no external references remain).",
+        "The enrollment flow that unlocks the gate requires adding a TOTP key to an authenticator app and typing a rolling code; 'Open authenticator' (otpauth://) does nothing visible on browsers without an authenticator handler, and the manual key is the only working path there."
+      ],
+      "preservation_requirements": [
+        "Preserve the client-only, nothing-saved privacy posture — it is the artifact's core promise; fixes must not introduce servers, storage, or analytics.",
+        "Keep the Secure entry gate, the passkey-first flow, the TOTP rolling-code verification, and the 5-failure lockout intact and functional; do not weaken them to make links 'work'.",
+        "Keep the emergency links (Call 911, tel:988, sms:988) prominent, behind-or-outside the gate exactly as designed, and never auto-place calls.",
+        "Never invent contact, meeting, or map links — the artifact's 'we will never invent one' rule for invitation URLs must stand.",
+        "Per the artifact's AGENTS.md, do not hand-edit files under .space-build/; any fix must go through the builder plan→build→audit→submit flow and be re-audited."
+      ],
+      "recommended_modification": "[\"Give every device-scheme link a graceful desktop fallback so no click is ever a silent no-op: (a) 'Open authenticator' — keep the visible manual setup key (already present) and make the button copy it, replacing the dead href='#' placeholder so the link never renders inert; (b) tel:/sms: links — add a 'Copy number' affordance next to each and label them as needing a phone (e.g. 'Call 911 — on a computer, dial from your phone'); (c) 'Open Messages' — fix the malformed 'sms:&body=' form to the standard 'sms:?body=' so it prefills on iOS/Android.\",\"Add gate-aware guidance: a line on the gate explaining that the family-call and message links live behind unlock, so users don't perceive the gate itself as the whole (broken) app.\",\"After the fix, rebuild and re-audit through the builder interface; the audit should include a click-through of the gate on a desktop browser to confirm no link is a silent no-op.\"]",
+      "source_derived_hypotheses": [
+        "The 'Open Messages' link uses the non-standard form 'sms:&body=' (ampersand, no recipient). RFC 5724 and Apple/Google docs use 'sms:?body='; on iOS/Android the '&' form may open an empty compose or fail to prefill — worth verifying on Robert's iPhone.",
+        "The 'Open connection' handler fires a synthetic .click() on a dynamically created hidden anchor for tel:/facetime: schemes and target=_blank for Zoom. When the artifact is served inside the viewer's iframe, popup/sandbox policy may silently swallow those clicks — the serving/sandbox context was not available in this inspection.",
+        "If Robert cannot complete the gate (no platform passkey on his browser, or the TOTP round-trip is too cumbersome), every main-content link is unreachable and the page appears to consist of one dead 'Call 911' link — this would fully match the 'update all artifacts to work, hyperlinks are dead' complaint.",
+        "The first audit run (01-50-41Z) captured an older gate-less build that attempted a Google Fonts fetch which the egress policy denied; that failure mode is gone from the current source, so it is not the cause — but it shows this artifact has previously shipped with dead external references, and any re-introduced CDN reference would break again under egress lockdown."
+      ],
+      "summary": "Family Connect is not failing to load (200, no console errors, clean audits) — its 'hyperlinks' are dead because every one of them is a device-protocol deep link (tel:, sms:, facetime:, otpauth:) that does nothing when clicked on a desktop browser, and all of them are hidden behind the Secure entry gate until passkey+TOTP verification passes. The 'Open authenticator' link additionally ships with a literally dead href='#' placeholder. Recommended fix: desktop fallbacks (copy-number affordances, copyable TOTP key), fix the malformed 'sms:&body=' to 'sms:?body=', gate-aware guidance copy, then a builder-flow rebuild and re-audit — without touching the privacy posture, the gate security, or the emergency paths.",
+      "unavailable_evidence": [
+        "Live click-testing of the links (no live-browser capability in this session) — handler behavior for tel:/sms:/facetime:/otpauth: on Robert's actual devices was not observed.",
+        "The published serving context of the artifact URL (iframe sandbox flags, popup/navigation policy) — relevant to whether the synthetic .click() in 'Open connection' is silently blocked.",
+        "Whether Robert reached the main content at all, i.e. whether he completed the gate or was stuck on it — no usage telemetry exists for this client-only page.",
+        "Server actions and data layer: none exist for this artifact (has_server_actions=false, data=null), so artifact.list_actions and web_artifacts.inspect_data were not applicable."
+      ]
+    },
+    "inspection_id": "5f1c3ce3-38fb-4316-9bb5-3a29148fe9c9",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "7cf13496-a8b8-4711-8b92-e15d5899f984",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "f2631033065568f0e3ddcaa2a9580dbe3d9accf474dd99519b8b7e0a5b1e436c"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "8ad95cdea793000341caf96c1cff5a42c850f94c97937f2fd86a8cfccdfd94b9"
+        }
+      ],
+      "slug": "family-connect",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "71b1491a540e494a9a9fe094b3789bff28b328a1b33c83a5993bf32facf76ed5"
+    },
+    "space_slug": "family-connect",
+    "status": "success",
+    "summary": "Family Connect is not failing to load (200, no console errors, clean audits) — its 'hyperlinks' are dead because every one of them is a device-protocol deep link (tel:, sms:, facetime:, otpauth:) that does nothing when clicked on a desktop browser, and all of them are hidden behind the Secure entry gate until passkey+TOTP verification passes. The 'Open authenticator' link additionally ships with a literally dead href='#' placeholder. Recommended fix: desktop fallbacks (copy-number affordances, copyable TOTP key), fix the malformed 'sms:&body=' to 'sms:?body=', gate-aware guidance copy, then a builder-flow rebuild and re-audit — without touching the privacy posture, the gate security, or the emergency paths."
+  }
+}
