@@ -1,0 +1,5104 @@
+{
+  "data": [
+    {
+      "id": "deepseek-v4-flash",
+      "name": "DeepSeek-V4-Flash",
+      "owned_by": "Recently Popular",
+      "created": 1777018566,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.033"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek-V4-Pro",
+      "owned_by": "Recently Popular",
+      "created": 1777008317,
+      "pricing": {
+        "prompt": "0.033",
+        "completion": "0.099"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen-plus",
+      "name": "Qwen-Plus (by Qwen)",
+      "owned_by": "Recently Popular",
+      "created": 1767178597,
+      "pricing": {
+        "prompt": "0.014",
+        "completion": "0.043"
+      },
+      "context_length": 131000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5",
+      "name": "GLM 5",
+      "owned_by": "Recently Popular",
+      "created": 1775808125,
+      "pricing": {
+        "prompt": "0.04",
+        "completion": "0.128"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.5-flash-by-google",
+      "name": "Gemini 3.5 Flash (by Google)",
+      "owned_by": "Recently Popular",
+      "created": 1779269643,
+      "pricing": {
+        "prompt": "0.06",
+        "completion": "0.36"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.1-pro-preview",
+      "name": "Gemini 3.1 Pro Preview",
+      "owned_by": "Recently Popular",
+      "created": 1772704427,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.48"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "owned_by": "Anthropic",
+      "created": 1793245528,
+      "pricing": {
+        "prompt": "0.44",
+        "completion": "2.2"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-fable-5-1-by-mintcloud",
+      "name": "Claude Fable 5.1 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361345,
+      "pricing": {
+        "prompt": "0.44",
+        "completion": "2.2"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "owned_by": "Anthropic",
+      "created": 1793361341,
+      "pricing": {
+        "prompt": "0.44",
+        "completion": "2.2"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-fable-5-by-anthropic",
+      "name": "Claude Fable 5",
+      "owned_by": "Anthropic",
+      "created": 1781063939,
+      "pricing": {
+        "prompt": "0.44",
+        "completion": "2.2"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-fable-5-by-mintcloud",
+      "name": "Claude Fable 5 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361345,
+      "pricing": {
+        "prompt": "0.44",
+        "completion": "2.2"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "owned_by": "Anthropic",
+      "created": 1793245528,
+      "pricing": {
+        "prompt": "0.176",
+        "completion": "0.88"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-5-by-anthropic",
+      "name": "Claude Opus 5.5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1790754814,
+      "pricing": {
+        "prompt": "0.176",
+        "completion": "0.88"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-5-by-directcloud",
+      "name": "Claude Opus 5.5 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793258634,
+      "pricing": {
+        "prompt": "0.176",
+        "completion": "0.88"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-5-by-mintcloud",
+      "name": "Claude Opus 5.5 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361347,
+      "pricing": {
+        "prompt": "0.176",
+        "completion": "0.88"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "owned_by": "Anthropic",
+      "created": 1793245528,
+      "pricing": {
+        "prompt": "0.091",
+        "completion": "0.456"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-by-anthropic",
+      "name": "Claude Sonnet 5.5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1790754814,
+      "pricing": {
+        "prompt": "0.091",
+        "completion": "0.456"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "owned_by": "Anthropic",
+      "created": 1793259106,
+      "pricing": {
+        "prompt": "0.0048",
+        "completion": "0.024"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-haiku-5-5-by-anthropic",
+      "name": "Claude Haiku 5.5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1791623055,
+      "pricing": {
+        "prompt": "0.0048",
+        "completion": "0.024"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-haiku-5-5-by-directcloud",
+      "name": "Claude Haiku 5.5 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793259100,
+      "pricing": {
+        "prompt": "0.0048",
+        "completion": "0.024"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "owned_by": "Anthropic",
+      "created": 1785139960,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-by-anthropic",
+      "name": "Claude Opus 5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1785001278,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-by-directcloud",
+      "name": "Claude Opus 5 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793258634,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-5-by-mintcloud",
+      "name": "Claude Opus 5 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361347,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "owned_by": "Anthropic",
+      "created": 1793245528,
+      "pricing": {
+        "prompt": "0.088",
+        "completion": "0.44"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5-by-anthropic",
+      "name": "Claude Sonnet 5",
+      "owned_by": "Anthropic",
+      "created": 1786092755,
+      "pricing": {
+        "prompt": "0.088",
+        "completion": "0.44"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5-by-directcloud",
+      "name": "Claude Sonnet 5 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793258634,
+      "pricing": {
+        "prompt": "0.088",
+        "completion": "0.44"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5-by-mintcloud",
+      "name": "Claude Sonnet 5 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361348,
+      "pricing": {
+        "prompt": "0.088",
+        "completion": "0.44"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.8",
+      "name": "Claude Opus 4.8",
+      "owned_by": "Anthropic",
+      "created": 1780040924,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.8-by-anthropic",
+      "name": "Claude Opus 4.8 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1780041204,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.8-by-directcloud",
+      "name": "Claude Opus 4.8 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1780903197,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.8-by-mintcloud",
+      "name": "Claude Opus 4.8 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361347,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.7",
+      "name": "Claude Opus 4.7",
+      "owned_by": "Anthropic",
+      "created": 1776422302,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.7-by-anthropic",
+      "name": "Claude Opus 4.7 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1779765447,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.7-by-directcloud",
+      "name": "Claude Opus 4.7 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1778837636,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.7-by-techcloud",
+      "name": "Claude Opus 4.7 (by techcloud)",
+      "owned_by": "Anthropic",
+      "created": 1779269641,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.7-by-mintcloud",
+      "name": "Claude Opus 4.7 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361346,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.6",
+      "name": "Claude Opus 4.6",
+      "owned_by": "Anthropic",
+      "created": 1770359604,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.6-by-anthropic",
+      "name": "Claude Opus 4.6 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1779766320,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.6-by-directcloud",
+      "name": "Claude Opus 4.6 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1778837638,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.6-by-mintcloud",
+      "name": "Claude Opus 4.6 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361346,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.6",
+      "name": "Claude Sonnet 4.6",
+      "owned_by": "Anthropic",
+      "created": 1778845271,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.6-by-anthropic",
+      "name": "Claude Sonnet 4.6 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1779766321,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.6-by-directcloud",
+      "name": "Claude Sonnet 4.6 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1778837638,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.6-by-mintcloud",
+      "name": "Claude Sonnet 4.6 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361348,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.5",
+      "name": "Claude Opus 4.5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1767001886,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-opus-4.5-by-mintcloud",
+      "name": "Claude Opus 4.5 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361346,
+      "pricing": {
+        "prompt": "0.22",
+        "completion": "1.1"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.5",
+      "name": "Claude Sonnet 4.5",
+      "owned_by": "Anthropic",
+      "created": 1767002073,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.5-by-anthropic",
+      "name": "Claude Sonnet 4.5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1779766321,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-sonnet-4.5-by-mintcloud",
+      "name": "Claude Sonnet 4.5 (by mintcloud)",
+      "owned_by": "Anthropic",
+      "created": 1793361347,
+      "pricing": {
+        "prompt": "0.132",
+        "completion": "0.66"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-haiku-4.5",
+      "name": "Claude Haiku 4.5",
+      "owned_by": "Anthropic",
+      "created": 1767002180,
+      "pricing": {
+        "prompt": "0.044",
+        "completion": "0.22"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-haiku-4.5-by-anthropic",
+      "name": "Claude Haiku 4.5 (by Anthropic)",
+      "owned_by": "Anthropic",
+      "created": 1779766319,
+      "pricing": {
+        "prompt": "0.044",
+        "completion": "0.22"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "claude-haiku-4.5-by-directcloud",
+      "name": "Claude Haiku 4.5 (by directcloud)",
+      "owned_by": "Anthropic",
+      "created": 1778837639,
+      "pricing": {
+        "prompt": "0.044",
+        "completion": "0.22"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "owned_by": "Google",
+      "created": 1793694909,
+      "pricing": {
+        "prompt": "0.128",
+        "completion": "0.64"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-4-argon-by-google",
+      "name": "Gemini 4 Argon (by Google)",
+      "owned_by": "Google",
+      "created": 1791974945,
+      "pricing": {
+        "prompt": "0.128",
+        "completion": "0.64"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "owned_by": "Google",
+      "created": 1793694533,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.8-flash-by-google",
+      "name": "Gemini 3.8 Flash (by Google)",
+      "owned_by": "Google",
+      "created": 1788418082,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "owned_by": "Google",
+      "created": 1793694909,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.7-flash-by-google",
+      "name": "Gemini 3.7 Flash (by Google)",
+      "owned_by": "Google",
+      "created": 1786696968,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "owned_by": "Google",
+      "created": 1789544392,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.6-flash-by-google",
+      "name": "Gemini 3.6 Flash (by Google)",
+      "owned_by": "Google",
+      "created": 1784786900,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.6-flash-by-rarerai",
+      "name": "Gemini 3.6 Flash (by RarerAI)",
+      "owned_by": "Google",
+      "created": 1784786900,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.15"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "name": "Gemini 3.5 Flash",
+      "owned_by": "Google",
+      "created": 1793694909,
+      "pricing": {
+        "prompt": "0.06",
+        "completion": "0.36"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.5-flash-by-google",
+      "name": "Gemini 3.5 Flash (by Google)",
+      "owned_by": "Google",
+      "created": 1779269643,
+      "pricing": {
+        "prompt": "0.06",
+        "completion": "0.36"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "owned_by": "Google",
+      "created": 1793694909,
+      "pricing": {
+        "prompt": "0.012",
+        "completion": "0.1"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.5-flash-lite-by-google",
+      "name": "Gemini 3.5 Flash-Lite (by Google)",
+      "owned_by": "Google",
+      "created": 1786696968,
+      "pricing": {
+        "prompt": "0.012",
+        "completion": "0.1"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.1-pro-preview",
+      "name": "Gemini 3.1 Pro Preview",
+      "owned_by": "Google",
+      "created": 1772704427,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.48"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.1-pro-preview-by-google",
+      "name": "Gemini 3.1 Pro Preview (by Google)",
+      "owned_by": "Google",
+      "created": 1793694910,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.48"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "name": "Gemini 3.1 Flash-Lite",
+      "owned_by": "Google",
+      "created": 1780042822,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.06"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.1-flash-lite-by-google",
+      "name": "Gemini 3.1 Flash-Lite (by Google)",
+      "owned_by": "Google",
+      "created": 1793694909,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.06"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3.1-flash-lite-by-mintcloud",
+      "name": "Gemini 3.1 Flash-Lite (by mintcloud)",
+      "owned_by": "Google",
+      "created": 1793695047,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.06"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "name": "Gemini 3 Flash Preview",
+      "owned_by": "Google",
+      "created": 1793694909,
+      "pricing": {
+        "prompt": "0.02",
+        "completion": "0.12"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-3-flash-preview-by-google",
+      "name": "Gemini 3 Flash Preview (by Google)",
+      "owned_by": "Google",
+      "created": 1770455668,
+      "pricing": {
+        "prompt": "0.02",
+        "completion": "0.12"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-2.5-pro-by-google",
+      "name": "Gemini 2.5 Pro (by Google)",
+      "owned_by": "Google",
+      "created": 1770455345,
+      "pricing": {
+        "prompt": "0.05",
+        "completion": "0.4"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-by-google",
+      "name": "Gemini 2.5 Flash (by Google)",
+      "owned_by": "Google",
+      "created": 1770455488,
+      "pricing": {
+        "prompt": "0.012",
+        "completion": "0.1"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-lite-by-google",
+      "name": "Gemini 2.5 Flash Lite (by Google)",
+      "owned_by": "Google",
+      "created": 1770455825,
+      "pricing": {
+        "prompt": "0.004",
+        "completion": "0.016"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-4-31b-it",
+      "name": "Gemma 4 31B it",
+      "owned_by": "Google",
+      "created": 1790062034,
+      "pricing": {
+        "prompt": "0.0084",
+        "completion": "0.0168"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-4-31b-it-by-deercloud",
+      "name": "Gemma 4 31B it (by deercloud)",
+      "owned_by": "Google",
+      "created": 1791038123,
+      "pricing": {
+        "prompt": "0.0084",
+        "completion": "0.0168"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-4-31b-it-turbo-by-deercloud",
+      "name": "Gemma 4 31B it Turbo (by deercloud)",
+      "owned_by": "Google",
+      "created": 1779192825,
+      "pricing": {
+        "prompt": "0.0038",
+        "completion": "0.0143"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-4-26b-a4b-it-by-deercloud",
+      "name": "Gemma 4 26B A4B it (by deercloud)",
+      "owned_by": "Google",
+      "created": 1783963487,
+      "pricing": {
+        "prompt": "0.003",
+        "completion": "0.0143"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-3-27b-it-by-deercloud",
+      "name": "Gemma 3 27B it (by deercloud)",
+      "owned_by": "Google",
+      "created": 1779192823,
+      "pricing": {
+        "prompt": "0.0034",
+        "completion": "0.0068"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-3-12b-it-by-deercloud",
+      "name": "Gemma 3 12B it (by deercloud)",
+      "owned_by": "Google",
+      "created": 1779192107,
+      "pricing": {
+        "prompt": "0.0021",
+        "completion": "0.0063"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gemma-3-4b-it-by-deercloud",
+      "name": "Gemma 3 4B it (by deercloud)",
+      "owned_by": "Google",
+      "created": 1779192824,
+      "pricing": {
+        "prompt": "0.0021",
+        "completion": "0.0042"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.2-astra-by-aura-ai",
+      "name": "GPT 6.2 Astra (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1794993532,
+      "pricing": {
+        "prompt": "0.336",
+        "completion": "1.68"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.2-sol-by-aura-ai",
+      "name": "GPT 6.2 Sol (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1794993532,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT 6 Astra",
+      "owned_by": "OpenAI",
+      "created": 1789720566,
+      "pricing": {
+        "prompt": "0.42",
+        "completion": "2.1"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6-astra-by-openai",
+      "name": "GPT 6 Astra (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1788842436,
+      "pricing": {
+        "prompt": "0.42",
+        "completion": "2.1"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6-astra-by-aura-ai",
+      "name": "GPT 6 Astra (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1789720566,
+      "pricing": {
+        "prompt": "0.42",
+        "completion": "2.1"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6-sol-by-aura-ai",
+      "name": "GPT 6 Sol (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1790145798,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "name": "GPT 6.1 Sol",
+      "owned_by": "OpenAI",
+      "created": 1791443402,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.1-sol-by-vivacloud",
+      "name": "GPT 6.1 Sol (by Vivacloud)",
+      "owned_by": "OpenAI",
+      "created": 1794827602,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.1-sol-by-openai",
+      "name": "GPT 6.1 Sol (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1791443402,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.1-sol-by-aura-ai",
+      "name": "GPT 6.1 Sol (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1790749940,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6.1-terra-by-aura-ai",
+      "name": "GPT 6.1 Terra (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1793260139,
+      "pricing": {
+        "prompt": "0.042",
+        "completion": "0.21"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6-luna-by-aura-ai",
+      "name": "GPT 6 Luna (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1790145804,
+      "pricing": {
+        "prompt": "0.004",
+        "completion": "0.021"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-6-luna-by-vivacloud",
+      "name": "GPT 6 Luna (by Vivacloud)",
+      "owned_by": "OpenAI",
+      "created": 1794827601,
+      "pricing": {
+        "prompt": "0.004",
+        "completion": "0.021"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "name": "GPT 5.6 Sol",
+      "owned_by": "OpenAI",
+      "created": 1785238818,
+      "pricing": {
+        "prompt": "0.21",
+        "completion": "1.26"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-sol-by-openai",
+      "name": "GPT 5.6 Sol (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1783669981,
+      "pricing": {
+        "prompt": "0.21",
+        "completion": "1.26"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-sol-by-aura-ai",
+      "name": "GPT 5.6 Sol (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238433,
+      "pricing": {
+        "prompt": "0.21",
+        "completion": "1.26"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "name": "GPT 5.6 Terra",
+      "owned_by": "OpenAI",
+      "created": 1785238819,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.504"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-terra-by-openai",
+      "name": "GPT 5.6 Terra (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1783669982,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.504"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-terra-by-aura-ai",
+      "name": "GPT 5.6 Terra (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238434,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.504"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "name": "GPT 5.6 Luna",
+      "owned_by": "OpenAI",
+      "created": 1785238820,
+      "pricing": {
+        "prompt": "0.0084",
+        "completion": "0.0504"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-luna-by-openai",
+      "name": "GPT 5.6 Luna (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1783669983,
+      "pricing": {
+        "prompt": "0.0084",
+        "completion": "0.0504"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.6-luna-by-aura-ai",
+      "name": "GPT 5.6 Luna (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238436,
+      "pricing": {
+        "prompt": "0.0084",
+        "completion": "0.0504"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-5",
+      "name": "GPT 5.5",
+      "owned_by": "OpenAI",
+      "created": 1785238821,
+      "pricing": {
+        "prompt": "0.2",
+        "completion": "1.2"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-5-by-openai",
+      "name": "GPT 5.5 (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1778840263,
+      "pricing": {
+        "prompt": "0.2",
+        "completion": "1.2"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-5-by-aura-ai",
+      "name": "GPT 5.5 (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238432,
+      "pricing": {
+        "prompt": "0.2",
+        "completion": "1.2"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5.4-pro-by-vivacloud",
+      "name": "GPT 5.4 Pro (by Vivacloud)",
+      "owned_by": "OpenAI",
+      "created": 1795060335,
+      "pricing": {
+        "prompt": "1.26",
+        "completion": "7.56"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": false
+      }
+    },
+    {
+      "id": "gpt-5-4",
+      "name": "GPT 5.4",
+      "owned_by": "OpenAI",
+      "created": 1785238846,
+      "pricing": {
+        "prompt": "0.105",
+        "completion": "0.63"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-4-by-openai",
+      "name": "GPT 5.4 (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1784012028,
+      "pricing": {
+        "prompt": "0.105",
+        "completion": "0.63"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-4-by-aura-ai",
+      "name": "GPT 5.4 (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238459,
+      "pricing": {
+        "prompt": "0.105",
+        "completion": "0.63"
+      },
+      "context_length": 1050000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-4-mini",
+      "name": "GPT 5.4 Mini",
+      "owned_by": "OpenAI",
+      "created": 1785238847,
+      "pricing": {
+        "prompt": "0.031",
+        "completion": "0.189"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-4-mini-by-openai",
+      "name": "GPT 5.4 Mini (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1784012028,
+      "pricing": {
+        "prompt": "0.031",
+        "completion": "0.189"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-4-mini-by-aura-ai",
+      "name": "GPT 5.4 Mini (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238460,
+      "pricing": {
+        "prompt": "0.031",
+        "completion": "0.189"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-3-codex-by-aura-ai",
+      "name": "GPT 5.3 Codex (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785238462,
+      "pricing": {
+        "prompt": "0.074",
+        "completion": "0.588"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-2-by-openai",
+      "name": "GPT 5.2 (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1770458379,
+      "pricing": {
+        "prompt": "0.07",
+        "completion": "0.56"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-2-codex-by-aura-ai",
+      "name": "GPT 5.2 Codex (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785317728,
+      "pricing": {
+        "prompt": "0.074",
+        "completion": "0.588"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-1-by-openai",
+      "name": "GPT 5.1 (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1784012030,
+      "pricing": {
+        "prompt": "0.053",
+        "completion": "0.42"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-1-codex-by-aura-ai",
+      "name": "GPT 5.1 Codex (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785317729,
+      "pricing": {
+        "prompt": "0.053",
+        "completion": "0.42"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-by-openai",
+      "name": "GPT 5 (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1770602234,
+      "pricing": {
+        "prompt": "0.05",
+        "completion": "0.4"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-by-vivacloud",
+      "name": "GPT 5 (by Vivacloud)",
+      "owned_by": "OpenAI",
+      "created": 1794827600,
+      "pricing": {
+        "prompt": "0.05",
+        "completion": "0.4"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-mini-by-openai",
+      "name": "GPT 5 Mini (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1770458051,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.08"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-5-codex-by-aura-ai",
+      "name": "GPT 5 Codex (by Aura AI)",
+      "owned_by": "OpenAI",
+      "created": 1785317729,
+      "pricing": {
+        "prompt": "0.053",
+        "completion": "0.42"
+      },
+      "context_length": 400000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-4-1-by-openai",
+      "name": "GPT 4.1 (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1770456979,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.32"
+      },
+      "context_length": 1047576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-4o-by-openai",
+      "name": "GPT 4o (by OpenAI)",
+      "owned_by": "OpenAI",
+      "created": 1770457509,
+      "pricing": {
+        "prompt": "0.1",
+        "completion": "0.4"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-oss-120b-turbo-by-deercloud",
+      "name": "GPT OSS 120B Turbo (by deercloud)",
+      "owned_by": "OpenAI",
+      "created": 1779192837,
+      "pricing": {
+        "prompt": "0.0063",
+        "completion": "0.0252"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-oss-120b-by-deercloud",
+      "name": "GPT OSS 120B (by deercloud)",
+      "owned_by": "OpenAI",
+      "created": 1779192836,
+      "pricing": {
+        "prompt": "0.0016",
+        "completion": "0.0072"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-oss-120b-by-vivacloud",
+      "name": "GPT OSS 120B (by Vivacloud)",
+      "owned_by": "OpenAI",
+      "created": 1794827604,
+      "pricing": {
+        "prompt": "0.0016",
+        "completion": "0.0072"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "gpt-oss-20b-by-deercloud",
+      "name": "GPT OSS 20B (by deercloud)",
+      "owned_by": "OpenAI",
+      "created": 1779192837,
+      "pricing": {
+        "prompt": "0.0013",
+        "completion": "0.0059"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek-V4-Pro",
+      "owned_by": "DeepSeek",
+      "created": 1777008317,
+      "pricing": {
+        "prompt": "0.033",
+        "completion": "0.099"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-by-vivacloud",
+      "name": "DeepSeek-V4-Pro (by Vivacloud)",
+      "owned_by": "DeepSeek",
+      "created": 1794827596,
+      "pricing": {
+        "prompt": "0.033",
+        "completion": "0.099"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-by-bitai",
+      "name": "DeepSeek-V4-Pro (by BitAi)",
+      "owned_by": "DeepSeek",
+      "created": 1782211505,
+      "pricing": {
+        "prompt": "0.033",
+        "completion": "0.099"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-by-dashscope",
+      "name": "DeepSeek-V4-Pro (by DashScope)",
+      "owned_by": "DeepSeek",
+      "created": 1788939251,
+      "pricing": {
+        "prompt": "0.033",
+        "completion": "0.099"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-by-byteplus",
+      "name": "DeepSeek-V4-Pro (by BytePlus)",
+      "owned_by": "DeepSeek",
+      "created": 1788934749,
+      "pricing": {
+        "prompt": "0.066",
+        "completion": "0.198"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "name": "DeepSeek-V4-Flash",
+      "owned_by": "DeepSeek",
+      "created": 1777018566,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.033"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-by-vivacloud",
+      "name": "DeepSeek-V4-Flash (by Vivacloud)",
+      "owned_by": "DeepSeek",
+      "created": 1794827596,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.033"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-by-deepseek",
+      "name": "DeepSeek-V4-Flash",
+      "owned_by": "DeepSeek",
+      "created": 1779766322,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.033"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-by-bitai",
+      "name": "DeepSeek-V4-Flash (by BitAi)",
+      "owned_by": "DeepSeek",
+      "created": 1782211504,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.033"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-by-byteplus",
+      "name": "DeepSeek-V4-Flash (by BytePlus)",
+      "owned_by": "DeepSeek",
+      "created": 1788934778,
+      "pricing": {
+        "prompt": "0.022",
+        "completion": "0.066"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek-V4-Flash Vision Exp",
+      "owned_by": "DeepSeek",
+      "created": 1788263202,
+      "pricing": {
+        "prompt": "0.0106",
+        "completion": "0.0317"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "owned_by": "DeepSeek",
+      "created": 1789458669,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-by-vivacloud",
+      "name": "DeepSeek-V4.1-Flash (by Vivacloud)",
+      "owned_by": "DeepSeek",
+      "created": 1794827598,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-by-deepseek",
+      "name": "DeepSeek-V4.1-Flash",
+      "owned_by": "DeepSeek",
+      "created": 1789462926,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-by-bitai",
+      "name": "DeepSeek-V4.1-Flash (by BitAi)",
+      "owned_by": "DeepSeek",
+      "created": 1789618519,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "owned_by": "DeepSeek",
+      "created": 1795165089,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017-by-byteplus",
+      "name": "DeepSeek-V4.1-Flash-1017 (by BytePlus)",
+      "owned_by": "DeepSeek",
+      "created": 1792489807,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017-by-vivacloud",
+      "name": "DeepSeek-V4.1-Flash-1017 (by Vivacloud)",
+      "owned_by": "DeepSeek",
+      "created": 1794827597,
+      "pricing": {
+        "prompt": "0.007",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "dola-seed-2.0-pro-doubao",
+      "name": "Dola Seed 2.0 Pro",
+      "owned_by": "BytePlus",
+      "created": 1775823203,
+      "pricing": {
+        "prompt": "0.02",
+        "completion": "0.12"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "dola-seed-2.0-mini-doubao",
+      "name": "Dola Seed 2.0 Mini",
+      "owned_by": "BytePlus",
+      "created": 1775823203,
+      "pricing": {
+        "prompt": "0.004",
+        "completion": "0.016"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "dola-seed-2.0-lite-doubao",
+      "name": "Dola Seed 2.0 Lite",
+      "owned_by": "BytePlus",
+      "created": 1775823203,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.08"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen4-max-by-qwen",
+      "name": "Qwen4-Max (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1794802074,
+      "pricing": {
+        "prompt": "0.06",
+        "completion": "0.18"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-max",
+      "name": "Qwen3.8-Max",
+      "owned_by": "Qwen",
+      "created": 1785754901,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.252"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-max-by-bitai",
+      "name": "Qwen3.8-Max (by BitAi)",
+      "owned_by": "Qwen",
+      "created": 1793606064,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.252"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-max-0902",
+      "name": "Qwen3.8-Max-0902 (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1788345814,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.252"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-flash",
+      "name": "Qwen3.8-Flash",
+      "owned_by": "Qwen",
+      "created": 1788345763,
+      "pricing": {
+        "prompt": "0.0066",
+        "completion": "0.0207"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-flash-by-bitai",
+      "name": "Qwen3.8-Flash (by BitAi)",
+      "owned_by": "Qwen",
+      "created": 1793606064,
+      "pricing": {
+        "prompt": "0.0066",
+        "completion": "0.0207"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-flash-by-qwen",
+      "name": "Qwen3.8-Flash (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1793608560,
+      "pricing": {
+        "prompt": "0.0066",
+        "completion": "0.0207"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.7-max",
+      "name": "Qwen3.7-Max (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779426863,
+      "pricing": {
+        "prompt": "0.105",
+        "completion": "0.315"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.7-plus",
+      "name": "Qwen3.7-Plus (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1780385329,
+      "pricing": {
+        "prompt": "0.017",
+        "completion": "0.067"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-plus",
+      "name": "Qwen3.6-Plus (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1775208817,
+      "pricing": {
+        "prompt": "0.021",
+        "completion": "0.126"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-plus-2026-04-02",
+      "name": "Qwen3.6-Plus-2026-04-02 (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263386,
+      "pricing": {
+        "prompt": "0.02",
+        "completion": "0.12"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-flash",
+      "name": "Qwen3.6-Flash (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1778837636,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.063"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-flash-by-vivacloud",
+      "name": "Qwen3.6-Flash (by Vivacloud)",
+      "owned_by": "Qwen",
+      "created": 1794827605,
+      "pricing": {
+        "prompt": "0.011",
+        "completion": "0.063"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-flash-2026-04-16",
+      "name": "Qwen3.6-Flash-2026-04-16 (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263411,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.06"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-35b-a3b",
+      "name": "Qwen3.6-35B-A3B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263387,
+      "pricing": {
+        "prompt": "0.01575",
+        "completion": "0.0945"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.6-27b",
+      "name": "Qwen3.6-27B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263388,
+      "pricing": {
+        "prompt": "0.0252",
+        "completion": "0.1512"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.8-27b-by-vivacloud",
+      "name": "Qwen3.8-27B (by Vivacloud)",
+      "owned_by": "Qwen",
+      "created": 1794828316,
+      "pricing": {
+        "prompt": "0.021",
+        "completion": "0.126"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-plus",
+      "name": "Qwen3.5-Plus (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1772707525,
+      "pricing": {
+        "prompt": "0.014",
+        "completion": "0.086"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-plus-2026-04-20",
+      "name": "Qwen3.5-Plus-2026-04-20 (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263389,
+      "pricing": {
+        "prompt": "0.016",
+        "completion": "0.096"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-flash",
+      "name": "Qwen3.5-Flash (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1772708111,
+      "pricing": {
+        "prompt": "0.004",
+        "completion": "0.014"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-flash-2026-02-23",
+      "name": "Qwen3.5-Flash-2026-02-23 (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263412,
+      "pricing": {
+        "prompt": "0.004",
+        "completion": "0.016"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-397b-a17b",
+      "name": "Qwen3.5-397B-A17B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263394,
+      "pricing": {
+        "prompt": "0.024",
+        "completion": "0.144"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-122b-a10b",
+      "name": "Qwen3.5-122B-A10B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263393,
+      "pricing": {
+        "prompt": "0.016",
+        "completion": "0.128"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-35b-a3b",
+      "name": "Qwen3.5-35B-A3B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263391,
+      "pricing": {
+        "prompt": "0.01",
+        "completion": "0.08"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-27b",
+      "name": "Qwen3.5-27B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263392,
+      "pricing": {
+        "prompt": "0.012",
+        "completion": "0.096"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3.5-9b-by-deercloud",
+      "name": "Qwen3.5 9B (by deercloud)",
+      "owned_by": "Qwen",
+      "created": 1783963487,
+      "pricing": {
+        "prompt": "0.0042",
+        "completion": "0.0063"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-coder-flash",
+      "name": "Qwen3-Coder-Flash (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263413,
+      "pricing": {
+        "prompt": "0.012",
+        "completion": "0.06"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-235b-a22b",
+      "name": "Qwen3-235B-A22B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263403,
+      "pricing": {
+        "prompt": "0.028",
+        "completion": "0.112"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-next-80b-a3b-instruct-by-deercloud",
+      "name": "Qwen3 Next 80B A3B Instruct (by deercloud)",
+      "owned_by": "Qwen",
+      "created": 1783963487,
+      "pricing": {
+        "prompt": "0.0038",
+        "completion": "0.0462"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-32b",
+      "name": "Qwen3-32B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263405,
+      "pricing": {
+        "prompt": "0.006",
+        "completion": "0.026"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-30b-a3b",
+      "name": "Qwen3-30B-A3B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263406,
+      "pricing": {
+        "prompt": "0.008",
+        "completion": "0.032"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-14b",
+      "name": "Qwen3-14B (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263407,
+      "pricing": {
+        "prompt": "0.014",
+        "completion": "0.056"
+      },
+      "context_length": 262000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-vl-235b-a22b-instruct-by-deercloud",
+      "name": "Qwen3 VL 235B A22B Instruct (by deercloud)",
+      "owned_by": "Qwen",
+      "created": 1783963487,
+      "pricing": {
+        "prompt": "0.0084",
+        "completion": "0.037"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen3-vl-30b-a3b-instruct-by-deercloud",
+      "name": "Qwen3 VL 30B A3B Instruct (by deercloud)",
+      "owned_by": "Qwen",
+      "created": 1783963487,
+      "pricing": {
+        "prompt": "0.0063",
+        "completion": "0.0252"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen-plus-latest",
+      "name": "Qwen-Plus-Latest (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263398,
+      "pricing": {
+        "prompt": "0.016",
+        "completion": "0.048"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen-plus-character",
+      "name": "Qwen-Plus-Character (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263401,
+      "pricing": {
+        "prompt": "0.02",
+        "completion": "0.056"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen-plus",
+      "name": "Qwen-Plus (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1767178597,
+      "pricing": {
+        "prompt": "0.014",
+        "completion": "0.043"
+      },
+      "context_length": 131000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen-flash-character",
+      "name": "Qwen-Flash-Character (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1779263414,
+      "pricing": {
+        "prompt": "0.002",
+        "completion": "0.016"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "qwen-flash",
+      "name": "Qwen-Flash (by Qwen)",
+      "owned_by": "Qwen",
+      "created": 1767178749,
+      "pricing": {
+        "prompt": "0.002",
+        "completion": "0.016"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3",
+      "name": "GLM 5.3",
+      "owned_by": "Z.ai",
+      "created": 1788428428,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-by-vivacloud",
+      "name": "GLM 5.3 (by Vivacloud)",
+      "owned_by": "Z.ai",
+      "created": 1794827583,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-by-bitai",
+      "name": "GLM 5.3 (by BitAi)",
+      "owned_by": "Z.ai",
+      "created": 1787295328,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-by-zai",
+      "name": "GLM 5.3 (by Z.ai)",
+      "owned_by": "Z.ai",
+      "created": 1788428325,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-by-deercloud",
+      "name": "GLM 5.3 (by deercloud)",
+      "owned_by": "Z.ai",
+      "created": 1791970642,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "owned_by": "Z.ai",
+      "created": 1789618527,
+      "pricing": {
+        "prompt": "0.006",
+        "completion": "0.021"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-flash-by-vivacloud",
+      "name": "GLM 5.3 Flash (by Vivacloud)",
+      "owned_by": "Z.ai",
+      "created": 1794827599,
+      "pricing": {
+        "prompt": "0.006",
+        "completion": "0.021"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-flash-by-bitai",
+      "name": "GLM 5.3 Flash (by BitAi)",
+      "owned_by": "Z.ai",
+      "created": 1789618520,
+      "pricing": {
+        "prompt": "0.006",
+        "completion": "0.021"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-flash-by-zai",
+      "name": "GLM 5.3 Flash (by Z.ai)",
+      "owned_by": "Z.ai",
+      "created": 1788428241,
+      "pricing": {
+        "prompt": "0.006",
+        "completion": "0.021"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.3-flashx-by-bitai",
+      "name": "GLM 5.3 FlashX (by BitAi)",
+      "owned_by": "Z.ai",
+      "created": 1793606063,
+      "pricing": {
+        "prompt": "0.016",
+        "completion": "0.053"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.2",
+      "name": "GLM 5.2",
+      "owned_by": "Z.ai",
+      "created": 1788428528,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.2-by-vivacloud",
+      "name": "GLM 5.2 (by Vivacloud)",
+      "owned_by": "Z.ai",
+      "created": 1794827598,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.2-by-bitai",
+      "name": "GLM 5.2 (by BitAi)",
+      "owned_by": "Z.ai",
+      "created": 1783672490,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.2-by-zai",
+      "name": "GLM 5.2 (by Z.ai)",
+      "owned_by": "Z.ai",
+      "created": 1788428464,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.2-by-deercloud",
+      "name": "GLM 5.2 (by deercloud)",
+      "owned_by": "Z.ai",
+      "created": 1791970642,
+      "pricing": {
+        "prompt": "0.059",
+        "completion": "0.185"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.1",
+      "name": "GLM 5.1",
+      "owned_by": "Z.ai",
+      "created": 1775808130,
+      "pricing": {
+        "prompt": "0.056",
+        "completion": "0.176"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.1-by-bitai",
+      "name": "GLM 5.1 (by BitAi)",
+      "owned_by": "Z.ai",
+      "created": 1779766324,
+      "pricing": {
+        "prompt": "0.056",
+        "completion": "0.176"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5.1-by-sentai",
+      "name": "GLM 5.1 (by Sentai)",
+      "owned_by": "Z.ai",
+      "created": 1778746948,
+      "pricing": {
+        "prompt": "0.056",
+        "completion": "0.176"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5",
+      "name": "GLM 5",
+      "owned_by": "Z.ai",
+      "created": 1775808125,
+      "pricing": {
+        "prompt": "0.04",
+        "completion": "0.128"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-5-by-bitai",
+      "name": "GLM 5 (by BitAi)",
+      "owned_by": "Z.ai",
+      "created": 1779766324,
+      "pricing": {
+        "prompt": "0.04",
+        "completion": "0.128"
+      },
+      "context_length": 200000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "glm-4.7-by-deercloud",
+      "name": "GLM 4.7 (by deercloud)",
+      "owned_by": "Z.ai",
+      "created": 1779192841,
+      "pricing": {
+        "prompt": "0.017",
+        "completion": "0.074"
+      },
+      "context_length": 202752,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-4.7-by-unicloud",
+      "name": "Grok 4.7 (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1790149766,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.24"
+      },
+      "context_length": 500000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-4.6-by-unicloud",
+      "name": "Grok 4.6 (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1786615201,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.24"
+      },
+      "context_length": 500000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-4.5-by-unicloud",
+      "name": "Grok 4.5 (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1784000565,
+      "pricing": {
+        "prompt": "0.08",
+        "completion": "0.24"
+      },
+      "context_length": 500000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-4.3-by-unicloud",
+      "name": "Grok 4.3 (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1784016467,
+      "pricing": {
+        "prompt": "0.05",
+        "completion": "0.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-4.20-0309-reasoning-by-unicloud",
+      "name": "Grok 4.20 Reasoning (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1784016467,
+      "pricing": {
+        "prompt": "0.05",
+        "completion": "0.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-4.20-0309-non-reasoning-by-unicloud",
+      "name": "Grok 4.20 Non-Reasoning (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1784016466,
+      "pricing": {
+        "prompt": "0.05",
+        "completion": "0.1"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "grok-build-0.1-by-unicloud",
+      "name": "Grok Build 0.1 (by UNIcloud)",
+      "owned_by": "Xai",
+      "created": 1784016467,
+      "pricing": {
+        "prompt": "0.04",
+        "completion": "0.08"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "hy4-preview-by-bitai",
+      "name": "Hunyuan Hy4 Preview (by BitAi)",
+      "owned_by": "Tencent",
+      "created": 1793606063,
+      "pricing": {
+        "prompt": "0.0395",
+        "completion": "0.1183"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "hunyuan-t1-vision-20250916-by-vivacloud",
+      "name": "Hunyuan T1 Vision (by Vivacloud)",
+      "owned_by": "Tencent",
+      "created": 1789972400,
+      "pricing": {
+        "prompt": "0.019",
+        "completion": "0.056"
+      },
+      "context_length": 28672,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": false
+      }
+    },
+    {
+      "id": "kimi-k3.1-by-bitai",
+      "name": "Kimi K3.1 (by BitAi)",
+      "owned_by": "MoonshotAI",
+      "created": 1793606063,
+      "pricing": {
+        "prompt": "0.084",
+        "completion": "0.42"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro-by-vivacloud",
+      "name": "Kimi K3.1 Pro (by Vivacloud)",
+      "owned_by": "MoonshotAI",
+      "created": 1794828315,
+      "pricing": {
+        "prompt": "0.096",
+        "completion": "0.48"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro-highspeed-by-bitai",
+      "name": "Kimi K3.1 Pro Highspeed (by BitAi)",
+      "owned_by": "MoonshotAI",
+      "created": 1793606063,
+      "pricing": {
+        "prompt": "0.168",
+        "completion": "0.84"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "owned_by": "MoonshotAI",
+      "created": 1784270128,
+      "pricing": {
+        "prompt": "0.126",
+        "completion": "0.63"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k3-by-bitai",
+      "name": "Kimi K3 (by BitAi)",
+      "owned_by": "MoonshotAI",
+      "created": 1784715644,
+      "pricing": {
+        "prompt": "0.126",
+        "completion": "0.63"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k3-by-vivacloud",
+      "name": "Kimi K3 (by Vivacloud)",
+      "owned_by": "MoonshotAI",
+      "created": 1789972400,
+      "pricing": {
+        "prompt": "0.126",
+        "completion": "0.63"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k3-global-by-vivacloud",
+      "name": "Kimi K3 (by Vivacloud Global)",
+      "owned_by": "MoonshotAI",
+      "created": 1795068037,
+      "pricing": {
+        "prompt": "0.126",
+        "completion": "0.63"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax-M3.1-Flash (by MiniMax)",
+      "owned_by": "MiniMax",
+      "created": 1792582432,
+      "pricing": {
+        "prompt": "0.0063",
+        "completion": "0.0252"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "kimi-k2.6-by-sentai",
+      "name": "Kimi K2.6 (by Sentai)",
+      "owned_by": "MoonshotAI",
+      "created": 1778746953,
+      "pricing": {
+        "prompt": "0.038",
+        "completion": "0.16"
+      },
+      "context_length": 32000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "minimax-m3",
+      "name": "MiniMax-M3 (by MiniMax)",
+      "owned_by": "MiniMax",
+      "created": 1780287120,
+      "pricing": {
+        "prompt": "0.013",
+        "completion": "0.05"
+      },
+      "context_length": 524288,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "minimax-m2.5",
+      "name": "MiniMax/M2.5 (by MiniMax)",
+      "owned_by": "MiniMax",
+      "created": 1772184782,
+      "pricing": {
+        "prompt": "0.012",
+        "completion": "0.048"
+      },
+      "context_length": 204800,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "llama-4-scout-17b-16e-instruct-by-deercloud",
+      "name": "Llama 4 Scout 17B 16E Instruct (by deercloud)",
+      "owned_by": "Meta",
+      "created": 1779192827,
+      "pricing": {
+        "prompt": "0.0042",
+        "completion": "0.0126"
+      },
+      "context_length": 327680,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "llama-guard-4-12b-by-deercloud",
+      "name": "Llama Guard 4 12B (by deercloud)",
+      "owned_by": "Meta",
+      "created": 1779192827,
+      "pricing": {
+        "prompt": "0.008",
+        "completion": "0.008"
+      },
+      "context_length": 163840,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "llama-3.3-70b-instruct-turbo-by-deercloud",
+      "name": "Llama 3.3 70B Instruct Turbo (by deercloud)",
+      "owned_by": "Meta",
+      "created": 1779192826,
+      "pricing": {
+        "prompt": "0.0042",
+        "completion": "0.0135"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mistral-small-3.2-24b-instruct-2506-by-deercloud",
+      "name": "Mistral Small 3.2 24B Instruct 2506 (by deercloud)",
+      "owned_by": "Mistral AI",
+      "created": 1779192832,
+      "pricing": {
+        "prompt": "0.0032",
+        "completion": "0.0084"
+      },
+      "context_length": 128000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mistral-small-24b-instruct-2501-by-deercloud",
+      "name": "Mistral Small 24B Instruct 2501 (by deercloud)",
+      "owned_by": "Mistral AI",
+      "created": 1779192831,
+      "pricing": {
+        "prompt": "0.0021",
+        "completion": "0.0034"
+      },
+      "context_length": 32768,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mistral-nemo-instruct-2407-by-deercloud",
+      "name": "Mistral Nemo Instruct 2407 (by deercloud)",
+      "owned_by": "Mistral AI",
+      "created": 1779192830,
+      "pricing": {
+        "prompt": "0.0013",
+        "completion": "0.0013"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "nvidia-nemotron-3-ultra-550b-a55b-by-deercloud",
+      "name": "NVIDIA Nemotron 3 Ultra 550B A55B (by deercloud)",
+      "owned_by": "NVIDIA",
+      "created": 1783963486,
+      "pricing": {
+        "prompt": "0.021",
+        "completion": "0.0924"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "nvidia-nemotron-3-super-120b-a12b-by-deercloud",
+      "name": "NVIDIA Nemotron 3 Super 120B A12B (by deercloud)",
+      "owned_by": "NVIDIA",
+      "created": 1783963486,
+      "pricing": {
+        "prompt": "0.0036",
+        "completion": "0.0168"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "nvidia-nemotron-3.5-lightning",
+      "name": "NVIDIA Nemotron 3.5 Lightning",
+      "owned_by": "NVIDIA",
+      "created": 1791959193,
+      "pricing": {
+        "prompt": "0.0028",
+        "completion": "0.0074"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "nvidia-nemotron-3.5-lightning-by-velacloud",
+      "name": "NVIDIA Nemotron 3.5 Lightning (by Velacloud)",
+      "owned_by": "NVIDIA",
+      "created": 1791976854,
+      "pricing": {
+        "prompt": "0.0028",
+        "completion": "0.0074"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "nvidia-nemotron-3.5-lightning-by-deercloud",
+      "name": "NVIDIA Nemotron 3.5 Lightning (by deercloud)",
+      "owned_by": "NVIDIA",
+      "created": 1791955317,
+      "pricing": {
+        "prompt": "0.0028",
+        "completion": "0.0074"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "nemotron-3-nano-30b-a3b-by-deercloud",
+      "name": "Nemotron 3 Nano 30B A3B (by deercloud)",
+      "owned_by": "NVIDIA",
+      "created": 1779192834,
+      "pricing": {
+        "prompt": "0.0021",
+        "completion": "0.0084"
+      },
+      "context_length": 262144,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "hermes-3-llama-3.1-405b-by-deercloud",
+      "name": "Hermes 3 Llama 3.1 405B (by deercloud)",
+      "owned_by": "NousResearch",
+      "created": 1779192833,
+      "pricing": {
+        "prompt": "0.042",
+        "completion": "0.042"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "hermes-3-llama-3.1-70b-by-deercloud",
+      "name": "Hermes 3 Llama 3.1 70B (by deercloud)",
+      "owned_by": "NousResearch",
+      "created": 1779192833,
+      "pricing": {
+        "prompt": "0.0294",
+        "completion": "0.0294"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro-by-vivacloud",
+      "name": "MiMo V2.6 Pro (by Vivacloud)",
+      "owned_by": "XiaomiMiMo",
+      "created": 1790071671,
+      "pricing": {
+        "prompt": "0.0201",
+        "completion": "0.0401"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mimo-v2.6-flash-by-vivacloud",
+      "name": "MiMo V2.6 Flash (by Vivacloud)",
+      "owned_by": "XiaomiMiMo",
+      "created": 1790071671,
+      "pricing": {
+        "prompt": "0.0065",
+        "completion": "0.0129"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "l3.1-70b-euryale-v2.2-by-deercloud",
+      "name": "L3.1 70B Euryale v2.2 (by deercloud)",
+      "owned_by": "Sao10K",
+      "created": 1779192839,
+      "pricing": {
+        "prompt": "0.036",
+        "completion": "0.036"
+      },
+      "context_length": 131072,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "l3-8b-lunaris-v1-turbo-by-deercloud",
+      "name": "L3 8B Lunaris v1 Turbo (by deercloud)",
+      "owned_by": "Sao10K",
+      "created": 1779192838,
+      "pricing": {
+        "prompt": "0.002",
+        "completion": "0.002"
+      },
+      "context_length": 8192,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": false,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "toast-1-by-velacloud",
+      "name": "Toast 1 (by Velacloud)",
+      "owned_by": "Mixedbread",
+      "created": 1791976853,
+      "pricing": {
+        "prompt": "0.02",
+        "completion": "0.048"
+      },
+      "context_length": 131000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": false,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mercury-3-by-velacloud",
+      "name": "Mercury 3 (by Velacloud)",
+      "owned_by": "Inception Labs",
+      "created": 1794908619,
+      "pricing": {
+        "prompt": "0.008",
+        "completion": "0.028"
+      },
+      "context_length": 1000000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "mistral-large-4-by-velacloud",
+      "name": "Mistral Large 4 (by Velacloud)",
+      "owned_by": "Mistral AI",
+      "created": 1791976853,
+      "pricing": {
+        "prompt": "0.0336",
+        "completion": "0.1008"
+      },
+      "context_length": 524288,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "longcat-2.5-preview-by-velacloud",
+      "name": "LongCat 2.5 Preview (by Velacloud)",
+      "owned_by": "Meituan",
+      "created": 1791976853,
+      "pricing": {
+        "prompt": "0.03",
+        "completion": "0.118"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    },
+    {
+      "id": "ling-3.0-flash-by-velacloud",
+      "name": "Ling 3.0 Flash (by Velacloud)",
+      "owned_by": "InclusionAI",
+      "created": 1791976853,
+      "pricing": {
+        "prompt": "0.0024",
+        "completion": "0.0072"
+      },
+      "context_length": 256000,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": false,
+        "caching": true
+      }
+    },
+    {
+      "id": "muse-wonder-1.0-by-velacloud",
+      "name": "Muse Wonder 1.0 (by Velacloud)",
+      "owned_by": "Meta",
+      "created": 1791976854,
+      "pricing": {
+        "prompt": "0.192",
+        "completion": "0.96"
+      },
+      "context_length": 1048576,
+      "output_modalities": [
+        "text"
+      ],
+      "capabilities": {
+        "function_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "caching": true
+      }
+    }
+  ]
+}

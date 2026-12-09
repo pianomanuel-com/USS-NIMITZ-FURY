@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recovery — USS-NIMITZ-FURY</title>
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --panel: #121828;
+    --text: #e8ecf4;
+    --text-dim: #8a94a8;
+    --gold: #d4a843;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    padding: 2rem 1rem 3rem;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  .back {
+    display: inline-block; color: var(--gold); text-decoration: none;
+    font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase;
+    border: 1px solid rgba(212,168,67,0.45); border-radius: 10px;
+    padding: 0.55rem 1rem; margin-bottom: 1.6rem;
+  }
+  .back:hover, .back:focus { border-color: var(--gold); box-shadow: 0 0 16px rgba(212,168,67,0.25); outline: none; }
+  h1 {
+    font-size: 1.9rem; font-weight: 600; letter-spacing: 0.04em;
+    color: var(--gold); margin-bottom: 0.4rem;
+  }
+  .sub { color: var(--text-dim); margin-bottom: 2rem; line-height: 1.5; }
+  .begin {
+    background: var(--panel);
+    border: 1px solid var(--gold); border-radius: 10px;
+    padding: 1.2rem 1.4rem; margin-bottom: 2rem;
+    box-shadow: 0 0 24px rgba(212,168,67,0.18);
+  }
+  .begin .big {
+    display: block; font-size: 1.05rem; letter-spacing: 0.28em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;
+  }
+  .begin p { line-height: 1.55; }
+  section {
+    background: var(--panel);
+    border: 1px solid rgba(212,168,67,0.45); border-radius: 10px;
+    padding: 1.3rem 1.4rem; margin-bottom: 1.2rem;
+  }
+  h2 {
+    font-size: 0.85rem; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--gold); font-weight: 400; margin-bottom: 0.9rem;
+  }
+  ol, ul { list-style: none; }
+  li {
+    padding: 0.55rem 0 0.55rem 0.2rem; line-height: 1.5;
+    border-bottom: 1px solid rgba(212,168,67,0.12);
+  }
+  li:last-child { border-bottom: none; }
+  li label { display: flex; gap: 0.7rem; align-items: flex-start; cursor: pointer; }
+  li input[type="checkbox"] { margin-top: 0.25rem; width: 1.05rem; height: 1.05rem; accent-color: var(--gold); flex: none; }
+  li input[type="checkbox"]:checked + span { color: var(--text-dim); text-decoration: line-through; }
+  code {
+    color: var(--gold); background: rgba(212,168,67,0.08);
+    padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.92em;
+  }
+  .blast { border-color: rgba(212,80,60,0.7); }
+  .blast h2 { color: #e06a55; }
+  .note { color: var(--text-dim); font-size: 0.9rem; margin-top: 0.8rem; line-height: 1.5; }
+  footer { text-align: center; color: var(--text-dim); font-size: 0.85rem; margin-top: 2rem; line-height: 1.6; }
+  footer a { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">&larr; Back to the Bridge</a>
+
+  <h1>Recovery</h1>
+  <p class="sub">One point. One click. One ordered pass. When the power blips and
+  comes back — or the ship is rebuilt under you — most of her restarts herself.
+  What doesn't is on this page, in order. Don't skip ahead: each step assumes
+  the ones above it are green.</p>
+
+  <div class="begin">
+    <span class="big">&#10227; Begin Recovery</span>
+    <p>Work top to bottom and tick each step off. On the Mac, the whole of
+    Phase 2 is one double-click: <code>ShipRecovery.command</code>.</p>
+  </div>
+
+  <section>
+    <h2>Phase 0 — Restores itself</h2>
+    <ul>
+      <li><label><input type="checkbox"><span>Nothing to do — saved schedules, hooks, and in-flight work resume on their own after a VM replacement or power event: the heartbeat, the hourly Message-in-a-Bottle round, the nightly mirror, the daily release book, the standups, the watches.</span></label></li>
+      <li><label><input type="checkbox"><span>Confirm the proof: a fresh hourly entry in the Bottle Log means the pipes are breathing again.</span></label></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Phase 1 — Eve verifies (VM side)</h2>
+    <ol>
+      <li><label><input type="checkbox"><span><strong>1.</strong> Scheduler alive — saved jobs queued and running.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>2.</strong> Watches alive — storage and contact-count checks show a fresh run.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>3.</strong> Keeper CI green — latest build on the keeper repo passes; if red, read the failure before touching anything.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>4.</strong> Memory intact — the ship's log and database open clean and pass integrity.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>5.</strong> Report to the Captain: one line — recovered, or what failed, named plainly.</span></label></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Phase 2 — Mac side (one double-click)</h2>
+    <ol>
+      <li><label><input type="checkbox"><span><strong>6.</strong> Run <code>ShipRecovery.command</code> — it checks the EVE drive, re-applies the no-sleep settings (<code>sudo pmset -c sleep 0 disksleep 0</code> — your password is the one human touch), restarts <code>caffeinate -dimsu</code>, checks Tailscale, and prints a status board.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>7.</strong> EVE drive mounted at <code>/Volumes/EVE</code> with its CI workspace aboard.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>8.</strong> Tailscale connected — the permanent pipe between the Mac and the ship.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>9.</strong> Tell Eve: <em>"Mac side green."</em> She closes the loop and logs the recovery.</span></label></li>
+    </ol>
+    <p class="note">Neither pmset nor caffeinate survives a Mac reboot — that's why
+    this phase exists. Add <code>ShipRecovery.command</code> under System Settings
+    &rarr; General &rarr; Login Items and it starts itself at every login.</p>
+  </section>
+
+  <section class="blast">
+    <h2>Blast variant — if it looks hostile</h2>
+    <ol>
+      <li><label><input type="checkbox"><span><strong>Freeze.</strong> No restores, no merges, no pushes, no deletes. Read-only checks only.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>Verify backups first.</strong> Decrypt-verify and checksum a trusted encrypted mirror before anything is restored from it. A corrupt archive is evidence, not a source.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>Check the pipes.</strong> An unbroken bottle-log chain means the comms weren't touched.</span></label></li>
+      <li><label><input type="checkbox"><span><strong>Restore last</strong> — only what failed integrity, only on the Captain's order.</span></label></li>
+    </ol>
+    <p class="note">Full template, trusted-archive names, and the standing warnings
+    live in the Recovery Template in the Captain's files.</p>
+  </section>
+
+  <footer>
+    <p>USS-NIMITZ-FURY · Recovery page · The full runbook: RECOVERY-TEMPLATE-2026-10-21<br>
+    <a href="index.html">Return to the Bridge</a></p>
+  </footer>
+</main>
+</body>
+</html>

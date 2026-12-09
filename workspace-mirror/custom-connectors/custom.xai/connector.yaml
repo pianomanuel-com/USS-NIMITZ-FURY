@@ -1,0 +1,6 @@
+id: "custom.xai"
+title: "xAI"
+description: "Call the xAI API (Grok) for chat completions and image generation, including 3-D ship room content."
+include_in_prompt: true
+require_auth: true
+aliases: ["Grok", "Grok API"]

@@ -1,0 +1,21 @@
+name: tappable_approval
+title: Tappable approval
+description: Deliver something the user can actually tap whenever you ask for a tap or approval, and never describe a card that is not in the chat.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 793b0ee8-4c5f-4449-b4d6-2be054573ea3
+  - 4a23f2c5-a151-4e20-9870-323f44881af9
+  - dc75d9bd-7743-4231-ac4a-54463de57780
+  measurement:
+    proxy_metric_id: tap_request_without_tappable_element_rate
+    success_criterion: In the next 14 days, zero tap or approval requests go out with nothing tappable in the chat, and zero user reports of not seeing a card follow a tap request.
+    window_days: 14
+  needs_review: false
+  rationale: 'On Nov 29 the user twice ordered that any tap request must deliver something to actually tap, not just be described (793b0ee8-4c5f-4449-b4d6-2be054573ea3, 4a23f2c5-a151-4e20-9870-323f44881af9), and after the assistant repeatedly described a card the user replied that they do not see any card (dc75d9bd-7743-4231-ac4a-54463de57780). The standing rule recorded Nov 29 in MEMORY states the same, but no skill codifies it. The closest skill, phone_side_setup, was read and covers only phone-side setup steps, one tap at a time, and Hold and Stop pauses, not approval cards in chat. Skill search found no skill covering tappable approvals in chat. The new skill is scoped to chat approvals, cross-references phone_side_setup for phone-side steps, and gives a fallback the user already uses, numbered options to pick by number. Rejected as not skill-fixable in this run: the 106 tool failures carry only bare terminal detail with no repeatable instruction mechanism, zero cron runs failed, the deterministic rollup counts carry no named instruction defect, the shopping date error is already covered by the system live-page-checks skill, the pigeon reply gap is already covered by pigeon_reply_check, and the premature Atlassian super-admin claims are already recorded as live guidance in the alignment synthesis, so no second proposal was made for them.'
+  review_after: 2026-12-14T13:37:40.721895+00:00
+  reviewed_at: 2026-11-30T13:37:40.721895+00:00
+  run_id: sirun_93d649d9f42c48b5b03fa72d257c061f

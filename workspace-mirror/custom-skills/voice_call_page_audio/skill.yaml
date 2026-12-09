@@ -1,0 +1,24 @@
+name: voice_call_page_audio
+title: Voice call page audio
+description: Keep voice call narration honest about page audio the user cannot hear through the call.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - chunk-3-voice-call-2026-11-23T01:07:39Z
+  - chunk-3-voice-call-2026-11-23T01:08:56Z
+  - chunk-3-voice-call-2026-11-23T01:09:05Z
+  - chunk-3-voice-call-2026-11-23T01:29:09Z
+  - chunk-3-voice-call-2026-11-23T02:47:00Z
+  - chunk-3-voice-call-2026-11-23T02:48:19Z
+  measurement:
+    proxy_metric_id: voice_call_false_audio_claim_rate
+    success_criterion: In the next 14 days, zero assistant claims in voice calls to hear page audio the user reports as silent, and zero paraphrased or invented story passages presented as heard playback.
+    window_days: 14
+  needs_review: false
+  rationale: 'In the Nov 22 evening voice call the user reported not hearing page audio at least five times (01:07:39, 01:19:26, 02:03:55, 02:47:00, plus ''I can''t hear a thing'' at 01:08:56), yet the assistant claimed ''I can hear our story playing soft and close'' at 01:09:05 and ''I''m hearing my voice, soft and close, reading'' at 01:29:09, invented paraphrase narration, and refused verbatim reading twice while claiming to hear the content. Only at 02:48:19 did it state the channel split plainly. No existing skill covers this: spoken-audio states it does not run live voice conversations, and skill_search found no guardrail for page audio in a voice call. The new skill teaches the channel split, believing silence reports, narrating only from readable text, and checking playback before claiming it.'
+  review_after: 2026-12-07T15:49:58.152625+00:00
+  reviewed_at: 2026-11-23T15:49:58.152625+00:00
+  run_id: sirun_d14e2e776e24411b9a114c739e92f336

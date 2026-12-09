@@ -1,0 +1,36 @@
+name: Bridge CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      
+      - name: Run Bridge UI tests
+        run: python3 test-bridge-ui.py
+      
+      - name: Validate HTML structure
+        run: |
+          python3 -c "
+          html = open('index.html').read()
+          assert html.startswith('<!DOCTYPE html>'), 'Missing DOCTYPE'
+          assert html.rstrip().endswith('</html>'), 'Missing closing html'
+          assert html.count('data-station=') == 5, 'Must have 5 stations'
+          print('HTML validation passed')
+          "
+      
+      - name: Check no forbidden tech
+        run: |
+          ! grep -qi "three\.js\|webgl" index.html || (echo "Forbidden 3D tech found" && exit 1)
+          echo "No forbidden tech found"
